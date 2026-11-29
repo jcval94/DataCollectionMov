@@ -28,7 +28,21 @@ La revisión documental cotejó cinco episodios con la transcripción, descripci
 
 En [*Deep Wilderness Home*](https://video.pbswisconsin.org/video/deep-wilderness-home-WJkLwA/), Ross cuenta que solía pintar a partir de fotos enviadas por espectadores y que también inventaba escenas. Es un testimonio sobre su proceso general. Asignar una referencia a un episodio exige evidencia de ese episodio.
 
-**Comparación pendiente.** Empezar con S01E02. Fijar una vista de Reflection Pond, una de Wonder Lake y una montaña distinta como control. Comparar orden y proporción de picos, perfil de las crestas y posición del agua respecto al macizo. Nieve, árboles y agua son motivos comunes. Una coincidencia visual puede justificar investigar el mirador, y una referencia original identificada sería evidencia de que Ross lo usó.
+### Piloto visual de Denali
+
+**Pregunta del tablero BR-02-GEO.** ¿Qué paisajes de Bob Ross corresponden a lugares reales que podríamos reconocer? En este primer caso, intentamos acotar la vista de la montaña ya identificada por la ficha del episodio. Revisamos una reproducción del cuadro, tres fotografías de Denali tomadas desde lugares distintos y una fotografía de Foraker que funciona como control de los motivos comunes.
+
+| Imagen revisada | Contorno alto y forma dominante | Agua y primer plano |
+|---|---|---|
+| [Reproducción de S01E02](https://www.twoinchbrush.com/painting/mt-mckinley), contrastada con la [ficha del episodio oficial](https://www.youtube.com/watch?v=RInDWhYceLU) | Una cima triangular pronunciada domina. A la derecha hay elevaciones más bajas. | El agua y la vegetación cercana enmarcan el macizo. |
+| [Reflection Pond · NPS, Tim Rains](https://npgallery.nps.gov/AssetDetail/2d26d223-1dd8-b71c-07c9-23f9b774bbb9) | El perfil alto es ancho y enlazado, con más de una elevación visible. | El reflejo de la montaña da el paralelo más directo con el encuadre entre las vistas revisadas. |
+| [Wonder Lake · cara norte, NPS](https://home.nps.gov/articles/denali.htm) | Macizo ancho con más de una elevación alta visible. | La foto está documentada desde Wonder Lake. Para esta vista, la comparación se centró en la cresta. |
+| [Cerca de Stony Dome · NPS, Tim Rains](https://npgallery.nps.gov/AssetDetail/2C5A97C9-1DD8-B71C-0762857084D025D1) | Cambia el ángulo y se mantiene un perfil alto ancho. Montañas menores aparecen al frente. | La fotografía aporta un contraste de cresta y capas de relieve. |
+| [Foraker desde el área de Wonder Lake · John Elk / Getty](https://photos.com/featured/1-mt-foraker-from-wonder-lake-area-john-elk.html?product=greeting-card) | Otro macizo de Alaska repite nieve, lomas y vegetación oscura. | El control muestra que la combinación de motivos por sí sola tiene poca especificidad geográfica. |
+
+**Resultado.** La identificación de Denali descansa en la documentación. Las tres vistas fotográficas examinadas muestran un contorno alto más ancho que la punta que domina el lienzo. Reflection Pond comparte el motivo de montaña y agua, con una cresta diferente. La comparación cualitativa no localiza el encuadre del cuadro. Quedan abiertas explicaciones como una vista distinta o una composición elaborada a partir de varios recuerdos.
+
+**Límites.** Una lectura visual no ciega, sin trazado geométrico ni estimación de probabilidad. Las tres fotos son referencias del mismo macizo, no tres confirmaciones independientes. El piloto no estima prevalencia para los 403 episodios. El siguiente dato discriminante sería una foto de referencia del artista, una nota de producción o una mención específica del mirador.
 
 ## Reproducir
 

@@ -73,7 +73,19 @@
         "denominator": "n por temporada y por grupo; no contar tags como episodios",
         "time_basis": "temporada ordinal"
       },
-      "design_status": "PLAN_ONLY"
+      "design_status": "PLAN_ONLY",
+      "subquestions": [
+        {
+          "id": "BR-02-GEO",
+          "question": "¿Qué paisajes de Bob Ross corresponden a lugares reales que podríamos reconocer?",
+          "scope": "Piloto exploratorio de procedencia geográfica en S01E02",
+          "method": "Cotejar la documentación del episodio y la inspección de una reproducción con tres puntos de vista de Denali y un control de otro macizo de Alaska.",
+          "evidence": "../research/CONTINUATION.md#piloto-visual-de-denali",
+          "guide": "../research/continuation_guide.html#lugares",
+          "status": "EXECUTED_EXPLORATORY",
+          "result": "La identificación de Denali está documentada. Reflection Pond comparte la composición de montaña y agua; el punto de vista del cuadro sigue sin confirmar."
+        }
+      ]
     },
     {
       "id": "BR-03",
