@@ -63,7 +63,7 @@ episode_slug/
 - Para **cada pregunta**: al menos **un modelo propuesto** y un **ejercicio estadístico formal distinto** (método, razón, ubicación, requisito de datos, validación y riesgos).
 - Un problema de tipo causal debe probar identificación; si no, limitarse a descripción y contradicciones.
 - No entrenar modelos ni ejecutar pruebas por default durante el diseño del paquete.
-- Toda pregunta ofrece figura principal, figura adversarial y potencial interacción verificable.
+- Toda pregunta ofrece figura principal, figura adversarial y potencial interacción verificable. Crear/adaptar `VISUAL_DESIGN.md` desde [VISUAL_DESIGN_TEMPLATE.md](VISUAL_DESIGN_TEMPLATE.md) y cargar [scientific-visual-storytelling](../skills/scientific-visual-storytelling/SKILL.md) desde RESEARCH; elegir figuras según el dominio y preparar módulos reutilizables sin ejecutar resultados ficticios.
 
 ## 5. Prioridad de modelos
 Selección conforme a tarea, escala, tamaño y target. Preferir GLM, beta-binomial, modelos mixtos, clustering binario, detección de anomalías, Fisher, bootstrap y permutaciones cuando correspondan. Para casos distintos pueden aportar LSTM/transformers, riesgos colectivos, Optuna y RL **solo con serie suficiente, outcome/reward, splits y evaluación**. Consultar `discovery_labs/shared/model_catalog/MODEL_SET.md`; jamás inventar utilidades de un modelo.
