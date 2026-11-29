@@ -7,6 +7,7 @@
 | Área | Archivo | Uso |
 |---|---|---|
 | Preguntas | [skills/question-forge/SKILL.md](skills/question-forge/SKILL.md) | Regla O1→O2→O3, hipótesis contextuales, un modelo + estadística por investigación |
+| Visualización científica | [skills/scientific-visual-storytelling/SKILL.md](skills/scientific-visual-storytelling/SKILL.md) | Gráficas durante RESEARCH, sensibilidad, PCA, agrupamientos, HTML y Human Feedback; evidencia, render y QA |
 | Modelos | [model_catalog/MODEL_SET.md](model_catalog/MODEL_SET.md) | 24 familias, qué/cuándo/por qué/dónde y límites |
 | Entrada | [templates/ENTRY_PACK_TEMPLATE.md](templates/ENTRY_PACK_TEMPLATE.md) | Estructura de episodio y gates |
 | Deep Research | [templates/DEEP_RESEARCH_TEMPLATE.md](templates/DEEP_RESEARCH_TEMPLATE.md) | 4 investigaciones externas + síntesis |
