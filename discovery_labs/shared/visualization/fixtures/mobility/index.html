@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIXTURE SINTÉTICO · Movilidad ficticia</title>
+<link rel="stylesheet" href="../../adl-visual.css">
+<style>
+body {margin:0;background:#eef3f2;color:#18343a;font:16px/1.5 system-ui,sans-serif}
+main {max-width:1100px;margin:auto;padding:12px}
+h1 {line-height:1.2;font-size:clamp(22px,4vw,34px)}
+main > section {margin:20px 0}
+.notice {font-weight:650;background:#fff5d9;padding:12px;border:1px solid #925819;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Movilidad ficticia</h1>
+<p class="notice">FIXTURE SINTÉTICO · Valores inventados exclusivamente para probar infraestructura. No son hallazgos científicos.</p>
+<p>AI Discovery Labs · núcleo compartido · <a href="manifest.json">Manifiesto</a> · <a href="data.json">Datos de prueba</a></p>
+<noscript><p>JavaScript desactivado. Tabla de la vista inicial; los datos de las demás vistas y metadatos permanecen en los enlaces anteriores.</p><h2>Matriz origen–destino (fixture)</h2><p>Todos los viajes · n = 60 · 60 viajes con origen y destino, matriz precalculada · lift (razón) · Lift neutro = 1; 0 es un valor observado · Sin inferencia; datos sintéticos.</p><div style="overflow:auto"><table><thead><tr><th scope="col">ID</th><th scope="col">Origen</th><th scope="col">Destino</th><th scope="col">Lift</th><th scope="col">Nota</th></tr></thead><tbody><tr><td>m1</td><td>Norte</td><td>Centro</td><td>0</td><td>Cero explícito</td></tr><tr><td>m2</td><td>Norte</td><td>Sur</td><td>2</td><td>Inventado</td></tr><tr><td>m3</td><td>Oeste</td><td>Centro</td><td>1</td><td>Neutro</td></tr><tr><td>m4</td><td>Oeste</td><td>Sur</td><td>Sin dato</td><td>No medido</td></tr><tr><td>m5</td><td>Sur</td><td>Centro</td><td>0.5</td><td>Inventado</td></tr><tr><td>m6</td><td>Sur</td><td>Sur</td><td>1.5</td><td>Inventado</td></tr></tbody></table></div>
+<h2>Tiempo y viajes por zona (fixture)</h2><p>Zonas ficticias · n = 12 · 12 zonas; cuatro registros de presentación · minutos y viajes agregados · Sin referencia numérica; ejes absolutos · Sin inferencia ni causalidad; datos sintéticos.</p><div style="overflow:auto"><table><thead><tr><th scope="col">ID</th><th scope="col">Zona</th><th scope="col">Minutos</th><th scope="col">Viajes</th></tr></thead><tbody><tr><td>s1</td><td>Zona A</td><td>5</td><td>0</td></tr><tr><td>s2</td><td>Zona B</td><td>10</td><td>12</td></tr><tr><td>s3</td><td>Zona C</td><td>20</td><td>9</td></tr><tr><td>s4</td><td>Zona D</td><td>Sin dato</td><td>14</td></tr></tbody></table></div></noscript>
+<section id="mobility-od"></section>
+<section id="mobility-scatter"></section>
+</main>
+<script type="application/json" id="fixture-config">[
+  {
+    "chart": {
+      "chart_id": "mobility-od",
+      "title": "Matriz origen–destino (fixture)",
+      "question_id": "fixture-M1",
+      "type": "heatmap",
+      "chart_path": "index.html#mobility-od",
+      "data_source": "data.json",
+      "dataset_hash": "afdc3d6b48e837042215525e814e88f3322eee92c84845bec45b2af4c316f120",
+      "evidence_ref": "data.json#mobility-od",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "60 viajes ficticios",
+      "n": 60,
+      "denominator": "60 viajes con origen y destino, matriz precalculada",
+      "unit": "lift (razón)",
+      "baseline": "Lift neutro = 1; 0 es un valor observado",
+      "uncertainty": "Sin inferencia; datos sintéticos.",
+      "alt_text": "Matriz de lift ficticio centrada en uno; 0 es un valor, el guion representa ausencia de dato.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    "spec": {
+      "type": "heatmap",
+      "x": "destination",
+      "y": "origin",
+      "value": "lift",
+      "xLabel": "Destino",
+      "yLabel": "Origen"
+    },
+    "fields": [
+      {
+        "key": "id",
+        "label": "ID"
+      },
+      {
+        "key": "origin",
+        "label": "Origen"
+      },
+      {
+        "key": "destination",
+        "label": "Destino"
+      },
+      {
+        "key": "lift",
+        "label": "Lift"
+      },
+      {
+        "key": "note",
+        "label": "Nota"
+      }
+    ],
+    "inspectorFields": [
+      "origin",
+      "destination",
+      "lift",
+      "note"
+    ],
+    "views": [
+      {
+        "id": "all",
+        "label": "Todos los viajes",
+        "context": {
+          "population": "60 viajes ficticios",
+          "n": 60,
+          "denominator": "60 viajes con origen y destino, matriz precalculada",
+          "unit": "lift (razón)",
+          "baseline": "Lift neutro = 1; 0 es un valor observado",
+          "uncertainty": "Sin inferencia; datos sintéticos.",
+          "reference_value": 1
+        },
+        "rows": [
+          {
+            "id": "m1",
+            "origin": "Norte",
+            "destination": "Centro",
+            "lift": 0,
+            "note": "Cero explícito"
+          },
+          {
+            "id": "m2",
+            "origin": "Norte",
+            "destination": "Sur",
+            "lift": 2,
+            "note": "Inventado"
+          },
+          {
+            "id": "m3",
+            "origin": "Oeste",
+            "destination": "Centro",
+            "lift": 1,
+            "note": "Neutro"
+          },
+          {
+            "id": "m4",
+            "origin": "Oeste",
+            "destination": "Sur",
+            "lift": null,
+            "note": "No medido"
+          },
+          {
+            "id": "m5",
+            "origin": "Sur",
+            "destination": "Centro",
+            "lift": 0.5,
+            "note": "Inventado"
+          },
+          {
+            "id": "m6",
+            "origin": "Sur",
+            "destination": "Sur",
+            "lift": 1.5,
+            "note": "Inventado"
+          }
+        ]
+      },
+      {
+        "id": "morning",
+        "label": "Solo mañana",
+        "context": {
+          "population": "20 viajes ficticios de mañana",
+          "n": 20,
+          "denominator": "20 viajes matutinos con origen y destino",
+          "unit": "lift (razón)",
+          "baseline": "Lift neutro = 1; 0 es un valor observado",
+          "uncertainty": "Sin inferencia; datos sintéticos.",
+          "reference_value": 1
+        },
+        "rows": [
+          {
+            "id": "m1",
+            "origin": "Norte",
+            "destination": "Centro",
+            "lift": 0,
+            "note": "Cero explícito"
+          },
+          {
+            "id": "m2",
+            "origin": "Norte",
+            "destination": "Sur",
+            "lift": 1.5,
+            "note": "Inventado"
+          },
+          {
+            "id": "m3",
+            "origin": "Oeste",
+            "destination": "Centro",
+            "lift": 1,
+            "note": "Neutro"
+          },
+          {
+            "id": "m4",
+            "origin": "Oeste",
+            "destination": "Sur",
+            "lift": null,
+            "note": "No medido"
+          },
+          {
+            "id": "m5",
+            "origin": "Sur",
+            "destination": "Centro",
+            "lift": 0.7,
+            "note": "Inventado"
+          },
+          {
+            "id": "m6",
+            "origin": "Sur",
+            "destination": "Sur",
+            "lift": 1.1,
+            "note": "Inventado"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chart": {
+      "chart_id": "mobility-scatter",
+      "title": "Tiempo y viajes por zona (fixture)",
+      "question_id": "fixture-M2",
+      "type": "scatter",
+      "chart_path": "index.html#mobility-scatter",
+      "data_source": "data.json",
+      "dataset_hash": "afdc3d6b48e837042215525e814e88f3322eee92c84845bec45b2af4c316f120",
+      "evidence_ref": "data.json#mobility-scatter",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "12 zonas ficticias",
+      "n": 12,
+      "denominator": "12 zonas; cuatro registros de presentación",
+      "unit": "minutos y viajes agregados",
+      "baseline": "Sin referencia numérica; ejes absolutos",
+      "uncertainty": "Sin inferencia ni causalidad; datos sintéticos.",
+      "alt_text": "Puntos ficticios de duración y viajes; un registro no tiene duración y permanece en la tabla.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    "spec": {
+      "type": "scatter",
+      "x": "minutes",
+      "y": "trips",
+      "xLabel": "Duración (min)",
+      "yLabel": "Viajes"
+    },
+    "fields": [
+      {
+        "key": "id",
+        "label": "ID"
+      },
+      {
+        "key": "zone",
+        "label": "Zona"
+      },
+      {
+        "key": "minutes",
+        "label": "Minutos"
+      },
+      {
+        "key": "trips",
+        "label": "Viajes"
+      }
+    ],
+    "inspectorFields": [
+      "zone",
+      "minutes",
+      "trips"
+    ],
+    "views": [
+      {
+        "id": "all",
+        "label": "Zonas ficticias",
+        "context": {
+          "population": "12 zonas ficticias",
+          "n": 12,
+          "denominator": "12 zonas; cuatro registros de presentación",
+          "unit": "minutos y viajes agregados",
+          "baseline": "Sin referencia numérica; ejes absolutos",
+          "uncertainty": "Sin inferencia ni causalidad; datos sintéticos.",
+          "reference_value": null
+        },
+        "rows": [
+          {
+            "id": "s1",
+            "zone": "Zona A",
+            "minutes": 5,
+            "trips": 0
+          },
+          {
+            "id": "s2",
+            "zone": "Zona B",
+            "minutes": 10,
+            "trips": 12
+          },
+          {
+            "id": "s3",
+            "zone": "Zona C",
+            "minutes": 20,
+            "trips": 9
+          },
+          {
+            "id": "s4",
+            "zone": "Zona D",
+            "minutes": null,
+            "trips": 14
+          }
+        ]
+      }
+    ]
+  }
+]
+</script>
+<script src="../../adl-visual.js"></script>
+<script>
+"use strict";
+const configs = JSON.parse(document.getElementById("fixture-config").textContent);
+window.fixtureControllers = Object.create(null);
+for (const conf of configs) {
+  const id = conf.chart.chart_id;
+  window.fixtureControllers[id] = ADLVisual.mount(document.getElementById(id), conf);
+}
+</script>
+</body>
+</html>
