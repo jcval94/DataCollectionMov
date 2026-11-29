@@ -1,6 +1,6 @@
 ---
 name: scientific-visual-storytelling
-description: "Diseñar, crear y auditar gráficas científicas durante las investigaciones de AI Discovery Labs en jcval94/DataCollectionMov, incluidas exploración, asociaciones, PCA, agrupamientos, incertidumbre, robustez, guías HTML y Human Feedback. Aplicar solamente a discovery_labs; no usar como preferencia global."
+description: "Diseñar, crear y auditar gráficas científicas durante las investigaciones de AI Discovery Labs en jcval94/DataCollectionMov, incluidas exploración, inferencia, modelos, series temporales, geografía, redes, PCA, agrupamientos, incertidumbre, robustez, guías HTML y Human Feedback. Funciona con cualquier dominio y unidad de observación. Aplicar solamente a discovery_labs; no usar como preferencia global."
 ---
 
 # Scientific Visual Storytelling · AI Discovery Labs
@@ -8,7 +8,9 @@ description: "Diseñar, crear y auditar gráficas científicas durante las inves
 ## 1. Alcance y entradas
 
 - Aplicar desde RESEARCH (exploración y validación), no esperar a VISUALIZATION ni a la guía final. En planeación, especificar figuras y datos necesarios sin ejecutar experimentos no autorizados; en resultados, graficar únicamente evidencias calculadas y comprobadas.
+- La unidad de trabajo es un episodio de investigación (no necesariamente una pintura, ni una fila por entidad). No imponer PCA, clustering, mapas o gráficos temporales por defecto. Elegir familias visuales según el método, grano, evidencia, pregunta y medio. No heredar categorías, nombres, poblaciones, colores, supuestos ni rutas de Bob Ross a otros casos.
 - Leer primero el `AGENTS.md` del episodio, su banco canónico, diseño visual, registro de ejecución, último handoff y protocolo de Human Feedback. Recuperar los artefactos existentes y su estado real; no repetir cálculos cerrados ni crear un banco paralelo de preguntas.
+- Usar el [contrato reusable de diseño y módulos visuales](../../templates/VISUAL_DESIGN_TEMPLATE.md) para un nuevo episodio o para un módulo nuevo; adaptar los planes anteriores sin duplicar sus bancos ni migrar por obligación. Mantener un registro visual único con IDs de pregunta y gráfica.
 - Complementar [Question Forge](../question-forge/SKILL.md) y el [contrato de Human Feedback](../../templates/HUMAN_FEEDBACK_CHECKPOINT_TEMPLATE.md). Si están disponibles, usar `data-analytics:visualize-data` (Visualize para una gráfica interactiva aislada) y `data-analytics:validate-data` como apoyo de diseño y revisión, sin adoptar sus formatos si contradicen el contrato del episodio. La skill funciona sin esos plugins.
 - Respetar gates de O1/O2/O3, permisos de activos y aprobación científica/audiovisual. Una figura no promueve una hipótesis, autoriza un experimento ni equivale a aprobación. No pasar a storytelling audiovisual o video sin las aprobaciones existentes.
 
@@ -35,7 +37,13 @@ description: "Diseñar, crear y auditar gráficas científicas durante las inves
 | ¿Hay gradientes latentes? (PCA) | Scree plot, barras divergentes de pesos, scores, biplot solo si su escala es explícita | Varianza vs referencia nula; pesos ≠ scores ≠ cargas; extremos/centro y estabilidad |
 | ¿Hay grupos reproducibles? | Silhouette por k/métrica, matriz ARI, matriz de transición, perfiles de representantes, proyección de scores | Mantener IDs, cobertura/ruido/tamaños; no validar estilos con silhouette o separación 2D |
 | ¿Se sostiene al cambiar el análisis? | Forest plot, tabla/heatmap de sensibilidad, puntos emparejados | Mantener escala/universo comparable; etiquetar diferencias e incertidumbre |
-| ¿Dónde sucede? | Mapa solo con geometría/ubicación verificadas; tasas o densidad con exposición | No confundir ubicación con paisaje parecido; mapa no es prueba causal |
+| ¿Dónde sucede? | Mapa solo con geometría/ubicación verificadas; tasas o densidad con exposición | No confundir conteo con tasa, respetar límites territoriales, privacidad y resolución; mapa no es prueba causal |
+| ¿Quién progresa o permanece? | Matriz de transición, cohortes, curva de supervivencia | Censura, ventanas maduras, denominador en riesgo y tamaño de muestra |
+| ¿Predice bien el modelo? | Curva precisión–recall, calibración, matriz de confusión, distribución de errores | Split fuera de muestra, prevalencia/baseline, umbral, cobertura y subgrupos; no comparar métricas incompatibles |
+| ¿Qué cambia al intervenir? | Efectos con IC, tendencias pre/post, distribuciones de efectos | Identificación, comparabilidad, placebo y supuestos; no vender antes/después como causa |
+| ¿Qué relaciones o trayectorias hay? | Matriz origen–destino, red o Sankey | Unidad/flujo conservado, cobertura, pesos y dirección, no inferir distancias por layout |
+| ¿Qué dice un corpus documental? | Cronología fuente-claim, barras normalizadas, matriz tema-documento | Versiones, deduplicación, denominador textual, citas verificadas; frecuencia no implica verdad |
+| ¿Cómo se distribuye una población muestreada? | ECDF ponderada, barras/tasas con IC de diseño | Pesos, estratos, conglomerados, representatividad y tamaños efectivos |
 
 ## 4. Guías de especialidad
 
@@ -47,7 +55,13 @@ description: "Diseñar, crear y auditar gráficas científicas durante las inves
 - Antes de interpretar PCA, leer el diseño ejecutable del episodio; declarar matriz, escala, variables excluidas y transformación. Estandarizar cambia el peso de variables raras. Visualizar varianza individual/acumulada y, cuando exista, referencia de análisis paralelo.
 - Para cada eje defendible, mostrar pesos de ambos signos, definiciones, prevalencias y ejemplos reales de scores altos, bajos y centrales; publicar todos los coeficientes y no bautizar ejes inestables. El signo es arbitrario; si hay autovalores cercanos, contrastar subespacios, no solo signos. Un biplot debe declarar escalado de flechas y puntos; no superponer pesos/scores como unidades equivalentes sin justificación.
 - Para clusters, comparar algoritmos, representación, métrica, semilla y remuestreo; informar tamaños y ruido. Usar ARI (índice Rand ajustado), matching explícito y sensibilidad si procede; no tratar los números de cluster como identidades permanentes. Los gráficos 2D de PCA/UMAP son proyecciones, no evidencia independiente de grupos ni medición de distancias en el espacio original.
-- En motivos pictóricos, el inspector puede mostrar IDs, atributos, método y representante real; si faltan permisos, usar diagramas de etiquetas con esa aclaración. No incrustar pinturas ajenas sin autorización ni inferir emociones, intención o enfermedad a partir de etiquetas.
+- El inspector puede mostrar ID estable de observación, atributos permitidos, método y representante real. En datos sensibles, publicar solo agregados autorizados y aplicar controles de privacidad; no revelar registros individuales por interacción o descarga. Si faltan permisos de imagen, usar diagramas de atributos con esa aclaración. No inferir intenciones, emociones, salud u otros atributos no medidos.
+
+### Otros dominios y modelos
+- En series de comercio, deporte, movilidad o sensores: distinguir eventos, exposición, tiempo observado, calendario y ventanas; no mezclar cantidades acumuladas, tasas y cohortes.
+- En geografía: verificar CRS, nivel territorial, versión de geometrías y denominador local. Si el mapa no añade una comparación válida, usar tabla o gráfico; no publicar coordenadas sensibles.
+- En evaluación predictiva: conservar el split declarado y métricas por umbral y población; explicar baseline, prevalencia, error, calibración y coste cuando existan. Mostrar limitaciones fuera de muestra y prohibir fuga temporal.
+- En corpus/versiones o encuestas: respetar documento/observación como grano, fuente y versión; usar denominador normalizado o peso de diseño cuando proceda; no representar inferencias no identificadas como hechos.
 
 ## 5. Estilo editorial, render y UX
 
@@ -60,7 +74,7 @@ description: "Diseñar, crear y auditar gráficas científicas durante las inves
 ## 6. Evidencia y QA (obligatorio para cada figura publicada)
 
 - Usar el `chart_id` y `question_id` existentes o asignar IDs estables; enlazar dato derivado, código, evidencia, commit/hash, población, n, denominador, unidad, baseline, incertidumbre, derechos y texto alternativo. En checkpoints completar `charts[]` y los campos de QA del [schema oficial](../../templates/HUMAN_FEEDBACK_CHECKPOINT_SCHEMA.json); no crear un segundo schema.
-- Conservar figuras de investigación bajo `research/` en la organización existente. Para HF, usar `human_feedback/HF-XX/vNN/{report.html,feedback.md,checkpoint.json,charts/,data/}`, datos derivados permitidos, y actualizar el índice sin alterar versiones anteriores. Usar el protocolo para decidir cuándo procede un nuevo HF; no crearlo por gráfico.
+- Conservar figuras de investigación bajo `research/` en la organización existente. Para trabajo paralelo, usar módulos aislados `research/visualization/<module>/` con manifiesto, evidencia derivada, vista inspeccionable y prueba; el integrador incorpora una sola vez la guía, los checkpoints y el lector. El componente común debe consumir datos y metadatos, no calcular métricas científicas ni imponer un dashboard. Para HF, usar `human_feedback/HF-XX/vNN/{report.html,feedback.md,checkpoint.json,charts/,data/}`, datos derivados permitidos, y actualizar el índice sin alterar versiones anteriores. Usar el protocolo para decidir cuándo procede un nuevo HF; no crearlo por gráfico.
 - Recalcular independientemente los números decisivos (incluidas tasas, filtros, coordenadas, IC/contrastes cuando correspondan); comparar lo dibujado con la tabla de resultados; comprobar límites, etiquetas, muestras, fuente, enlaces y casos extremos. Mostrar valores negativos, nulos o contradictorios si son importantes.
 - Abrir la página real a 360 px y 1280 px, comprobar marcas (no solo contenedores), escalas, leyendas, contraste, textos sin recorte, teclado, tap/filtros relevantes, vacío y ausencia de errores. Si hay otra resolución exigida por el episodio, incluirla. Verificar exportación y carga sin red cuando aplique. Registrar qué se comprobó realmente, no marcar QA aprobado sin prueba.
 - En HF, ejecutar desde la raíz `python discovery_labs/shared/validators/validate_human_feedback.py --checkpoint discovery_labs/episodes/<slug>/human_feedback/HF-XX/vNN --ready` cuando exista un reporte listo; omitir `--ready` para borradores. El validador no certifica verdad científica, render ni derechos. Si no hay datos suficientes, marcar el bloqueo con claridad.
