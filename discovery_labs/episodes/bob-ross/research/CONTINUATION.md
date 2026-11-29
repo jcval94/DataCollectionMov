@@ -13,6 +13,23 @@ La [guía de 45 minutos](continuation_guide.html) reúne el mapa de asociaciones
 | ¿Hay grupos discretos? | Ningún par comparable de mecanismos pasó conjuntamente los criterios fijados. K-medoids frente a Bernoulli con 12 familias y 378 episodios: ARI .362. Dos enlaces jerárquicos sobre 60 etiquetas y 378 episodios alcanzan ARI .967, con grupos de 5/6 episodios. DBSCAN concuerda en los 361 casos comunes con el jerárquico, deja 17 sin grupo y entrega dos grupos frente a tres. En esa especificación, ninguno de los 19 nulos DBSCAN produjo silueta definida. |
 | ¿Cuánto hay de Alaska? | Árboles–montaña–nieve: 101/381 con la definición amplia y 28/381 exigiendo `SNOW`. La diferencia mide codificación, una advertencia para cualquier comparación geográfica futura. La semejanza regional, los testimonios sobre emoción y un ejercicio creativo en otro relieve son tres preguntas separadas. |
 
+
+## ¿Podemos reconocer un lugar real?
+
+La revisión documental cotejó cinco episodios con la transcripción, descripción de distribución o ficha de la obra, según disponibilidad. Confirmamos los identificadores contra el catálogo fijo de 403 episodios. Este recorte permite comparar casos de evidencia distinta y no estima qué porcentaje de la serie representa lugares reales.
+
+| Episodio | Evidencia sobre la ubicación | Comparación verificable |
+|---|---|---|
+| S01E02 · *Mt. McKinley* | El canal oficial identifica la montaña de Alaska llamada Denali o Mount McKinley. El lago y el encuadre original siguen sin localizarse. | [Episodio oficial](https://www.youtube.com/watch?v=RInDWhYceLU) · [Foto pública de Reflection Pond, NPS / Tim Rains](https://npgallery.nps.gov/AssetDetail/2d26d223-1dd8-b71c-07c9-23f9b774bbb9). La foto muestra un punto de comparación, sin evidencia de que Ross lo utilizara. |
+| S21E03 · *Royal Majesty* | En la transcripción, Ross dice que las montañas pintadas se parecen a los Grand Tetons. La frase documenta un parecido reconocido, con punto de vista sin identificar. | [Transcripción de PBS](https://www.pbs.org/video/royal-majesty-fGZZVb/) · [Snake River Overlook, NPS](https://www.nps.gov/places/000/snake-river-overlook.htm), referencia del perfil de la cordillera. |
+| S24E03 · *Teton Winter* | El título apunta a los Tetons. La ficha describe una cabaña nevada de montaña y no identifica el pico, la cabaña ni el mirador. | [Episodio oficial](https://www.youtube.com/watch?v=I4h6TC4CPJY). Pista de procedencia a corroborar. |
+| S30E13 · *Blue Ridge Falls* | La ficha del programa ubica la escena genéricamente en las montañas del este. El Smithsonian cataloga la pintura, y las fuentes consultadas dejan sin identificar la cascada. | [Ficha del Smithsonian](https://americanhistory.si.edu/collections/object/nmah_1934718) · [Episodio oficial](https://www.youtube.com/watch?v=fz0YjqtHW84). |
+| S25E03 · *Not Quite Spring* | Ross recuerda Alaska y señala que sus montañas son bastante distintas de las que está pintando. Es un control documental de que una mención biográfica puede aparecer en una escena sin ubicación comprobada. | [Transcripción de PBS](https://www.pbs.org/video/not-quite-spring-cbKvmT/). |
+
+En [*Deep Wilderness Home*](https://video.pbswisconsin.org/video/deep-wilderness-home-WJkLwA/), Ross cuenta que solía pintar a partir de fotos enviadas por espectadores y que también inventaba escenas. Es un testimonio sobre su proceso general. Asignar una referencia a un episodio exige evidencia de ese episodio.
+
+**Comparación pendiente.** Empezar con S01E02. Fijar una vista de Reflection Pond, una de Wonder Lake y una montaña distinta como control. Comparar orden y proporción de picos, perfil de las crestas y posición del agua respecto al macizo. Nieve, árboles y agua son motivos comunes. Una coincidencia visual puede justificar investigar el mirador, y una referencia original identificada sería evidencia de que Ross lo usó.
+
 ## Reproducir
 
 Desde la raíz del episodio y con Python 3.13.9 y las versiones del manifiesto:
