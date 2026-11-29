@@ -1,6 +1,6 @@
 # AI Discovery Labs · Bob Ross — índice de Human Feedback
 
-> **Estado del 19 de noviembre de 2026:** HF-00/HF-01 preparados retrospectivamente y HF-02 para revisión actual, todos **DRAFT / decisión PENDING**. HF-03/HF-04: **NO ejecutados**. No se infiere aprobación humana ni `RESEARCH_APPROVED:<commit>`.
+> **Estado de integración del 28 de noviembre de 2026:** HF-00/HF-01 preparados retrospectivamente y HF-02 para revisión actual, todos **DRAFT / decisión PENDING**. HF-03/HF-04: **NO ejecutados**. No se infiere aprobación humana ni `RESEARCH_APPROVED:<commit>`.
 
 El protocolo se fusionó en PR #17 mientras la investigación ya se ejecutaba con la base anterior. [Transición documentada](../research/PROTOCOL_TRANSITION.md). Los cálculos O2 previos se conservan; su promoción editorial está retenida hasta HF-02. Las versiones se prepararon con evidencia real y siguen DRAFT por QA visual pendiente.
 
@@ -8,17 +8,22 @@ El protocolo se fusionó en PR #17 mientras la investigación ya se ejecutaba co
 
 | ID | Disparador de publicación del primer reporte | Informe más reciente | Estado humano |
 |---|---|---|---|
-| **HF-00 — Brújula** | Auditoría y conciliación ya ejecutadas; paquete retrospectivo | [v01 · informe](HF-00/v01/report.html) | `PENDING` |
-| **HF-01 — Descubrimientos O1** | Tres O1 y replicación; paquete retrospectivo | [v01 · informe](HF-01/v01/report.html) | `PENDING` |
-| **HF-02 — Priorización O2** | DR-05a y controles previos; revisión humana actual | [v01 · informe](HF-02/v01/report.html) | `PENDING` |
+| **HF-00 — Brújula** | Auditoría y conciliación ya ejecutadas; paquete retrospectivo | [v02 · revisión](HF-00/v02/report.html) · [v01 · archivo](HF-00/v01/report.html) | `PENDING` |
+| **HF-01 — Descubrimientos O1** | Tres O1 y replicación; paquete retrospectivo | [v02 · revisión](HF-01/v02/report.html) · [v01 · archivo](HF-01/v01/report.html) | `PENDING` |
+| **HF-02 — Priorización O2** | DR-05a y controles previos; revisión humana actual | [v02 · revisión](HF-02/v02/report.html) · [v01 · archivo](HF-02/v01/report.html) | `PENDING` |
 | **HF-03 — Robustez** | O2/O3 pertinentes + DR-04 con controles adversariales | Aún no existe | `NOT_STARTED` |
 | **HF-04 — Aprobación F1** | DR-05b, HTML científico + pruebas y QA | Aún no existe | `NOT_STARTED` |
 
 **Quality gate obligatorio para publicación:** `python discovery_labs/shared/validators/validate_human_feedback.py --checkpoint discovery_labs/episodes/bob-ross/human_feedback/HF-XX/vNN --ready`. Solo aplicable **cuando exista un informe real**. La validación estructural complementa —no reemplaza— la revisión de métodos, resultados y derechos. El primer reporte HF-00 sigue pendiente de auditar el dataset.
 
-### Investigación en rama no aprobada
+### Revisión visual v02 (DRAFT / PENDING)
 
-El [PR #18](https://github.com/jcval94/DataCollectionMov/pull/18) (borrador, no integrado en `main` cuando se registró) contiene los **primeros informes reales HF-00/HF-01/HF-02** con resultados y gráficas, pero su estado es `DRAFT/PENDING` y les faltaba QA visual certificada. Este índice describe lo que existe **en main**, de ahí la columna «Aún no existe». Consultar su handoff antes de rehacer análisis o solicitar una aprobación. No marcarlo `APPROVED` por ser reproducible o tener CI verde.
+No se modificaron los reportes v01 ni se abrió otro checkpoint. V02 contiene:
+- HF-00: prevalencias n/N por autoría y cobertura de registros, no confirmación.
+- HF-01: observado/esperado, intervalo existente, artefacto de tres registros de ceros y resultado nulo.
+- HF-02: comparación de perturbaciones históricas, claramente retenidas. No se autoriza PCA ni otra O2/O3.
+
+[Guía V5](../research_guide.html) · [Auditoría V4/v01](../research/visualization/hf-audit/README.md) · [integración](../research/visualization/integration/README.md). Los originales de HF-00/01/02 en main se conservan. QA completa de navegador y decisión humana siguen pendientes. No crear HF-03/HF-04 hasta sus disparadores.
 
 ### Qué debe ocurrir con cada publicación
 

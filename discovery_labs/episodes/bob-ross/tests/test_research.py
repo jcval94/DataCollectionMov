@@ -136,7 +136,7 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(registry['executions']['BR-09']['o2_publication_status'],'WITHHELD_PENDING_HF02')
         page=(ROOT/'research_guide.html').read_text()
         self.assertNotIn('O2 activada y medida',page)
-        self.assertLess(page.index('id="resumen"'),page.index('<img'))
+        self.assertLess(page.index('id="resumen"'),page.index('<figure'))
 
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,191 @@
+{
+  "schema_version": "human-feedback-checkpoint-1.0",
+  "checkpoint_id": "HF-01",
+  "dataset_id": "bob-ross-elementos",
+  "version": 2,
+  "created_at": "2026-11-28",
+  "phase": "Fase 1; retrospective packet / current review",
+  "status": "DRAFT",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "previous_checkpoint": "HF-01/v01",
+  "report_path": "report.html",
+  "report_starts_with_summary": true,
+  "executive_summary": {
+    "summary": "El resultado más interesante de composición ya medido es 28 cabañas–invierno frente a 11.96 esperadas en 381 episodios; el lift 2.34 conserva una señal bajo los controles archivados. Lago–río coincide 3 veces frente a 42.64 bajo independencia global, sin control estacional general. No son mecanismos causales. Tres registros con 67 ceros forman un grupo de tamaño tres en el grid k=2…6; las asignaciones exactas se conservan para k=4. Las cuatro pruebas de secuencia siguen sin sustentar evitación. V02 visualiza resultados previos y anomalías con trazabilidad, sin nuevos contrastes. Recomendamos revisar primero anotaciones y la exclusión lago–río como pregunta descriptiva. No hay aprobación científica ni certificación visual de navegador.",
+    "delta": "V01: nulo secuencial y k=4 → V02: asociación O/E, intervalo, grid y nulo; mismos experimentos.",
+    "surprise": "Cabañas e invierno 28 frente a 11.96; tres ceros registrados producen un grupo aparente.",
+    "recommendation": "Auditar registros de ceros y contraste descriptivo lago–río.",
+    "limitation": "Sin validación de anotaciones ni control estacional de todos los pares."
+  },
+  "question_ids": [
+    "BR-07",
+    "BR-09",
+    "BR-14"
+  ],
+  "dataset_hash": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "changes_since_prior": [
+    {
+      "description": "V01: nulo secuencial y k=4 → V02: asociación O/E, intervalo, grid y nulo; mismos experimentos.",
+      "previous": "HF-01/v01",
+      "current": "HF-01/v02",
+      "impact": "Mejora de comunicación y trazabilidad; sin nuevo experimento ni decisión humana.",
+      "evidence_ref": "data/visual_data.json"
+    }
+  ],
+  "insights": [
+    {
+      "id": "HF-01-I1",
+      "headline": "Las tres filas vacías forman un grupo para todos los k=2…6 probados.",
+      "status": "VERIFIED",
+      "how": "Auditoría del snapshot y protocolo exploratorio reproducible; ver datos y scripts.",
+      "why": "Separar evidencia de afirmaciones heredadas, prevalencias y decisiones de representación.",
+      "what_for": "Orientar el siguiente experimento sin promover estilos ni mecanismos causales.",
+      "limitations": "Anotaciones sin validación visual; fuentes históricas parciales; no novedad mundial demostrada.",
+      "evidence_refs": [
+        "data/visual_data.json"
+      ]
+    },
+    {
+      "id": "HF-01-I2",
+      "headline": "Cabañas–invierno supera la expectativa; lago–río aparece poco",
+      "status": "VERIFIED",
+      "how": "Contrastar coincidencias observadas frente a independencia global; control intratemporada solo para cabaña–invierno.",
+      "why": "Diferencias de prevalencia no explican por sí solas la pareja.",
+      "what_for": "Auditar motivos y rivales antes de ampliar.",
+      "limitations": "Sin validación de anotaciones ni control estacional de todos los pares.",
+      "evidence_refs": [
+        "data/visual_data.json"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "chart_id": "ross-o1-contrasts",
+      "title": "Dos relaciones, direcciones opuestas",
+      "question_id": "BR-07",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "Episodios GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios; márgenes de cada pareja",
+      "unit": "episodios",
+      "baseline": "Esperado por independencia global; no control estacional general",
+      "uncertainty": "Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.",
+      "alt_text": "Cabaña–invierno supera la expectativa global; lago–río aparece mucho menos. No se infiere exclusión deliberada ni causalidad.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": false
+    },
+    {
+      "chart_id": "ross-o1-cw-lift",
+      "title": "Cabaña–invierno: incertidumbre del lift",
+      "question_id": "BR-07",
+      "type": "interval",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "Episodios GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios; bootstrap de temporadas (2,000 réplicas)",
+      "unit": "lift (razón)",
+      "baseline": "Independencia = 1",
+      "uncertainty": "IC percentil 95% por temporadas; no aplica a todas las parejas.",
+      "alt_text": "Lift 2.34; intervalo de temporadas 1.80–2.90. Excluir los tres registros de ceros da lift 2.32. No es evidencia causal.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": false
+    },
+    {
+      "chart_id": "ross-o1-grid",
+      "title": "El grupo de tres persiste en todas las k archivadas",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "Episodios GUEST=0",
+      "n": 381,
+      "denominator": "381 observaciones por configuración",
+      "unit": "episodios",
+      "baseline": "Mínimo tamaño de grupo; no es silhouette",
+      "uncertainty": "Grid archivado; pertenencia completa solo guardada para k=4.",
+      "alt_text": "El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    },
+    {
+      "chart_id": "ross-o1-sequence",
+      "title": "Cero repeticiones no demuestra evitación",
+      "question_id": "BR-14",
+      "type": "interval",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "403 episodios",
+      "n": 403,
+      "denominator": "372 transiciones contiguas dentro de 31 temporadas",
+      "unit": "adyacencias",
+      "baseline": "Esperanza exacta condicionada; observado en tabla/inspector",
+      "uncertainty": "Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.",
+      "alt_text": "Punto=esperanza, banda=percentiles del nulo; la tabla muestra observado y p Holm. Ninguna prueba respalda inhibición.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    }
+  ],
+  "user_questions": [
+    {
+      "id": "HF-01-Q1",
+      "question": "¿Qué revisamos primero: los tres registros de ceros, lago–río o cabañas–invierno?",
+      "options": [
+        "Registros de ceros",
+        "Lago–río",
+        "Cabañas–invierno"
+      ],
+      "recommended_option": "Registros de ceros",
+      "reason": "Auditar registros de ceros y contraste descriptivo lago–río.",
+      "impact_if_postponed": "Se conservan cálculos; no se promueve otra O2 ni se inicia audiovisual.",
+      "human_response": null,
+      "responded_at": null
+    }
+  ],
+  "recommendation": {
+    "proposed_action": "Auditar registros de ceros y contraste descriptivo lago–río.",
+    "default_action": "Conservar resultados y esperar decisión; sin nueva promoción O2",
+    "next_action": "Revisar evidencia, resolver QA visual y registrar decisión humana explícita.",
+    "prerequisites": [
+      "Decisión HF-02 para promoción O2",
+      "Permisos para nuevas imágenes",
+      "QA visual"
+    ]
+  },
+  "human_gate": "RESEARCH_FEEDBACK",
+  "decision_status": "PENDING",
+  "human_approval_ref": null,
+  "qa": {
+    "summary_first": true,
+    "chart_provenance_checked": true,
+    "uncertainty_checked": true,
+    "mobile_checked": false,
+    "desktop_checked": false,
+    "keyboard_checked": false,
+    "references_resolve": true,
+    "has_adversarial_review": true,
+    "no_unverified_surprise": true
+  }
+}
