@@ -227,6 +227,8 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 **Ejecución del 19-11-2026:** [O1 y límites](../research/results/o1_results.json), [protocolo](../research/PROTOCOL.md), [síntesis DR-05a](../research/DR-05a.md). [Cálculos O2 preservados](../research/progressive_results/br09_o2.json), pendientes de revisión HF-02; O3 condicional.
 
+**Pregunta adicional obligatoria pendiente, vinculada a BR-09:** «Si hiciéramos PCA sobre los datos, ¿qué interpretación tendría cada vector?». Estado `PLAN_ONLY / NO EJECUTADO`. Distinguir direcciones/pesos, scores y varianza; comparar escalas/representaciones, revisar episodios de ambos polos y estabilidad. [Diseño de PCA y contraste independiente](../research/PCA_DESIGN.md). Es una subpregunta de esta ruta, no una investigación principal adicional; se conservan los 14 diseños del JSON y sus estados de ejecución.
+
 ### BR-10 · ¿Cambió de paleta aunque sus paisajes parecieran los mismos?
 
 *Una escena puede conservar árboles mientras sus colores y atmósfera evolucionan.*

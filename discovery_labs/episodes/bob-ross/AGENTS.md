@@ -33,3 +33,9 @@ Preferencias explícitas de JC, registradas el 25 de noviembre de 2026. Aplican 
 
 El feedback del 25 de noviembre también orienta prioridades: cerrar la repetición consecutiva como línea principal con la evidencia actual; generalizar asociaciones de motivos; ampliar la comparación de agrupamientos; integrar Alaska, emoción y escenarios geográficos en las rutas existentes. Consultar research/REFOCUS_2026-11-25.md para alcance y condiciones. Esta orientación no convierte hipótesis en resultados ni equivale a aprobar la guía científica o autorizar producción audiovisual. Registrar las decisiones humanas de forma específica, sin inferir aprobaciones generales.
 
+
+## Continuación y nueva pregunta pendiente
+
+- Antes de continuar, leer entry_pack/HANDOFF_CONTEXT_ASSOCIATIONS_CLUSTERS_PCA.md y research/PCA_DESIGN.md.
+- Responder obligatoriamente en la siguiente investigación: «Si hiciéramos PCA sobre los datos, ¿qué interpretación tendría cada vector?». Vincular a BR-09, sin crear un segundo banco ni afirmar resultados aún no calculados. Distinguir direcciones, scores, cargas y varianza; revisar escala, datos binarios, redundancias, casos de ambos extremos y estabilidad.
+- El prompt portable está en entry_pack/PROMPT_NEXT_CHAT_CONTEXT_PCA.md. El traspaso documenta investigación previa y diseño pendiente; no añade una aprobación científica o audiovisual.
