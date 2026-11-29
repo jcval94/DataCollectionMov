@@ -1,0 +1,56 @@
+{
+  "date_local": "2026-11-28",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "scientific_checks": "PASS_READ_ONLY",
+  "hf_validators": {
+    "HF-00": "PASS_DRAFT",
+    "HF-01": "PASS_DRAFT",
+    "HF-02": "PASS_DRAFT"
+  },
+  "guide_static": "PASS_STATIC_ONLY (14 cards, 64 local links/anchors, 381 IDs, inline JS syntax)",
+  "svg_raster": {
+    "status": "RENDERED_AND_VISUALLY_INSPECTED",
+    "tool": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "widths_px": [
+      920,
+      300
+    ],
+    "unique_figures": 6,
+    "svg_occurrences": 8,
+    "captures": 16,
+    "note": "SVG only; not full HTML or mobile device"
+  },
+  "browser_attempts": [
+    {
+      "surface": "local Chromium via Python Playwright",
+      "result": "FAILED",
+      "detail": "TargetClosedError: /usr/lib/chromium/chromium not found (exit 127)"
+    },
+    {
+      "surface": "Playwright install chromium --only-shell",
+      "result": "FAILED",
+      "detail": "HTTP 403 downloading Chrome Headless Shell"
+    },
+    {
+      "surface": "Browser extension",
+      "result": "UNAVAILABLE",
+      "detail": "Browser access requires originating browser context"
+    },
+    {
+      "surface": "cloud browser / authorized reader",
+      "url": "https://bob-ross-laboratorio-jc.jcval94.chatgpt.site/",
+      "result": "SIGN_IN_REQUIRED",
+      "detail": "Visible page: Log in to access. No authentication or access settings modified."
+    }
+  ],
+  "desktop_html_checked": false,
+  "mobile_html_checked": false,
+  "keyboard_checked": false,
+  "tap_checked": false,
+  "screen_reader_checked": false,
+  "console_checked": false,
+  "offline_browser_checked": false,
+  "export_checked": false,
+  "approval_changed": false,
+  "published": false
+}
