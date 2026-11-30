@@ -1,0 +1,16 @@
+{
+  "base_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "browser_launch_local": "BLOCKED",
+  "chromium": "wrapper targets missing /usr/lib/chromium/chromium",
+  "playwright_install": "HTTP 403 from CDN",
+  "connected_browser": "originating browser context required",
+  "cloud_browser": "local private project denied by origin policy",
+  "actual_html_360": false,
+  "actual_html_1280": false,
+  "keyboard": false,
+  "touch": false,
+  "downloads": false,
+  "full_accessibility": false,
+  "reader_synced": false,
+  "note": "Do not treat DOM or static rendering as browser acceptance."
+}

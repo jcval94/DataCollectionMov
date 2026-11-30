@@ -1,0 +1,155 @@
+{
+  "scope": "STATIC_ONLY; external URLs enumerated, not HTTP-checked; dynamic controls not certified",
+  "pages": [
+    {
+      "document": "discovery_labs/episodes/bob-ross/research_guide.html",
+      "local_links": 75,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html",
+      "local_links": 12,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/associations/index.html",
+      "local_links": 5,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html",
+      "local_links": 1,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html",
+      "local_links": 93,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/pca/index.html",
+      "local_links": 4,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html",
+      "local_links": 56,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html",
+      "local_links": 6,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html",
+      "local_links": 6,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html",
+      "local_links": 6,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html",
+      "local_links": 19,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html",
+      "local_links": 21,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/shared/visualization/fixtures/commerce/index.html",
+      "local_links": 4,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/shared/visualization/fixtures/mobility/index.html",
+      "local_links": 4,
+      "static_issues": []
+    }
+  ],
+  "manifests": [
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/associations/manifest.json",
+      "charts": 6,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/atlas/manifest.json",
+      "charts": 5,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/clusters/manifest.json",
+      "charts": 2,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/pca/manifest.json",
+      "charts": 0,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/hf-audit/manifest.json",
+      "charts": 0,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review_manifest.json",
+      "charts": 5,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/checkpoint.json",
+      "charts": 2,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/checkpoint.json",
+      "charts": 4,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/checkpoint.json",
+      "charts": 2,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/checkpoint.json",
+      "charts": 3,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/shared/visualization/fixtures/commerce/manifest.json",
+      "charts": 3,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/shared/visualization/fixtures/mobility/manifest.json",
+      "charts": 2,
+      "issues": []
+    }
+  ],
+  "local_issues": [],
+  "external_links": [
+    "https://americanhistory.si.edu/collections/object/nmah_1934706",
+    "https://americanhistory.si.edu/collections/object/nmah_1934709",
+    "https://americanhistory.si.edu/collections/object/nmah_1934712",
+    "https://amhistory.si.edu/docs/NMAH_report_2019.pdf",
+    "https://data.imdb.com/non-commercial-datasets/",
+    "https://experience.bobross.com/2021/08/26/public-statement-from-bob-ross-inc/",
+    "https://github.com/fivethirtyeight/data/tree/master/bob-ross",
+    "https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/CONTEXT_BRIEF.md",
+    "https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/PCA_DESIGN.md",
+    "https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/execution_registry.json",
+    "https://law.justia.com/cases/federal/district-courts/virginia/vaedce/1:2017cv01077/373893/74/",
+    "https://news.va.gov/29031/air-force-veteran-bob-ross/",
+    "https://www.bobross.com/about-bob-ross/"
+  ],
+  "browser": "PENDING",
+  "reader": "NOT_UPDATED"
+}

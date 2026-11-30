@@ -1,0 +1,487 @@
+
+=== Python discovery_labs/shared/validators/tests ===
+test_duplicate_question_id (test_validate_entry_pack.EntryPackContractTests.test_duplicate_question_id) ... ok
+test_mismatched_sample_schema (test_validate_entry_pack.EntryPackContractTests.test_mismatched_sample_schema) ... ok
+test_missing_statistical_exercise (test_validate_entry_pack.EntryPackContractTests.test_missing_statistical_exercise) ... ok
+test_nonexistent_model (test_validate_entry_pack.EntryPackContractTests.test_nonexistent_model) ... ok
+test_second_question_block_fails (test_validate_entry_pack.EntryPackContractTests.test_second_question_block_fails) ... ok
+test_valid_minimal_entry_pack (test_validate_entry_pack.EntryPackContractTests.test_valid_minimal_entry_pack) ... ok
+test_approval_for_research_needs_commit_reference (test_validate_human_feedback.HumanFeedbackValidatorTests.test_approval_for_research_needs_commit_reference) ... ok
+test_bob_ross_report_is_not_accidentally_executed (test_validate_human_feedback.HumanFeedbackValidatorTests.test_bob_ross_report_is_not_accidentally_executed)
+The index exists, but no synthetic report belongs in a real episode. ... ok
+test_chart_asset_must_exist (test_validate_human_feedback.HumanFeedbackValidatorTests.test_chart_asset_must_exist) ... ok
+test_no_more_than_three_user_questions (test_validate_human_feedback.HumanFeedbackValidatorTests.test_no_more_than_three_user_questions) ... ok
+test_non_explicit_human_approval_rejected (test_validate_human_feedback.HumanFeedbackValidatorTests.test_non_explicit_human_approval_rejected) ... ok
+test_quality_false_blocks_publication (test_validate_human_feedback.HumanFeedbackValidatorTests.test_quality_false_blocks_publication) ... ok
+test_ready_checkpoint_with_summary_chart_and_pending_gate_passes (test_validate_human_feedback.HumanFeedbackValidatorTests.test_ready_checkpoint_with_summary_chart_and_pending_gate_passes) ... ok
+test_strong_unsupported_insight_rejected (test_validate_human_feedback.HumanFeedbackValidatorTests.test_strong_unsupported_insight_rejected) ... ok
+test_summary_must_precede_graphs (test_validate_human_feedback.HumanFeedbackValidatorTests.test_summary_must_precede_graphs) ... ok
+test_unresolved_tokens_fail_ready_publication (test_validate_human_feedback.HumanFeedbackValidatorTests.test_unresolved_tokens_fail_ready_publication) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.009s
+
+OK
+
+=== Python discovery_labs/episodes/bob-ross/tests ===
+test_canonical_bank_has_17_complete_conditional_arcs (test_entry_pack.EntryPackTests.test_canonical_bank_has_17_complete_conditional_arcs) ... ok
+test_legacy_intake_retained_without_becoming_canonical (test_entry_pack.EntryPackTests.test_legacy_intake_retained_without_becoming_canonical) ... ok
+test_new_questions_are_planned_and_traceable (test_entry_pack.EntryPackTests.test_new_questions_are_planned_and_traceable) ... ok
+test_original_snapshot_metadata (test_entry_pack.EntryPackTests.test_original_snapshot_metadata) ... ok
+test_samples_are_real_subsets_with_matching_ids (test_entry_pack.EntryPackTests.test_samples_are_real_subsets_with_matching_ids) ... ok
+test_single_question_section_and_no_audiovisual (test_entry_pack.EntryPackTests.test_single_question_section_and_no_audiovisual) ... ok
+test_human_feedback_files_and_schema (test_entry_pack.HumanFeedbackProtocolTests.test_human_feedback_files_and_schema) ... ok
+test_next_chat_enforces_feedback_without_fake_approvals (test_entry_pack.HumanFeedbackProtocolTests.test_next_chat_enforces_feedback_without_fake_approvals) ... ok
+test_report_executive_summary_precedes_charts (test_entry_pack.HumanFeedbackProtocolTests.test_report_executive_summary_precedes_charts) ... ok
+test_distance_symmetry (test_episode.ClusteringUnitTests.test_distance_symmetry) ... ok
+test_jaccard_zeros (test_episode.ClusteringUnitTests.test_jaccard_zeros) ... ok
+test_medoids_small_fixture (test_episode.ClusteringUnitTests.test_medoids_small_fixture) ... ok
+test_perfect_partition_ari (test_episode.ClusteringUnitTests.test_perfect_partition_ari) ... ok
+test_binary_features_are_not_object_counts (test_episode.InputAndResearchTests.test_binary_features_are_not_object_counts) ... ok
+test_both_ways_to_represent_metadata (test_episode.InputAndResearchTests.test_both_ways_to_represent_metadata) ... ok
+test_columns_and_units (test_episode.InputAndResearchTests.test_columns_and_units) ... ok
+test_exact_frozen_source (test_episode.InputAndResearchTests.test_exact_frozen_source) ... ok
+test_guest_denominator_is_visible (test_episode.InputAndResearchTests.test_guest_denominator_is_visible) ... ok
+test_guest_filter_explicit (test_episode.InputAndResearchTests.test_guest_filter_explicit) ... ok
+test_interactive_page_is_offline_and_scoped (test_episode.InputAndResearchTests.test_interactive_page_is_offline_and_scoped) ... ok
+test_mountain_snow_claim_has_counterexamples (test_episode.InputAndResearchTests.test_mountain_snow_claim_has_counterexamples) ... ok
+test_operational_scenario_not_money (test_episode.InputAndResearchTests.test_operational_scenario_not_money) ... ok
+test_qa_guardrail (test_episode.InputAndResearchTests.test_qa_guardrail) ... ok
+test_six_question_contracts (test_episode.InputAndResearchTests.test_six_question_contracts) ... ok
+test_trees_claim_has_counterexamples (test_episode.InputAndResearchTests.test_trees_claim_has_counterexamples) ... ok
+test_unique_episode_ids (test_episode.InputAndResearchTests.test_unique_episode_ids) ... ok
+test_visualizations_are_accessible_svg (test_episode.InputAndResearchTests.test_visualizations_are_accessible_svg) ... ok
+test_actual_schema_overrules_received_prose (test_research.AuditTests.test_actual_schema_overrules_received_prose) ... ok
+test_every_H_has_exactly_one_primary_canonical_parent (test_research.AuditTests.test_every_H_has_exactly_one_primary_canonical_parent) ... ok
+test_hf_evidence_and_local_links_resolve (test_research.AuditTests.test_hf_evidence_and_local_links_resolve) ... ok
+test_hf_reports_start_with_summary_and_no_human_approval (test_research.AuditTests.test_hf_reports_start_with_summary_and_no_human_approval) ... ok
+test_no_o2_promotion_after_hf_protocol_integration (test_research.AuditTests.test_no_o2_promotion_after_hf_protocol_integration) ... ok
+test_no_silent_incomplete_exclusion (test_research.AuditTests.test_no_silent_incomplete_exclusion) ... ok
+test_progressive_publication_requires_measured_parent (test_research.AuditTests.test_progressive_publication_requires_measured_parent) ... ok
+test_recorded_output_hashes_and_guide_are_current (test_research.AuditTests.test_recorded_output_hashes_and_guide_are_current) ... ok
+test_sequence_denominators_do_not_bridge_gaps (test_research.AuditTests.test_sequence_denominators_do_not_bridge_gaps) ... ok
+test_source_archive_stays_intact (test_research.AuditTests.test_source_archive_stays_intact) ... ok
+test_adjustments_known_values (test_research.ExactTests.test_adjustments_known_values) ... ok
+test_cluster_label_permutation_is_not_a_change (test_research.ExactTests.test_cluster_label_permutation_is_not_a_change) ... ok
+test_constant_sequence_has_no_inhibition (test_research.ExactTests.test_constant_sequence_has_no_inhibition) ... ok
+test_exact_adjacency_expectation_by_enumeration (test_research.ExactTests.test_exact_adjacency_expectation_by_enumeration) ... ok
+test_filter_never_creates_adjacency (test_research.ExactTests.test_filter_never_creates_adjacency) ... ok
+test_fisher_reference_table (test_research.ExactTests.test_fisher_reference_table) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.034s
+
+OK
+
+=== Python discovery_labs/shared/visualization/tests ===
+test_commit_and_limitations (test_manifest.ManifestTests.test_commit_and_limitations) ... ok
+test_duplicate_and_nonfinite_json (test_manifest.ManifestTests.test_duplicate_and_nonfinite_json) ... ok
+test_duplicate_chart (test_manifest.ManifestTests.test_duplicate_chart) ... ok
+test_empty_text (test_manifest.ManifestTests.test_empty_text) ... ok
+test_hash_changes (test_manifest.ManifestTests.test_hash_changes) ... ok
+test_hash_missing_warns_and_blocks_ready (test_manifest.ManifestTests.test_hash_missing_warns_and_blocks_ready) ... ok
+test_invalid_hash (test_manifest.ManifestTests.test_invalid_hash) ... ok
+test_invalid_n (test_manifest.ManifestTests.test_invalid_n) ... ok
+test_metadata_required_and_unknown (test_manifest.ManifestTests.test_metadata_required_and_unknown) ... ok
+test_missing_source (test_manifest.ManifestTests.test_missing_source) ... ok
+test_path_guards (test_manifest.ManifestTests.test_path_guards) ... ok
+test_ready_accepts_structural_gate_only (test_manifest.ManifestTests.test_ready_accepts_structural_gate_only) ... ok
+test_ready_does_not_promote_draft (test_manifest.ManifestTests.test_ready_does_not_promote_draft) ... ok
+test_ready_requires_review (test_manifest.ManifestTests.test_ready_requires_review) ... ok
+test_rights_blocked (test_manifest.ManifestTests.test_rights_blocked) ... ok
+test_schema_drift_fails_closed (test_manifest.ManifestTests.test_schema_drift_fails_closed) ... ok
+test_status_semantics (test_manifest.ManifestTests.test_status_semantics) ... ok
+test_symlink_guard (test_manifest.ManifestTests.test_symlink_guard) ... ok
+test_transfer_fixtures (test_manifest.ManifestTests.test_transfer_fixtures) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.054s
+
+OK
+
+=== Python discovery_labs/episodes/bob-ross/research/visualization/associations/tests ===
+test_adversarial_cases (test_data.Evidence.test_adversarial_cases) ... ok
+test_all_source_values (test_data.Evidence.test_all_source_values) ... ok
+test_episode_coverage_and_contingencies (test_data.Evidence.test_episode_coverage_and_contingencies) ... ok
+test_manifest_fields (test_data.Evidence.test_manifest_fields) ... ok
+test_rendered_payload_and_svg (test_data.Evidence.test_rendered_payload_and_svg) ... ok
+test_robustness_is_not_generalized (test_data.Evidence.test_robustness_is_not_generalized) ... ok
+test_source_hashes_and_derived (test_data.Evidence.test_source_hashes_and_derived) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.036s
+
+OK
+
+=== Python discovery_labs/episodes/bob-ross/research/visualization/atlas/tests ===
+test_66_pairs_exact_margins (test_atlas.AtlasTests.test_66_pairs_exact_margins) ... ok
+test_clusters_from_O1_only (test_atlas.AtlasTests.test_clusters_from_O1_only) ... ok
+test_frequency_fixed_population (test_atlas.AtlasTests.test_frequency_fixed_population) ... ok
+test_identity_by_id_coverage_and_titles (test_atlas.AtlasTests.test_identity_by_id_coverage_and_titles) ... ok
+test_metadata_schema (test_atlas.AtlasTests.test_metadata_schema) ... ok
+test_pca_rejects_unreviewed_and_corrupt_fixture (test_atlas.AtlasTests.test_pca_rejects_unreviewed_and_corrupt_fixture) ... ok
+test_raw_flags_family_definitions_and_guest (test_atlas.AtlasTests.test_raw_flags_family_definitions_and_guest) ... ok
+test_source_hashes_and_rebuild (test_atlas.AtlasTests.test_source_hashes_and_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.040s
+
+OK
+
+=== Python discovery_labs/episodes/bob-ross/research/visualization/clusters/tests ===
+test_catalog_rejects_new_results_and_unknown_fields (test_clusters.ClusterTests.test_catalog_rejects_new_results_and_unknown_fields) ... ok
+test_existing_views_reused (test_clusters.ClusterTests.test_existing_views_reused) ... ok
+test_fail_closed_if_gate_changes (test_clusters.ClusterTests.test_fail_closed_if_gate_changes) ... ok
+test_frozen_sources_and_coverage (test_clusters.ClusterTests.test_frozen_sources_and_coverage) ... ok
+test_held_o2_not_serialized (test_clusters.ClusterTests.test_held_o2_not_serialized) ... ok
+test_html_ids_links_and_no_cdn (test_clusters.ClusterTests.test_html_ids_links_and_no_cdn) ... ok
+test_manifest_and_repeatability (test_clusters.ClusterTests.test_manifest_and_repeatability) ... PASS clusters companion: archived O1, no O2 quantities or new fits
+ok
+test_rare_and_representatives_link_to_atlas (test_clusters.ClusterTests.test_rare_and_representatives_link_to_atlas) ... ok
+test_rep_validation_rejects_corrupt_k_grid (test_clusters.ClusterTests.test_rep_validation_rejects_corrupt_k_grid) ... ok
+test_silhouette_is_archived_only (test_clusters.ClusterTests.test_silhouette_is_archived_only) ... ok
+test_size_grid_matches_archived (test_clusters.ClusterTests.test_size_grid_matches_archived) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.077s
+
+OK
+
+=== Python discovery_labs/episodes/bob-ross/research/visualization/hf-audit/tests ===
+test_independent_evidence_matches_saved_audit (test_audit.AuditTests.test_independent_evidence_matches_saved_audit) ... ok
+test_review_html_local_links_and_image_alt (test_audit.AuditTests.test_review_html_local_links_and_image_alt) ... ok
+test_source_bytes_and_captures (test_audit.AuditTests.test_source_bytes_and_captures) ... ok
+test_status_not_promoted (test_audit.AuditTests.test_status_not_promoted) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.125s
+
+OK
+
+=== Python discovery_labs/episodes/bob-ross/research/visualization/pca/tests ===
+test_offline_and_responsive (test_browser.Browser.test_offline_and_responsive) ... skipped 'Chromium unavailable'
+test_comparison (test_build.Contract.test_comparison) ... ok
+test_denominator (test_build.Contract.test_denominator) ... ok
+test_fixture_not_real (test_build.Contract.test_fixture_not_real) ... ok
+test_gate (test_build.Contract.test_gate) ... ok
+test_html (test_build.Contract.test_html) ... ok
+test_id (test_build.Contract.test_id) ... ok
+test_method (test_build.Contract.test_method) ... ok
+test_normalized (test_build.Contract.test_normalized) ... ok
+test_prevalence (test_build.Contract.test_prevalence) ... ok
+test_score (test_build.Contract.test_score) ... ok
+test_unreviewed_meaning (test_build.Contract.test_unreviewed_meaning) ... ok
+test_valid (test_build.Contract.test_valid) ... ok
+test_variance (test_build.Contract.test_variance) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.321s
+
+OK (skipped=1)
+Task was destroyed but it is pending!
+task: <Task cancelling name='Task-3' coro=<Connection.run.<locals>.init() running at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py:344> wait_for=<Future finished result=None>>
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+....V5 integrated guide, HF-00/01/02 v02 DRAFT; no experiments or approvals changed
+.
+----------------------------------------------------------------------
+Ran 5 tests in 0.075s
+
+OK
+
+=== Node discovery_labs/episodes/bob-ross/research/visualization/associations/tests/test_ui.cjs ===
+PASS: 66 heatmap cells, all 264 contingency queries, filters, zero/dependence/OR boundary, triple intersection, robust case, exact episode and CSV exports (DOM-light; not browser).
+
+=== Node discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/test_selection.cjs ===
+✔ selection uses configurable IDs, URL then storage, events without loops, and no invalid IDs (1.422605ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7.1436
+
+=== Node discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/test_ui.cjs ===
+✔ actual application JS: grid, data filters, fixed pair reference, empty, persistent selection and heatmap (146.98579ms)
+✔ PCA layer only renders real provided numeric data; synthetic fixture is not published (41.165774ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 199.53121
+
+=== Node discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/configs.test.cjs ===
+✔ real frozen O1 charts normalize; fixed scale across all k (4.36604ms)
+✔ CSV and JSON export reflect exactly one k, no held O2 (2.350685ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18.42889
+
+=== Node discovery_labs/episodes/bob-ross/research/visualization/integration/test_configs.cjs ===
+✔ all 18 real report configurations normalize without inventing rows (5.787664ms)
+✔ percent domain stays 0–100 across filters, rejects clipping (2.264205ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13.603552
+
+=== Node discovery_labs/episodes/bob-ross/research/visualization/pca/tests/test_viewer.cjs ===
+PASS: six pending views, fixture marks, inspector, extremes, components, variant and reset
+
+=== Node discovery_labs/shared/visualization/tests/dom.test.cjs ===
+✔ all five renderers mount actual SVG and table DOM across both fixture domains (24.451388ms)
+✔ selection via focus, keyboard, hover and table updates allowlisted inspector (2.18586ms)
+✔ filter, empty state, reset, shared axes and scoped exports (2.518364ms)
+✔ signed bars and missing/zero/neutral cells rendered distinctly (1.43909ms)
+✔ mountSafe fails closed and displays a generic alert (0.279656ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 35.910132
+
+=== Node discovery_labs/shared/visualization/tests/visual.test.cjs ===
+✔ five families transfer across commerce and mobility (3.425803ms)
+✔ projection strips undeclared source fields before export (0.72005ms)
+✔ CSV keeps signed numeric values, zeros, nulls and quoted text; guards formulas (0.214889ms)
+✔ stable scale and gaps across precomputed filters (0.601013ms)
+✔ negative bars include origin; neutral center and missing heatmap are different (0.257253ms)
+✔ duplicate IDs and non-scalar/nonfinite values rejected (0.406264ms)
+✔ complete context per filter and exact initial context (0.710296ms)
+✔ rights and unsupported chart types fail closed (0.532071ms)
+✔ invalid interval and absent bounds (0.613713ms)
+✔ line x ascending, heatmap coordinates unique, numerical fields typed (0.824186ms)
+✔ inspector cannot access undeclared fields (0.305705ms)
+✔ normalized data independent of caller mutations (0.253887ms)
+✔ JSON export preserves the active view's denominator, provenance and whitelist (0.52463ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16.805582
+{
+  "status": "PASS_STATIC_ONLY",
+  "cards": 17,
+  "charts": 5,
+  "local_links_and_anchors": 87,
+  "browser": "NOT_VALIDATED"
+}
+{
+  "entry_pack": "/workspace/scratch/15722673527d/repo/discovery_labs/episodes/bob-ross/entry_pack",
+  "catalog": "/workspace/scratch/15722673527d/repo/discovery_labs/shared/model_catalog/MODEL_SET.md",
+  "questions": 17,
+  "model_families": 24,
+  "model_plans": 17,
+  "statistical_plans": 17,
+  "sample_rows": 13,
+  "guide": "/workspace/scratch/15722673527d/repo/discovery_labs/episodes/bob-ross/research_guide.html",
+  "status": "PASS",
+  "issues": [],
+  "canonical_skill": "/workspace/scratch/15722673527d/repo/discovery_labs/shared/skills/question-forge/SKILL.md",
+  "canonical_catalog": "/workspace/scratch/15722673527d/repo/discovery_labs/shared/model_catalog/MODEL_SET.md",
+  "questions_with_model_and_statistical_plan": 17,
+  "research_approval": "PENDING",
+  "models_executed_by_this_static_validator": 0,
+  "execution_registry": "../research/execution_registry.json",
+  "o1_executions_recorded": 3
+}
+{
+  "entry_pack": "/workspace/scratch/15722673527d/repo/discovery_labs/episodes/bob-ross/entry_pack",
+  "catalog": "/workspace/scratch/15722673527d/repo/discovery_labs/shared/model_catalog/MODEL_SET.md",
+  "questions": 17,
+  "model_families": 24,
+  "model_plans": 17,
+  "statistical_plans": 17,
+  "sample_rows": 13,
+  "guide": "/workspace/scratch/15722673527d/repo/discovery_labs/episodes/bob-ross/research_guide.html",
+  "status": "PASS",
+  "issues": []
+}
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-00/v01 (draft)
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-01/v01 (draft)
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-02/v01 (draft)
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02 (draft)
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02 (draft)
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02 (draft)
+PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03 (draft)
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.200s
+
+OK
+{
+  "scope": "STATIC_ONLY; external URLs enumerated, not HTTP-checked; dynamic controls not certified",
+  "pages": [
+    {
+      "document": "discovery_labs/episodes/bob-ross/research_guide.html",
+      "local_links": 75,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html",
+      "local_links": 12,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/associations/index.html",
+      "local_links": 5,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html",
+      "local_links": 1,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html",
+      "local_links": 93,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/pca/index.html",
+      "local_links": 4,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html",
+      "local_links": 56,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html",
+      "local_links": 6,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html",
+      "local_links": 6,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html",
+      "local_links": 6,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html",
+      "local_links": 19,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html",
+      "local_links": 21,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/shared/visualization/fixtures/commerce/index.html",
+      "local_links": 4,
+      "static_issues": []
+    },
+    {
+      "document": "discovery_labs/shared/visualization/fixtures/mobility/index.html",
+      "local_links": 4,
+      "static_issues": []
+    }
+  ],
+  "manifests": [
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/associations/manifest.json",
+      "charts": 6,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/atlas/manifest.json",
+      "charts": 5,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/clusters/manifest.json",
+      "charts": 2,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/pca/manifest.json",
+      "charts": 0,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/hf-audit/manifest.json",
+      "charts": 0,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review_manifest.json",
+      "charts": 5,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/checkpoint.json",
+      "charts": 2,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/checkpoint.json",
+      "charts": 4,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/checkpoint.json",
+      "charts": 2,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/checkpoint.json",
+      "charts": 3,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/shared/visualization/fixtures/commerce/manifest.json",
+      "charts": 3,
+      "issues": []
+    },
+    {
+      "manifest": "discovery_labs/shared/visualization/fixtures/mobility/manifest.json",
+      "charts": 2,
+      "issues": []
+    }
+  ],
+  "local_issues": [],
+  "external_links": [
+    "https://americanhistory.si.edu/collections/object/nmah_1934706",
+    "https://americanhistory.si.edu/collections/object/nmah_1934709",
+    "https://americanhistory.si.edu/collections/object/nmah_1934712",
+    "https://amhistory.si.edu/docs/NMAH_report_2019.pdf",
+    "https://data.imdb.com/non-commercial-datasets/",
+    "https://experience.bobross.com/2021/08/26/public-statement-from-bob-ross-inc/",
+    "https://github.com/fivethirtyeight/data/tree/master/bob-ross",
+    "https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/CONTEXT_BRIEF.md",
+    "https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/PCA_DESIGN.md",
+    "https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/execution_registry.json",
+    "https://law.justia.com/cases/federal/district-courts/virginia/vaedce/1:2017cv01077/373893/74/",
+    "https://news.va.gov/29031/air-force-veteran-bob-ross/",
+    "https://www.bobross.com/about-bob-ross/"
+  ],
+  "browser": "PENDING",
+  "reader": "NOT_UPDATED"
+}
