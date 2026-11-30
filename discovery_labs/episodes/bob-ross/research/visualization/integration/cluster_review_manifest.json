@@ -116,7 +116,7 @@
     }
   ],
   "limitations": [
-    "Adaptador provisional; ningún PR independiente de agrupamientos disponible al corte.",
+    "Vista inicial de #28; el complemento reconstruido está en ../clusters/index.html. Parche original no recuperado.",
     "No nuevos ajustes ni promoción O2; HF-02 sigue PENDING.",
     "QA navegador pendiente; datos de etiquetas, no imágenes."
   ]

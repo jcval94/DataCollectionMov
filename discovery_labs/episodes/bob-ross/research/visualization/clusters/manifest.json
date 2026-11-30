@@ -1,0 +1,71 @@
+{
+  "episode_id": "bob-ross",
+  "module_id": "clusters",
+  "source_commit": "14e5be757bc7002c3b1490370df9d0e3e705f93c",
+  "status": "DRAFT",
+  "charts": [
+    {
+      "chart_id": "ross-clusters-o1-silhouette",
+      "title": "¿Qué dice realmente el silhouette archivado?",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "index.html",
+      "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+      "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+      "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid",
+      "code_ref": "build.py",
+      "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
+      "n": 381,
+      "denominator": "381 episodios por configuración",
+      "unit": "silhouette (−1 a 1)",
+      "baseline": "Cero; solo comparaciones dentro del espacio Jaccard",
+      "uncertainty": "Valores O1 exactos archivados, sin IC de reajuste. No criterio de estilo.",
+      "alt_text": "Silhouette compara cohesión y separación en la misma métrica; las cinco configuraciones conservan un grupo de tamaño tres cuyo representante tiene 67 ceros; pertenencia por ID archivada solo para k=4. No elegir un k verdadero por el máximo.",
+      "rights_status": "DATA_ONLY",
+      "desktop_checked": false,
+      "mobile_checked": false,
+      "adversarial": true
+    },
+    {
+      "chart_id": "ross-clusters-o1-group-sizes",
+      "title": "¿Cómo cambia el tamaño de todos los grupos al variar k?",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "index.html",
+      "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+      "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+      "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid",
+      "code_ref": "build.py",
+      "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
+      "n": 381,
+      "denominator": "381 episodios; 2 grupos",
+      "unit": "episodios",
+      "baseline": "Tamaño 0; suma de grupos 381",
+      "uncertainty": "Tamaños y representantes archivados; asignación por ID únicamente k=4.",
+      "alt_text": "Misma escala de 0 a 381 al cambiar k. Etiquetas de grupo locales, no una correspondencia entre k; no se inventan pertenencias de k diferentes de 4.",
+      "rights_status": "DATA_ONLY",
+      "desktop_checked": false,
+      "mobile_checked": false,
+      "adversarial": true
+    }
+  ],
+  "limitations": [
+    "Reconstrucción: no se recuperó el parche original.",
+    "No nuevos ajustes, O2 retenida; solo vínculo a HF-02 v02.",
+    "Asignaciones por episodio solo k=4; perfiles exactos provienen del atlas.",
+    "QA de navegador pendiente; sin imágenes."
+  ],
+  "inputs": {
+    "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+    "repo:discovery_labs/episodes/bob-ross/research/results/cluster_assignments.csv": "68342e628b3748ef015a963b429077fc495e802eb5c0b3982d48828e78c5b180",
+    "repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466",
+    "repo:discovery_labs/episodes/bob-ross/research/execution_registry.json": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615",
+    "repo:discovery_labs/episodes/bob-ross/research/results/run_manifest.json": "5980f481d367a45105afd7b7978be7a7745e2ac5eb1214f13b2468dac1c37b92",
+    "repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/manifest.json": "def1ad36ac715625cd0ab9a7a01534e5e430f40027315766dd243e9e2a975e43",
+    "repo:discovery_labs/episodes/bob-ross/research/visualization/clusters/methods.json": "c40f3d8250c8299b71f89b2e3f95642ffc83e07339f349851cd566e7ea0f0eb2",
+    "repo:discovery_labs/episodes/bob-ross/research/visualization/clusters/build.py": "c3ddebad7869fbdf2df0c87dd1fe327cbea1a5be00b6f306a658f15a10702ce7",
+    "repo:discovery_labs/shared/visualization/report_views.py": "d3f0d851407775a211950a91f7ed4a3a3fe6308dfeff13039dba52640252d9ff",
+    "repo:discovery_labs/shared/visualization/adl-visual.js": "a527c616e04738e6c042c65636a541e85b5adc93eccc1918791f7a589a60eb5e",
+    "repo:discovery_labs/shared/visualization/adl-visual.css": "ba1e62314dde4343972940e50ff69e92e525f19710b3895c4883f0fda065d3d8"
+  }
+}

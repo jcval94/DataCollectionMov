@@ -2,6 +2,16 @@
 
 Solicitud de JC: consolidar lo necesario y poder cerrar las conversaciones de trabajo sin perder avances. Esta bitácora de **integración técnica** no aprueba la investigación ni autoriza actualización del lector.
 
+## Actualización posterior a #28 · complemento reconstruido
+
+La búsqueda del parche original y de la rama local no produjo un artefacto
+verificable. Se reconstruyeron solo funciones faltantes en
+[clusters/](../clusters/README.md), con nuevo HTML, generador, manifiesto,
+pruebas y diff archivado `ross-clusters.patch` respecto de main. La vista inicial
+de #28 sigue siendo canónica para perfiles y coasignaciones. Esta recuperación
+funcional no equivale a recuperar los bytes originales; no hay resultados nuevos
+ni promoción científica. El registro histórico que sigue queda intacto.
+
 ## Fuente de cada línea
 
 | Trabajo | PR y commit fuente | Archivos cotejados | Estado de recuperación |
