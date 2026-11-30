@@ -40,7 +40,7 @@ class TestDocumentaryReview(unittest.TestCase):
         self.assertEqual(len(self.episodes), 403)
         self.assertEqual(sum(e["author"]=="host" for e in self.episodes.values()), 381)
         self.assertEqual(len(self.cards), 23)
-        self.assertEqual(Counter(c["category"] for c in self.cards), {1:8,2:11,3:4})
+        self.assertEqual(Counter(c["category"] for c in self.cards), {1:8,2:12,3:3})
         self.assertEqual(sum(c["grade"]=="A1" for c in self.cards),1)
         self.assertFalse(any(c["exact_view_verified"] for c in self.cards))
 
@@ -51,7 +51,7 @@ class TestDocumentaryReview(unittest.TestCase):
         unknown = [r for r in rows if r["review_status"]=="SIN_FICHA"]
         self.assertEqual(len(unknown),380)
         self.assertTrue(all(not r["category"] and not r["grade"] and not r["exact_view_verified"] for r in unknown))
-        self.assertEqual(sum(r["category"]=="3" for r in rows),4)
+        self.assertEqual(sum(r["category"]=="3" for r in rows),3)
         self.assertEqual(sum(r["review_status"]=="FICHA_BORRADOR" and r["author"]!="host" for r in rows),0)
 
     def test_dependent_tag_discrepancy(self):
@@ -61,6 +61,37 @@ class TestDocumentaryReview(unittest.TestCase):
         card = next(c for c in self.cards if c["episode"]=="S01E02")
         self.assertIn("LAKE",card["compatibility"])
         self.assertIn("no",card["counter"].lower())
+
+    def test_followup_grades_and_ambiguity(self):
+        cards = {c["episode"]: c for c in self.cards}
+        self.assertEqual([cards[i]["grade"] for i in ("S01E02", "S24E03", "S31E06")], ["A1", "B1", "B1"])
+        creek = cards["S31E06"]
+        self.assertIn("Analogía regional", creek["precision"])
+        self.assertIn("no identificación",creek["precision"])
+        self.assertTrue({"G-NC-HILLS", "G-MO-OZARK", "G-CC-CO", "G-CC-TN"} <= set(creek["geo_refs"]))
+        self.assertIn("Carolina del Norte", creek["documentary"])
+        self.assertIn("Misuri", creek["documentary"])
+        self.assertNotIn("S26E08", cards)
+
+    def test_followup_reference_identity_and_rights(self):
+        cards = {c["episode"]: c for c in self.cards}
+        for episode, project in (("S01E02", "R001"), ("S24E03", "R024"), ("S31E06", "R031")):
+            sid = "EP-"+episode[1:3]+episode[4:6]+"-BOOK"
+            self.assertIn(sid, cards[episode]["episode_refs"])
+            self.assertIn(project, self.sources[sid]["locator"])
+            self.assertEqual(self.sources[sid]["stored"], "metadata_and_paraphrase_only")
+        self.assertEqual(self.episodes["S26E08"]["title"], "EARLY AUTUMN")
+        self.assertIn("no evidencia directa de S01E02", self.sources["EP-2608-PBS"]["locator"])
+
+    def test_followup_html_and_artifact(self):
+        html = build.render(self.episodes, self.sources, self.cards)
+        self.assertIn('id="followup"', html)
+        self.assertIn('href="PROVENANCE_FOLLOWUP.md"', html)
+        self.assertIn("C2 → B1", html)
+        report = (build.HERE / "PROVENANCE_FOLLOWUP.md").read_text()
+        for episode in ("S01E02","S24E03","S31E06"):
+            self.assertIn(episode,report)
+        self.assertIn("0 vistas exactas",report)
 
     def test_documentary_sources_and_counterexamples(self):
         for c in self.cards:

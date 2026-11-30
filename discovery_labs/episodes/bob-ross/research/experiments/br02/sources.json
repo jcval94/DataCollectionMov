@@ -39,7 +39,7 @@
     "id": "EP-APT",
     "publisher": "American Public Television (distribuidor, catálogo temporadas 2–31)",
     "url": "https://cdn.aptonline.org/Sites/APTWW/LIVE/Joy_of_Painting_with_Bob_Ross_The/The_Joy_of_Painting_with_Bob_Ross_-_Episode_Descriptions_-_Seasons_2_-_31_20241209100000.pdf",
-    "locator": "PDF consultado en índice y pasajes; localizadores por código original 405, 408, 409, 508, 612, 2113, 2208, 2403, 2512; descripciones promocionales, no fuentes independientes de la producción.",
+    "locator": "PDF consultado en índice y pasajes; localizadores por código original 405, 408, 409, 508, 612, 2113, 2208, 2403, 2512; descripciones promocionales, no fuentes independientes de la producción. Además código 3106: montes suavemente ondulados, arroyo y vegetación; código 2608: episodio Early Autumn.",
     "accessed": "2026-11-29",
     "access": "web_index_or_text",
     "stored": "metadata_and_paraphrase_only"
@@ -102,7 +102,7 @@
     "id": "EP-3106",
     "publisher": "PBS, View from Clear Creek (reedición 35/3545)",
     "url": "https://www.pbs.org/video/view-from-clear-creek-an1dvd/",
-    "locator": "Título y descripción de laderas suaves; transcripción disponible, búsqueda de photograph sin coincidencia; topónimo no resuelto. No afirmar ausencia exhaustiva.",
+    "locator": "PBS reedición 35/3545, 25m38s; transcripción, entorno del párrafo que compara colinas de Carolina del Norte y Misuri (líneas 299–328 en índice consultado); construcción libre 343–408 y referencia hipotética al otoño 484–493. No identifica arroyo; búsquedas photograph, picture, Alaska, Colorado sin coincidencia. Pasajes, no visionado.",
     "accessed": "2026-11-29",
     "access": "web_index_or_text",
     "stored": "metadata_and_paraphrase_only"
@@ -400,6 +400,159 @@
     "publisher": "WorldClim licencia",
     "url": "https://worldclim.org/about.html",
     "locator": "Uso académico y no comercial; permiso comercial no presumido; resolver uso final ADL antes de ingesta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-0102-BOOK",
+    "publisher": "Bob Ross Inc., Joy Of Painting Book – Series 01",
+    "url": "https://www.bobross.com/joy-of-painting-book-series-01/",
+    "locator": "Descripción e índice de proyectos, núm. 2, SKU R001. No se consultó interior ni adquirió libro; título y existencia del manual, no prueba de fotografía de origen.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2403-BOOK",
+    "publisher": "Bob Ross Inc., Joy Of Painting Book – Series 24",
+    "url": "https://www.bobross.com/joy-of-painting-book-series-24/",
+    "locator": "Descripción e índice de proyectos, núm. 3, SKU R024. Sin acceso a páginas del proyecto; confirma título, no visita ni silueta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-3106-BOOK",
+    "publisher": "Bob Ross Inc., Joy Of Painting Book – Series 31",
+    "url": "https://www.bobross.com/joy-of-painting-book-series-31/",
+    "locator": "Descripción e índice de proyectos, núm. 6, SKU R031. Sin acceso al interior, no resuelve topónimo.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2608",
+    "publisher": "Canal oficial Bob Ross, Early Autumn (S26E08)",
+    "url": "https://www.youtube.com/watch?v=SLQXlFLoqQc",
+    "locator": "Título e ID original y descripción de montaña en óvalo otoñal; identificación cruzada con PBS reedición 41/4134. No visionado.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2608-PBS",
+    "publisher": "PBS, Early Autumn (reedición 41/4134)",
+    "url": "https://www.pbs.org/video/early-autumn-7ONJe9/",
+    "locator": "Transcripción: alrededor de líneas 337–341 elige forma y ángulos, 405–440 compara la montaña en construcción con McKinley y recuerda haber vivido cerca, sin afirmar que este cuadro lo represente. Contexto biográfico y control adversarial, no evidencia directa de S01E02.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN-WONDER",
+    "publisher": "NPS, Wonder Lake Area",
+    "url": "https://www.nps.gov/dena/planyourvisit/wonder-lake-area.htm",
+    "locator": "Descripción de Wonder Lake y Reflection Pond, foto de referencia geográfica del monte desde el estanque; no procedencia artística.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN-BYERS",
+    "publisher": "Alaska DNR, Byers Lake Campground",
+    "url": "https://dnr.alaska.gov/parks/aspunits/matsu/byerslkcamp.htm",
+    "locator": "Lago al pie de Kesugi Ridge, vistas a Denali y cabañas públicas actuales; no demuestra simultaneidad de lago, cabaña y monte en una vista ni su existencia en fecha histórica de pintura.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN-SOUTH",
+    "publisher": "Alaska DNR, Denali View South",
+    "url": "https://dnr.alaska.gov/parks/aspunits/matsu/denaliviewso.htm",
+    "locator": "Mirador meridional dentro de Denali State Park, corredor Parks Highway; contraste de orientación; no vista del cuadro.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET-CABIN",
+    "publisher": "NPS, Trip Ideas – Grand Teton",
+    "url": "https://www.nps.gov/grte/planyourvisit/tripideas.htm",
+    "locator": "Cunningham Historic Cabin, excursión autoguiada y vistas de la cordillera; no identifica cabaña pintada ni condición invernal concreta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET-MORMON",
+    "publisher": "NPS, Mormon Row Historic District Cultural Landscape",
+    "url": "https://www.nps.gov/articles/890056.htm",
+    "locator": "Inventario de paisaje cultural, edificios, campos y artemisa, contexto de granjas, no cabaña aislada identificada.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET-SNAKE",
+    "publisher": "NPS, Snake River Overlook",
+    "url": "https://www.nps.gov/places/000/snake-river-overlook.htm",
+    "locator": "Mirador de cordillera y río conocido también por imagen de Ansel Adams; río como rasgo discriminante, no relación con Ross.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-NC-HILLS",
+    "publisher": "NPS, Mountains – Blue Ridge Parkway",
+    "url": "https://www.nps.gov/blri/learn/nature/mountains.htm",
+    "locator": "Cadenas montañosas superpuestas, Black Mountains, Craggies, Pigsahs y Balsams en Carolina del Norte.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-NC-FOREST",
+    "publisher": "NPS, Forests – Blue Ridge Parkway",
+    "url": "https://www.nps.gov/blri/learn/nature/forests.htm",
+    "locator": "Comunidades de bosque y praderas, abetos y píceas en elevaciones mayores; diversidad de especies, no taxonomía del cuadro.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-NC-WATER",
+    "publisher": "NPS, Water Quality – Blue Ridge Parkway",
+    "url": "https://www.nps.gov/blri/learn/nature/waterquality.htm",
+    "locator": "Manantiales y arroyos iniciales del sistema hidrográfico de montaña; no prueba composición unitaria.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-MO-OZARK",
+    "publisher": "NPS, Geodiversity Atlas – Ozark National Scenic Riverways, Missouri",
+    "url": "https://home.nps.gov/articles/nps-geodiversity-atlas-ozark-national-scenic-riverways-missouri.htm",
+    "locator": "Current y Jacks Fork, agua alimentada por manantiales, colinas onduladas y valles con acantilados; no son Clear Creek ni prueba de visita de Ross.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-CC-TN",
+    "publisher": "NPS, Lilly Bluff Area – Obed Wild & Scenic River",
+    "url": "https://www.nps.gov/obed/planyourvisit/lilly-bluff-area.htm",
+    "locator": "Clear Creek de Tennessee: corriente libre en desfiladero boscoso, rocas y rápidos estacionales. Homónimo, control de ambigüedad.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-CC-CO",
+    "publisher": "USGS, Clear Creek at Golden, Colorado, 06719505",
+    "url": "https://waterdata.usgs.gov/monitoring-location/USGS-06719505/",
+    "locator": "Estación de aforo de un Clear Creek distinto; identidad nominal documentada, no evidencia de rasgos del cuadro ni procedencia.",
     "accessed": "2026-11-29",
     "access": "web_index_or_text",
     "stored": "metadata_and_paraphrase_only"

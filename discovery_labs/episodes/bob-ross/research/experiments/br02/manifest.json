@@ -25,8 +25,8 @@
   },
   "category_counts": {
     "1": 8,
-    "2": 11,
-    "3": 4,
+    "2": 12,
+    "3": 3,
     "A1": 1,
     "A2": 7
   },
@@ -70,7 +70,7 @@
   },
   "qa": {
     "deterministic_build": "PASS",
-    "unit_tests": "PASS_11",
+    "unit_tests": "PASS_14",
     "browser": "BLOCKED: launcher /usr/bin/chromium exists; actual binary /usr/lib/chromium/chromium missing (exit 127)",
     "desktop_checked": false,
     "mobile_checked": false,
@@ -84,14 +84,35 @@
     "Future integration by single maintainer, no scientific promotion."
   ],
   "files_sha256": {
-    "README.md": "7bce98ff11250ce8de17d02c9c1a05e5a47326e97f1bc0b13501523ad39aa260",
-    "PROTOCOL.md": "234eb4cab27f68f17f1fac3e854c8613b218d5ff5947cf06bf8ba470481582d6",
-    "candidates.json": "4984f137d0dfac4a0141fd31b8f472bf08ee869c321db68aae3694ef9cc54ac9",
-    "sources.json": "0ab1350fa5693f597694c5512d68e8963ae99ba0781759aea04e0464947fbfdb",
-    "build.py": "f95ac690aa7d6f810260c542689ec5a89de80fb53f6b7643ff25cd3d6ca2eee9",
-    "test_br02.py": "2f0eb2ebaa550f8c3df9d48a5ff4de4393310dcf33654bed9a9e951244e78b5c",
+    "README.md": "232c05902d1c30c94fdaab4d46f2a0969ccfc701ea3dd582f1450cbf7e48bf7d",
+    "PROTOCOL.md": "4a87ebcd363b08c54cd9d6773b1aa6f99bb476533852e0a87e3182a54bdd0512",
+    "candidates.json": "95a1d6f281799c1920772d66ab8b9edf4b71c3c20cb72bcdd9e2a14844ae772c",
+    "sources.json": "f67b541b20c80d040e1e7824ebf927892237fce57cfe0bcaa4af7289877f03a8",
+    "build.py": "0095deb897d677f344dc3020f58410acfb3298efc53ad9f3a14c18b0e9d2ac2d",
+    "test_br02.py": "40a7f0d1993b33438a3b6e9fb562038f9f51f073764abb64aa2623fe57906fec",
     "browser_qa.py": "46ecad35d929712b695dfc467c294ca7cf8ec2d02159c85b1de2570443988aba",
-    "coverage.csv": "973da65459245c53140059bde1f6fd8171ca9b4474764de3c3bdb7f28f7814ac",
-    "index.html": "6a6071ecff7ec046c767c9fe7d155525b07293c66d48fd10b96608ced39be5d1"
+    "coverage.csv": "2e3b8f950fd59590747e2cd1a5a3a91183076d4fc1b7df35be30676f2b62ea21",
+    "index.html": "e4ef63f2f6d5c73639ea8bbac36604a99151adf9be4902500ec56eebbafe7d7c",
+    "PROVENANCE_FOLLOWUP.md": "f2c4da5415055175d08050f0438c8171cdef81a1ff148fc9961d6d5bde121efc"
+  },
+  "followup": {
+    "previous_head": "77951249d7db8eea4e0ec5161109442d06928c34",
+    "date_local": "2026-11-29",
+    "path": "PROVENANCE_FOLLOWUP.md",
+    "reviewed_ids": [
+      "S01E02",
+      "S24E03",
+      "S31E06"
+    ],
+    "grade_changes": {
+      "S31E06": {
+        "before": "C2",
+        "after": "B1",
+        "reason": "documented comparison with North Carolina and Missouri; not a declaration of origin"
+      }
+    },
+    "context_only_id": "S26E08",
+    "reference_books": "catalog_metadata_only",
+    "exact_views_verified": 0
   }
 }

@@ -5,18 +5,24 @@
     "grade": "A1",
     "region": "Monte McKinley / Denali, Alaska Range",
     "precision": "Monte nombrado, no vista",
-    "documentary": "La descripción oficial del episodio identifica expresamente el monte de Alaska; NPS documenta su relieve, glaciares y una vista desde Wonder Lake.",
+    "documentary": "La descripción oficial nombra el monte de Alaska; el índice del libro Series 01 confirma el título. En Early Autumn (S26E08), Ross recuerda haber vivido cerca de McKinley, evidencia biográfica separada; no vincula una foto o vista a S01E02.",
     "compatibility": "Montaña nevada, coníferas, invierno; la descripción del canal oficial menciona un lago, pero el atlas no registra LAKE. Se conserva la discrepancia.",
-    "counter": "Wonder Lake es una comparación geográfica, no el mirador de Ross; la cabaña anotada y silueta no fueron verificadas. Banff demuestra que los rasgos genéricos no identifican un monte.",
+    "counter": "NPS documenta Wonder Lake y Reflection Pond; Alaska DNR documenta Byers Lake, cabañas actuales y vistas del monte, además de Denali View South. No se verificó coexistencia de motivos desde un punto o en 1983; Banff es rival morfológico. El atlas no registra LAKE pese a la sinopsis.",
     "episode_refs": [
-      "EP-0102"
+      "EP-0102",
+      "EP-0102-BOOK",
+      "EP-2608",
+      "EP-2608-PBS"
     ],
     "geo_refs": [
       "G-DEN",
       "G-AK",
-      "G-BAN"
+      "G-BAN",
+      "G-DEN-WONDER",
+      "G-DEN-BYERS",
+      "G-DEN-SOUTH"
     ],
-    "next": "Buscar foto de referencia, libro de instrucciones o declaración del autor; cotejar crestas desde vistas múltiples.",
+    "next": "Consultar legalmente el proyecto 2 del libro R001 y narración original; buscar foto de referencia con procedencia y fecha. Solo entonces contrastar crestas y orientación desde norte/sur.",
     "exact_view_verified": false,
     "rights": "DATA_ONLY_LINKS"
   },
@@ -175,20 +181,24 @@
     "grade": "B1",
     "region": "Teton Range / Jackson Hole, Wyoming",
     "precision": "Pista toponímica, no confirmación",
-    "documentary": "El título publicado sugiere Tetons; la sinopsis oficial solo dice cabaña y montañas invernales.",
+    "documentary": "Título corroborado por canal oficial, catálogo APT 2403 y libro Series 24 proyecto 3 (mismo ecosistema editorial). La sinopsis describe cabaña y montañas invernales, no Wyoming. No se recuperó narración primaria verificable; un resumen secundario sin localizador no se admite.",
     "compatibility": "Nieve, montaña, cabaña y árboles caducifolios; NPS documenta nieve intensa en Jackson Hole, bosque y vegetación ribereña.",
-    "counter": "No se registran coníferas ni agua; no son ausencias visuales verificadas. Banff y Alaska también pueden producir tal escena; no se midió silueta Teton.",
+    "counter": "Cunningham Cabin y Mormon Row muestran edificios históricos con vistas de Tetons, pero hay que distinguir cabaña de granja; Snake River Overlook sirve de contraste hidrográfico. El atlas no registra coníferas ni agua (no ausencia visual); Alaska y Banff también son compatibles. No hay medidas de silueta.",
     "episode_refs": [
       "EP-2403",
-      "EP-APT"
+      "EP-APT",
+      "EP-2403-BOOK"
     ],
     "geo_refs": [
       "G-TET",
       "G-TET2",
       "G-AK",
-      "G-BAN"
+      "G-BAN",
+      "G-TET-CABIN",
+      "G-TET-MORMON",
+      "G-TET-SNAKE"
     ],
-    "next": "Buscar mención a Wyoming en narración y contrastar perfiles de picos autorizados.",
+    "next": "Consultar legalmente proyecto 3 del libro R024 y narración primaria; verificar una mención contextual, luego silueta y construcción específica con referencias licenciadas.",
     "exact_view_verified": false,
     "rights": "DATA_ONLY_LINKS"
   },
@@ -425,18 +435,27 @@
   },
   {
     "episode": "S31E06",
-    "category": 3,
-    "grade": "C2",
-    "region": "Clear Creek: topónimo no resuelto",
-    "precision": "No identificado",
-    "documentary": "Título y sinopsis disponibles; no se encontró una fotografía mencionada en la búsqueda puntual de la transcripción.",
-    "compatibility": "Montañas, pradera, coníferas y río registrados; no hay identificador geográfico inequívoco.",
-    "counter": "Clear Creek puede referirse a distintos lugares o ser título creativo. No asignar un apodo a una localidad sin prueba.",
+    "category": 2,
+    "grade": "B1",
+    "region": "Colinas boscosas de Carolina del Norte / Misuri; Clear Creek no resuelto",
+    "precision": "Analogía regional del autor; no identificación del sitio",
+    "documentary": "En la transcripción PBS, mientras pinta colinas arboladas distantes, Ross las compara explícitamente con las de Carolina del Norte y Misuri. También explica que las formas y ubicaciones se deciden libremente e imagina el inicio del otoño. APT 3106 y el índice del libro Series 31 confirman título, no topónimo. La visita anunciada a Branson no localiza la pintura.",
+    "compatibility": "Relieve suave, vegetación arbolada y río registrados; NPS documenta colinas y bosques de Blue Ridge (Carolina del Norte), arroyos y valles de los Ozarks (Misuri). Más de un dominio compatible y comparación del propio artista; no demuestra identidad ni clima histórico.",
+    "counter": "La analogía es de colinas, no declaración de región representada; tampoco demuestra que todo el cuadro sea ficticio. Clear Creek de Tennessee (garganta y rápidos) y Clear Creek de Colorado (USGS 06719505) son homónimos distintos. No identificar el arroyo solo por título; no se ha medido semejanza.",
     "episode_refs": [
-      "EP-3106"
+      "EP-3106",
+      "EP-APT",
+      "EP-3106-BOOK"
     ],
-    "geo_refs": [],
-    "next": "Revisión integral del episodio y archivo de títulos; resolver topónimo con una fuente independiente.",
+    "geo_refs": [
+      "G-NC-HILLS",
+      "G-NC-FOREST",
+      "G-NC-WATER",
+      "G-MO-OZARK",
+      "G-CC-TN",
+      "G-CC-CO"
+    ],
+    "next": "Consultar legalmente proyecto 6 del libro R031 y archivo original de títulos. Para A1 se necesita documento que enlace la escena a un único Clear Creek; para vista exacta, además, correspondencia geométrica independiente.",
     "exact_view_verified": false,
     "rights": "DATA_ONLY_LINKS"
   },

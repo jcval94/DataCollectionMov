@@ -14,7 +14,14 @@ El caso específico más sólido de esta búsqueda es **S01E02, Mt. McKinley**: 
 
 El testimonio televisivo de Ross confiere respaldo regional a *Northern Lights* y *Florida's Glory*: en el primero anuncia un tema de Alaska, en el segundo explica el homenaje a Florida. En *Deep Wilderness Home* distingue fotos de espectadores e ideas inventadas; en *Two Seasons* elige dónde poner la montaña y practica dos estaciones. Son controles adversariales a la inferencia automática de origen. Los paisajes pueden mezclar memoria, fotografía, pedagogía e imaginación.
 
-**Resultado del cribado:** 403 títulos del atlas inspeccionados como orientación; revisión documental selectiva, no visionado exhaustivo. 23 fichas distintas, anfitrión GUEST=0: 8 categoría 1 (1 accidente geográfico nombrado y 7 referencias regionales), 11 categoría 2, 4 categoría 3. Ninguna vista exacta verificada. Los otros 380 episodios quedan **SIN FICHA / NO CLASIFICADOS**, no imaginarios por defecto. Las proporciones de las 23 fichas no estiman prevalencia del catálogo: selección intencional por topónimos, rasgos e interés documental. No se estiman probabilidades, IC ni p-valores.
+**Resultado del cribado:** 403 títulos del atlas inspeccionados como orientación; revisión documental selectiva, no visionado exhaustivo. 23 fichas distintas, anfitrión GUEST=0: 8 categoría 1 (1 accidente geográfico nombrado y 7 referencias regionales), 12 categoría 2, 3 categoría 3 (tras la segunda pasada documental). Ninguna vista exacta verificada. Los otros 380 episodios quedan **SIN FICHA / NO CLASIFICADOS**, no imaginarios por defecto. Las proporciones de las 23 fichas no estiman prevalencia del catálogo: selección intencional por topónimos, rasgos e interés documental. No se estiman probabilidades, IC ni p-valores.
+
+## Seguimiento documental (segunda pasada, PR #35)
+
+- **S01E02 · Mt. McKinley (A1):** el testimonio autobiográfico de *Early Autumn* (S26E08) sitúa a Ross cerca del monte, pero no identifica el encuadre de S01E02. Wonder Lake, Reflection Pond y Byers Lake, más una perspectiva meridional, son referencias independientes para contrastar. Ninguna vista exacta verificada.
+- **S24E03 · Teton Winter (B1):** título corroborado por el índice del libro oficial, pero sin declaración primaria recuperada sobre Wyoming. Cunningham Historic Cabin, Mormon Row y Snake River Overlook son controles geográficos, no localizaciones de la pintura.
+- **S31E06 · View from Clear Creek (C2 → B1):** la transcripción de PBS permite localizar la analogía de Ross con colinas de Carolina del Norte y Misuri mientras pinta; también documenta elecciones imaginativas. Blue Ridge y Ozarks son análogos, no identificaciones. Los arroyos homónimos de Tennessee y Colorado muestran la ambigüedad del título. El arroyo representado sigue sin resolver.
+- [PROVENANCE_FOLLOWUP.md](PROVENANCE_FOLLOWUP.md): registro de búsquedas positivas/negativas, criterios de cambio, alternativas de comparación, localizadores a tres manuales oficiales (sin acceso al interior) y plan de refutación. No se amplió la muestra ni se estimó similitud.
 
 ## Navegación y archivos
 
@@ -40,10 +47,10 @@ python research/experiments/br02/browser_qa.py
 
 Python 3.10+ sin bibliotecas de datos externas. browser_qa.py requiere Playwright y Chromium funcionando; no descarga activos. El generador verifica hashes de CSV/atlas/registro, IDs, autoría, títulos, etiquetas de las fichas y referencias; reconstruye la cobertura y HTML de forma determinista. La selección manual y revisión de fuentes se reproducen consultando localizadores, **no** son inferencia automatizada. Si cambia el gate, se exige reconciliación explícita: no se activa un modelo automáticamente.
 
-**Siguiente decisión científica:** buscar evidencias específicas de S01E02 (foto/nota de referencia), S24E03 (declaración sobre Tetons y silueta) y S31E06 (resolver Clear Creek), antes de asumir que un clasificador podría recuperar lugares históricos. Construir y verificar una colección de vistas georreferenciadas y debidamente licenciadas solo después de revisar el protocolo y autorizar la siguiente etapa; no entrenar con la ficha regional como etiqueta verdadera.
+**Siguiente decisión científica:** consultar legalmente el interior de los tres manuales oficiales R001/R024/R031 y recuperar narración primaria verificable de S01E02 y S24E03; comprobar procedencia fotográfica o histórica antes de cualquier atribución. Para S31E06, resolver título/arroyo con evidencia independiente, no con el análogo regional. Construir y verificar una colección de vistas georreferenciadas y debidamente licenciadas solo después de revisar el protocolo y autorizar la siguiente etapa; no entrenar con la ficha regional como etiqueta verdadera.
 
 ## QA de esta ejecución
 
-- 11 pruebas Python pasaron (incluye contraste de los 403 registros CSV/atlas, categorías y referencias, cierre ante cambio de gate, etiquetas de Mt. McKinley, HTML sin recursos activos, outputs byte a byte).
+- 14 pruebas Python pasaron (incluye contraste de los 403 registros CSV/atlas, categorías y referencias, cierre ante cambio de gate, etiquetas de Mt. McKinley, HTML sin recursos activos, outputs byte a byte).
 - El intento real de Playwright no inició Chromium: existe el lanzador /usr/bin/chromium pero /usr/lib/chromium/chromium no está instalado (exit 127). No se certifica render a 360/1280 px, toque/teclado, ni sincronización del lector. Se preserva el script y se requiere QA visual del integrador.
 - Los enlaces a archivos del repositorio y atlas se construyen relativos al episodio. La red se usó únicamente para leer metadatos y pasajes públicos; sin capturas ni activos de terceros.
