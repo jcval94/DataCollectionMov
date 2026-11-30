@@ -1,0 +1,463 @@
+[
+  {
+    "episode": "S01E02",
+    "category": 1,
+    "grade": "A1",
+    "region": "Monte McKinley / Denali, Alaska Range",
+    "precision": "Monte nombrado, no vista",
+    "documentary": "La descripción oficial del episodio identifica expresamente el monte de Alaska; NPS documenta su relieve, glaciares y una vista desde Wonder Lake.",
+    "compatibility": "Montaña nevada, coníferas, invierno; la descripción del canal oficial menciona un lago, pero el atlas no registra LAKE. Se conserva la discrepancia.",
+    "counter": "Wonder Lake es una comparación geográfica, no el mirador de Ross; la cabaña anotada y silueta no fueron verificadas. Banff demuestra que los rasgos genéricos no identifican un monte.",
+    "episode_refs": [
+      "EP-0102"
+    ],
+    "geo_refs": [
+      "G-DEN",
+      "G-AK",
+      "G-BAN"
+    ],
+    "next": "Buscar foto de referencia, libro de instrucciones o declaración del autor; cotejar crestas desde vistas múltiples.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S08E13",
+    "category": 1,
+    "grade": "A2",
+    "region": "Alaska (interior como análogo)",
+    "precision": "Intención regional explícita",
+    "documentary": "Al abrir el episodio Ross anuncia que hará una composición de Alaska sobre auroras; el cierre de la reedición 40/4038 ancla la octava serie.",
+    "compatibility": "Aurora, noche, lago, nieve, coníferas, montaña y cabaña; las auroras y el invierno son coherentes con latitudes boreales.",
+    "counter": "Laponia tiene auroras, bosque, nieve y lagos; no se puede deducir Fairbanks ni una vivienda real. La montaña alta puede favorecer otras regiones, pero no basta.",
+    "episode_refs": [
+      "EP-0813",
+      "EP-0813B"
+    ],
+    "geo_refs": [
+      "G-AK",
+      "G-LAP",
+      "G-LAP2"
+    ],
+    "next": "Separar el testimonio de la geometría; buscar un lugar nombrado en archivo original.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S21E13",
+    "category": 1,
+    "grade": "A2",
+    "region": "Florida, costa atlántica como ejemplo",
+    "precision": "Homenaje regional explícito",
+    "documentary": "Ross explica que el marco con la forma de Florida y la escena marítima son un homenaje al estado donde vivía; confirma final de la serie 21.",
+    "compatibility": "Playa, mar, palmeras y olas; habla de vegetación de duna; Canaveral documenta dunas y palmeras en esa costa.",
+    "counter": "Honeymoon Beach (Islas Vírgenes) también combina playa y palmeras. El contorno de Florida es un recurso compositivo, no una vista cartográfica de la playa; no identificar Daytona Beach.",
+    "episode_refs": [
+      "EP-2113",
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-FL",
+      "G-FL2",
+      "G-VI"
+    ],
+    "next": "Buscar indicación de playa, orientación o elementos de costa; no inferir lugar de nacimiento.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S04E09",
+    "category": 1,
+    "grade": "A2",
+    "region": "Alaska (Denali / Alaska Range como análogo)",
+    "precision": "Región descrita por distribuidor",
+    "documentary": "La ficha APT 409 atribuye la escena a la belleza de Alaska. Es descripción editorial, no declaración directa de un sitio concreto.",
+    "compatibility": "Montañas nevadas, coníferas, lago y nubes; el ecosistema de Denali documenta relieve glacial y bosque boreal.",
+    "counter": "Las Rocosas canadienses (Banff) comparten esos rasgos. No hay nombre de lago ni silueta cotejada.",
+    "episode_refs": [
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-AK",
+      "G-BAN",
+      "G-BAN2"
+    ],
+    "next": "Rastrear el episodio original y confirmar si el autor identifica un referente.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S05E08",
+    "category": 1,
+    "grade": "A2",
+    "region": "Arizona / suroeste de EE. UU.",
+    "precision": "Región nombrada en catálogo",
+    "documentary": "Título oficial y descripción de paisaje del suroeste con relieve árido y río.",
+    "compatibility": "Montañas, río, vegetación caducifolia y pasto registrados; Grand Canyon documenta comunidades ribereñas en clima semiárido.",
+    "counter": "No existe etiqueta CACTUS en el episodio. Río Colorado y Grand Canyon son analogías, no identificaciones; también hay paisajes áridos ribereños en otras cuencas y en México.",
+    "episode_refs": [
+      "EP-0508",
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-GRCA",
+      "G-SON",
+      "G-CHIH"
+    ],
+    "next": "Verificar testimonio sobre río, localidad o fuente visual; comparar estratigrafía si se autoriza ver imágenes.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S30E13",
+    "category": 1,
+    "grade": "A2",
+    "region": "Blue Ridge / este de EE. UU.",
+    "precision": "Región editorial, título toponímico",
+    "documentary": "El programa de PBS y el título original vinculan el tema con las montañas del este; describe cascada entre coníferas.",
+    "compatibility": "Montaña, río, rocas, coníferas y cascada; Shenandoah documenta corrientes y cascadas sobre la Blue Ridge.",
+    "counter": "Great Smoky Mountains, también Apalaches, comparte relieve, bosques y cascadas. No identifica una caída individual ni una distancia de vista.",
+    "episode_refs": [
+      "EP-3013"
+    ],
+    "geo_refs": [
+      "G-SHEN",
+      "G-SMOK"
+    ],
+    "next": "Buscar narración completa y referencias a cascada o parque; no geocodificar una caída cualquiera.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S04E05",
+    "category": 1,
+    "grade": "A2",
+    "region": "Costa oeste (Olympic, Washington, como análogo)",
+    "precision": "Litoral regional descrito",
+    "documentary": "APT 405 describe una marina de la costa oeste, con oleaje y acantilados.",
+    "compatibility": "Acantilados, océano, playa, rocas y coníferas; Olympic presenta bosque costero templado, acantilados y costa rocosa.",
+    "counter": "No se identifica estado ni playa; acantilados y oleaje aparecen en otros litorales. Olympic es un análogo elegido por compatibilidad, no el destino de Ross.",
+    "episode_refs": [
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-OLY",
+      "G-OLY2",
+      "G-FL2"
+    ],
+    "next": "Buscar fotografía, ruta costera o topónimo original; contrastar otros tramos del Pacífico.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S12E03",
+    "category": 1,
+    "grade": "A2",
+    "region": "Montañas del este (Apalaches como ejemplo)",
+    "precision": "Región editorial amplia",
+    "documentary": "PBS describe una composición montañosa de la costa este; título original no contiene topónimo.",
+    "compatibility": "Bosque conífero y caducifolio, relieve y lago registrados; zonas apalachenses tienen relieve y bosques variados.",
+    "counter": "El lago no se identifica en referencias disponibles y los mismos rasgos existen en otras cordilleras. No se puede asignar Blue Ridge sin otra fuente.",
+    "episode_refs": [
+      "EP-1203"
+    ],
+    "geo_refs": [
+      "G-SMOK",
+      "G-SHEN",
+      "G-BAN"
+    ],
+    "next": "Obtener referencia del lago o confirmación por el autor.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S24E03",
+    "category": 2,
+    "grade": "B1",
+    "region": "Teton Range / Jackson Hole, Wyoming",
+    "precision": "Pista toponímica, no confirmación",
+    "documentary": "El título publicado sugiere Tetons; la sinopsis oficial solo dice cabaña y montañas invernales.",
+    "compatibility": "Nieve, montaña, cabaña y árboles caducifolios; NPS documenta nieve intensa en Jackson Hole, bosque y vegetación ribereña.",
+    "counter": "No se registran coníferas ni agua; no son ausencias visuales verificadas. Banff y Alaska también pueden producir tal escena; no se midió silueta Teton.",
+    "episode_refs": [
+      "EP-2403",
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-TET",
+      "G-TET2",
+      "G-AK",
+      "G-BAN"
+    ],
+    "next": "Buscar mención a Wyoming en narración y contrastar perfiles de picos autorizados.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S30E11",
+    "category": 2,
+    "grade": "B1",
+    "region": "Denali/Alaska Range; Banff rival",
+    "precision": "Semejanza dicha por el autor",
+    "documentary": "Ross compara el glaciar que pinta con montañas que conoció en Alaska, pero va tomando decisiones de composición en ese momento.",
+    "compatibility": "Coníferas, lago, montañas y nieve de cima; el glaciar se reconoce por el testimonio, no por una etiqueta específica del CSV.",
+    "counter": "Banff también tiene glaciares y lagos; el comentario es analogía y no declara copiar una fotografía ni un paisaje concreto.",
+    "episode_refs": [
+      "EP-3011"
+    ],
+    "geo_refs": [
+      "G-AK",
+      "G-DEN",
+      "G-BAN2"
+    ],
+    "next": "Confirmar geometría glacial y disposición del terreno en referencias autorizadas.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S15E09",
+    "category": 2,
+    "grade": "B1",
+    "region": "Alaska interior; Tetons y Banff",
+    "precision": "Recuerdo biográfico sin sitio",
+    "documentary": "Al pintar la escena, Ross alude a su hogar en Alaska; no nombra la vivienda ni una coordenada.",
+    "compatibility": "Cabaña, montaña, coníferas, nieve e invierno; ambientes fríos arbolados plausibles en Alaska y Rocosas.",
+    "counter": "El recuerdo no demuestra que la cabaña sea la casa de Ross; hay inviernos con nieve y bosque en Wyoming y Canadá.",
+    "episode_refs": [
+      "EP-1509"
+    ],
+    "geo_refs": [
+      "G-AK",
+      "G-TET2",
+      "G-BAN"
+    ],
+    "next": "Localizar documentación sobre su domicilio y fotografía de la escena, sin divulgar domicilio privado.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S11E05",
+    "category": 2,
+    "grade": "B1",
+    "region": "Alaska Range / Rocosas canadienses",
+    "precision": "Análogo glaciar por título y registro",
+    "documentary": "Título indica glaciar, atlas registra relieve nevado, vegetación, río, rocas y cascada; no se consultó una declaración de lugar.",
+    "compatibility": "Las dos regiones tienen nieve/hielo de altura y agua; coníferas pueden vivir por debajo del límite arbóreo.",
+    "counter": "No hay variable glaciar ni geometría visible en el catálogo. Un río no equivale a deshielo glaciar; Banff y Alaska no se distinguen por estas etiquetas.",
+    "episode_refs": [],
+    "geo_refs": [
+      "G-DEN",
+      "G-AK",
+      "G-BAN2"
+    ],
+    "next": "Revisar video original y anotar glaciar, valle y cota de vegetación de forma independiente.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S29E12",
+    "category": 2,
+    "grade": "B1",
+    "region": "Interior de Alaska / Laponia",
+    "precision": "Análogo de alta latitud",
+    "documentary": "El título y las etiquetas de aurora, noche y nieve dirigen la búsqueda sin atribución documental individual verificada.",
+    "compatibility": "Coníferas, lago, nieve nocturna y aurora; el norte finlandés también cumple este conjunto.",
+    "counter": "No se registra montaña; las auroras no son exclusivas de Alaska ni su forma pintada constituye una medida de latitud.",
+    "episode_refs": [],
+    "geo_refs": [
+      "G-AK",
+      "G-LAP",
+      "G-LAP2"
+    ],
+    "next": "Conseguir declaración original; estudiar latitud geomagnética y oscuridad estacional solo con registro temporal.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S25E12",
+    "category": 2,
+    "grade": "B1",
+    "region": "Desierto sonorense / chihuahuense",
+    "precision": "Análogo de ambiente árido",
+    "documentary": "APT 2512 detalla relieve seco y cactáceas; no indica un lugar.",
+    "compatibility": "Cactus y montaña registrados; Sonora/Arizona y Chihuahua/Texas tienen sierras y cactáceas.",
+    "counter": "Sin especie ni silueta verificadas no se puede identificar saguaro ni separar ambos desiertos; el agua no está registrada.",
+    "episode_refs": [
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-SON",
+      "G-CHIH"
+    ],
+    "next": "Identificar forma botánica y geología con dos anotadores; no usar cactus genérico como prueba.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S08E10",
+    "category": 2,
+    "grade": "B2",
+    "region": "Sonora–Arizona / Chihuahua",
+    "precision": "Análogo árido débil",
+    "documentary": "Cactus, nubes, camino y rocas registrados; título no aporta un topónimo. No se localizaron referencias directas en esta búsqueda.",
+    "compatibility": "Dos desiertos de contraste contienen cactáceas y paisajes rocosos; el relieve específico no se registra.",
+    "counter": "La clase CACTUS no identifica especie ni clima preciso; muchas regiones áridas son compatibles.",
+    "episode_refs": [],
+    "geo_refs": [
+      "G-SON",
+      "G-CHIH"
+    ],
+    "next": "Consultar grabación original para confirmar origen de la idea y especie.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S12E09",
+    "category": 2,
+    "grade": "B1",
+    "region": "Florida / Caribe insular",
+    "precision": "Análogo costero cálido",
+    "documentary": "El título y el atlas permiten examinar composición marina sin ubicaciones explícitas.",
+    "compatibility": "Playa, palmeras, océano y olas; Canaveral y playas de Islas Vírgenes son ejemplos compatibles.",
+    "counter": "Palmeras ornamentales y el modo de pintar olas no identifican cuenca ni isla; carecemos de especie, horizonte y litoral.",
+    "episode_refs": [],
+    "geo_refs": [
+      "G-FL",
+      "G-VI"
+    ],
+    "next": "Revisar la grabación, vegetación y forma de costa con referentes fechados.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S04E08",
+    "category": 2,
+    "grade": "B1",
+    "region": "Humedales Florida / Luisiana",
+    "precision": "Análogo de humedal subtropical",
+    "documentary": "APT 408 describe un pantano templado/cálido con musgo español; atlas registra coníferas, caducifolios y lago.",
+    "compatibility": "Everglades y pantanos de la costa del golfo combinan árboles tolerantes a inundación y agua superficial.",
+    "counter": "No demuestra especie de ciprés ni identifica Everglades; musgo español no es exclusivo de Florida.",
+    "episode_refs": [
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-CYP",
+      "G-LA"
+    ],
+    "next": "Revisar raíces, inundación, formas vegetales; contrastar el golfo.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S25E08",
+    "category": 2,
+    "grade": "B2",
+    "region": "Big Cypress / Barataria, Luisiana",
+    "precision": "Análogo de humedal por título",
+    "documentary": "Título Cypress Swamp y registro de árbol caducifolio y lago; no se verificó testimonio individual.",
+    "compatibility": "Ciprés de pantano (Taxodium) es conífera que pierde hojas: la anotación DECIDUOUS no contradice necesariamente la posibilidad.",
+    "counter": "Título no demuestra especie ni presencia de un pantano real; etiquetas escasas, no se miden raíces ni nivel de agua.",
+    "episode_refs": [],
+    "geo_refs": [
+      "G-CYP",
+      "G-LA"
+    ],
+    "next": "Revisar motivos botánicos con expertos y autorización.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S06E12",
+    "category": 2,
+    "grade": "B1",
+    "region": "Península de Florida / costa del golfo",
+    "precision": "Alusión regional ambigua",
+    "documentary": "APT 612 habla de una península del sureste y árboles con musgo; no nombra Florida de forma directa.",
+    "compatibility": "Lago, caducifolios y arbustos; humedales arbolados del sureste tienen rasgos compatibles.",
+    "counter": "La descripción no prueba una península concreta ni un sitio; existen pantanos análogos en Luisiana.",
+    "episode_refs": [
+      "EP-APT"
+    ],
+    "geo_refs": [
+      "G-CYP",
+      "G-LA"
+    ],
+    "next": "Verificar narración original y resolver el topónimo.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S22E08",
+    "category": 3,
+    "grade": "C1",
+    "region": "Sin localización; escena compuesta",
+    "precision": "Construcción documentada",
+    "documentary": "En la grabación habla de referencias enviadas y de ideas inventadas, y decide añadir una casa grande.",
+    "compatibility": "Acantilado, cascada, río y árboles; geografía físicamente posible, pero composición deliberada.",
+    "counter": "Puede tener antecedentes fotográficos; no se verifica cuál. La explicación general no demuestra que toda la pintura sea ficticia.",
+    "episode_refs": [
+      "EP-2208"
+    ],
+    "geo_refs": [],
+    "next": "Buscar archivo de producción o fotografía concreta; mantener la casa como elemento compuesto.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S16E01",
+    "category": 3,
+    "grade": "C1",
+    "region": "Sin localización; dos estaciones didácticas",
+    "precision": "Construcción documentada",
+    "documentary": "Ross anuncia el ejercicio de pintar la misma escena en dos estaciones y decide posición y forma de la montaña; menciona su vida en Alaska.",
+    "compatibility": "Montaña, lago, coníferas y caducifolios; las dos estaciones se condensan en la anotación por episodio.",
+    "counter": "No es una pareja de fotos fechadas del mismo sitio. Tampoco se descarta una referencia real parcial.",
+    "episode_refs": [
+      "EP-1601"
+    ],
+    "geo_refs": [
+      "G-AK",
+      "G-BAN2"
+    ],
+    "next": "Separar las dos composiciones físicas antes de comparar entornos.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S31E06",
+    "category": 3,
+    "grade": "C2",
+    "region": "Clear Creek: topónimo no resuelto",
+    "precision": "No identificado",
+    "documentary": "Título y sinopsis disponibles; no se encontró una fotografía mencionada en la búsqueda puntual de la transcripción.",
+    "compatibility": "Montañas, pradera, coníferas y río registrados; no hay identificador geográfico inequívoco.",
+    "counter": "Clear Creek puede referirse a distintos lugares o ser título creativo. No asignar un apodo a una localidad sin prueba.",
+    "episode_refs": [
+      "EP-3106"
+    ],
+    "geo_refs": [],
+    "next": "Revisión integral del episodio y archivo de títulos; resolver topónimo con una fuente independiente.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  },
+  {
+    "episode": "S14E08",
+    "category": 3,
+    "grade": "C2",
+    "region": "Sin localización documentada",
+    "precision": "Control museístico",
+    "documentary": "Las tres versiones físicas documentadas por Smithsonian de On a Clear Day muestran preparación; no identifican un sitio.",
+    "compatibility": "Motivos de montaña, nieve, coníferas y río; rasgos generales en Alaska y Canadá.",
+    "counter": "Poseer un objeto físico, saber su fecha o conocer el estudio de preparación no identifica el lugar representado.",
+    "episode_refs": [
+      "BIO-SM"
+    ],
+    "geo_refs": [
+      "G-AK",
+      "G-BAN"
+    ],
+    "next": "Buscar documentación del estudio, notas del libro o foto de referencia.",
+    "exact_view_verified": false,
+    "rights": "DATA_ONLY_LINKS"
+  }
+]
