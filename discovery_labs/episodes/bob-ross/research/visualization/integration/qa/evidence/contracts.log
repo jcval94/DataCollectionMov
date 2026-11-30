@@ -19,7 +19,7 @@ test_summary_must_precede_graphs (test_validate_human_feedback.HumanFeedbackVali
 test_unresolved_tokens_fail_ready_publication (test_validate_human_feedback.HumanFeedbackValidatorTests.test_unresolved_tokens_fail_ready_publication) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 0.009s
+Ran 16 tests in 0.011s
 
 OK
 
@@ -95,7 +95,7 @@ test_symlink_guard (test_manifest.ManifestTests.test_symlink_guard) ... ok
 test_transfer_fixtures (test_manifest.ManifestTests.test_transfer_fixtures) ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.054s
+Ran 19 tests in 0.039s
 
 OK
 
@@ -109,7 +109,7 @@ test_robustness_is_not_generalized (test_data.Evidence.test_robustness_is_not_ge
 test_source_hashes_and_derived (test_data.Evidence.test_source_hashes_and_derived) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.036s
+Ran 7 tests in 0.035s
 
 OK
 
@@ -124,7 +124,7 @@ test_raw_flags_family_definitions_and_guest (test_atlas.AtlasTests.test_raw_flag
 test_source_hashes_and_rebuild (test_atlas.AtlasTests.test_source_hashes_and_rebuild) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.040s
+Ran 8 tests in 0.052s
 
 OK
 
@@ -143,7 +143,7 @@ test_silhouette_is_archived_only (test_clusters.ClusterTests.test_silhouette_is_
 test_size_grid_matches_archived (test_clusters.ClusterTests.test_size_grid_matches_archived) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.077s
+Ran 11 tests in 0.074s
 
 OK
 
@@ -154,7 +154,7 @@ test_source_bytes_and_captures (test_audit.AuditTests.test_source_bytes_and_capt
 test_status_not_promoted (test_audit.AuditTests.test_status_not_promoted) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.125s
+Ran 4 tests in 0.137s
 
 OK
 
@@ -175,7 +175,7 @@ test_valid (test_build.Contract.test_valid) ... ok
 test_variance (test_build.Contract.test_variance) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.321s
+Ran 14 tests in 0.501s
 
 OK (skipped=1)
 Task was destroyed but it is pending!
@@ -194,7 +194,7 @@ OK
 PASS: 66 heatmap cells, all 264 contingency queries, filters, zero/dependence/OR boundary, triple intersection, robust case, exact episode and CSV exports (DOM-light; not browser).
 
 === Node discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/test_selection.cjs ===
-✔ selection uses configurable IDs, URL then storage, events without loops, and no invalid IDs (1.422605ms)
+✔ selection uses configurable IDs, URL then storage, events without loops, and no invalid IDs (1.405307ms)
 ℹ tests 1
 ℹ suites 0
 ℹ pass 1
@@ -202,11 +202,11 @@ PASS: 66 heatmap cells, all 264 contingency queries, filters, zero/dependence/OR
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 7.1436
+ℹ duration_ms 6.401008
 
 === Node discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/test_ui.cjs ===
-✔ actual application JS: grid, data filters, fixed pair reference, empty, persistent selection and heatmap (146.98579ms)
-✔ PCA layer only renders real provided numeric data; synthetic fixture is not published (41.165774ms)
+✔ actual application JS: grid, data filters, fixed pair reference, empty, persistent selection and heatmap (140.793648ms)
+✔ PCA layer only renders real provided numeric data; synthetic fixture is not published (52.238533ms)
 ℹ tests 2
 ℹ suites 0
 ℹ pass 2
@@ -214,11 +214,11 @@ PASS: 66 heatmap cells, all 264 contingency queries, filters, zero/dependence/OR
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 199.53121
+ℹ duration_ms 204.190364
 
 === Node discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/configs.test.cjs ===
-✔ real frozen O1 charts normalize; fixed scale across all k (4.36604ms)
-✔ CSV and JSON export reflect exactly one k, no held O2 (2.350685ms)
+✔ real frozen O1 charts normalize; fixed scale across all k (2.040331ms)
+✔ CSV and JSON export reflect exactly one k, no held O2 (0.981998ms)
 ℹ tests 2
 ℹ suites 0
 ℹ pass 2
@@ -226,11 +226,11 @@ PASS: 66 heatmap cells, all 264 contingency queries, filters, zero/dependence/OR
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 18.42889
+ℹ duration_ms 8.376222
 
 === Node discovery_labs/episodes/bob-ross/research/visualization/integration/test_configs.cjs ===
-✔ all 18 real report configurations normalize without inventing rows (5.787664ms)
-✔ percent domain stays 0–100 across filters, rejects clipping (2.264205ms)
+✔ all 18 real report configurations normalize without inventing rows (8.85953ms)
+✔ percent domain stays 0–100 across filters, rejects clipping (2.17467ms)
 ℹ tests 2
 ℹ suites 0
 ℹ pass 2
@@ -238,17 +238,17 @@ PASS: 66 heatmap cells, all 264 contingency queries, filters, zero/dependence/OR
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 13.603552
+ℹ duration_ms 18.427652
 
 === Node discovery_labs/episodes/bob-ross/research/visualization/pca/tests/test_viewer.cjs ===
 PASS: six pending views, fixture marks, inspector, extremes, components, variant and reset
 
 === Node discovery_labs/shared/visualization/tests/dom.test.cjs ===
-✔ all five renderers mount actual SVG and table DOM across both fixture domains (24.451388ms)
-✔ selection via focus, keyboard, hover and table updates allowlisted inspector (2.18586ms)
-✔ filter, empty state, reset, shared axes and scoped exports (2.518364ms)
-✔ signed bars and missing/zero/neutral cells rendered distinctly (1.43909ms)
-✔ mountSafe fails closed and displays a generic alert (0.279656ms)
+✔ all five renderers mount actual SVG and table DOM across both fixture domains (21.846019ms)
+✔ selection via focus, keyboard, hover and table updates allowlisted inspector (2.559492ms)
+✔ filter, empty state, reset, shared axes and scoped exports (2.995509ms)
+✔ signed bars and missing/zero/neutral cells rendered distinctly (1.707937ms)
+✔ mountSafe fails closed and displays a generic alert (0.310051ms)
 ℹ tests 5
 ℹ suites 0
 ℹ pass 5
@@ -256,22 +256,22 @@ PASS: six pending views, fixture marks, inspector, extremes, components, variant
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 35.910132
+ℹ duration_ms 34.829114
 
 === Node discovery_labs/shared/visualization/tests/visual.test.cjs ===
-✔ five families transfer across commerce and mobility (3.425803ms)
-✔ projection strips undeclared source fields before export (0.72005ms)
-✔ CSV keeps signed numeric values, zeros, nulls and quoted text; guards formulas (0.214889ms)
-✔ stable scale and gaps across precomputed filters (0.601013ms)
-✔ negative bars include origin; neutral center and missing heatmap are different (0.257253ms)
-✔ duplicate IDs and non-scalar/nonfinite values rejected (0.406264ms)
-✔ complete context per filter and exact initial context (0.710296ms)
-✔ rights and unsupported chart types fail closed (0.532071ms)
-✔ invalid interval and absent bounds (0.613713ms)
-✔ line x ascending, heatmap coordinates unique, numerical fields typed (0.824186ms)
-✔ inspector cannot access undeclared fields (0.305705ms)
-✔ normalized data independent of caller mutations (0.253887ms)
-✔ JSON export preserves the active view's denominator, provenance and whitelist (0.52463ms)
+✔ five families transfer across commerce and mobility (3.668169ms)
+✔ projection strips undeclared source fields before export (0.745407ms)
+✔ CSV keeps signed numeric values, zeros, nulls and quoted text; guards formulas (0.184103ms)
+✔ stable scale and gaps across precomputed filters (1.249727ms)
+✔ negative bars include origin; neutral center and missing heatmap are different (0.253957ms)
+✔ duplicate IDs and non-scalar/nonfinite values rejected (0.340105ms)
+✔ complete context per filter and exact initial context (0.789893ms)
+✔ rights and unsupported chart types fail closed (0.540723ms)
+✔ invalid interval and absent bounds (0.630847ms)
+✔ line x ascending, heatmap coordinates unique, numerical fields typed (0.717065ms)
+✔ inspector cannot access undeclared fields (0.298854ms)
+✔ normalized data independent of caller mutations (0.267697ms)
+✔ JSON export preserves the active view's denominator, provenance and whitelist (0.47174ms)
 ℹ tests 13
 ℹ suites 0
 ℹ pass 13
@@ -279,7 +279,7 @@ PASS: six pending views, fixture marks, inspector, extremes, components, variant
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 16.805582
+ℹ duration_ms 17.235782
 {
   "status": "PASS_STATIC_ONLY",
   "cards": 17,
@@ -327,7 +327,7 @@ PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/
 PASS Human Feedback checkpoint: discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03 (draft)
 ...
 ----------------------------------------------------------------------
-Ran 3 tests in 0.200s
+Ran 3 tests in 0.196s
 
 OK
 {
@@ -390,7 +390,7 @@ OK
     },
     {
       "document": "discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html",
-      "local_links": 21,
+      "local_links": 22,
       "static_issues": []
     },
     {

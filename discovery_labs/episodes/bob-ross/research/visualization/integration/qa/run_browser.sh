@@ -13,11 +13,15 @@ export CHROMIUM_EXECUTABLE="$chromium" PCA_CHROMIUM="$chromium"
 bindir="$(mktemp -d)"; trap 'rm -rf "$bindir"' EXIT
 ln -s "$chromium" "$bindir/chromium"
 export PATH="$bindir:$PATH"
-python discovery_labs/shared/visualization/tests/browser_qa.py --chromium "$chromium" --screenshots "$out/shared"
-python "$V/associations/tests/test_browser.py"
-python "$V/atlas/tests/browser_qa.py" --screenshots "$out/atlas"
-python "$V/clusters/tests/browser_qa.py" --chromium "$chromium" --screenshots "$out/clusters"
+failed=0
+check() { echo "=== $*"; "$@" || { echo "FAIL: $*"; failed=1; }; }
+check python discovery_labs/shared/visualization/tests/browser_qa.py --chromium "$chromium" --screenshots "$out/shared"
+check python "$V/associations/tests/test_browser.py"
+check python "$V/atlas/tests/browser_qa.py" --screenshots "$out/atlas"
+check python "$V/clusters/tests/browser_qa.py" --chromium "$chromium" --screenshots "$out/clusters"
 # PCA test file defines unittest without main; use discovery to actually execute it.
-python -m unittest discover -s "$V/pca/tests" -p test_browser.py -v
-python "$V/integration/browser_qa.py" --chromium "$chromium" --screenshots "$out/integration"
-python "$V/integration/qa/browser_current.py" --chromium "$chromium" --out "$out/current"
+check python -m unittest discover -s "$V/pca/tests" -p test_browser.py -v
+check python "$V/integration/browser_qa.py" --chromium "$chromium" --screenshots "$out/integration"
+check python "$V/integration/qa/browser_current.py" --chromium "$chromium" --out "$out/current"
+
+exit "$failed"
