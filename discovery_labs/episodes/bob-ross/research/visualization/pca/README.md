@@ -44,3 +44,7 @@ node tests/test_viewer.cjs "$tmp"
 rm "$tmp"
 ```
 Fixture aislado, IDs FIX-XX, no datos reales. Browser test opcional con Playwright y Chromium (`PCA_CHROMIUM` ruta explícita); comprueba 360/390/768/1280/1440px, marcas, foco, cambio de variante y exportación. El harness DOM no sustituye browser QA. El HTML generado de producción contiene JSON null y ninguna cifra de PCA. QA visual real pendiente si Chromium no está disponible. No marcar QA científico ni aprobación por pasar tests.
+
+## Auditoría archivística posterior al PR #29
+
+[Auditoría independiente del PR #20](audit/README.md) · [HTML de revisión documental](audit/index.html) · [protocolo condicionado](audit/PROTOCOL.md). No es una ejecución ni un bundle revisado. Conserva los ocho diseños archivados y diagnostica sus derivados contra el atlas, sin modificar este visor PLAN_ONLY ni HF-02.
