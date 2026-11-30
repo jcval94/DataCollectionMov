@@ -1,0 +1,11 @@
+{
+  "decision_id": "BR09-HF02-LOCAL-2026-11-29",
+  "question_id": "BR-09",
+  "human_response_verbatim": "Excelente idea, concreta este estudio",
+  "decision_date": "2026-11-29",
+  "actor": "JC (usuario)",
+  "trigger_evidence": "PR31 96faaae: núcleos unánimes archivados y sensibilidad a representación; recomendación explícita de investigar núcleos persistentes, paisajes fronterizos y gradientes",
+  "scope": "O2_ACTIVATION_REVIEWED_BR09_ONLY: ejecución privada de núcleos, perturbaciones, referencias nulas y diagnóstico geométrico usando el CSV congelado; documentación técnica en PR31",
+  "not_authorized": ["Aprobación científica de Fase 1", "promoción editorial de resultados O2", "publicación del lector", "otras O2", "O3", "HF-03/HF-04", "audiovisual", "uso de imágenes no autorizadas"],
+  "main_registry_preserved": "HF02 PENDING global; registrar decisión específica en rama y reconciliar con HF-02 sin sobreescribir v02"
+}
