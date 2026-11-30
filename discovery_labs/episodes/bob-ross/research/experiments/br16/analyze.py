@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import hashlib
+import gzip
 from itertools import combinations
 import json
 import math
@@ -354,8 +355,8 @@ def main():
                         item['model']=model_oof(x,rr,rngs[4+pi])
                 result['populations'][key]=item
                 print(key, 'done',flush=True)
-    (HERE/'results.json').write_text(json.dumps(result,ensure_ascii=False,indent=1,allow_nan=False)+'\n')
-    (HERE/'null_draws.json').write_text(json.dumps(null_raw,separators=(',',':'))+'\n')
+    (HERE/'results.json.gz').write_bytes(gzip.compress((json.dumps(result,ensure_ascii=False,indent=1,allow_nan=False)+'\n').encode(),mtime=0))
+    (HERE/'null_draws.json.gz').write_bytes(gzip.compress((json.dumps(null_raw,separators=(',',':'))+'\n').encode(),mtime=0))
     print('O1 complete')
 
 if __name__=='__main__': main()
