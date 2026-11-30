@@ -48,3 +48,5 @@ Fixture aislado, IDs FIX-XX, no datos reales. Browser test opcional con Playwrig
 ## Auditoría archivística posterior al PR #29
 
 [Auditoría independiente del PR #20](audit/README.md) · [HTML de revisión documental](audit/index.html) · [protocolo condicionado](audit/PROTOCOL.md). No es una ejecución ni un bundle revisado. Conserva los ocho diseños archivados y diagnostica sus derivados contra el atlas, sin modificar este visor PLAN_ONLY ni HF-02.
+
+**Handoff de cierre:** [auditoría de recuperación, preflight y protocolo reducido](audit/HANDOFF.md). El diccionario [redundancy_plan.json](audit/redundancy_plan.json) se congela como propuesta sin ejecución; ningún score nuevo ni decisión humana.
