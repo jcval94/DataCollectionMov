@@ -36,7 +36,7 @@ def main():
                 assert not errors and not net,(errors,net)
                 if args.screenshots:
                     args.screenshots.mkdir(parents=True,exist_ok=True)
-                    page.screenshot(path=str(args.screenshots/f"{target.parent.name}-{target.stem}-{width}.png"))
+                    page.screenshot(path=str(args.screenshots/f"{target.parent.parent.name}-{target.parent.name}-{target.stem}-{width}.png"))
                 page.close()
                 static=browser.new_page(viewport={"width":width,"height":850},java_script_enabled=False)
                 static.goto(target.as_uri())
