@@ -15,3 +15,8 @@
 
 - La CI compartida en el [primer commit del PR31](https://github.com/jcval94/DataCollectionMov/actions/runs/46348962254) terminó con éxito; el run del PR20 falló en una comprobación de huellas y no ofrece artefactos. [Detalles](RECOVERY.md).
 - Ocho pruebas nuevas de diagnóstico: incluyen fuentes reales fijadas cuando se entrega BR09_AUDIT_SOURCE, además de casos sintéticos que verifican las fórmulas. El análisis local sólo reutiliza asignaciones/PC scores del borrador. No hay ajuste ni nueva ejecución científica, publicación ni resultado incorporado a la guía.
+
+## Estudio autorizado · verificación local
+
+- Siete pruebas adicionales PASS con fuentes reales fijadas (invariantes de las dos representaciones y patrones de bloques por temporada, ruido, pares, omisiones, semilla, dropout y alcance). Comprobaciones de integridad del resultado PASS: cardinalidades, celdas, denominadores, tasas, correspondencia con el criterio fijado. Total acumulado: 29 pruebas locales, 22 de auditoría anterior y 7 de esta ejecución.
+- Informe PDF privado: siete páginas renderizadas con Poppler y revisadas visualmente; HTML privado: estructura comprobada (cuatro figuras con alt, cuatro tablas, sin scripts), navegador real aún pendiente por ausencia de Chromium. No se promocionan resultados, se conservan exclusivamente en entregables privados. Las huellas están en `study/execution_manifest.json`; no se versionan cifras retenidas. La CI compartida no ejecuta el estudio científico.

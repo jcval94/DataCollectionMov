@@ -49,8 +49,12 @@ python "$BR/build.py" "$TMP/o1_results.json" "$TMP/execution_registry.json" --ch
 python "$BR/browser_qa.py" --chromium /usr/bin/chromium
 ```
 
-No ejecutar `run_continuation.py`: es una corrida monolítica que también reajusta asociaciones y PCA. En particular, nada de este PR vuelve a producir los cálculos de esa rama. Si el commit o un hash cambia, informar y volver a auditar; no sustituir el pin por el head móvil.
+No ejecutar `run_continuation.py`: es una corrida monolítica que también reajusta asociaciones y PCA. En particular, la auditoría no vuelve a producir los cálculos de esa rama; la profundización específica posterior tiene su propio adaptador y protocolo. Si el commit o un hash cambia, informar y volver a auditar; no sustituir el pin por el head móvil.
 
 ## Continuación · recuperación y diagnóstico de vecinos (29-11-2026)
 
 [RECOVERY.md](RECOVERY.md) documenta la comprobación de Actions, las limitaciones de los derivados y el análisis de pertenencias **ya archivadas**. [Inventario recuperado](recovery_inventory.json) y `diagnose_pr20.py` permiten repetir una lectura local de núcleos de coasignación, sensibilidad a representación y ceros, ruido y cercanía en scores PCA, sin ajustar modelos ni duplicar el atlas. La salida diagnóstica privada no se incorpora al HTML autorizado, registro ni lector. HF-02 sigue pendiente; no confundir revisión de borrador con aprobación.
+
+## Estudio específico autorizado · 29-11-2026
+
+La decisión de JC permite una ejecución O2 **acotada a BR-09**, programada en [study/PROTOCOL_CORES.md](study/PROTOCOL_CORES.md) antes de calcular. [Reproducción y alcance](study/README.md), [decisión](study/DECISION.json), [manifiesto técnico](study/execution_manifest.json). Se completó el presupuesto de ajustes fijos previsto; la evidencia científica detallada y la visualización se entregan únicamente para revisión privada. No se cambia el estado global de HF-02 ni la integración; se conserva el HTML anterior de auditoría con sólo O1 y metadatos.

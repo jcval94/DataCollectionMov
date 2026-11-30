@@ -25,8 +25,8 @@
   "outputs_sha256": {
     "AUDIT.md": "df5bd6209d637b7f585d7fec40d5a9d13488b0535c79a7da0aa221eb08bd8d4e",
     "PROTOCOL.md": "4a08053bfbc4cedde041c9a2c56bdd622adcc526c80288a30b2aa86f3c1b7271",
-    "QA.md": "d63e279eff5f0d0e91845e71cbf37d645c341d9d6767792e4a072933f31c1433",
-    "README.md": "c9bc7e221327966839cc534f1fea7266ac4075afb14b832240abc5610f33c1d2",
+    "QA.md": "20daffd0899b356d2535627dd6b70f088f351094e0af9c7f072f3428521cd346",
+    "README.md": "ac766de93ca048100f8c1d7761120d3d8e4ab2e2b8dc456283e14921bb6dc448",
     "RECOVERY.md": "10e742786adc24ba4ea31e43c6c4dac9ef862691ed91e5f514ac58471205d8f7",
     "audit_checks.json": "8b97e58493cc6c3e58e9dfeacdd5a9a6dfbfa29d7c486bbf40272122de59158f",
     "audit_pr20.py": "68721eae2a2b88562093a2e3c9e1a3a4d823d1d5f223722349b688b10183d045",
@@ -37,7 +37,15 @@
     "index.html": "95535073d1d6d9a15d32aca1dfd1f8c52d1f06509ed52144228673516be16f8c",
     "recovery_inventory.json": "81ad387e7f8d944b3065101df25dc7c1d62dd38c491322f24b6d9ce6113a414f",
     "test_br09.py": "c8bd145f5e48436ecd188aeef82bef1fee99753bce373e6477c2ae04413adaf0",
-    "test_diagnose_pr20.py": "98076f256fd4833a4f2a5469d320a31ff67692e385bc58ecefbc6af7744b9b8c"
+    "test_diagnose_pr20.py": "98076f256fd4833a4f2a5469d320a31ff67692e385bc58ecefbc6af7744b9b8c",
+    "study/requirements.txt": "4bb32f5dfbc60fdf321406551487a445c83da97c2cee9e5fbfb4e974d2314c4c",
+    "study/test_study.py": "e9ce503d5cbffb4066fe638a2c6db18b289d7b0b9d75297df77236d931d4a464",
+    "study/README.md": "6843f8959719864a051942c9240804324b6a9f4a8049f9a2baea1325558c3eb7",
+    "study/run_study.py": "454fbc190d2639d7f60aa0ae090dc9cbf5a25d264334cce54030ab646d9c94ac",
+    "study/PROTOCOL_CORES.md": "b9b39ac393cda6669fe1ce90ddaf3425d3785bf0d0164d03930527923b686087",
+    "study/DECISION.json": "3c4dc4e8fd9252cbcd764a9858b8aec06c141beee9adfb8293ef963cdba0613f",
+    "study/build_private.py": "9f32cd3fcfc5c6a8d4b4c5fa21fc832dace9656059d09e863f3dd007df32c0a3",
+    "study/execution_manifest.json": "b5eb00570830ca106b55d72e3cb0886763745cb5f1b02a9b98ba35a3846637e8"
   },
   "qa": {
     "python_tests": 22,
@@ -86,5 +94,15 @@
     "inventory": "recovery_inventory.json",
     "code": "diagnose_pr20.py",
     "private_diagnostics_not_committed": true
+  },
+  "scoped_study": {
+    "manifest": "study/execution_manifest.json",
+    "decision": "study/DECISION.json",
+    "prereg_commit": "5045526ac9b1857100ba99385477ce3dac561940",
+    "scope": "O2_BR09_SCOPED_PRIVATE_REVIEW_NOT_SCIENTIFIC_APPROVAL",
+    "status": "EXECUTED_PRIVATE_EVIDENCE_WITHHELD",
+    "global_hf02": "PENDING_UNCHANGED",
+    "publication": "NOT_SYNCED",
+    "note": "El scope O1 y new_real_data_models=0 superiores describen la auditoría histórica; la nueva ruta acotada está registrada por separado."
   }
 }
