@@ -1,0 +1,20 @@
+{
+  "question_id": "BR-17",
+  "source_commit":"77af440ab8efb83ef2e7fe7957412589c985b298",
+  "dataset_sha256":"42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "authorization":"Solicitud explícita de JC 2026-11-29: investigar BR-17 sobre main posterior al PR #29, auditar etiquetas, red Hamming/Jaccard y contraste nulo conforme al protocolo. O1 únicamente; no aprobación del commit científico.",
+  "seed":2026112917,
+  "primary":"host_content",
+  "groups":{
+    "ARBOLES":["TREE","TREES","CONIFER","DECIDUOUS","PALM_TREES"],
+    "MONTANAS":["MOUNTAIN","MOUNTAINS","SNOWY_MOUNTAIN"],
+    "LAGOS":["LAKE","LAKES"],
+    "NUBES":["CLOUDS","CIRRUS","CUMULUS"],
+    "ESTRUCTURAS":["STRUCTURE","BARN","BUILDING","CABIN","FARM","LIGHTHOUSE","MILL","WINDMILL","BRIDGE","DOCK","FENCE"]
+  },
+  "excluded_author":["GUEST","STEVE_ROSS","DIANE_ANDRE"],
+  "excluded_format":["APPLE_FRAME","CIRCLE_FRAME","DOUBLE_OVAL_FRAME","FLORIDA_FRAME","FRAMED","HALF_CIRCLE_FRAME","HALF_OVAL_FRAME","OVAL_FRAME","RECTANGLE_3D_FRAME","RECTANGULAR_FRAME","SEASHELL_FRAME","SPLIT_FRAME","TOMB_FRAME","TRIPLE_FRAME","WINDOW_FRAME","WOOD_FRAMED"],
+  "zero_ids":["S09E10","S15E04","S26E10"],
+  "null":{"chains":4,"draws_per_chain":2500,"burnin_per_one":10,"thin_per_one":1,"ess_min":1000,"rhat_max":1.01,"acceptance_min":0.01,"minimum_effect_pp":5,"alpha":0.05,"diagnostics":"C ESS Geyer initial positive pairs; Rhat split chains; compare chain means; fixed margins checked every draw. If not passed, suppress p. Four independently seeded chains initialized from observed matrix."},
+  "null_constraints":"Non-overlapping OR bins, no predeclared hard restrictions among retained bits. Original hierarchical implications audited, not projected to independent labels. Families overlap by construction; sensitivity, not independent motifs. Swaps preserve row sums and column margins within season."
+}
