@@ -1,0 +1,69 @@
+=== python discovery_labs/shared/visualization/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/shared
+Chromium 141.0.7390.37
+PASS commerce 360px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS mobility 360px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS commerce 1280px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS mobility 1280px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+Traceback (most recent call last):
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/shared/visualization/tests/browser_qa.py", line 169, in <module>
+    main()
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/shared/visualization/tests/browser_qa.py", line 162, in main
+    expect(page.locator("noscript").get_by_text("Sin dato").first).to_be_visible()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 20454, in to_be_visible
+    self._sync(self._impl_obj.to_be_visible(visible=visible, timeout=timeout))
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 765, in to_be_visible
+    await self._expect_impl(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 85, in _expect_impl
+    raise AssertionError(
+AssertionError: Locator expected to be visible
+Actual value: None
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" with timeout 5000ms
+  - waiting for locator("noscript").get_by_text("Sin dato").first
+
+FAIL: python discovery_labs/shared/visualization/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/shared
+=== python discovery_labs/episodes/bob-ross/research/visualization/associations/tests/test_browser.py
+PASS browser 360px
+PASS browser 390px
+PASS browser 768px
+PASS browser 1280px
+PASS browser 1440px
+=== python discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/atlas
+Traceback (most recent call last):
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py", line 35, in <module>
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"page overflow {width}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: page overflow 360
+FAIL: python discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/atlas
+=== python discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/clusters
+PASS actual browser 360/1280, filters, keyboard, downloads, fallback
+=== python -m unittest discover -s discovery_labs/episodes/bob-ross/research/visualization/pca/tests -p test_browser.py -v
+test_offline_and_responsive (test_browser.Browser.test_offline_and_responsive) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.590s
+
+OK
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/integration
+PASS real browser, 2 viewports, 5 documents, no-JS fallback, keyboard and downloads
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --out /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/current
+Traceback (most recent call last):
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py", line 71, in <module>
+    run(browser,args.out);browser.close()
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py", line 36, in run
+    with p.expect_download() as dl:fig.get_by_role('button',name='Exportar JSON').click()
+         ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 85, in __exit__
+    self._event.value
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 59, in value
+    raise exception
+playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded while waiting for event "download"
+=========================== logs ===========================
+waiting for event "download"
+============================================================
+FAIL: python discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --out /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/current

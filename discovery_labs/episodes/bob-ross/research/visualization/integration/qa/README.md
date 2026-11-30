@@ -5,7 +5,7 @@ Base: `77af440ab8efb83ef2e7fe7957412589c985b298` (main). Alcance: PR #28 (118 ar
 ## Evidencia y resultado técnico
 
 - **P1, corregido:** `hf-audit/verify_evidence.py` comparaba el banco activo de 17 preguntas contra el hash del banco original de 14 en el manifiesto V4. Recuperado desde `ed37bcbd` y archivado en `hf-audit/evidence/questions_master.v4.json` (no otro banco canónico). SHA-256 `04b433731776e49970d16ff045fbdf5e291732ddef7f6210ec6efbf7ab4173f5`; el test vuelve a comparar todos los hashes, incluidas las cifras originales archivadas. No se cambia `numerical_checks.json` ni guía V4.
-- **P0, pendiente:** Chromium local es un wrapper cuyo binario `/usr/lib/chromium/chromium` no existe; Playwright install devuelve 403. La extensión conectada requiere contexto de navegador original; el navegador remoto no tiene permiso para acceder al proyecto local privado. No se expone el repositorio ni se crea lector alternativo. Los flags de render 360/1280, teclado e interacción siguen falsos. No se confunde render de SVG/PDF con HTML interactivo.
+- **Entorno local limitado:** Chromium local es un wrapper cuyo binario `/usr/lib/chromium/chromium` no existe; Playwright install devuelve 403. La extensión conectada requiere contexto de navegador original; el navegador remoto no tiene permiso para acceder al proyecto local privado. No se expone el repositorio ni se crea lector alternativo. Los flags del checkpoint v03 siguen pendientes de aceptación completa; CI sí renderizó a ambos anchos (ver resultados finales). No se confunde render de SVG/PDF con HTML interactivo.
 - **P1, mitigado en v03:** se fijan escalas de tamaño y cambios 0–381 y silhouette −1…1; se separa O1 del control histórico O2, y se muestran exactamente los valores archivados. En guía/V02 la advertencia de «grupo de tres persiste» es interpretable solo como tamaño mínimo y medoid estable, NO identidad de los miembros fuera de k=4. V03 explicita esta limitación sin reescribir informes.
 - **P1, pendiente:** revisión humana de legibilidad, contraste, recortes de marcas SVG, foco perceptible, tap real y lector de pantalla. Verificaciones automáticas y DOM no certifican WCAG. Los enlaces externos están inventariados; [comprobación externa](evidence/external_links.md): cinco recuperados, cinco limitados por el lector (no equivale a 404); tres rutas del repositorio verificadas en el árbol.
 
@@ -23,7 +23,7 @@ CHROMIUM_EXECUTABLE=/ruta/a/chromium bash "$Q/run_browser.sh" qa-browser-evidenc
 
 El job independiente `bob-ross-visual-qa.yml` provisiona Chromium en el runner de GitHub, ejecuta los harnesses existentes y el nuevo ensayo transversal a 360 y 1280 px; guarda capturas y log en artefacto privado de Actions. Solo permisos contents:read, sin deployment, sin cambios de gates ni resultados. Revisar salida, no inferir PASS por presencia del archivo. La auditoría local tiene evidencia en `evidence/`.
 
-## Criterios de aceptación pendientes del entorno de navegador
+## Criterios de aceptación global
 
 QA actual: sin desbordamiento global y sin recorte de títulos, ejes, etiquetas o leyendas; tablas con scroll local; foco visible y Tab/Enter/flechas; tap selecciona la misma observación que teclado; filtros/denominador/tabla y CSV/JSON corresponden; enlace a atlas abre SxxEyy correcto, persiste tras recarga; navegación/regreso; sin solicitudes externas ni errores; alternativas sin JS; y revisión visual humana de capturas. Inspeccionar el lector privado solo cuando se autorice sincronizar la versión exacta validada; no actualizar por este PR.
 
@@ -32,3 +32,28 @@ QA actual: sin desbordamiento global y sin recorte de títulos, ejes, etiquetas 
 HF-02 v01/v02, HF-00/HF-01, datos, resultados, registro, guía V4/V5 y manifiestos ya incorporados no se sobrescriben. DR-04/DR05b diferidos, HF-02 PENDING, O2 futura bloqueada, O2 histórica WITHHELD_PENDING_HF02, O3 condicional, HF-03/HF-04 no iniciados, audiovisual BLOCKED. No se revisa o aprueba #20.
 
 **CI 46349335205:** detectó no determinismo de orden en el manifiesto V5 al reconstruir en otro checkout; se ordenan rutas de inputs/outputs en el generador y se regenera exclusivamente el manifiesto. Los hashes de todas las salidas existentes son idénticos.
+
+## Chromium real: ejecución 46349617259
+
+[Run y logs](https://github.com/jcval94/DataCollectionMov/actions/runs/46349617259) · [artefacto de 20 archivos](https://github.com/jcval94/DataCollectionMov/actions/runs/46349617259/artifacts/15345503916) · [log preservado](evidence/browser_46349617259.log) · [contact sheet de capturas reales](evidence/browser_contact_46349617259.jpg). SHA de ZIP reportado por Actions: `fafce5245f51d03a0e141136a5c92d02a844a3767419d6d4bf9ef85304b772c2`.
+
+- CI: contratos y navegador instalado PASS (Ubuntu 24.04, Chromium 141.0.7390.37). Asociaciones 5 anchos PASS; clusters 360/1280 PASS; PCA 5 anchos PASS (fixture sintético), cinco páginas integración 360/1280 PASS, teclado, descarga y fallback. Núcleo: 4 vistas fixture PASS; expectativa `noscript` falla. El atlas excede ancho global a 360 (P0); la suite transversal tenía timeout de download (P1) y no completaba páginas restantes. El harness se mejora para aislar páginas, conservar evidencia y detectar nodos que desbordan.
+- Inspección de capturas de guía/agrupamiento: encabezados, controles y lectura general legibles; a 360 las columnas de metadatos (p. ej. Incertidumbre) quedan demasiado juntas. No certificar contraste/foco/lector de pantalla. Las capturas antiguas de HF v02 colisionaban por nombre; se corrige solo el harness, no los informes.
+- No activar ningún gate ni sincronizar lector: QA NO ACEPTADA.
+
+## Chromium real: ejecución final de auditoría 46350070465
+
+[Run](https://github.com/jcval94/DataCollectionMov/actions/runs/46350070465) · [94 archivos de evidencia privada](https://github.com/jcval94/DataCollectionMov/actions/runs/46350070465/artifacts/15345763061) · [log preservado](evidence/browser_46350070465.log) · [resultados por documento, ancho y vista](evidence/browser_current_46350070465.json) · [lámina de capturas](evidence/browser_contact_46350070465.jpg). Commit probado: `25698b01ea976cb4587c10e633d275a9f16eba39`. SHA-256 de ZIP reportado por Actions: `5bfd5a7dca6dea7f3900ae3898ab3e716c447abf0d529f580885db44d62e4700`. Lámina recortada/escalada a partir de PNG reales; los PNG originales permanecen en Actions. Esta actualización documental no modifica el HTML de HF-02 v03 probado.
+
+**28 combinaciones documento × ancho, 28 capturas, 23 PASS y 5 FAIL.** Contratos, núcleo compartido (incluido fallback sin JS corregido en el harness), asociaciones (5 anchos), clusters (suite aislada a 360/1280) y PCA (5 anchos, fixture/PLAN_ONLY) pasaron. En la prueba transversal:
+
+| Severidad | Observación | Evidencia / alcance |
+|---|---|---|
+| P0 | Atlas móvil desborda | 609 px de scrollWidth a viewport 360; no completó su suite dedicada. La prueba de enlace S09E10 desde clusters, recarga y regreso sí pasa a ambos anchos. A 1280 la apertura pasa; no equivale a inspección completa del atlas. |
+| P1 | Descargas consecutivas | `cluster-profile` JSON vista 2 y `ross-clusters-o1-group-sizes` JSON k6 no disparan evento en 6 s, a ambos anchos (4 combinaciones). Las suites aisladas pasan; causa aún no determinada. |
+| P1 | Teclado intermitente | En suite de integración heredada, Enter no cambia `aria-pressed` de `ross-o1-grid`; la ejecución anterior y la prueba transversal pasan ese control. No declarar resuelto. |
+| P1 | Accesibilidad visual/manual | Capturas muestran metadatos compactados a 360; quedan contraste, indicador de foco, recorrido completo con lector de pantalla y comprobación manual de tacto. |
+
+**HF-02 v03:** PASS automatizado en 360 y 1280; tres figuras y cuatro estados de vista, selección con teclado y tap/click, JSON exacto y filas CSV, fallback, viewport=scrollWidth, sin errores de página ni peticiones externas. La lámina muestra el encabezado y contexto primero, y silhouette en escala teórica −1…1. Una figura legible no constituye aceptación del paquete ni corroboración científica. No declarar certificación WCAG. La revisión de metadatos históricos, sumas, valores archivados y escalas sigue vigente.
+
+**Conclusión: QA global NO ACEPTADA.** El lector privado no se tocó; sin HF-02 aprobado, ni nuevos experimentos, ni publicación audiovisual. Los defectos son criterios para un siguiente cambio técnico independiente; no se alteran retrospectivamente las versiones históricas.
