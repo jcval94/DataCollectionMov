@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="295" viewBox="0 0 880 295" role="img" aria-label="TVmaze identification versus rating coverage">
+<rect width="880" height="295" fill="#faf8f2"/>
+<g font-family="Arial,sans-serif" fill="#203e37">
+<text x="28" y="34" font-size="22" font-weight="bold">TVmaze: episode identification is not rating coverage</text>
+<text x="28" y="58" font-size="13">Original Joy of Painting catalogue | 403 candidates | 29 Nov 2026 snapshot</text>
+<text x="28" y="109" font-size="15">Season / episode matched</text>
+<rect x="263" y="90" width="420" height="26" fill="#deded5" rx="3"/>
+<rect x="263" y="90" width="420.00" height="26" fill="#14675b" rx="3"/>
+<text x="700" y="109" font-size="15" font-weight="bold">403/403 (100.0%)</text>
+<text x="28" y="167" font-size="15">Title confirmed</text>
+<rect x="263" y="148" width="420" height="26" fill="#deded5" rx="3"/>
+<rect x="263" y="148" width="398.11" height="26" fill="#14675b" rx="3"/>
+<text x="700" y="167" font-size="15" font-weight="bold">382/403 (94.8%)</text>
+<text x="28" y="225" font-size="15">Valid episode ratings</text>
+<rect x="263" y="206" width="420" height="26" fill="#deded5" rx="3"/>
+<rect x="263" y="206" width="0.00" height="26" fill="#a7382b" rx="3"/>
+<text x="700" y="225" font-size="15" font-weight="bold">0/403 (0.0%)</text>
+<text x="28" y="275" font-size="12">Source: TVmaze API (CC BY-SA) and FiveThirtyEight catalogue (CC BY 4.0). Null is not zero.</text>
+</g></svg>
