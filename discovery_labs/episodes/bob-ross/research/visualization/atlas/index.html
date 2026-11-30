@@ -14,6 +14,9 @@
 /* Keep positioned descendants and collapsed details inside their own scroll areas. */
 .scroll-grid,.table-scroll{inline-size:100%;contain:layout paint}
 details:not([open])>:not(summary){display:none}
+
+/* Long, literal provenance/license URLs must wrap without truncation at mobile widths. */
+#source{overflow-wrap:anywhere}
 </style>
 </head>
 <body>

@@ -51,6 +51,7 @@ with sync_playwright() as p:
             }""")
             print("overflow diagnostics:",diagnostic,flush=True)
         assert dimensions["document"] <= dimensions["viewport"], dimensions
+        assert page.locator("#source").evaluate("""e=>e.scrollWidth<=e.clientWidth+1"""), "provenance URL overflow"
         assert all(r["right"] <= width+1 for r in dimensions["regions"]), dimensions
         if width == 360:
             assert dimensions["regions"][0]["scroll"] > dimensions["regions"][0]["client"], dimensions
@@ -134,6 +135,9 @@ with sync_playwright() as p:
             args.screenshots.mkdir(parents=True,exist_ok=True)
             page.locator("#explorer").scroll_into_view_if_needed()
             page.screenshot(path=args.screenshots/f"atlas-{width}.png")
+            if width in (360,1280):
+                page.locator("#source").scroll_into_view_if_needed()
+                page.screenshot(path=args.screenshots/f"atlas-source-{width}.png")
         assert not errors, errors
         assert not requests, requests
         print(f"PASS {width}px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG")
