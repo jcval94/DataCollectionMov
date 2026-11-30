@@ -1,0 +1,10 @@
+# No IMDb inputs, evidence or fitted artifacts may enter Git accidentally.
+*.tsv
+*.tsv.gz
+*.csv
+*.parquet
+*.pkl
+*.joblib
+private/
+results/
+__pycache__/
