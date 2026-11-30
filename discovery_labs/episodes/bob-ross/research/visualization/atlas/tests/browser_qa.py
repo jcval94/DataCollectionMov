@@ -37,6 +37,19 @@ with sync_playwright() as p:
             regions: [...document.querySelectorAll('.scroll-grid,.table-scroll')].filter(e=>e.clientWidth>0)
               .map(e=>({client:e.clientWidth,scroll:e.scrollWidth,right:e.getBoundingClientRect().right}))
         })""")
+        if dimensions["document"] > width:
+            # Diagnose the source instead of clipping document overflow. Temporary
+            # mutations are diagnostic only: initial assertion will still fail.
+            diagnostic = page.evaluate("""() => {
+              const candidates=[...document.querySelectorAll('body > *, main > *, section > *, .workspace > *, .panel > *, details > *, .scroll-grid,.table-scroll, .sr-only')].filter(e=>!['SCRIPT','STYLE'].includes(e.tagName));
+              return candidates.map(e=>{
+                const before=e.getAttribute('style'); e.style.setProperty('display','none','important');
+                const sw=document.documentElement.scrollWidth;
+                if(before===null)e.removeAttribute('style');else e.setAttribute('style',before);
+                return {element:e.tagName+'#'+e.id+'.'+e.className,width:sw,rect:e.getBoundingClientRect().toJSON()};
+              }).filter(x=>x.width<document.documentElement.scrollWidth);
+            }""")
+            print("overflow diagnostics:",diagnostic,flush=True)
         assert dimensions["document"] <= dimensions["viewport"], dimensions
         assert all(r["right"] <= width+1 for r in dimensions["regions"]), dimensions
         if width == 360:

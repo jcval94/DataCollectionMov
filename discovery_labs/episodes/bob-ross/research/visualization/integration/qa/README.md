@@ -67,3 +67,5 @@ HF-02 v01/v02, HF-00/HF-01, datos, resultados, registro, guía V4/V5 y manifiest
 - Se añaden dos pruebas de la auditoría de representaciones, sin modelos. Validación por commit pendiente; no sincronizar hasta completar y documentar QA de versión exacta.
 
 CI 46354596829: atlas supera reconstrucción de bytes y pruebas de datos; clusters detectó el hash viejo del manifiesto del atlas (dependencia explícita). Se actualiza el hash de esa entrada, no los resultados ni el HTML de clusters; se añade fallback sin JS y contraste local de celdas atenuadas. Reejecutar suites completas.
+
+CI 46354881522: contratos PASS, 29/30 combinaciones de navegador PASS; las exportaciones espaciadas y prueba Tab/Enter pasan sin omitir vistas. Atlas 360 persiste a 609 px incluso con regiones de 304 px de ancho; añadido containment de scrollports y ocultación explícita de contenido colapsado, más diagnóstico de contribución al overflow si falla. Se incorpora prueba del lector candidato (copia del wrapper v5, sin publicación); navegar al contexto, HF02 y auditoría, exportar JSON dentro de iframe, recargar y conservar selección.

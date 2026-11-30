@@ -23,5 +23,6 @@ check python "$V/clusters/tests/browser_qa.py" --chromium "$chromium" --screensh
 check python -m unittest discover -s "$V/pca/tests" -p test_browser.py -v
 check python "$V/integration/browser_qa.py" --chromium "$chromium" --screenshots "$out/integration"
 check python "$V/integration/qa/browser_current.py" --chromium "$chromium" --out "$out/current"
+check python "$V/integration/qa/reader_qa.py" --chromium "$chromium" --out "$out/reader"
 
 exit "$failed"
