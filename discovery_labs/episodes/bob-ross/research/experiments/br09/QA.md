@@ -10,3 +10,8 @@
 1. Completar QA de navegador real 360/1280 (marcas, overflow, tabla, navegación con teclado; enlaces, destinos del sitio y tap), guardar observaciones.
 2. Revisar HF-02 con evidencia, decisión y alcance explícitos antes de recuperar/prometer O2. Aprobación científica y técnica son independientes.
 3. Solo entonces considerar adaptación/sincronía del lector existente con informe autorizado; verificar sesión y rutas. No publicar derivado del PR #20 sin revisión.
+
+## Continuación del 29-11-2026
+
+- La CI compartida en el [primer commit del PR31](https://github.com/jcval94/DataCollectionMov/actions/runs/46348962254) terminó con éxito; el run del PR20 falló en una comprobación de huellas y no ofrece artefactos. [Detalles](RECOVERY.md).
+- Ocho pruebas nuevas de diagnóstico: incluyen fuentes reales fijadas cuando se entrega BR09_AUDIT_SOURCE, además de casos sintéticos que verifican las fórmulas. El análisis local sólo reutiliza asignaciones/PC scores del borrador. No hay ajuste ni nueva ejecución científica, publicación ni resultado incorporado a la guía.

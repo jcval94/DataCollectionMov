@@ -50,3 +50,7 @@ python "$BR/browser_qa.py" --chromium /usr/bin/chromium
 ```
 
 No ejecutar `run_continuation.py`: es una corrida monolítica que también reajusta asociaciones y PCA. En particular, nada de este PR vuelve a producir los cálculos de esa rama. Si el commit o un hash cambia, informar y volver a auditar; no sustituir el pin por el head móvil.
+
+## Continuación · recuperación y diagnóstico de vecinos (29-11-2026)
+
+[RECOVERY.md](RECOVERY.md) documenta la comprobación de Actions, las limitaciones de los derivados y el análisis de pertenencias **ya archivadas**. [Inventario recuperado](recovery_inventory.json) y `diagnose_pr20.py` permiten repetir una lectura local de núcleos de coasignación, sensibilidad a representación y ceros, ruido y cercanía en scores PCA, sin ajustar modelos ni duplicar el atlas. La salida diagnóstica privada no se incorpora al HTML autorizado, registro ni lector. HF-02 sigue pendiente; no confundir revisión de borrador con aprobación.

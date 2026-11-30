@@ -25,24 +25,30 @@
   "outputs_sha256": {
     "AUDIT.md": "df5bd6209d637b7f585d7fec40d5a9d13488b0535c79a7da0aa221eb08bd8d4e",
     "PROTOCOL.md": "4a08053bfbc4cedde041c9a2c56bdd622adcc526c80288a30b2aa86f3c1b7271",
-    "QA.md": "a495e99986037ce67fef1e8c9f6b1b9c2989577b1a71f6ebcf0d29ebfa7d554c",
-    "README.md": "4f3ee93ff92deaa9fe820de87e85757bb45c560c90c3c9ecf78180d251f4f425",
+    "QA.md": "d63e279eff5f0d0e91845e71cbf37d645c341d9d6767792e4a072933f31c1433",
+    "README.md": "c9bc7e221327966839cc534f1fea7266ac4075afb14b832240abc5610f33c1d2",
+    "RECOVERY.md": "10e742786adc24ba4ea31e43c6c4dac9ef862691ed91e5f514ac58471205d8f7",
     "audit_checks.json": "8b97e58493cc6c3e58e9dfeacdd5a9a6dfbfa29d7c486bbf40272122de59158f",
     "audit_pr20.py": "68721eae2a2b88562093a2e3c9e1a3a4d823d1d5f223722349b688b10183d045",
     "browser_qa.py": "c367b65745b6c18403e203986b8f2a852303f4d2287f5a883be88faf9b1a926a",
     "build.py": "1768b92977860065682dacbf6f7f00a07cd37cb7507d453163373260c3c63bc6",
     "comparison_contract.py": "3c75e9dbf0a1bbcdade36ebda8ec512d9db30b25f8773b8f799e126e4603b16f",
+    "diagnose_pr20.py": "68cd7b8d9211e944096dcb73ad6836876cf0167b19bd866dcfc3a0473fcd4e91",
     "index.html": "95535073d1d6d9a15d32aca1dfd1f8c52d1f06509ed52144228673516be16f8c",
-    "test_br09.py": "c8bd145f5e48436ecd188aeef82bef1fee99753bce373e6477c2ae04413adaf0"
+    "recovery_inventory.json": "81ad387e7f8d944b3065101df25dc7c1d62dd38c491322f24b6d9ce6113a414f",
+    "test_br09.py": "c8bd145f5e48436ecd188aeef82bef1fee99753bce373e6477c2ae04413adaf0",
+    "test_diagnose_pr20.py": "98076f256fd4833a4f2a5469d320a31ff67692e385bc58ecefbc6af7744b9b8c"
   },
   "qa": {
-    "python_tests": 14,
+    "python_tests": 22,
     "python_status": "PASS",
     "deterministic_html": "PASS",
     "links_against_pinned_main": "EXISTENCE_VERIFIED",
     "browser_attempt": "BLOCKED_MISSING_CHROMIUM_BINARY",
     "desktop_checked": false,
-    "mobile_checked": false
+    "mobile_checked": false,
+    "recovery_diagnostic_tests": 8,
+    "pr31_initial_ci": "PASS_RUN_46348962254"
   },
   "charts": [
     {
@@ -72,5 +78,13 @@
     "PR20 borrador no fusionado; derivados principales no localizados en head; no todas las 43 huellas verificadas",
     "No nuevos ajustes, no métricas de PR20 incorporadas; comprobación de integridad no aprobación",
     "QA de render y lector pendientes; sin imágenes; no se altera laboratorio ni atlas"
-  ]
+  ],
+  "recovery": {
+    "status": "PARTIAL_FROM_PINNED_HTML_ONLY",
+    "original_pr20_ci": "FAIL_RUN_46223639538",
+    "original_pr20_artifacts": 0,
+    "inventory": "recovery_inventory.json",
+    "code": "diagnose_pr20.py",
+    "private_diagnostics_not_committed": true
+  }
 }
