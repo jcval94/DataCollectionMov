@@ -4,6 +4,14 @@
 No se reajustan modelos, se conservan BR-01…BR-14 y, por petición posterior de JC, se añaden BR-15…BR-17 como diseños PLAN_ONLY;
 no se autoriza otra ejecución ni se publica contenido audiovisual.
 
+## Seguimiento del agrupamiento
+
+Tras la fusión de #28, el [complemento reconstruido](../clusters/index.html) añade
+silhouette O1, tamaños y representantes para k=2–6, acceso a perfiles únicos y
+catálogo de métodos PLAN_ONLY. Reutiliza esta vista y el atlas; no se recuperó
+el parche original y no se modifica ninguna decisión científica. Véase la
+[reproducción y procedencia](../clusters/README.md).
+
 ## Seis líneas de trabajo
 
 | Línea | Procedencia | Integración |

@@ -277,17 +277,18 @@ def cluster_review(configs):
     representatives="".join(f'<li>Grupo {i+1}: <a href="../atlas/index.html#observation={escape(mid)}">{escape(mid)}</a> · {escape(next(r["title"] for r in host if r["id"]==mid))}</li>' for i,mid in enumerate(medoids))
     page=f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisión de agrupamientos · Bob Ross</title>
 <style>body{{margin:0;background:#f8f5ee;color:#152e34;font:16px/1.6 system-ui}}main{{max-width:1050px;padding:16px;margin:auto}}a{{color:#17576a}}table{{border-collapse:collapse;width:100%}}td,th{{padding:7px;text-align:left;border-bottom:1px solid #bccbc6}}.scroll{{overflow:auto}}.notice{{background:#f8e7c7;padding:12px;border-left:4px solid #9a502f}}</style>{assets()}</head><body><main>
-<h1>Revisión del agrupamiento existente</h1><p class="notice">DRAFT · asignaciones O1 archivadas, sin nuevo modelo. Este adaptador provisional no sustituye una revisión científica independiente ni afirma que un PR de agrupamientos inexistente se haya integrado.</p>
+<h1>Revisión del agrupamiento existente</h1><p class="notice">DRAFT · asignaciones O1 archivadas, sin nuevo modelo. Vista inicial de #28; no sustituye una revisión científica independiente. El complemento reconstruido se enlaza abajo; no se recuperó el original.</p>
 <p>381 registros sin invitado; tres de 67 ceros (S09E10, S15E04, S26E10). El resultado relevante es la sensibilidad a codificación, no una clasificación de estilos. El valor k es el número de grupos; medoid = observación representativa de un grupo.</p>
 {''.join(figure(c) for c in cs)}
 <h2>Representantes observados</h2><ul>{representatives}</ul>
 <p>Los tres registros de ceros requieren inspección independiente; no etiquetarlos como cuadros vacíos. <a href="../atlas/index.html">Atlas de los 403 episodios</a>. No se dispone de validación visual de estilos.</p>
 <h2>Comparación de mecanismos: plan pendiente</h2><ul><li>K-medoids: O1 parcial; otras inicializaciones pendientes.</li><li>Jerárquico: enlaces promedio/completo, plan.</li><li>Clases latentes Bernoulli: plan.</li><li>DBSCAN sobre Jaccard: plan.</li></ul>
-<p>Los cálculos de sensibilidad históricos (silhouette, matching, ARI y omisión de temporada) se revisan únicamente en <a href="../../../human_feedback/HF-02/v02/report.html">HF-02 v02, DRAFT</a>. No se importan configuraciones de PR #20 ni se ejecutan otras O2/O3. <a href="../pca/index.html">PCA PLAN_ONLY</a>.</p>
+<p><a href="../clusters/index.html">Abrir el complemento de agrupamientos</a>: silhouette O1, todos los tamaños y representantes para k=2–6, perfiles únicos y comparación de métodos PLAN_ONLY.</p>
+<p>Los cálculos de sensibilidad históricos O2 (silhouette al excluir ceros, matching, ARI y omisión de temporada) se revisan únicamente en <a href="../../../human_feedback/HF-02/v02/report.html">HF-02 v02, DRAFT</a>. No se importan configuraciones de PR #20 ni se ejecutan otras O2/O3. <a href="../pca/index.html">PCA PLAN_ONLY</a>.</p>
 <p><a href="cluster_review_manifest.json">Manifiesto</a> · <a href="../../results/cluster_assignments.csv">Asignaciones archivadas</a> · <a href="../atlas/data/atlas.json">Perfiles derivados</a> · <a href="../../../research_guide.html">Guía científica</a>.</p></main>{scripts(cs)}</body></html>'''
     (HERE/"cluster_review.html").write_text(page,encoding="utf-8")
     write(HERE/"cluster_review_manifest.json",{"episode_id":"bob-ross","module_id":"cluster_review","source_commit":BASE,"status":"DRAFT",
-      "charts":[c["chart"] for c in cs],"limitations":["Adaptador provisional; ningún PR independiente de agrupamientos disponible al corte.","No nuevos ajustes ni promoción O2; HF-02 sigue PENDING.","QA navegador pendiente; datos de etiquetas, no imágenes."]})
+      "charts":[c["chart"] for c in cs],"limitations":["Vista inicial de #28; el complemento reconstruido está en ../clusters/index.html. Parche original no recuperado.","No nuevos ajustes ni promoción O2; HF-02 sigue PENDING.","QA navegador pendiente; datos de etiquetas, no imágenes."]})
 
 
 def main():
