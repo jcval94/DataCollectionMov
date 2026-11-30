@@ -5,7 +5,9 @@
 ## Regla de honestidad
 Las fichas conservan los **diseños originales**. La ejecución progresiva está documentada en [research/execution_registry.json](../research/execution_registry.json): BR-07 y BR-09 tienen O1 parciales, BR-14 tiene O1 secuencial medida, y BR-09 conserva cálculos O2 realizados después de DR-05a y antes de integrarse PR #17; su promoción actual está retenida hasta HF-02. O3 y aprobación siguen pendientes. `design_status=PLAN_ONLY` conserva la propuesta original y no describe el estado de ejecución actual. Se indican qué, por qué y dónde; los resultados nuevos se atribuyen únicamente a los artefactos enlazados en cada ficha y al protocolo explícito. En preguntas con datos externos faltantes, la factibilidad es `BLOCKED` y su investigación permanece abierta. Datos de salud no están en el CSV; su fecha y su interpretación histórica deben reconciliarse antes de correlacionarla con episodios.
 
-## Un solo bloque: 14 investigaciones con rutas O1→O2→O3
+> **Ampliación 29-11-2026:** BR-15 propuesta por JC y BR-16/17 propuestas por ADL. Son diseños nuevos, no resultados ni decisión de HF-02. Se conservan BR-01…BR-14.
+
+## Un solo bloque: 17 investigaciones con rutas O1→O2→O3
 
 ### BR-01 · ¿Cambió la pintura cuando cambió la vida de Bob Ross?
 
@@ -349,6 +351,92 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 **Estado:** `PLAN_ONLY_TEMPORAL_ORDER_TO_VALIDATE`. **Advertencia:** Evitar asumir que orden de emisión equivale a orden de creación.
 
+### BR-15 · ¿Qué paisajes reciben mejores calificaciones en IMDb?
+
+*El mismo programa enseñó cientos de paisajes: ¿qué tenían en común los episodios mejor valorados?*
+
+**Origen:** JC · **Por qué merece investigarse:** La valoración del público ofrece un criterio externo al catálogo. Permite preguntar si nieve, cabañas, agua, complejidad o rareza se asocian con la recepción del episodio, sin equipararla a calidad artística.
+
+**Evidencia de partida (no resultado nuevo):** El catálogo contiene 403 episodios, 381 con GUEST=0 y 22 con GUEST=1; BR-07 ya documenta asociaciones compositivas. No se dispone aquí de ratings ni cobertura IMDb verificada. [o1_results.json](../research/results/o1_results.json#/BR-07) · [elements-by-episode.csv](../data/elements-by-episode.csv)
+
+**Pregunta principal:** ¿Qué relación hay entre las calificaciones de IMDb de cada episodio y el contenido etiquetado de los cuadros?
+
+**Orden 1 — ¿Qué vemos?** Verificar derechos, identificar la serie por ID de IMDb y enlazar temporada/episodio y título cotejado (nunca por título solo). Auditar 403/403 candidatos, faltantes, duplicados, discrepancias y número de votos. Con un snapshot fechado y permitido, comparar calificación por familia, cabaña–invierno, lago/río, diversidad y rareza, con n por motivo, intervalos y distribución de votos.
+
+**Orden 2 — ¿Qué nos obliga a preguntar el primer hallazgo?** Si emergen diferencias reproducibles, ¿persisten al separar invitados, controlar temporada y cobertura, variar umbral de votos y usar una definición alternativa de rareza?
+
+**Orden 3 — ¿Qué explicación rival, sesgo o mecanismo podría cambiar la conclusión?** Si persisten, ¿qué explicación rival sugieren popularidad, títulos, edición, reconocimiento de episodios y selección de usuarios de IMDb? Contrastar fuentes o cortes independientes si son autorizados.
+
+**Modelo propuesto (M12):** Regresión Elastic Net sobre calificación agregada (M12). **Por qué:** Permite comparar señal adicional de motivos correlacionados frente a metadatos temporales, con efectos regularizados interpretables; no prueba que pintar un motivo eleve las calificaciones. **Dónde:** Gold episodio×rating autorizado → Research / recepción; estimación y evaluación separadas.
+
+**Ejercicio estadístico (distinto del modelo):** Contrastes preespecificados de diferencias de calificación por motivo, con permutación bloqueada por temporada/autoría cuando sea viable, IC por bootstrap de temporadas y corrección BH para familias.
+
+**Contrato metodológico adicional (sin ejecutar):** CONDICIONAL: activar O2 solo si O1 tiene enlace auditado, derechos y contrastes con cobertura suficiente y una asociación preespecificada estable; si no, documentar nulo o insuficiencia. CONDICIONAL: activar O3 solo si O2 conserva señal tras sensibilidad a votos, temporada y autoría, con fuente rival autorizada. **Hipótesis rival:** Quienes votan y qué episodios conocen no constituyen una muestra aleatoria; temporada, exposición, edición, títulos o invitados explican diferencias de recepción. **Baseline:** Media de ratings del entrenamiento y modelo solo temporada/autoría; comparación incremental de composición sin ID, títulos o variables de popularidad como sustituto del target. **Validación:** CV agrupada por temporada; regularización dentro del fold; medir MAE y delta frente a baseline en episodios no usados en ajuste; sensibilidad 381/378 candidatos del anfitrión, invitados separados, cobertura y mínimos de votos predefinidos. **Por qué el ejercicio:** Evalúa diferencias de recepción entre motivos sin confundir ajuste predictivo con un contraste descriptivo; corregir búsqueda múltiple. **Dónde:** Research / recepción por familia; solo sobre episodios enlazados y permitidos. **Estimando:** diferencia en averageRating (escala IMDb) y mejora MAE frente a baseline; unidad: episodio; población: 403 candidatos; anfitrión primario e invitados separados; solo enlaces IMDb auditados con valor válido; denominador: n de episodios enlazados/403 y por subgrupo/motivo; numVotes se declara aparte; tiempo: fecha de snapshot IMDb, temporada/episodio de emisión; no calificación contemporánea al estreno.
+
+**Datos necesarios:** CSV de episodios y familias; IMDb title.episode/title.basics para parentTconst, tconst, seasonNumber, episodeNumber y títulos; title.ratings para averageRating/numVotes. Snapshot, reglas de join, cobertura y licencia verificadas antes de descarga/uso; no scraping ni redistribución sin permiso.
+
+**Visualización:** Dotplot de diferencias en calificación con IC y n; adversarial: cobertura y distribución de votos por temporada/autoría más contraste con/sin umbrales de votos; inspector por EPISODE y tconst, únicamente campos y datos cuya exposición esté autorizada.
+
+**Estado:** `BLOCKED_EXTERNAL_RATINGS_RIGHTS_AND_JOIN` · PLAN_ONLY. **Advertencia:** IMDb agrega votos de usuarios y no representa a todos los espectadores ni al mérito del cuadro. Análisis primario con igual peso por episodio; votos como sensibilidad/indicador de cobertura, nunca tratar numVotes como observaciones independientes ni confundir popularidad con rating. No datos IMDb descargados ni resultados.
+
+**Fuente documental:** [https://data.imdb.com/non-commercial-datasets/](https://data.imdb.com/non-commercial-datasets/) · Documentación oficial consultada 2026-11-29: tablas de episodios y ratings, identificadores y conteo de votos; acceso personal/no comercial sujeto a condiciones. No se verificó la cobertura de esta serie ni se concede licencia al proyecto.
+
+### BR-16 · ¿Existe el paisaje más típico de Bob Ross, o nunca apareció en su programa?
+
+*Elegir los elementos más frecuentes por separado no garantiza que juntos formen un paisaje real del catálogo.*
+
+**Origen:** ADL · **Por qué merece investigarse:** En BR-07, cabaña–invierno aparece 28 veces frente a 11.96 esperadas y lago–río solo 3 frente a 42.64. Si las partes tienen afinidades y exclusiones, el promedio marginal puede ocultar la gramática global; esta pregunta contrasta la figura completa, no repite los 66 pares.
+
+**Evidencia de partida (no resultado nuevo):** Coocurrencias archivadas BR-07 en 381 GUEST=0: 28 vs 11.96, y 3 vs 42.64 bajo independencia global. No se ha calculado un prototipo ni su soporte. [o1_results.json](../research/results/o1_results.json#/BR-07) · [associations.csv](../research/results/associations.csv)
+
+**Pregunta principal:** ¿El prototipo construido por prevalencias individuales coincide con algún episodio, o las dependencias entre motivos producen un arquetipo marginal inexistente y perfiles conjuntos diferentes?
+
+**Orden 1 — ¿Qué vemos?** Preespecificar representación primaria de 12 familias y prototipo modal Bernoulli (presencia si prevalencia >0.5; empate ausencia); mostrar número de motivos. Comparar con un prototipo de igual cardinalidad típica (mediana de motivos activos redondeada hacia abajo; seleccionar prevalencias top-k, desempate por ID) y con el perfil conjunto modal observado. Medir soporte exacto, distancias y episodios más cercanos; preservar 381 registros y sensibilidad 378.
+
+**Orden 2 — ¿Qué nos obliga a preguntar el primer hallazgo?** Si el prototipo marginal es poco frecuente o ausente frente a su expectativa, ¿qué combinaciones conjuntas explican la discrepancia y se reproduce al cambiar representación o temporada?
+
+**Orden 3 — ¿Qué explicación rival, sesgo o mecanismo podría cambiar la conclusión?** Si persiste la discrepancia, ¿es resultado de restricciones de composición o de etiquetas que se solapan, definición de familias y selección de obras? Contrastar diccionario y evidencia externa permitida.
+
+**Modelo propuesto (M10):** Modelo Bernoulli log-lineal regularizado de interacciones. **Por qué:** Contrasta independencia de motivos con interacciones preespecificadas para asignar probabilidad a perfiles completos, en vez de describir solo afinidades de pares. **Dónde:** Gold 12 familias → Research / repertorio conjunto, sin sintetizar imágenes.
+
+**Ejercicio estadístico (distinto del modelo):** Contraste de soporte del prototipo definido en entrenamiento en temporadas retenidas frente a un nulo de permutación intratemporada por columnas no redundantes; IC bootstrap por temporadas y sensibilidad a cardinalidad.
+
+**Contrato metodológico adicional (sin ejecutar):** CONDICIONAL: activar O2 solo si O1 muestra discrepancia cuantificada entre soporte/distancia del prototipo marginal y perfil conjunto, con evidencia fuera de muestra. CONDICIONAL: activar O3 solo si O2 confirma discrepancia consistente tras cambiar cardinalidad, temporada y representación. **Hipótesis rival:** El perfil marginal puede resultar trivial o incompatible por diseño de etiquetas, rareza de perfiles multidimensionales, tamaño muestral o registros incompletos, no por reglas creativas. **Baseline:** Producto de Bernoullis marginales con suavizado; perfil de cardinalidad típica y frecuencia del perfil conjunto. No seleccionar definiciones tras mirar el holdout. **Validación:** CV leave-one-season-out; perfilar y ajustar dentro de entrenamiento; comparar log-score y cobertura de soporte en test, revisar 12 vs etiquetas no redundantes, 381 vs 378; controlar combinaciones no observadas. **Por qué el ejercicio:** Determina si una discrepancia del prototipo es mayor a la que producirían prevalencias, cardinalidad y cobertura, sin usar bondad del modelo como única prueba. **Dónde:** Research / soporte y distancias de perfiles completos. **Estimando:** soporte exacto, distancia Hamming/Jaccard al prototipo; log-score OOS; unidad: episodio y perfil binario; población: 381 episodios GUEST=0; sensibilidad 378, invitados por separado; denominador: n episodios de cada holdout y perfil; soporte n/N, no número de etiquetas; tiempo: temporada de emisión, no fecha de pintura.
+
+**Datos necesarios:** CSV; definiciones de familias y dependencias estructurales; resultados BR-07 como antecedente, no como confirmación; 381 GUEST=0 y 378 como sensibilidad.
+
+**Visualización:** Tres perfiles binarios lado a lado (marginal, cardinalidad típica y modal observado), soporte n/N y vecinos reales; adversarial: sensibilidad a representación y tamaño del perfil; inspector por EPISODE y discrepancias de etiquetas, sin dibujos sintéticos.
+
+**Estado:** `PLANNED_DATA_FEASIBLE` · PLAN_ONLY. **Advertencia:** Perfil no observado en este catálogo no significa físicamente imposible, ni que Ross nunca lo pintara fuera de los episodios. Etiquetas dependientes pueden generar prototipos incompatibles por construcción.
+
+### BR-17 · ¿Cuántos cuadros hermanos se distinguen por un solo motivo?
+
+*Dos episodios pueden compartir casi todo lo que el catálogo observa, pero divergir en un motivo: ¿cuál hace la diferencia?*
+
+**Origen:** ADL · **Por qué merece investigarse:** BR-09 encuentra grupos 236/106/36/3 y tres registros de 67 ceros alteran su interpretación. En lugar de forzar estilos discretos, una red local de cambios mínimos permite explorar qué distingue escenas similares, excepciones lago–río y cabañas sin afirmar gemelos visuales.
+
+**Evidencia de partida (no resultado nuevo):** BR-09 O1 archivado: k=4 tamaños 236,106,36,3; S09E10/S15E04/S26E10 tienen 67 ceros registrados. BR-07: lago–río 3 vs 42.64. No se han medido pares de cambio mínimo. [o1_results.json](../research/results/o1_results.json#/BR-09) · [cluster_assignments.csv](../research/results/cluster_assignments.csv) · [associations.csv](../research/results/associations.csv)
+
+**Pregunta principal:** ¿Cuántos episodios tienen un vecino que difiere en exactamente una etiqueta de contenido no redundante, qué motivo los separa y dónde ocurren esas alternativas compositivas?
+
+**Orden 1 — ¿Qué vemos?** Predefinir etiquetas de contenido sin flags de autoría ni redundancias deterministas; usar Hamming (=1 discrepancia) y Jaccard como sensibilidad. Enumerar pares no ordenados por ID, perfiles idénticos aparte, vecinos más cercanos con todos los empates, n/N de episodios con al menos un vecino y motivos de diferencia; separar anfitrión/invitados y repetir 381/378.
+
+**Orden 2 — ¿Qué nos obliga a preguntar el primer hallazgo?** Si hay episodios casi iguales, ¿se concentran los cambios mínimos en uno o pocos motivos o entre temporadas, después de controlar cuántas etiquetas tiene cada episodio?
+
+**Orden 3 — ¿Qué explicación rival, sesgo o mecanismo podría cambiar la conclusión?** Si existe concentración reproducible, ¿las anotaciones, redundancias y títulos/escenas reutilizadas explican los cambios? Revisar un conjunto adversarial de IDs contra evidencia autorizada antes de hablar de cuadros visualmente hermanos.
+
+**Modelo propuesto (M06):** Modelo de vecindad local por distancia Jaccard con umbral Hamming. **Por qué:** Identifica alternativas locales a una agrupación global y conserva casos reales; mide proximidad del repertorio anotado, no similitud pictórica física. **Dónde:** Gold etiquetas binarias no redundantes → Research / red de vecinos y atlas.
+
+**Ejercicio estadístico (distinto del modelo):** Prueba de concentración de motivos de diferencia y cobertura de vecinos frente a permutaciones de swaps que preserven carga por episodio y frecuencias por etiqueta dentro de temporada; IC/remuestreo por temporada, no tratar pares dependientes como independientes.
+
+**Contrato metodológico adicional (sin ejecutar):** CONDICIONAL: activar O2 solo si O1 cuantifica vecinos de distancia uno con soporte suficiente y una concentración de aristas susceptible de contraste. CONDICIONAL: activar O3 solo si O2 conserva una concentración más allá del nulo de márgenes y sensibilidad a granularidad y ceros. **Hipótesis rival:** Coincidencias por baja dimensionalidad, prevalencias, categorías redundantes, errores o anotación parcial, no por reutilización deliberada. **Baseline:** Frecuencia de pares de distancia uno bajo preservación de márgenes y carga; comparar proximidad Hamming y Jaccard sin sustituir métricas. **Validación:** Vecindad calculada sin ID/título como distancia; deduplicar pares, resolver empates explícitamente, sensibilidad etiqueta/familia y muestra 381/378, estabilidad al omitir temporadas y auditoría de casos. **Por qué el ejercicio:** Distingue una red de variantes locales inesperada de coincidencias mecánicas por densidad y frecuencia; pares comparten episodios y no son muestras independientes. **Dónde:** Research / red y distribución de cambios mínimos. **Estimando:** fracción de episodios con vecino de distancia 1 y distribución de motivos discrepantes; unidad: episodio, par no ordenado y etiqueta discrepante; población: 381 GUEST=0; sensibilidad 378 y 22 GUEST=1 separados si viable; denominador: n episodios elegibles para cobertura; n pares únicos a distancia 1 para composición de aristas; declarar ties; tiempo: temporadas de emisión; no cronología de las decisiones.
+
+**Datos necesarios:** CSV de 403 episodios y ontología; IDs y temporadas; pertenencia a grupos existentes solo como contexto opcional; evidencia visual independiente únicamente con derechos.
+
+**Visualización:** Red de vecinos de distancia uno (IDs) con aristas por motivo; ficha comparativa de dos episodios con marcas comunes y discrepantes. Adversarial: distribución de distancia, n/N y sensibilidad 381/378 y granularidad; no imágenes.
+
+**Estado:** `PLANNED_DATA_FEASIBLE` · PLAN_ONLY. **Advertencia:** Una diferencia de etiqueta no equivale a una pincelada ni decisión deliberada; las familias pueden solaparse. No llamar a registros de ceros cuadros vacíos. No inferir proximidad espacial, fecha de creación ni causalidad.
+
 ## Mapeo de las rutas antiguas: NO mostrar dos bloques
 
 | Ruta antigua | Integración correcta en esta lista |
@@ -368,12 +456,14 @@ Las nuevas preguntas sobre enfermedad (`BR-01`), historia (`BR-03`), atípicos m
 
 **Lote de ampliación:** BR-07 (coocurrencias), BR-08 (invitados), BR-13 (leakage), BR-14 (secuencia).
 
+**Lote nuevo de preguntas (29-11):** BR-15 recepción IMDb (bloqueada hasta derechos/enlace/verificación), BR-16 arquetipo marginal, BR-17 variantes mínimas. Priorizar diseños con datos disponibles; no activar nuevos análisis sin autorización.
+
 **Dependencias externas importantes:** BR-06, BR-10 y BR-11, además de la fecha clínica/producción de BR-01.
 
 **Modelo LSTM, RL, Optuna, riesgo colectivo:** consultar `discovery_labs/shared/model_catalog/MODEL_SET.md` para condiciones de elegibilidad. No forzarlos en Bob Ross sin datos/target/reward suficientes; figurar como opciones futuras en otros episodios.
 
 ## Requisitos para el primer HTML
-El apartado **02 / Las preguntas de esta investigación** será UNA SOLA sección integrada que incluya las 14 opciones, filtros o tarjetas por tema y detalles expandidos de O1/O2/O3 + modelo + estadística + visualización + faltantes. El prólogo debe narrar primero quién fue Bob Ross. El tema de enfermedad no puede quedar escondido en un detalle O3: `BR-01` es una investigación protagonista con advertencia de causalidad. La guía científica puede resumir técnicas, pero el banco estructurado es siempre `questions_master.json`.
+El apartado **02 / Las preguntas de esta investigación** será UNA SOLA sección integrada que incluya las 17 opciones, filtros o tarjetas por tema y detalles de O1 + modelo + estadística + visualización + faltantes; O2/O3 quedan en el banco interno hasta sus gates. El prólogo debe narrar primero quién fue Bob Ross. El tema de enfermedad no puede quedar escondido en un detalle O3: `BR-01` es una investigación protagonista con advertencia de causalidad. La guía científica puede resumir técnicas, pero el banco estructurado es siempre `questions_master.json`.
 
 **Gate:** Paquete de Entrada listo para revisión de preguntas; no guion/video hasta la aprobación explícita de `research_guide.html`.
 

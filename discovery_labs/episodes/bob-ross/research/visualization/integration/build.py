@@ -149,6 +149,21 @@ def render_guide(configs):
         result_end=page.index('<p><a href="entry_pack/questions_master.json">',result_start)
         page=page[:result_start]+f'<p><a href="{link}">{txt}</a></p>'+page[result_end:]
         page=page.replace(f'<details class="story-arc" id="{q}" open>',f'<details class="story-arc" id="{q}">',1)
+    # Extend the live bank from current canonical records; historical V4 stays frozen.
+    bank=read(E/"entry_pack/questions_master.json")["questions"]
+    existing=set(re.findall(r'<details class="story-arc" id="([^"]+)"',page))
+    additions=[]
+    for q in bank:
+        if q["id"].lower() in existing: continue
+        assert q["design_status"]=="PLAN_ONLY" and not q.get("execution"), q["id"]
+        source_links=" · ".join(f'<a href="{escape(ref.split("#")[0].removeprefix("../"))}">{escape(Path(ref.split("#")[0]).name)}</a>' for ref in q.get("evidence_refs",[]))
+        extra=" · ".join(f'<a href="{escape(x["source_url"])}">Documentación externa (no datos)</a>' for x in q.get("external_context",[]))
+        items=[("Pregunta",q["root"]),("Por qué importa",q["motivation"]),("Evidencia de partida",q["evidence_context"]),("O1 planificado",q["o1"]),("Denominador",q["estimand"]["denominator"]),("Modelo del diseño",q["model"]+" · "+q["model_name"]+". "+q["model_why"]),("Contraste del diseño",q["stat"]),("Datos y puertas",q["data"]),("Visualización prevista",q["visual"]),("Advertencia",q["note"])]
+        additions.append(f'<details class="story-arc" id="{escape(q["id"].lower())}"><summary><span>{escape(q["id"])} · PLAN_ONLY / {escape(q["status"])} · {escape(q["origin"])}</span><br>{escape(q["title"])}</summary>'+''.join(f'<p><strong>{escape(label)}:</strong> {escape(value)}</p>' for label,value in items)+f'<p>{source_links}{" · "+extra if extra else ""} · <a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a></p></details>')
+    start=page.index('<section id="preguntas">')
+    end=page.index('</section>',start)
+    page=page[:end]+''.join(additions)+page[end:]
+    page=re.sub(r'Un banco · \d+ investigaciones',f'Un banco · {len(bank)} investigaciones',page,count=1)
     inspector='''<section id="inspector"><h2>Atlas de observaciones · 403 episodios</h2><p>31 temporadas × 13 episodios; 381 GUEST=0 y 22 GUEST=1. El atlas conserva ID estable, selección persistente, atributos permitidos y asignaciones exploratorias existentes; invitados no tienen asignación O1 ni scores PCA inventados. No hay imágenes de obras.</p>
 <p><a href="research/visualization/atlas/index.html">Abrir atlas interactivo y seleccionar episodios</a> · <a href="research/visualization/pca/index.html">Laboratorio PCA (PLAN_ONLY; sin figuras cuantitativas)</a> · <a href="research/visualization/hf-audit/index.html">Auditoría de visualización V4/HF v01</a>.</p><p>IDs de los tres registros sin marcas: S09E10, S15E04, S26E10. La llave es EPISODE; hay títulos repetidos. <a href="research/visualization/atlas/data/atlas.json">Datos derivados del atlas</a>.</p></section>'''
     page=section(page,"inspector",inspector)
@@ -277,7 +292,7 @@ def main():
     render_guide(configs["guide"])
     hf_pages(configs)
     cluster_review(json.loads(json.dumps(configs)))
-    inputs=[E/"research_guide.v4.html",R/"context_intro.html",R/"execution_registry.json",R/"results/o1_results.json",
+    inputs=[E/"research_guide.v4.html",E/"entry_pack/questions_master.json",R/"context_intro.html",R/"execution_registry.json",R/"results/o1_results.json",
             R/"results/associations.csv",R/"progressive_results/br09_o2.json",R/"visualization/hf-audit/evidence/numerical_checks.json",E/"data/elements-by-episode.csv",R/"visualization/atlas/data/atlas.json",CODE,
             *(E/"human_feedback").glob("HF-*/v01/checkpoint.json")]
     # Shared resource references outside episode are named explicitly.

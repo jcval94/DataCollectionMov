@@ -1,6 +1,6 @@
 """Bob Ross entry-pack contract tests (static, offline, no model execution).
 
-The 14-question Question Forge V2 bank supersedes the historical 12-arc
+The 17-question Question Forge V2 bank supersedes the historical 12-arc
 QUESTION_BANK/question_graph. Historical intake artifacts remain readable;
 this suite deliberately tests only the canonical entry-pack contract.
 """
@@ -62,13 +62,13 @@ class EntryPackTests(unittest.TestCase):
         self.assertTrue(any(int(row["GUEST"]) for row in sample))
         self.assertTrue(any(not int(row["GUEST"]) for row in sample))
 
-    def test_canonical_bank_has_14_complete_conditional_arcs(self):
+    def test_canonical_bank_has_17_complete_conditional_arcs(self):
         bank = read_json("questions_master.json")
         questions = bank["questions"]
-        self.assertEqual(len(questions), 14)
+        self.assertEqual(len(questions), 17)
         self.assertEqual(
             [q["id"] for q in questions],
-            [f"BR-{i:02d}" for i in range(1, 15)],
+            [f"BR-{i:02d}" for i in range(1, 18)],
         )
         models = set(re.findall(
             r"^[|] *(M[0-9]{2}) *[|]",
@@ -94,13 +94,28 @@ class EntryPackTests(unittest.TestCase):
                 self.assertTrue(q["estimand"].get(key), f"{q['id']} {key}")
             self.assertIn(f"### {q['id']} ·", master)
 
+    def test_new_questions_are_planned_and_traceable(self):
+        questions = read_json("questions_master.json")["questions"]
+        new = questions[-3:]
+        self.assertEqual([q["origin"] for q in new], ["JC", "ADL", "ADL"])
+        self.assertTrue(new[0]["status"].startswith("BLOCKED_EXTERNAL"))
+        for q in new:
+            self.assertNotIn("execution", q)
+            self.assertTrue(q["motivation"])
+            self.assertTrue(q["evidence_context"])
+            for ref in q["evidence_refs"]:
+                self.assertTrue((PACK / ref.split("#")[0]).is_file(), ref)
+        reg = json.loads((ROOT / "research/execution_registry.json").read_text())
+        self.assertEqual(reg["HF02"], "PENDING")
+        self.assertTrue(all(q["id"] not in reg["executions"] for q in new))
+
     def test_single_question_section_and_no_audiovisual(self):
         html = (ROOT / "research_guide.html").read_text(encoding="utf-8")
         self.assertEqual(html.count('id="preguntas"'), 1)
         self.assertNotIn('id="investigaciones"', html)
         self.assertNotIn('02B /', html)
-        self.assertEqual(html.count('class="story-arc"'), 14)
-        for number in range(1, 15):
+        self.assertEqual(html.count('class="story-arc"'), 17)
+        for number in range(1, 18):
             self.assertIn(f'id="br-{number:02d}"', html)
         self.assertIn("PENDIENTE DE APROBACIÓN", html)
         self.assertIn("linfoma", html.lower())

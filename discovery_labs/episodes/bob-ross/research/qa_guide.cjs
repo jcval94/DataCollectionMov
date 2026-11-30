@@ -7,7 +7,9 @@ const ids=[...page.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
 // Ignore JS string literals when scanning real DOM by limiting to markup before scripts.
 const markup=page.split('<script')[0]; const domIds=[...markup.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
 assert.equal(domIds.length,new Set(domIds).size,'duplicate ids');
-assert.equal(page.match(/class="story-arc"/g).length,14);
+const bank=JSON.parse(fs.readFileSync(path.join(root,"entry_pack/questions_master.json"),"utf8")).questions;
+assert.equal(page.match(/class="story-arc"/g).length,bank.length);
+for(const q of bank)assert.ok(domIds.includes(q.id.toLowerCase()),q.id);
 assert.equal(page.match(/id="preguntas"/g).length,1);
 assert.ok(page.indexOf('id="contexto"')<page.indexOf('id="resumen"') && page.indexOf('id="resumen"')<page.indexOf('<figure'));
 let checkedLinks=0;
@@ -22,4 +24,4 @@ for(const [,attributes,code] of page.matchAll(/<script([^>]*)>([\s\S]*?)<\/scrip
   else {const data=JSON.parse(code);assert.equal(data.length,5);data.forEach(x=>{visual.normalize(x);assert.ok(domIds.includes(x.chart.chart_id));assert.ok(!x.chart.chart_id.startsWith('hf02'));count++;});}
 }
 assert.ok(!page.includes('id="research-data"'));
-console.log(JSON.stringify({status:'PASS_STATIC_ONLY',cards:14,charts:count,local_links_and_anchors:checkedLinks,browser:'NOT_VALIDATED'},null,2));
+console.log(JSON.stringify({status:'PASS_STATIC_ONLY',cards:bank.length,charts:count,local_links_and_anchors:checkedLinks,browser:'NOT_VALIDATED'},null,2));

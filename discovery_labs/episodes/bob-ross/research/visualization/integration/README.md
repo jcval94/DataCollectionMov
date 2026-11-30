@@ -1,7 +1,7 @@
 # Integración visual V5 · propuesta de revisión (28-11-2026)
 
 **DRAFT / PENDING.** Base de evidencia: `ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9`.
-No se reajustan modelos, no se cambia el banco canónico de 14 preguntas,
+No se reajustan modelos, se conservan BR-01…BR-14 y, por petición posterior de JC, se añaden BR-15…BR-17 como diseños PLAN_ONLY;
 no se autoriza otra ejecución ni se publica contenido audiovisual.
 
 ## Seis líneas de trabajo
@@ -68,7 +68,7 @@ autocontenidos incluyen una copia generada del recurso, no otra implementación.
 Las vistas especializadas de asociaciones/atlas conservan su interacción
 específica y comparten CSV/selección cuando corresponde.
 
-QA: 98 pruebas Python aprobadas (19 núcleo, 7 asociaciones, 8 atlas, 13 PCA, 4 auditoría, 42 episodio, 5 integración); una prueba PCA de navegador omitida. 23 tests Node (18 núcleo, 3 atlas, 2 integración) y dos harnesses JS (asociaciones/PCA) aprobados. Siete manifiestos y tres HF v02 validados en modo draft. QA estático de guía: 14 fichas, 5 figuras, 73 enlaces/anclas.
+QA: 98 pruebas Python aprobadas (19 núcleo, 7 asociaciones, 8 atlas, 13 PCA, 4 auditoría, 42 episodio, 5 integración); una prueba PCA de navegador omitida. 23 tests Node (18 núcleo, 3 atlas, 2 integración) y dos harnesses JS (asociaciones/PCA) aprobados. Siete manifiestos y tres HF v02 validados en modo draft. QA estático de guía: 14 fichas en la revisión del 28-11; el 29-11 se amplía a 17, con 5 figuras archivadas sin cambios..
 Se comprobó una representación de lectura estática con LibreOffice (PDF de
 control interno) de guía, tres checkpoints y revisión de agrupamiento.
 Esto **no** sustituye Chromium, móvil, foco/teclado real, SVG interactivo,
