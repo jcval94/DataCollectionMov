@@ -55,6 +55,14 @@ with sync_playwright() as p:
         page.select_option("#quality","zero")
         assert page.locator("#count").inner_text()=="3 / 403"
         assert page.locator("#grid .cell:not(.dim)").count()==3
+        # Dimmed but readable elements remain part of the keyboard-accessible catalogue.
+        contrast=page.locator('.cell.dim').first.evaluate("""e => {
+          const lum=c=>{const s=c.match(/[\\d.]+/g).slice(0,3).map(x=>+x/255).map(x=>x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4);
+            return 0.2126*s[0]+0.7152*s[1]+0.0722*s[2]};
+          const c=getComputedStyle(e),a=lum(c.color),b=lum(c.backgroundColor);
+          return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05);
+        }""")
+        assert contrast>=4.5, contrast
         page.select_option("#quality","")
         page.select_option("#season","14")
         assert page.locator("#count").inner_text()=="13 / 403"
@@ -116,5 +124,11 @@ with sync_playwright() as p:
         assert not errors, errors
         assert not requests, requests
         print(f"PASS {width}px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG")
+        nojs = browser.new_page(viewport={"width":width,"height":850},java_script_enabled=False)
+        nojs.goto(URL)
+        assert nojs.locator("noscript a").count()==2
+        assert nojs.locator("noscript a").first.is_visible()
+        assert nojs.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        nojs.close()
         context.close()
     browser.close()
