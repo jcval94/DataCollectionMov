@@ -1,0 +1,76 @@
+{
+  "schema": "adl-br09-experiment-audit-1.0",
+  "episode_id": "bob-ross",
+  "question_id": "BR-09",
+  "module_id": "br09-audit",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "audited_ref": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+  "status": "DRAFT",
+  "scope": "O1_ARCHIVED_AND_PR20_READ_ONLY_STRUCTURE",
+  "hf02": "PENDING",
+  "o2": "WITHHELD_PENDING_HF02",
+  "o3": "CONDITIONAL",
+  "audiovisual": "BLOCKED",
+  "publication": "NOT_SYNCED",
+  "new_real_data_models": 0,
+  "input_sha256": {
+    "main:research/results/o1_results.json": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+    "main:research/execution_registry.json": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615",
+    "main:research/visualization/clusters/methods.json": "c40f3d8250c8299b71f89b2e3f95642ffc83e07339f349851cd566e7ea0f0eb2",
+    "pr20:research/continuation_guide.html": "0a5f59babbded2065054f12497654b7baf73863f274df0a59dd84e646913aa61",
+    "pr20:research/CONTINUATION_PROTOCOL.md": "e47417755cb2359fbb6d302f3b5772f9574e1e314901bed2601c3c72b7397904",
+    "pr20:research/run_continuation.py": "654a770ec51df2f76dff70cce1b4ff1138d6c77b9e1c4955a8e2a9001a2b85df",
+    "pr20:research/continuation_manifest.json": "03d62461a844f6c8654686f7e3a35224ac7d3c0e89370f935404f52c4cb937e7"
+  },
+  "outputs_sha256": {
+    "AUDIT.md": "df5bd6209d637b7f585d7fec40d5a9d13488b0535c79a7da0aa221eb08bd8d4e",
+    "PROTOCOL.md": "4a08053bfbc4cedde041c9a2c56bdd622adcc526c80288a30b2aa86f3c1b7271",
+    "QA.md": "a495e99986037ce67fef1e8c9f6b1b9c2989577b1a71f6ebcf0d29ebfa7d554c",
+    "README.md": "4f3ee93ff92deaa9fe820de87e85757bb45c560c90c3c9ecf78180d251f4f425",
+    "audit_checks.json": "8b97e58493cc6c3e58e9dfeacdd5a9a6dfbfa29d7c486bbf40272122de59158f",
+    "audit_pr20.py": "68721eae2a2b88562093a2e3c9e1a3a4d823d1d5f223722349b688b10183d045",
+    "browser_qa.py": "c367b65745b6c18403e203986b8f2a852303f4d2287f5a883be88faf9b1a926a",
+    "build.py": "1768b92977860065682dacbf6f7f00a07cd37cb7507d453163373260c3c63bc6",
+    "comparison_contract.py": "3c75e9dbf0a1bbcdade36ebda8ec512d9db30b25f8773b8f799e126e4603b16f",
+    "index.html": "95535073d1d6d9a15d32aca1dfd1f8c52d1f06509ed52144228673516be16f8c",
+    "test_br09.py": "c8bd145f5e48436ecd188aeef82bef1fee99753bce373e6477c2ae04413adaf0"
+  },
+  "qa": {
+    "python_tests": 14,
+    "python_status": "PASS",
+    "deterministic_html": "PASS",
+    "links_against_pinned_main": "EXISTENCE_VERIFIED",
+    "browser_attempt": "BLOCKED_MISSING_CHROMIUM_BINARY",
+    "desktop_checked": false,
+    "mobile_checked": false
+  },
+  "charts": [
+    {
+      "chart_id": "ross-br09-audit-tiny-cluster",
+      "question_id": "BR-09",
+      "title": "¿Qué está separando la solución de dos grupos?",
+      "type": "stacked_bar",
+      "chart_path": "index.html",
+      "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+      "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+      "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid/0",
+      "code_ref": "build.py",
+      "population": "381 episodios GUEST=0; 12 familias, Jaccard, k=2 archivado",
+      "n": 381,
+      "denominator": "381 episodios en la configuración",
+      "unit": "n episodios",
+      "baseline": "0 a 381; tamaños suman población",
+      "uncertainty": "Descriptivo O1 sin intervalo; el medoid de tres es un registro sin marcas positivas, ausencia visual no confirmada.",
+      "alt_text": "Una barra proporcional muestra 378 frente a 3 episodios. El grupo de tres no prueba un estilo.",
+      "rights_status": "DATA_ONLY",
+      "desktop_checked": false,
+      "mobile_checked": false,
+      "adversarial": true
+    }
+  ],
+  "limitations": [
+    "PR20 borrador no fusionado; derivados principales no localizados en head; no todas las 43 huellas verificadas",
+    "No nuevos ajustes, no métricas de PR20 incorporadas; comprobación de integridad no aprobación",
+    "QA de render y lector pendientes; sin imágenes; no se altera laboratorio ni atlas"
+  ]
+}

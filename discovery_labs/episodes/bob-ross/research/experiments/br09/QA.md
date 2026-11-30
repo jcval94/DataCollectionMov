@@ -1,0 +1,12 @@
+# QA de BR-09
+
+- **Aprobada comprobación técnica local:** 14 pruebas Python con las entradas fijadas (4 blobs del PR20, O1 y registro de main); no se ajustaron nuevos modelos. Incluye 40 acuerdos ARI ya existentes recalculados únicamente para cotejo, integridad de universos y rejilla, pruebas sintéticas sobre ruido/IDs/ARI/consenso/posterior y rechazo de activación, HTML determinista, rechazo de modificación de gate y estructura de la página (sin scripts, embeds, imágenes, ni duplicación del inspector). `python -m compileall -q` pasó. Las pruebas no validan ciencia ni derechos de la pintura.
+- **Fuentes y enlaces:** seis blob hashes de entradas cotejados con bytes recuperados por GitHub; consultas de lectura en main fijado verificaron que existen el contexto, handoff, laboratorio, integración, atlas, HF-02 v02 y PCA_DESIGN. La tabla HTML tiene denominador 381, cinco k y un único SVG proporcional; 378+3=381. Se comprobó que los enlaces llevan a rutas repo-locales; no se navegó en el lector.
+- **QA de navegador pendiente:** se intentó ejecutar `python browser_qa.py --chromium /usr/bin/chromium`; Playwright falló al lanzar, exit 127: wrapper sin binario en `/usr/lib/chromium/chromium` (enlace a `/opt/codex/browsers/chromium` ausente). No se certificaron 360/1280, render, teclado, tap ni contraste real; no hay capturas. `browser_qa.py` queda listo para una ejecución real. No se usan flags de QA visual PASS.
+- **Publicación:** borrador técnico en PR independiente. No se actualiza el lector privado, ni se exponen nuevos resultados O2/O3, ni se promocionan los controles de HF-02. Los enlaces al HTML en GitHub son fuente, no una vista renderizada del lector. No se crean checkpoints nuevos.
+
+## Criterios previos a integración
+
+1. Completar QA de navegador real 360/1280 (marcas, overflow, tabla, navegación con teclado; enlaces, destinos del sitio y tap), guardar observaciones.
+2. Revisar HF-02 con evidencia, decisión y alcance explícitos antes de recuperar/prometer O2. Aprobación científica y técnica son independientes.
+3. Solo entonces considerar adaptación/sincronía del lector existente con informe autorizado; verificar sesión y rutas. No publicar derivado del PR #20 sin revisión.
