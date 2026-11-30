@@ -12,6 +12,7 @@ PAGES=[E/'research_guide.html',V/'integration/cluster_review.html',
        *(V/m/'index.html' for m in ('associations','atlas','clusters','pca','hf-audit')),
        *(E/'human_feedback'/f'HF-{x}/v02/report.html' for x in ('00','01','02')),
        E/'human_feedback/HF-02/v03/report.html', HERE/'report.html',
+       E/'research/experiments/br09/annotation_audit/report.html',
        *(ROOT/'discovery_labs/shared/visualization/fixtures'/m/'index.html' for m in ('commerce','mobility'))]
 class Page(HTMLParser):
     def __init__(self,file):
@@ -59,6 +60,7 @@ def audit():
         issues.extend((rel,x) for x in bad)
     manifests=[V/m/'manifest.json' for m in ('associations','atlas','clusters','pca','hf-audit')]
     manifests += [V/'integration/cluster_review_manifest.json',*(E/'human_feedback'/f'HF-{x}/v02/checkpoint.json' for x in ('00','01','02')),E/'human_feedback/HF-02/v03/checkpoint.json']
+    manifests += [E/'research/experiments/br09/annotation_audit/manifest.json']
     manifests += list((ROOT/'discovery_labs/shared/visualization/fixtures').glob('*/manifest.json'))
     meta=[]
     for f in manifests:

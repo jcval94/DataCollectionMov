@@ -38,4 +38,4 @@ Crear carpeta **nueva** `HF-XX/v01/` (o `v02` para una revisión), con:
 
 ### HF-02 v03 (29-11-2026)
 
-[Revisión v03](HF-02/v03/report.html) y [QA #28–29](../research/visualization/integration/qa/report.html). Incluye complemento O1 reconstruido, controles históricos retenidos y tres decisiones separadas. V01/v02 y registro científico intactos. DRAFT / PENDING; QA interactiva y autorización del lector pendientes.
+[Revisión v03](HF-02/v03/report.html) y [QA #28–29](../research/visualization/integration/qa/report.html). Incluye complemento O1 reconstruido, controles históricos retenidos y tres decisiones separadas. V01/v02 y registro científico intactos. DRAFT / PENDING para activación científica. **Decisiones de JC registradas:** [acta v03](HF-02/decisions/v03-2026-11-29.md). Prioridad y búsqueda documental aprobadas; sincronización condicional a QA de versión exacta. El paquete v03 permanece intacto; no activar O2/O3 automáticamente. [Auditoría documental y de representación](../research/experiments/br09/annotation_audit/README.md) · [informe visual](../research/experiments/br09/annotation_audit/report.html).

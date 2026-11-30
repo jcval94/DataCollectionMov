@@ -27,4 +27,5 @@ for v in "$E"/human_feedback/HF-*/v{01,02} "$E/human_feedback/HF-02/v03"; do
   python discovery_labs/shared/validators/validate_human_feedback.py --checkpoint "$v"
 done
 python "$V/integration/qa/test_review.py"
+python -m unittest discover -s "$E/research/experiments/br09/annotation_audit" -p "test_*.py" -v
 python "$V/integration/qa/static_qa.py"

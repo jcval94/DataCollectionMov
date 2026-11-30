@@ -6,6 +6,7 @@ from static_qa import PAGES, V, ROOT
 from build_hf03 import configs
 
 def interactions(p, target, width, result, out, key):
+    downloads = 0
     for conf in configs(target):
         c=conf['chart'];fig=p.locator('#'+c['chart_id'])
         state={'chart':c['chart_id'],'checked_views':[],'stage':'mount'}
@@ -17,13 +18,21 @@ def interactions(p, target, width, result, out, key):
                 state['stage']='view '+view['id']
                 if len(conf['views'])>1:fig.get_by_role('combobox').select_option(view['id'])
                 mark=fig.locator('[data-mark-id]').first
-                mark.scroll_into_view_if_needed();mark.focus();expect(mark).to_be_focused();mark.press('Enter')
+                mark.scroll_into_view_if_needed()
+                p.evaluate("() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))")
+                fig.locator('.adl-chartbox').focus();p.keyboard.press('Tab');expect(mark).to_be_focused();p.keyboard.press('Enter')
                 expect(mark).to_have_attribute('aria-pressed','true')
                 if width==360:mark.tap()
                 else:mark.click()
                 expect(mark).to_have_attribute('aria-pressed','true')
+                # Chromium LocalFrame::ShouldThrottleDownload limits bursts to 10 requests
+                # per frame in 1 second; previous runs consistently failed request 11.
+                # Pace normal user actions without disabling browser protections or skipping any view.
+                if downloads and downloads % 8 == 0:
+                    p.wait_for_timeout(1100)
                 state['stage']='JSON '+view['id']
                 with p.expect_download(timeout=6000) as dl:fig.get_by_role('button',name='Exportar JSON').click()
+                downloads += 1
                 data=json.loads(Path(dl.value.path()).read_text())
                 assert data['chart']['chart_id']==c['chart_id'] and data['chart']['dataset_hash']==c['dataset_hash']
                 assert data['view_id']==view['id'] and data['context']['n']==view['context']['n']
@@ -33,7 +42,9 @@ def interactions(p, target, width, result, out, key):
                 state['stage']='CSV '+view['id']
                 with p.expect_download(timeout=6000) as dl:fig.get_by_role('button',name='Exportar CSV').click()
                 assert len(list(csv.DictReader(io.StringIO(Path(dl.value.path()).read_text(encoding='utf-8-sig')))))==len(view['rows'])
+                downloads += 1
                 state['checked_views'].append(view['id'])
+                result['download_count']=downloads
             state['status']='PASS'
         except Exception as exc:
             state['status']='FAIL';state['error']=str(exc)[:1000];result['issues'].append(c['chart_id']+': '+state['stage']+' '+str(exc)[:500])

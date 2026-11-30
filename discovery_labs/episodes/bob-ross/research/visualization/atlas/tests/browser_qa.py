@@ -32,7 +32,19 @@ with sync_playwright() as p:
         assert page.locator("#count").inner_text()=="403 / 403"
         assert page.locator(".episode-id").inner_text()=="S14E08"
         assert page.locator(".cell[aria-pressed=true]").get_attribute("data-id")=="S14E08"
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"page overflow {width}"
+        dimensions = page.evaluate("""() => ({
+            viewport: innerWidth, document: document.documentElement.scrollWidth,
+            regions: [...document.querySelectorAll('.scroll-grid,.table-scroll')].filter(e=>e.clientWidth>0)
+              .map(e=>({client:e.clientWidth,scroll:e.scrollWidth,right:e.getBoundingClientRect().right}))
+        })""")
+        assert dimensions["document"] <= dimensions["viewport"], dimensions
+        assert all(r["right"] <= width+1 for r in dimensions["regions"]), dimensions
+        if width == 360:
+            assert dimensions["regions"][0]["scroll"] > dimensions["regions"][0]["client"], dimensions
+        # The wide, keyboard-accessible table must stay inside its own scrollport even when expanded.
+        page.locator("#tableSummary").click()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "open table overflow"
+        page.locator("#tableSummary").click()
         assert page.locator("#heatmap tbody tr").count()==93
         page.select_option("#author","guest")
         assert page.locator("#count").inner_text()=="22 / 403"
