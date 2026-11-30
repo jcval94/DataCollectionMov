@@ -141,5 +141,5 @@
   "storytelling_approval": "BLOCKED",
   "video_approval": "BLOCKED",
   "usage_warning": "Sample and question arcs are entry-stage scaffolding, not validated historical or causal findings.",
-  "legacy_compatibility": "Legacy intake metadata keys retained for preexisting episode regression tests; canonical 14-question bank lives in questions_master.json."
+  "legacy_compatibility": "Legacy intake metadata keys retained for preexisting episode regression tests; canonical 17-question bank lives in questions_master.json."
 }

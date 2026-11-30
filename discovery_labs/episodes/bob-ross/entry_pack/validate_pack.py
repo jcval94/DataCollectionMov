@@ -31,8 +31,8 @@ def main() -> int:
     report, issues = module.validate(ROOT, CATALOG, EPISODE / "research_guide.html")
     questions = json.loads((ROOT / "questions_master.json").read_text(encoding="utf-8"))["questions"]
     qids = [q["id"] for q in questions]
-    if len(questions) != 14 or len(set(qids)) != 14:
-        issues.append("BOB_ROSS_EXPECTED_14_UNIQUE_QUESTIONS")
+    if qids != [f"BR-{i:02d}" for i in range(1,18)]:
+        issues.append("BOB_ROSS_EXPECTED_17_UNIQUE_QUESTIONS")
     if "BR-01" not in qids:
         issues.append("BOB_ROSS_MISSING_BIOGRAPHICAL_QUESTION")
     for q in questions:
@@ -51,8 +51,8 @@ def main() -> int:
         if not all(str(estimand.get(k, "")).strip() for k in ("grain", "population", "measure", "denominator", "time_basis")):
             issues.append(qid + ":INCOMPLETE_ESTIMAND")
     guide = (EPISODE / "research_guide.html").read_text(encoding="utf-8")
-    if guide.count('class="story-arc"') != 14 or "linfoma" not in guide.lower():
-        issues.append("GUIDE_MISSING_14_QUESTIONS_OR_HEALTH_CONTEXT")
+    if guide.count('class="story-arc"') != len(questions) or "linfoma" not in guide.lower():
+        issues.append("GUIDE_MISSING_CANONICAL_QUESTIONS_OR_HEALTH_CONTEXT")
     if len(re.findall(r'\bid="preguntas"', guide)) != 1:
         issues.append("GUIDE_DUPLICATED_QUESTION_BLOCKS")
     report.update({

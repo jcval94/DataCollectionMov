@@ -1,0 +1,296 @@
+{
+  "synthetic": true,
+  "description": "FIXTURE SINTÉTICO: valores inventados exclusivamente para QA; no constituyen evidencia.",
+  "title": "Comercio ficticio",
+  "charts": [
+    {
+      "id": "commerce-trend",
+      "title": "Variación por periodo (fixture)",
+      "question_id": "fixture-C1",
+      "alt_text": "Serie ficticia con valores negativos, cero y una observación sin dato; los tramos ausentes no se unen.",
+      "spec": {
+        "type": "line",
+        "x": "period",
+        "y": "delta",
+        "xLabel": "Periodo ficticio",
+        "yLabel": "Cambio (pp)"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "period",
+          "label": "Periodo"
+        },
+        {
+          "key": "delta",
+          "label": "Cambio (pp)"
+        },
+        {
+          "key": "note",
+          "label": "Nota"
+        }
+      ],
+      "inspectorFields": [
+        "period",
+        "delta",
+        "note"
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Todas las transacciones",
+          "context": {
+            "population": "24 transacciones ficticias",
+            "n": 24,
+            "denominator": "24 transacciones en 5 periodos ficticios",
+            "unit": "puntos porcentuales",
+            "baseline": "Cambio nulo: 0 pp",
+            "uncertainty": "Sin inferencia; datos sintéticos.",
+            "reference_value": 0
+          },
+          "rows": [
+            {
+              "id": "t1",
+              "period": 1,
+              "delta": -2,
+              "note": "Valor negativo"
+            },
+            {
+              "id": "t2",
+              "period": 2,
+              "delta": 0,
+              "note": "Cero explícito"
+            },
+            {
+              "id": "t3",
+              "period": 3,
+              "delta": null,
+              "note": "No medido"
+            },
+            {
+              "id": "t4",
+              "period": 4,
+              "delta": 3,
+              "note": "Dato inventado"
+            },
+            {
+              "id": "t5",
+              "period": 5,
+              "delta": 1,
+              "note": "Dato inventado"
+            }
+          ]
+        },
+        {
+          "id": "channel-a",
+          "label": "Canal A",
+          "context": {
+            "population": "8 transacciones ficticias del canal A",
+            "n": 8,
+            "denominator": "8 transacciones en 5 periodos ficticios",
+            "unit": "puntos porcentuales",
+            "baseline": "Cambio nulo: 0 pp",
+            "uncertainty": "Sin inferencia; datos sintéticos.",
+            "reference_value": 0
+          },
+          "rows": [
+            {
+              "id": "t1",
+              "period": 1,
+              "delta": -1,
+              "note": "Dato inventado"
+            },
+            {
+              "id": "t2",
+              "period": 2,
+              "delta": 0,
+              "note": "Cero explícito"
+            },
+            {
+              "id": "t3",
+              "period": 3,
+              "delta": null,
+              "note": "No medido"
+            },
+            {
+              "id": "t4",
+              "period": 4,
+              "delta": 0.5,
+              "note": "Dato inventado"
+            },
+            {
+              "id": "t5",
+              "period": 5,
+              "delta": 1,
+              "note": "Dato inventado"
+            }
+          ]
+        },
+        {
+          "id": "empty",
+          "label": "Sin transacciones",
+          "context": {
+            "population": "Selección ficticia vacía",
+            "n": 0,
+            "denominator": "0 transacciones",
+            "unit": "puntos porcentuales",
+            "baseline": "Cambio nulo: 0 pp",
+            "uncertainty": "No calculable.",
+            "reference_value": 0
+          },
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "commerce-categories",
+      "title": "Cambio por categoría (fixture)",
+      "question_id": "fixture-C2",
+      "alt_text": "Barras horizontales firmadas, con origen cero y registros de cero y sin dato diferenciados.",
+      "spec": {
+        "type": "bar",
+        "label": "category",
+        "value": "delta",
+        "valueLabel": "Cambio (pp)"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "category",
+          "label": "Categoría"
+        },
+        {
+          "key": "delta",
+          "label": "Cambio (pp)"
+        }
+      ],
+      "inspectorFields": [
+        "category",
+        "delta"
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Todas las categorías",
+          "context": {
+            "population": "24 transacciones ficticias",
+            "n": 24,
+            "denominator": "24 transacciones agrupadas por categoría",
+            "unit": "puntos porcentuales",
+            "baseline": "Cambio nulo: 0 pp",
+            "uncertainty": "Sin inferencia; datos sintéticos.",
+            "reference_value": 0
+          },
+          "rows": [
+            {
+              "id": "b1",
+              "category": "Alimentos",
+              "delta": -4
+            },
+            {
+              "id": "b2",
+              "category": "Hogar",
+              "delta": 0
+            },
+            {
+              "id": "b3",
+              "category": "Libros",
+              "delta": 5
+            },
+            {
+              "id": "b4",
+              "category": "Sin registro",
+              "delta": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commerce-interval",
+      "title": "Estimaciones con intervalos (fixture)",
+      "question_id": "fixture-C3",
+      "alt_text": "Puntos e intervalos ficticios; un intervalo cruza cero y otro carece de límites.",
+      "spec": {
+        "type": "interval",
+        "label": "category",
+        "value": "estimate",
+        "lower": "lo",
+        "upper": "hi",
+        "valueLabel": "Estimación (pp)"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "category",
+          "label": "Cohorte"
+        },
+        {
+          "key": "estimate",
+          "label": "Estimación"
+        },
+        {
+          "key": "lo",
+          "label": "Límite inferior"
+        },
+        {
+          "key": "hi",
+          "label": "Límite superior"
+        }
+      ],
+      "inspectorFields": [
+        "category",
+        "estimate",
+        "lo",
+        "hi"
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Tres cohortes",
+          "context": {
+            "population": "24 transacciones ficticias",
+            "n": 24,
+            "denominator": "24 transacciones agrupadas en tres cohortes",
+            "unit": "puntos porcentuales",
+            "baseline": "Cambio nulo: 0 pp",
+            "uncertainty": "IC 95 % ilustrativos; límites inventados, no estimados.",
+            "reference_value": 0
+          },
+          "rows": [
+            {
+              "id": "i1",
+              "category": "Cohorte A",
+              "estimate": -1,
+              "lo": -3,
+              "hi": 1
+            },
+            {
+              "id": "i2",
+              "category": "Cohorte B",
+              "estimate": 2,
+              "lo": 1,
+              "hi": 3
+            },
+            {
+              "id": "i3",
+              "category": "Cohorte C",
+              "estimate": 0,
+              "lo": null,
+              "hi": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 900" role="img" aria-labelledby="t d">
+<title id="t">Afinidades pictóricas: lift de 66 pares</title><desc id="d">Matriz triangular de doce familias, con lift cero explícito y columnas compartidas señaladas. 381 episodios sin invitados.</desc>
+<rect width="990" height="900" fill="#fffdf8"/>
+<g font-family="sans-serif" font-size="13" fill="#233d35">
+<text x="24" y="32" font-size="23" font-weight="bold">Afinidades y exclusiones anotadas · 381 episodios</text>
+<text x="24" y="58">Lift = observado / esperado; 1 = independencia. * q BH &lt; 0,05 · † etiqueta compartida.</text>
+<text transform="translate(186,153) rotate(-55)" text-anchor="start">Árboles</text>
+<text x="145" y="199" text-anchor="end">Árboles</text>
+<rect x="223" y="170" width="65" height="48" rx="4" fill="#f1f2ea"/><text x="255" y="199" text-anchor="middle" fill="#000">1.07*</text>
+<rect x="291" y="170" width="65" height="48" rx="4" fill="#eff1e8"/><text x="323" y="199" text-anchor="middle" fill="#000">1.10*</text>
+<rect x="359" y="170" width="65" height="48" rx="4" fill="#eef0e8"/><text x="391" y="199" text-anchor="middle" fill="#000">1.10*</text>
+<rect x="427" y="170" width="65" height="48" rx="4" fill="#ce7e54"/><text x="459" y="199" text-anchor="middle" fill="#000">0.23*</text>
+<rect x="495" y="170" width="65" height="48" rx="4" fill="#eff1e8"/><text x="527" y="199" text-anchor="middle" fill="#000">1.10*</text>
+<rect x="563" y="170" width="65" height="48" rx="4" fill="#eef0e8"/><text x="595" y="199" text-anchor="middle" fill="#000">1.10</text>
+<rect x="631" y="170" width="65" height="48" rx="4" fill="#eff1e9"/><text x="663" y="199" text-anchor="middle" fill="#000">1.09*</text>
+<rect x="699" y="170" width="65" height="48" rx="4" fill="#f6eee3"/><text x="731" y="199" text-anchor="middle" fill="#000">0.90*</text>
+<rect x="767" y="170" width="65" height="48" rx="4" fill="#f5ebde"/><text x="799" y="199" text-anchor="middle" fill="#000">0.86*</text>
+<rect x="835" y="170" width="65" height="48" rx="4" fill="#f6eee3"/><text x="867" y="199" text-anchor="middle" fill="#000">0.90</text>
+<rect x="903" y="170" width="65" height="48" rx="4" fill="#f8f4ea"/><text x="935" y="199" text-anchor="middle" fill="#000">0.97</text>
+<text transform="translate(254,153) rotate(-55)" text-anchor="start">Montañas</text>
+<text x="145" y="250" text-anchor="end">Montañas</text>
+<rect x="291" y="221" width="65" height="48" rx="4" fill="#d0dfd8"/><text x="323" y="250" text-anchor="middle" fill="#000">1.43*</text>
+<rect x="359" y="221" width="65" height="48" rx="4" fill="#f9f6ec"/><text x="391" y="250" text-anchor="middle" fill="#000">0.98</text>
+<rect x="427" y="221" width="65" height="48" rx="4" fill="#bc4d16"/><text x="459" y="250" text-anchor="middle" fill="#fff">0.07*</text>
+<rect x="495" y="221" width="65" height="48" rx="4" fill="#b8d1cb"/><text x="527" y="250" text-anchor="middle" fill="#000">1.77*†</text>
+<rect x="563" y="221" width="65" height="48" rx="4" fill="#f7f2e7"/><text x="595" y="250" text-anchor="middle" fill="#000">0.94</text>
+<rect x="631" y="221" width="65" height="48" rx="4" fill="#edd6c4"/><text x="663" y="250" text-anchor="middle" fill="#000">0.67*</text>
+<rect x="699" y="221" width="65" height="48" rx="4" fill="#e7ece4"/><text x="731" y="250" text-anchor="middle" fill="#000">1.17*</text>
+<rect x="767" y="221" width="65" height="48" rx="4" fill="#ebd1bd"/><text x="799" y="250" text-anchor="middle" fill="#000">0.63*</text>
+<rect x="835" y="221" width="65" height="48" rx="4" fill="#e3b99f"/><text x="867" y="250" text-anchor="middle" fill="#000">0.47*</text>
+<rect x="903" y="221" width="65" height="48" rx="4" fill="#d79977"/><text x="935" y="250" text-anchor="middle" fill="#000">0.32</text>
+<text transform="translate(322,153) rotate(-55)" text-anchor="start">Lagos</text>
+<text x="145" y="301" text-anchor="end">Lagos</text>
+<rect x="359" y="272" width="65" height="48" rx="4" fill="#bc4d16"/><text x="391" y="301" text-anchor="middle" fill="#fff">0.07*</text>
+<rect x="427" y="272" width="65" height="48" rx="4" fill="#6a3c80"/><text x="459" y="301" text-anchor="middle" fill="#fff">0.00*</text>
+<rect x="495" y="272" width="65" height="48" rx="4" fill="#e1e9e1"/><text x="527" y="301" text-anchor="middle" fill="#000">1.24*</text>
+<rect x="563" y="272" width="65" height="48" rx="4" fill="#e2b79d"/><text x="595" y="301" text-anchor="middle" fill="#000">0.46*</text>
+<rect x="631" y="272" width="65" height="48" rx="4" fill="#f8f4eb"/><text x="663" y="301" text-anchor="middle" fill="#000">0.97</text>
+<rect x="699" y="272" width="65" height="48" rx="4" fill="#f7f0e6"/><text x="731" y="301" text-anchor="middle" fill="#000">0.92</text>
+<rect x="767" y="272" width="65" height="48" rx="4" fill="#eaceba"/><text x="799" y="301" text-anchor="middle" fill="#000">0.60*</text>
+<rect x="835" y="272" width="65" height="48" rx="4" fill="#e7c4ad"/><text x="867" y="301" text-anchor="middle" fill="#000">0.54</text>
+<rect x="903" y="272" width="65" height="48" rx="4" fill="#eff1e9"/><text x="935" y="301" text-anchor="middle" fill="#000">1.09</text>
+<text transform="translate(390,153) rotate(-55)" text-anchor="start">Ríos</text>
+<text x="145" y="352" text-anchor="end">Ríos</text>
+<rect x="427" y="323" width="65" height="48" rx="4" fill="#6a3c80"/><text x="459" y="352" text-anchor="middle" fill="#fff">0.00*</text>
+<rect x="495" y="323" width="65" height="48" rx="4" fill="#f2e5d7"/><text x="527" y="352" text-anchor="middle" fill="#000">0.80</text>
+<rect x="563" y="323" width="65" height="48" rx="4" fill="#87b3b0"/><text x="595" y="352" text-anchor="middle" fill="#000">2.75*</text>
+<rect x="631" y="323" width="65" height="48" rx="4" fill="#e3baa1"/><text x="663" y="352" text-anchor="middle" fill="#000">0.48*</text>
+<rect x="699" y="323" width="65" height="48" rx="4" fill="#f7f0e5"/><text x="731" y="352" text-anchor="middle" fill="#000">0.92</text>
+<rect x="767" y="323" width="65" height="48" rx="4" fill="#cdddd6"/><text x="799" y="352" text-anchor="middle" fill="#000">1.48*</text>
+<rect x="835" y="323" width="65" height="48" rx="4" fill="#f0ddcd"/><text x="867" y="352" text-anchor="middle" fill="#000">0.73</text>
+<rect x="903" y="323" width="65" height="48" rx="4" fill="#c8dad4"/><text x="935" y="352" text-anchor="middle" fill="#000">1.54</text>
+<text transform="translate(458,153) rotate(-55)" text-anchor="start">Mar</text>
+<text x="145" y="403" text-anchor="end">Mar</text>
+<rect x="495" y="374" width="65" height="48" rx="4" fill="#bc4d16"/><text x="527" y="403" text-anchor="middle" fill="#fff">0.08*</text>
+<rect x="563" y="374" width="65" height="48" rx="4" fill="#6a3c80"/><text x="595" y="403" text-anchor="middle" fill="#fff">0.00</text>
+<rect x="631" y="374" width="65" height="48" rx="4" fill="#be521d"/><text x="663" y="403" text-anchor="middle" fill="#fff">0.13*</text>
+<rect x="699" y="374" width="65" height="48" rx="4" fill="#a6c6c1"/><text x="731" y="403" text-anchor="middle" fill="#000">2.08*</text>
+<rect x="767" y="374" width="65" height="48" rx="4" fill="#80b0ac"/><text x="799" y="403" text-anchor="middle" fill="#000">2.91*</text>
+<rect x="835" y="374" width="65" height="48" rx="4" fill="#7fafab"/><text x="867" y="403" text-anchor="middle" fill="#000">2.95*</text>
+<rect x="903" y="374" width="65" height="48" rx="4" fill="#6a3c80"/><text x="935" y="403" text-anchor="middle" fill="#fff">0.00</text>
+<text transform="translate(526,153) rotate(-55)" text-anchor="start">Nieve</text>
+<text x="145" y="454" text-anchor="end">Nieve</text>
+<rect x="563" y="425" width="65" height="48" rx="4" fill="#eed8c7"/><text x="595" y="454" text-anchor="middle" fill="#000">0.69</text>
+<rect x="631" y="425" width="65" height="48" rx="4" fill="#e9eee5"/><text x="663" y="454" text-anchor="middle" fill="#000">1.15</text>
+<rect x="699" y="425" width="65" height="48" rx="4" fill="#eff1e8"/><text x="731" y="454" text-anchor="middle" fill="#000">1.09</text>
+<rect x="767" y="425" width="65" height="48" rx="4" fill="#dfad91"/><text x="799" y="454" text-anchor="middle" fill="#000">0.41*</text>
+<rect x="835" y="425" width="65" height="48" rx="4" fill="#f1e0d1"/><text x="867" y="454" text-anchor="middle" fill="#000">0.76</text>
+<rect x="903" y="425" width="65" height="48" rx="4" fill="#d89b7a"/><text x="935" y="454" text-anchor="middle" fill="#000">0.33</text>
+<text transform="translate(594,153) rotate(-55)" text-anchor="start">Cascadas</text>
+<text x="145" y="505" text-anchor="end">Cascadas</text>
+<rect x="631" y="476" width="65" height="48" rx="4" fill="#bc4d16"/><text x="663" y="505" text-anchor="middle" fill="#fff">0.12*</text>
+<rect x="699" y="476" width="65" height="48" rx="4" fill="#efdccc"/><text x="731" y="505" text-anchor="middle" fill="#000">0.72</text>
+<rect x="767" y="476" width="65" height="48" rx="4" fill="#adcac5"/><text x="799" y="505" text-anchor="middle" fill="#000">1.95*</text>
+<rect x="835" y="476" width="65" height="48" rx="4" fill="#d28a64"/><text x="867" y="505" text-anchor="middle" fill="#000">0.26</text>
+<rect x="903" y="476" width="65" height="48" rx="4" fill="#dfe8e0"/><text x="935" y="505" text-anchor="middle" fill="#000">1.25</text>
+<text transform="translate(662,153) rotate(-55)" text-anchor="start">Estructuras</text>
+<text x="145" y="556" text-anchor="end">Estructuras</text>
+<rect x="699" y="527" width="65" height="48" rx="4" fill="#f7f0e6"/><text x="731" y="556" text-anchor="middle" fill="#000">0.92</text>
+<rect x="767" y="527" width="65" height="48" rx="4" fill="#e3b9a0"/><text x="799" y="556" text-anchor="middle" fill="#000">0.47*</text>
+<rect x="835" y="527" width="65" height="48" rx="4" fill="#efdccb"/><text x="867" y="556" text-anchor="middle" fill="#000">0.72</text>
+<rect x="903" y="527" width="65" height="48" rx="4" fill="#ebefe6"/><text x="935" y="556" text-anchor="middle" fill="#000">1.13</text>
+<text transform="translate(730,153) rotate(-55)" text-anchor="start">Nubes</text>
+<text x="145" y="607" text-anchor="end">Nubes</text>
+<rect x="767" y="578" width="65" height="48" rx="4" fill="#dee7df"/><text x="799" y="607" text-anchor="middle" fill="#000">1.27*</text>
+<rect x="835" y="578" width="65" height="48" rx="4" fill="#f6eee3"/><text x="867" y="607" text-anchor="middle" fill="#000">0.90</text>
+<rect x="903" y="578" width="65" height="48" rx="4" fill="#e9c9b4"/><text x="935" y="607" text-anchor="middle" fill="#000">0.57</text>
+<text transform="translate(798,153) rotate(-55)" text-anchor="start">Rocas</text>
+<text x="145" y="658" text-anchor="end">Rocas</text>
+<rect x="835" y="629" width="65" height="48" rx="4" fill="#f4f4eb"/><text x="867" y="658" text-anchor="middle" fill="#000">1.04</text>
+<rect x="903" y="629" width="65" height="48" rx="4" fill="#ebd0bc"/><text x="935" y="658" text-anchor="middle" fill="#000">0.62</text>
+<text transform="translate(866,153) rotate(-55)" text-anchor="start">Sol</text>
+<text x="145" y="709" text-anchor="end">Sol</text>
+<rect x="903" y="680" width="65" height="48" rx="4" fill="#6a3c80"/><text x="935" y="709" text-anchor="middle" fill="#fff">0.00</text>
+<text transform="translate(934,153) rotate(-55)" text-anchor="start">Flores</text>
+<text x="145" y="760" text-anchor="end">Flores</text>
+<text x="24" y="828">Morado: cero observado · naranja: menor a 1 · verde petróleo: mayor a 1; intensidad |log₂(lift)|, saturada en ±3.</text>
+<text x="24" y="852">Fuente: FiveThirtyEight / Walt Hickey, CC BY 4.0; asociaciones O1. Etiquetas, no presencia visual verificada.</text>
+<text x="24" y="876">Sin control estacional general; no causalidad. Cabaña–invierno es un contraste separado.</text></g></svg>

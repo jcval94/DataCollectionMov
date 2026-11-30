@@ -1,0 +1,168 @@
+{
+  "episode_id": "bob-ross",
+  "module_id": "hf-audit",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "status": "DRAFT",
+  "charts": [],
+  "figure_reviews": [
+    {
+      "original_chart_id": "HF-00-top_tags",
+      "question_id": "BR-05",
+      "source_path": "human_feedback/HF-00/v01/charts/top_tags.svg",
+      "sha256": "c52181643a2ed664395421d6c681fd6cee8b69f350ae4aa0f415c813440d31bb",
+      "action": "REPLACE",
+      "priority": "P0",
+      "captures": [
+        "evidence/HF-00-top_tags-920.png",
+        "evidence/HF-00-top_tags-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "HF-00-review_coverage",
+      "question_id": "BR-11",
+      "source_path": "human_feedback/HF-00/v01/charts/review_coverage.svg",
+      "sha256": "e09806b2c5a588baa5acf63abebb4ded185c59d2908faaffc2d7cdf6ead17675",
+      "action": "IMPROVE",
+      "priority": "P1",
+      "captures": [
+        "evidence/HF-00-review_coverage-920.png",
+        "evidence/HF-00-review_coverage-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "HF-01-sequence_null",
+      "question_id": "BR-14",
+      "source_path": "human_feedback/HF-01/v01/charts/sequence_null.svg",
+      "sha256": "eb73d85a41f025f49b3831be22940c2a7f07fc5a0d52cc286c1b10676da19bc1",
+      "action": "KEEP_DEMOTE",
+      "priority": "P2",
+      "captures": [
+        "evidence/HF-01-sequence_null-920.png",
+        "evidence/HF-01-sequence_null-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "HF-01-empty_group",
+      "question_id": "BR-09",
+      "source_path": "human_feedback/HF-01/v01/charts/empty_group.svg",
+      "sha256": "f2bf778e9b63dd93bf10b5105a0f775a2e2d5ecf1ceb2ab284d936d0320e4e32",
+      "action": "IMPROVE",
+      "priority": "P0",
+      "captures": [
+        "evidence/HF-01-empty_group-920.png",
+        "evidence/HF-01-empty_group-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "HF-02-cluster_sensitivity",
+      "question_id": "BR-09",
+      "source_path": "human_feedback/HF-02/v01/charts/cluster_sensitivity.svg",
+      "sha256": "9288831101518dea46c973f1b48a2d7a302cddda67211a2b774a3bc7c7126533",
+      "action": "IMPROVE",
+      "priority": "P0",
+      "captures": [
+        "evidence/HF-02-cluster_sensitivity-920.png",
+        "evidence/HF-02-cluster_sensitivity-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "HF-02-assignment_changes",
+      "question_id": "BR-09",
+      "source_path": "human_feedback/HF-02/v01/charts/assignment_changes.svg",
+      "sha256": "fd5089340e9f71a070f056bb5e0e74c0cc2fb7c67d0f25d83c23eb65da8ffede",
+      "action": "REPLACE",
+      "priority": "P0",
+      "captures": [
+        "evidence/HF-02-assignment_changes-920.png",
+        "evidence/HF-02-assignment_changes-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "guide-sequence_null",
+      "question_id": "BR-14",
+      "source_path": "research/figures/sequence_null.svg",
+      "sha256": "eb73d85a41f025f49b3831be22940c2a7f07fc5a0d52cc286c1b10676da19bc1",
+      "action": "KEEP_DEMOTE",
+      "priority": "P2",
+      "captures": [
+        "evidence/guide-sequence_null-920.png",
+        "evidence/guide-sequence_null-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "original_chart_id": "guide-cluster_sensitivity",
+      "question_id": "BR-09",
+      "source_path": "research/figures/cluster_sensitivity.svg",
+      "sha256": "9288831101518dea46c973f1b48a2d7a302cddda67211a2b774a3bc7c7126533",
+      "action": "IMPROVE",
+      "priority": "P0",
+      "captures": [
+        "evidence/guide-cluster_sensitivity-920.png",
+        "evidence/guide-cluster_sensitivity-300.png"
+      ],
+      "capture_kind": "SVG raster only; NOT browser viewport",
+      "mobile_checked": false,
+      "desktop_checked": false
+    }
+  ],
+  "source_report_sha256": {
+    "human_feedback/HF-00/v01/report.html": "11f8b89ccc15fd82d16c78099abeb6e6f5c6332a54c4ed612449be69f02e10ae",
+    "human_feedback/HF-01/v01/report.html": "21eaec43b397705ac93fa6466a8ba704eb15deb003e649bba6815e341e0cf676",
+    "human_feedback/HF-02/v01/report.html": "60eec2fe39a2338230312644e87d24b64b147629e79ab52404eefff05bf509c3",
+    "research_guide.v4.html": "c8d24f24b4e8baadc1baaa6f3a0a7eec2368d730a879aed7efb30cea682b41ce"
+  },
+  "new_experiments": false,
+  "scientific_gate": "PENDING",
+  "hf02_gate": "PENDING",
+  "audiovisual": "BLOCKED",
+  "additional_visual_reviews": [
+    {
+      "id": "G01",
+      "question_id": "BR-07",
+      "type": "cabin 2x2 table",
+      "action": "KEEP_ADD_FIGURE",
+      "priority": "P0"
+    },
+    {
+      "id": "G02",
+      "question_id": "BR-07",
+      "type": "66-pair table",
+      "action": "KEEP_ADD_HEATMAP",
+      "priority": "P0"
+    },
+    {
+      "id": "G03",
+      "question_id": "BR-09",
+      "type": "episode inspector",
+      "action": "IMPROVE",
+      "priority": "P1"
+    }
+  ],
+  "limitations": [
+    "No new quantitative figures; charts empty by design. figure_reviews inventory historical originals only.",
+    "SVG render inspected isolated at 920 and 300 px; HTML at 360/1280 not verified.",
+    "No independent re-verification of historical sources, image rights or annotation content.",
+    "No human gate or approval modified. O2 promotion withheld."
+  ]
+}

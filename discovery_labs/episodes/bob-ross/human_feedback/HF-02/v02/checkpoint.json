@@ -1,0 +1,133 @@
+{
+  "schema_version": "human-feedback-checkpoint-1.0",
+  "checkpoint_id": "HF-02",
+  "dataset_id": "bob-ross-elementos",
+  "version": 2,
+  "created_at": "2026-11-28",
+  "phase": "Fase 1; retrospective packet / current review",
+  "status": "DRAFT",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "previous_checkpoint": "HF-02/v01",
+  "report_path": "report.html",
+  "report_starts_with_summary": true,
+  "executive_summary": {
+    "summary": "La sensibilidad calculada antes del protocolo humano sigue retenida. Cambiar Jaccard por Euclídea reasigna 179/381 episodios tras alinear las etiquetas; retirar árbol reasigna 75/381. El índice Rand ajustado (ARI), acuerdo corregido por azar, para Jaccard–Euclídea es 0.109, intervalo bootstrap condicional 0.069–0.163. El cambio de métrica no es comparable con 31 reajustes omitiendo una temporada: en cada uno el ARI registrado es 1. Al retirar tres filas de 67 ceros el máximo de silhouette cambia de k=2 a k=3. V02 separa perturbaciones, muestra denominadores y conserva el carácter retenido; no ejecuta PCA ni nuevos algoritmos. Recomendamos decidir una revisión acotada de anotación y representación antes de aceptar estilos. HF-02 PENDING: sin autorización nueva, sin aprobación audiovisual.",
+    "delta": "V01: controles históricos en una vista → V02: comparaciones diferenciadas y contexto explícito; no avance de gate.",
+    "surprise": "Las perturbaciones de representación y de muestra responden preguntas diferentes; no validan estilos.",
+    "recommendation": "Decidir revisión BR-09 y PCA, sin promover O2 mientras falte respuesta.",
+    "limitation": "Bootstrap condicional de particiones fijas; no validación humana ni QA real completa."
+  },
+  "question_ids": [
+    "BR-09"
+  ],
+  "dataset_hash": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "changes_since_prior": [
+    {
+      "description": "V01: controles históricos en una vista → V02: comparaciones diferenciadas y contexto explícito; no avance de gate.",
+      "previous": "HF-02/v01",
+      "current": "HF-02/v02",
+      "impact": "Mejora de comunicación y trazabilidad; sin nuevo experimento ni decisión humana.",
+      "evidence_ref": "data/visual_data.json"
+    }
+  ],
+  "insights": [
+    {
+      "id": "HF-02-I1",
+      "headline": "Hay desacuerdo entre métricas y estabilidad frente a las 31 omisiones de temporada.",
+      "status": "VERIFIED",
+      "how": "Auditoría del snapshot y protocolo exploratorio reproducible; ver datos y scripts.",
+      "why": "Separar evidencia de afirmaciones heredadas, prevalencias y decisiones de representación.",
+      "what_for": "Orientar el siguiente experimento sin promover estilos ni mecanismos causales.",
+      "limitations": "Anotaciones sin validación visual; fuentes históricas parciales; no novedad mundial demostrada.",
+      "evidence_refs": [
+        "data/visual_data.json"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "chart_id": "hf02-grid",
+      "title": "Sensibilidad del máximo de silhouette (revisión retenida)",
+      "question_id": "BR-09",
+      "type": "line",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "5e78d227c9a220e0cfa34370196222c4572d80507932ced7bf7bfa8ec90b18f6",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios por k",
+      "unit": "silhouette (−1 a 1)",
+      "baseline": "Misma métrica Jaccard; mayor separación interna no valida estilos",
+      "uncertainty": "Sensibilidad histórica retenida; resultados de grid, no IC.",
+      "alt_text": "Máximo del grid k=2 para 381 registros y k=3 al retirar los tres ceros. No selecciona estilos.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    },
+    {
+      "chart_id": "hf02-matching",
+      "title": "Cambios de asignación tras alinear nombres (revisión retenida)",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "5e78d227c9a220e0cfa34370196222c4572d80507932ced7bf7bfa8ec90b18f6",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "381 GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios en cada comparación; matching exacto",
+      "unit": "episodios reasignados",
+      "baseline": "Jaccard k=4 como referencia",
+      "uncertainty": "ARI descriptivo para particiones calculadas; IC condicional se explica en texto.",
+      "alt_text": "179/381 cambian por métrica, 75/381 al retirar árbol. Los 31 reajustes por temporada son otra perturbación y no otra barra comparable.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    }
+  ],
+  "user_questions": [
+    {
+      "id": "HF-02-Q1",
+      "question": "¿Priorizamos BR-09 para revisar anotaciones y comparar algoritmos antes de buscar estilos o color?",
+      "options": [
+        "Priorizar BR-09",
+        "Aplazar profundización",
+        "Reorientar a BR-07"
+      ],
+      "recommended_option": "Priorizar BR-09",
+      "reason": "Decidir revisión BR-09 y PCA, sin promover O2 mientras falte respuesta.",
+      "impact_if_postponed": "Se conservan cálculos; no se promueve otra O2 ni se inicia audiovisual.",
+      "human_response": null,
+      "responded_at": null
+    }
+  ],
+  "recommendation": {
+    "proposed_action": "Decidir revisión BR-09 y PCA, sin promover O2 mientras falte respuesta.",
+    "default_action": "Conservar resultados y esperar decisión; sin nueva promoción O2",
+    "next_action": "Revisar evidencia, resolver QA visual y registrar decisión humana explícita.",
+    "prerequisites": [
+      "Decisión HF-02 para promoción O2",
+      "Permisos para nuevas imágenes",
+      "QA visual"
+    ]
+  },
+  "human_gate": "O2_PRIORITY_DECISION",
+  "decision_status": "PENDING",
+  "human_approval_ref": null,
+  "qa": {
+    "summary_first": true,
+    "chart_provenance_checked": true,
+    "uncertainty_checked": true,
+    "mobile_checked": false,
+    "desktop_checked": false,
+    "keyboard_checked": false,
+    "references_resolve": true,
+    "has_adversarial_review": true,
+    "no_unverified_surprise": true
+  }
+}
