@@ -16,8 +16,7 @@ no se autoriza otra ejecución ni se publica contenido audiovisual.
 | Agrupamiento | Adaptador provisional | No se localizó el sexto PR independiente al corte; vista derivada de asignaciones O1. No equivale a incorporar o aprobar ese trabajo. |
 
 Los cinco PR fuente estaban abiertos, cuatro en borrador. Se usan sus archivos
-comprobables y no se presume aprobación por su existencia. No se cierra ni
-fusiona ningún PR fuente. Se conservan los recursos históricos de V4 y los
+comprobables y no se presume aprobación por su existencia. La fusión técnica de #28 fue solicitada por JC; no fusionar los PR fuente por separado. Consultar [cierre y procedencia de los trabajos paralelos](HANDOFF_VISUALIZATION.md). Se conservan los recursos históricos de V4 y los
 checkpoints v01; la auditoría continúa referida a esas versiones. El adaptador
 provisional se puede reemplazar por el sexto trabajo tras cotejar datos,
 contratos, trazabilidad y gates.
