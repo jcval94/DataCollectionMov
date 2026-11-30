@@ -1,0 +1,97 @@
+{
+  "episode_id": "bob-ross",
+  "module_id": "br02-geographic-provenance",
+  "question_id": "BR-02",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "status": "DRAFT",
+  "evidence_status": "O1_DOCUMENTARY_EXPLORATORY",
+  "gates": {
+    "HF02": "PENDING",
+    "O2": "BLOCKED_PENDING_HF02",
+    "O3": "CONDITIONAL",
+    "audiovisual": "BLOCKED",
+    "scientific_approval": "PENDING",
+    "model": "PLAN_ONLY",
+    "reader": "NOT_SYNCED"
+  },
+  "population": {
+    "episodes": 403,
+    "host": 381,
+    "guests": 22,
+    "selected_cards": 23,
+    "unclassified": 380,
+    "selection": "intentional documentary case review; not representative",
+    "exact_views_verified": 0
+  },
+  "category_counts": {
+    "1": 8,
+    "2": 11,
+    "3": 4,
+    "A1": 1,
+    "A2": 7
+  },
+  "sources": {
+    "atlas": {
+      "path": "../../visualization/atlas/data/atlas.json",
+      "sha256": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466"
+    },
+    "raw": {
+      "path": "../../../data/elements-by-episode.csv",
+      "sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf"
+    },
+    "registry": {
+      "path": "../../execution_registry.json",
+      "sha256": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615"
+    }
+  },
+  "rights": {
+    "tabular": "CC BY 4.0; FiveThirtyEight / Walt Hickey",
+    "external_sources": "metadata and paraphrase; links only",
+    "images": "NOT_INGESTED_OR_EMBEDDED",
+    "geodata": "DOCUMENTATION_ONLY; terms must be reconciled before download/redistribution"
+  },
+  "charts": [],
+  "evidence_views": [
+    {
+      "view_id": "ross-br02-evidence-cards",
+      "path": "index.html",
+      "unit": "episode",
+      "n": 23,
+      "denominator": "23 selected GUEST=0 cards; 403 roster",
+      "baseline": "Alternative geographic references; not population estimate",
+      "table": "coverage.csv",
+      "code": "build.py",
+      "uncertainty": "non-exhaustive documentary review; no independent second rater, coordinates, visual confirmation or sampling-based inference"
+    }
+  ],
+  "map": {
+    "status": "NOT_JUSTIFIED",
+    "reason": "No verified location of viewpoint for any painting; no candidate coordinates."
+  },
+  "qa": {
+    "deterministic_build": "PASS",
+    "unit_tests": "PASS_11",
+    "browser": "BLOCKED: launcher /usr/bin/chromium exists; actual binary /usr/lib/chromium/chromium missing (exit 127)",
+    "desktop_checked": false,
+    "mobile_checked": false,
+    "reader_checked": false
+  },
+  "limitations": [
+    "Selected documentary case review, not complete catalog attribution.",
+    "Data labels are not physical views, negatives or species.",
+    "No images inspected independently or reproduced; source coverage varies between indexed and transcript passages.",
+    "No region classifier fitted or geographic distance estimated.",
+    "Future integration by single maintainer, no scientific promotion."
+  ],
+  "files_sha256": {
+    "README.md": "7bce98ff11250ce8de17d02c9c1a05e5a47326e97f1bc0b13501523ad39aa260",
+    "PROTOCOL.md": "234eb4cab27f68f17f1fac3e854c8613b218d5ff5947cf06bf8ba470481582d6",
+    "candidates.json": "4984f137d0dfac4a0141fd31b8f472bf08ee869c321db68aae3694ef9cc54ac9",
+    "sources.json": "0ab1350fa5693f597694c5512d68e8963ae99ba0781759aea04e0464947fbfdb",
+    "build.py": "f95ac690aa7d6f810260c542689ec5a89de80fb53f6b7643ff25cd3d6ca2eee9",
+    "test_br02.py": "2f0eb2ebaa550f8c3df9d48a5ff4de4393310dcf33654bed9a9e951244e78b5c",
+    "browser_qa.py": "46ecad35d929712b695dfc467c294ca7cf8ec2d02159c85b1de2570443988aba",
+    "coverage.csv": "973da65459245c53140059bde1f6fd8171ca9b4474764de3c3bdb7f28f7814ac",
+    "index.html": "6a6071ecff7ec046c767c9fe7d155525b07293c66d48fd10b96608ced39be5d1"
+  }
+}
