@@ -353,6 +353,8 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 ### BR-15 · ¿Qué paisajes reciben mejores calificaciones en IMDb?
 
+**Metodología detallada:** [protocolo BR-15](../research/PROTOCOL_BR15_BR17.md#br-15).
+
 *El mismo programa enseñó cientos de paisajes: ¿qué tenían en común los episodios mejor valorados?*
 
 **Origen:** JC · **Por qué merece investigarse:** La valoración del público ofrece un criterio externo al catálogo. Permite preguntar si nieve, cabañas, agua, complejidad o rareza se asocian con la recepción del episodio, sin equipararla a calidad artística.
@@ -367,21 +369,23 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 **Orden 3 — ¿Qué explicación rival, sesgo o mecanismo podría cambiar la conclusión?** Si persisten, ¿qué explicación rival sugieren popularidad, títulos, edición, reconocimiento de episodios y selección de usuarios de IMDb? Contrastar fuentes o cortes independientes si son autorizados.
 
-**Modelo propuesto (M12):** Regresión Elastic Net sobre calificación agregada (M12). **Por qué:** Permite comparar señal adicional de motivos correlacionados frente a metadatos temporales, con efectos regularizados interpretables; no prueba que pintar un motivo eleve las calificaciones. **Dónde:** Gold episodio×rating autorizado → Research / recepción; estimación y evaluación separadas.
+**Modelo propuesto (M12):** Regresión supervisada Elastic Net (M12) para predecir averageRating; Random Forest regressor (M11) como challenger. **Por qué:** Predice la valoración agregada de un episodio no visto usando exclusivamente motivos del cuadro; compara regularización lineal y relaciones no lineales. La capacidad predictiva no demuestra causalidad ni calidad artística. **Dónde:** Gold episodio×rating autorizado → Research / recepción; estimación y evaluación separadas.
 
 **Ejercicio estadístico (distinto del modelo):** Contrastes preespecificados de diferencias de calificación por motivo, con permutación bloqueada por temporada/autoría cuando sea viable, IC por bootstrap de temporadas y corrección BH para familias.
 
-**Contrato metodológico adicional (sin ejecutar):** CONDICIONAL: activar O2 solo si O1 tiene enlace auditado, derechos y contrastes con cobertura suficiente y una asociación preespecificada estable; si no, documentar nulo o insuficiencia. CONDICIONAL: activar O3 solo si O2 conserva señal tras sensibilidad a votos, temporada y autoría, con fuente rival autorizada. **Hipótesis rival:** Quienes votan y qué episodios conocen no constituyen una muestra aleatoria; temporada, exposición, edición, títulos o invitados explican diferencias de recepción. **Baseline:** Media de ratings del entrenamiento y modelo solo temporada/autoría; comparación incremental de composición sin ID, títulos o variables de popularidad como sustituto del target. **Validación:** CV agrupada por temporada; regularización dentro del fold; medir MAE y delta frente a baseline en episodios no usados en ajuste; sensibilidad 381/378 candidatos del anfitrión, invitados separados, cobertura y mínimos de votos predefinidos. **Por qué el ejercicio:** Evalúa diferencias de recepción entre motivos sin confundir ajuste predictivo con un contraste descriptivo; corregir búsqueda múltiple. **Dónde:** Research / recepción por familia; solo sobre episodios enlazados y permitidos. **Estimando:** diferencia en averageRating (escala IMDb) y mejora MAE frente a baseline; unidad: episodio; población: 403 candidatos; anfitrión primario e invitados separados; solo enlaces IMDb auditados con valor válido; denominador: n de episodios enlazados/403 y por subgrupo/motivo; numVotes se declara aparte; tiempo: fecha de snapshot IMDb, temporada/episodio de emisión; no calificación contemporánea al estreno.
+**Contrato metodológico adicional (sin ejecutar):** CONDICIONAL: activar O2 solo si O1 tiene enlace auditado, derechos y contrastes con cobertura suficiente y una asociación preespecificada estable; si no, documentar nulo o insuficiencia. CONDICIONAL: activar O3 solo si O2 conserva señal tras sensibilidad a votos, temporada y autoría, con fuente rival autorizada. **Hipótesis rival:** Quienes votan y qué episodios conocen no constituyen una muestra aleatoria; temporada, exposición, edición, títulos o invitados explican diferencias de recepción. **Baseline:** Media de ratings de entrenamiento (B0); diagnóstico separado de temporada/autoría (B1), y modelo motivos+contexto para señal incremental. Los predictores principales excluyen ID, título, votos, temporada y autoría. **Validación:** Validación externa leave-one-season-out, ajuste interno GroupKFold por temporada. MAE (principal), RMSE y R² OOF; comparar B0, M12 y M11 con bootstrap pareado por temporadas; diagnóstico B1/M12+contexto. Datos/rights y cobertura primero. Sin ratings disponibles ni entrenamiento ejecutado. **Por qué el ejercicio:** Evalúa diferencias de recepción entre motivos sin confundir ajuste predictivo con un contraste descriptivo; corregir búsqueda múltiple. **Dónde:** Research / recepción por familia; solo sobre episodios enlazados y permitidos. **Estimando:** diferencia en averageRating (escala IMDb) y mejora MAE frente a baseline; unidad: episodio; población: 403 candidatos; anfitrión primario e invitados separados; solo enlaces IMDb auditados con valor válido; denominador: n de episodios enlazados/403 y por subgrupo/motivo; numVotes se declara aparte; tiempo: fecha de snapshot IMDb, temporada/episodio de emisión; no calificación contemporánea al estreno.
 
 **Datos necesarios:** CSV de episodios y familias; IMDb title.episode/title.basics para parentTconst, tconst, seasonNumber, episodeNumber y títulos; title.ratings para averageRating/numVotes. Snapshot, reglas de join, cobertura y licencia verificadas antes de descarga/uso; no scraping ni redistribución sin permiso.
 
-**Visualización:** Dotplot de diferencias en calificación con IC y n; adversarial: cobertura y distribución de votos por temporada/autoría más contraste con/sin umbrales de votos; inspector por EPISODE y tconst, únicamente campos y datos cuya exposición esté autorizada.
+**Visualización:** Dotplot de diferencias con IC y n, cobertura/votos por temporada, gráfico real vs predicho OOF y MAE por modelo con IC; inspector por EPISODE, solo datos permitidos.
 
 **Estado:** `BLOCKED_EXTERNAL_RATINGS_RIGHTS_AND_JOIN` · PLAN_ONLY. **Advertencia:** IMDb agrega votos de usuarios y no representa a todos los espectadores ni al mérito del cuadro. Análisis primario con igual peso por episodio; votos como sensibilidad/indicador de cobertura, nunca tratar numVotes como observaciones independientes ni confundir popularidad con rating. No datos IMDb descargados ni resultados.
 
 **Fuente documental:** [https://data.imdb.com/non-commercial-datasets/](https://data.imdb.com/non-commercial-datasets/) · Documentación oficial consultada 2026-11-29: tablas de episodios y ratings, identificadores y conteo de votos; acceso personal/no comercial sujeto a condiciones. No se verificó la cobertura de esta serie ni se concede licencia al proyecto.
 
 ### BR-16 · ¿Existe el paisaje más típico de Bob Ross, o nunca apareció en su programa?
+
+**Metodología detallada:** [protocolo BR-16](../research/PROTOCOL_BR15_BR17.md#br-16).
 
 *Elegir los elementos más frecuentes por separado no garantiza que juntos formen un paisaje real del catálogo.*
 
@@ -410,6 +414,8 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 **Estado:** `PLANNED_DATA_FEASIBLE` · PLAN_ONLY. **Advertencia:** Perfil no observado en este catálogo no significa físicamente imposible, ni que Ross nunca lo pintara fuera de los episodios. Etiquetas dependientes pueden generar prototipos incompatibles por construcción.
 
 ### BR-17 · ¿Cuántos cuadros hermanos se distinguen por un solo motivo?
+
+**Metodología detallada:** [protocolo BR-17](../research/PROTOCOL_BR15_BR17.md#br-17).
 
 *Dos episodios pueden compartir casi todo lo que el catálogo observa, pero divergir en un motivo: ¿cuál hace la diferencia?*
 

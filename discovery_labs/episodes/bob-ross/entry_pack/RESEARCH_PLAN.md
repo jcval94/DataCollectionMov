@@ -109,3 +109,8 @@ Una figura debe cambiar cómo entendemos algo: mostrar antes/después o grupo/co
 - [ ] Documento firmado por el usuario: `RESEARCH_APPROVED:<commit>`.
 
 Solo al pasar **todas** las puertas necesarias y contar con aprobación humana puede arrancar el storytelling audiovisual.
+
+
+## Extensión planificada BR-15–17
+
+[Protocolos metodológicos ampliados](../research/PROTOCOL_BR15_BR17.md): viabilidad y regresión supervisada de ratings IMDb (Elastic Net y Random Forest de contenido, validación fuera de temporada), prototipo conjunto frente al marginal y red de variantes mínimas. Los tres diseños son PLAN_ONLY; ninguna adquisición ni ejecución se autoriza por esta ampliación.

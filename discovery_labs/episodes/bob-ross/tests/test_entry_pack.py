@@ -103,6 +103,14 @@ class EntryPackTests(unittest.TestCase):
             self.assertNotIn("execution", q)
             self.assertTrue(q["motivation"])
             self.assertTrue(q["evidence_context"])
+            file, anchor = q["methodology_ref"].split("#")
+            protocol = (PACK / file).read_text(encoding="utf-8")
+            self.assertIn(f'id="{anchor}"', protocol)
+            self.assertIn(q["methodology_ref"], (PACK / "QUESTIONS_MASTER.md").read_text())
+        self.assertIn("Regresión supervisada", new[0]["model_name"])
+        self.assertIn("Random Forest", new[0]["model_name"])
+        self.assertIn("leave-one-season-out", new[0]["model_validation"])
+        for q in new:
             for ref in q["evidence_refs"]:
                 self.assertTrue((PACK / ref.split("#")[0]).is_file(), ref)
         reg = json.loads((ROOT / "research/execution_registry.json").read_text())

@@ -15,7 +15,11 @@ assert.ok(page.indexOf('id="contexto"')<page.indexOf('id="resumen"') && page.ind
 let checkedLinks=0;
 for(const [,target] of markup.matchAll(/(?:href|src)="([^"]+)"/g)){
   if(target.startsWith('#'))assert.ok(domIds.includes(target.slice(1)),target);
-  else if(!target.match(/^https?:/))assert.ok(fs.existsSync(path.join(root,target)),target);
+  else if(!target.match(/^https?:/)) {
+    const [file,fragment]=target.split("#");const destination=path.join(root,file);
+    assert.ok(fs.existsSync(destination),target);
+    if(fragment)assert.ok(fs.readFileSync(destination,"utf8").includes('id="'+fragment+'"'),target);
+  }
   checkedLinks++;
 }
 let count=0;

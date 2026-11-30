@@ -158,6 +158,9 @@ def render_guide(configs):
         assert q["design_status"]=="PLAN_ONLY" and not q.get("execution"), q["id"]
         source_links=" · ".join(f'<a href="{escape(ref.split("#")[0].removeprefix("../"))}">{escape(Path(ref.split("#")[0]).name)}</a>' for ref in q.get("evidence_refs",[]))
         extra=" · ".join(f'<a href="{escape(x["source_url"])}">Documentación externa (no datos)</a>' for x in q.get("external_context",[]))
+        if q.get("methodology_ref"):
+            method_ref=q["methodology_ref"].removeprefix("../")
+            extra += (' · ' if extra else '')+f'<a href="{escape(method_ref)}">Protocolo metodológico detallado (PLAN_ONLY)</a>'
         items=[("Pregunta",q["root"]),("Por qué importa",q["motivation"]),("Evidencia de partida",q["evidence_context"]),("O1 planificado",q["o1"]),("Denominador",q["estimand"]["denominator"]),("Modelo del diseño",q["model"]+" · "+q["model_name"]+". "+q["model_why"]),("Contraste del diseño",q["stat"]),("Datos y puertas",q["data"]),("Visualización prevista",q["visual"]),("Advertencia",q["note"])]
         additions.append(f'<details class="story-arc" id="{escape(q["id"].lower())}"><summary><span>{escape(q["id"])} · PLAN_ONLY / {escape(q["status"])} · {escape(q["origin"])}</span><br>{escape(q["title"])}</summary>'+''.join(f'<p><strong>{escape(label)}:</strong> {escape(value)}</p>' for label,value in items)+f'<p>{source_links}{" · "+extra if extra else ""} · <a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a></p></details>')
     start=page.index('<section id="preguntas">')
@@ -292,7 +295,7 @@ def main():
     render_guide(configs["guide"])
     hf_pages(configs)
     cluster_review(json.loads(json.dumps(configs)))
-    inputs=[E/"research_guide.v4.html",E/"entry_pack/questions_master.json",R/"context_intro.html",R/"execution_registry.json",R/"results/o1_results.json",
+    inputs=[E/"research_guide.v4.html",E/"entry_pack/questions_master.json",R/"PROTOCOL_BR15_BR17.md",R/"context_intro.html",R/"execution_registry.json",R/"results/o1_results.json",
             R/"results/associations.csv",R/"progressive_results/br09_o2.json",R/"visualization/hf-audit/evidence/numerical_checks.json",E/"data/elements-by-episode.csv",R/"visualization/atlas/data/atlas.json",CODE,
             *(E/"human_feedback").glob("HF-*/v01/checkpoint.json")]
     # Shared resource references outside episode are named explicitly.
