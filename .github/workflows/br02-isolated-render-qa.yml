@@ -1,0 +1,36 @@
+name: BR-02 isolated rendering QA
+on:
+  push:
+    branches: ['qa/ross-br02-browser-20261202']
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify data-only module
+        working-directory: discovery_labs/episodes/bob-ross
+        run: |
+          python research/experiments/br02/build.py --check
+          python -m unittest discover -s research/experiments/br02 -p 'test_*.py' -v
+      - name: Install browser
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Offline module and atlas navigation
+        run: |
+          set -o pipefail
+          mkdir -p br02-qa-evidence
+          python discovery_labs/episodes/bob-ross/research/experiments/br02/browser_qa.py --output br02-qa-evidence 2>&1 | tee br02-qa-evidence/browser.log
+      - name: Archive visual evidence privately (no publication)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: br02-qa-evidence
+          path: br02-qa-evidence/
+          if-no-files-found: warn
