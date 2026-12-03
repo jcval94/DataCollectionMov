@@ -1,0 +1,367 @@
+{
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "scope": "O1 archivada y sensibilidad histórica de HF-02 v02 exclusivamente para revisión; sin resultados promovidos",
+  "source_sha256": {
+    "human_feedback/HF-02/v02/report.html": "a6ff0ed395432507f10fcdaa31b7c7df3ec64ecab1d3b3e1a36581515483fb00",
+    "human_feedback/HF-02/v02/data/visual_data.json": "5e78d227c9a220e0cfa34370196222c4572d80507932ced7bf7bfa8ec90b18f6",
+    "research/visualization/clusters/index.html": "d720673d91467d243c48098788036bcadb9de8cbb5686edc984c5c3e0cb51507",
+    "research/execution_registry.json": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615"
+  },
+  "raw_dataset_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "source_charts": [
+    {
+      "chart": {
+        "chart_id": "hf02-v03-k4",
+        "title": "¿Un grupo de tres es una familia artística?",
+        "question_id": "BR-09",
+        "type": "bar",
+        "chart_path": "index.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid",
+        "code_ref": "build.py",
+        "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
+        "n": 381,
+        "denominator": "381 episodios; k=4",
+        "unit": "episodios",
+        "baseline": "Tamaño 0; suma de grupos 381",
+        "uncertainty": "Tamaños y representantes archivados; asignación por ID únicamente k=4.",
+        "alt_text": "Cuatro grupos: 236, 106, 36 y 3 registros. El menor contiene tres filas de 67 ceros; no son cuadros vacíos verificados.",
+        "rights_status": "DATA_ONLY",
+        "desktop_checked": false,
+        "mobile_checked": false,
+        "adversarial": true
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "value",
+        "valueLabel": "Episodios",
+        "valueDomain": [
+          0,
+          381
+        ]
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Grupo local"
+        },
+        {
+          "key": "value",
+          "label": "Episodios"
+        },
+        {
+          "key": "medoid",
+          "label": "Representante"
+        }
+      ],
+      "views": [
+        {
+          "id": "k4",
+          "label": "k=4",
+          "context": {
+            "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
+            "n": 381,
+            "denominator": "381 episodios; 4 grupos",
+            "unit": "episodios",
+            "baseline": "Tamaño 0; suma de grupos 381",
+            "uncertainty": "Tamaños y representantes archivados; asignación por ID únicamente k=4.",
+            "reference_value": 0
+          },
+          "rows": [
+            {
+              "id": "k4-g1",
+              "label": "Grupo local 1",
+              "value": 236,
+              "medoid": "S01E04"
+            },
+            {
+              "id": "k4-g2",
+              "label": "Grupo local 2",
+              "value": 106,
+              "medoid": "S01E01"
+            },
+            {
+              "id": "k4-g3",
+              "label": "Grupo local 3",
+              "value": 36,
+              "medoid": "S09E02"
+            },
+            {
+              "id": "k4-g4",
+              "label": "Grupo local 4",
+              "value": 3,
+              "medoid": "S09E10"
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "medoid"
+      ]
+    },
+    {
+      "chart": {
+        "chart_id": "hf02-v03-grid",
+        "title": "El máximo cambia al retirar tres registros (evidencia histórica retenida)",
+        "question_id": "BR-09",
+        "type": "bar",
+        "chart_path": "report.html",
+        "data_source": "data/visual_data.json",
+        "dataset_hash": "5e78d227c9a220e0cfa34370196222c4572d80507932ced7bf7bfa8ec90b18f6",
+        "evidence_ref": "data/visual_data.json",
+        "code_ref": "../../../research/visualization/integration/build.py",
+        "population": "GUEST=0",
+        "n": 381,
+        "denominator": "381 episodios por k",
+        "unit": "silhouette (−1 a 1)",
+        "baseline": "Misma métrica Jaccard; mayor separación interna no valida estilos",
+        "uncertainty": "Sensibilidad histórica retenida; resultados de grid, no IC.",
+        "alt_text": "Máximo del grid k=2 para 381 registros y k=3 al retirar los tres ceros. No selecciona estilos.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": true
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "score",
+        "valueLabel": "Silhouette (−1 a 1)",
+        "valueDomain": [
+          -1,
+          1
+        ]
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "k",
+          "label": "k"
+        },
+        {
+          "key": "score",
+          "label": "Silhouette"
+        },
+        {
+          "key": "sizes",
+          "label": "Tamaños"
+        },
+        {
+          "key": "label",
+          "label": "Configuración"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "n=381",
+          "context": {
+            "population": "GUEST=0",
+            "n": 381,
+            "denominator": "381 episodios por k",
+            "unit": "silhouette (−1 a 1)",
+            "baseline": "Misma métrica Jaccard; mayor separación interna no valida estilos",
+            "uncertainty": "Sensibilidad histórica retenida; resultados de grid, no IC.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "k2",
+              "k": 2,
+              "score": 0.3334267842956412,
+              "sizes": "378 / 3",
+              "label": "k=2"
+            },
+            {
+              "id": "k3",
+              "k": 3,
+              "score": 0.2220209265297543,
+              "sizes": "204 / 174 / 3",
+              "label": "k=3"
+            },
+            {
+              "id": "k4",
+              "k": 4,
+              "score": 0.2768834778390344,
+              "sizes": "236 / 106 / 36 / 3",
+              "label": "k=4"
+            },
+            {
+              "id": "k5",
+              "k": 5,
+              "score": 0.26386267149499687,
+              "sizes": "236 / 106 / 22 / 14 / 3",
+              "label": "k=5"
+            },
+            {
+              "id": "k6",
+              "k": 6,
+              "score": 0.2472748936570713,
+              "sizes": "209 / 79 / 54 / 22 / 14 / 3",
+              "label": "k=6"
+            }
+          ]
+        },
+        {
+          "id": "without-zero",
+          "label": "n=378",
+          "context": {
+            "population": "GUEST=0 sin tres ceros",
+            "n": 378,
+            "denominator": "378 episodios por k",
+            "unit": "silhouette (−1 a 1)",
+            "baseline": "Misma métrica Jaccard; mayor separación interna no valida estilos",
+            "uncertainty": "Sensibilidad histórica retenida; resultados de grid, no IC.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "k2",
+              "k": 2,
+              "score": 0.21584648943872062,
+              "sizes": "204 / 174",
+              "label": "k=2"
+            },
+            {
+              "id": "k3",
+              "k": 3,
+              "score": 0.2711444578218839,
+              "sizes": "236 / 106 / 36",
+              "label": "k=3"
+            },
+            {
+              "id": "k4",
+              "k": 4,
+              "score": 0.25802031174495715,
+              "sizes": "236 / 106 / 22 / 14",
+              "label": "k=4"
+            },
+            {
+              "id": "k5",
+              "k": 5,
+              "score": 0.2413008848765719,
+              "sizes": "209 / 79 / 54 / 22 / 14",
+              "label": "k=5"
+            },
+            {
+              "id": "k6",
+              "k": 6,
+              "score": 0.2505746664514964,
+              "sizes": "174 / 93 / 46 / 29 / 22 / 14",
+              "label": "k=6"
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "k",
+        "score",
+        "sizes"
+      ]
+    },
+    {
+      "chart": {
+        "chart_id": "hf02-v03-matching",
+        "title": "Cambios de asignación tras alinear nombres (revisión retenida)",
+        "question_id": "BR-09",
+        "type": "bar",
+        "chart_path": "report.html",
+        "data_source": "data/visual_data.json",
+        "dataset_hash": "5e78d227c9a220e0cfa34370196222c4572d80507932ced7bf7bfa8ec90b18f6",
+        "evidence_ref": "data/visual_data.json",
+        "code_ref": "../../../research/visualization/integration/build.py",
+        "population": "381 GUEST=0",
+        "n": 381,
+        "denominator": "381 episodios en cada comparación; matching exacto",
+        "unit": "episodios reasignados",
+        "baseline": "Jaccard k=4 como referencia",
+        "uncertainty": "ARI descriptivo para particiones calculadas; IC condicional se explica en texto.",
+        "alt_text": "179/381 cambian por métrica, 75/381 al retirar árbol. Los 31 reajustes por temporada son otra perturbación y no otra barra comparable.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": true
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "value",
+        "valueLabel": "Valor · unidad en contexto",
+        "valueDomain": [
+          0,
+          381
+        ]
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Perturbación"
+        },
+        {
+          "key": "value",
+          "label": "Cambios"
+        },
+        {
+          "key": "ari",
+          "label": "ARI"
+        },
+        {
+          "key": "den",
+          "label": "Denominador"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Comparaciones archivadas",
+          "context": {
+            "population": "381 GUEST=0",
+            "n": 381,
+            "denominator": "381 episodios en cada comparación; matching exacto",
+            "unit": "episodios reasignados",
+            "baseline": "Jaccard k=4 como referencia",
+            "uncertainty": "ARI descriptivo para particiones calculadas; IC condicional se explica en texto.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "euclidean",
+              "label": "Euclídea",
+              "value": 179,
+              "ari": 0.10912138346241812,
+              "den": 381
+            },
+            {
+              "id": "without_tree",
+              "label": "Sin árbol",
+              "value": 75,
+              "ari": 0.5752363034826563,
+              "den": 381
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "ari",
+        "den"
+      ]
+    }
+  ]
+}

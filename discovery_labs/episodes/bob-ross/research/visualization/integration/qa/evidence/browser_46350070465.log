@@ -1,0 +1,84 @@
+=== python discovery_labs/shared/visualization/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/shared
+Chromium 141.0.7390.37
+PASS commerce 360px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS mobility 360px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS commerce 1280px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS mobility 1280px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+=== python discovery_labs/episodes/bob-ross/research/visualization/associations/tests/test_browser.py
+PASS browser 360px
+PASS browser 390px
+PASS browser 768px
+PASS browser 1280px
+PASS browser 1440px
+=== python discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/atlas
+Traceback (most recent call last):
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py", line 35, in <module>
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"page overflow {width}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: page overflow 360
+FAIL: python discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/atlas
+=== python discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/clusters
+PASS actual browser 360/1280, filters, keyboard, downloads, fallback
+=== python -m unittest discover -s discovery_labs/episodes/bob-ross/research/visualization/pca/tests -p test_browser.py -v
+test_offline_and_responsive (test_browser.Browser.test_offline_and_responsive) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.159s
+
+OK
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/integration
+Traceback (most recent call last):
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/episodes/bob-ross/research/visualization/integration/browser_qa.py", line 47, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/runner/work/DataCollectionMov/DataCollectionMov/discovery_labs/episodes/bob-ross/research/visualization/integration/browser_qa.py", line 29, in main
+    mark.press("Enter");expect(mark).to_have_attribute("aria-pressed","true")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 19333, in to_have_attribute
+    self._sync(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 266, in to_have_attribute
+    await self._expect_impl(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 85, in _expect_impl
+    raise AssertionError(
+AssertionError: Locator expected to have attribute 'true'
+Actual value: false 
+Call log:
+  - Expect "to_have_attribute" with timeout 5000ms
+  - waiting for locator("#ross-o1-grid").locator("[data-mark-id]").first
+    9 × locator resolved to <g tabindex="0" role="button" class="adl-mark" data-mark-id="k2" aria-label="k=2: 3" aria-pressed="false">…</g>
+      - unexpected value "false"
+
+FAIL: python discovery_labs/episodes/bob-ross/research/visualization/integration/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/integration
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --out /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/current
+PASS 360 discovery_labs/episodes/bob-ross/research_guide.html []
+FAIL 360 discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html ['cluster-profile: JSON 2 Timeout 6000ms exceeded while waiting for event "download"\n=========================== logs ===========================\nwaiting for event "download"\n============================================================']
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/associations/index.html []
+FAIL 360 discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html ['global overflow']
+FAIL 360 discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html ['ross-clusters-o1-group-sizes: JSON k6 Timeout 6000ms exceeded while waiting for event "download"\n=========================== logs ===========================\nwaiting for event "download"\n============================================================']
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/pca/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html []
+PASS 360 discovery_labs/shared/visualization/fixtures/commerce/index.html []
+PASS 360 discovery_labs/shared/visualization/fixtures/mobility/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research_guide.html []
+FAIL 1280 discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html ['cluster-profile: JSON 2 Timeout 6000ms exceeded while waiting for event "download"\n=========================== logs ===========================\nwaiting for event "download"\n============================================================']
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/associations/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html []
+FAIL 1280 discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html ['ross-clusters-o1-group-sizes: JSON k6 Timeout 6000ms exceeded while waiting for event "download"\n=========================== logs ===========================\nwaiting for event "download"\n============================================================']
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/pca/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html []
+PASS 1280 discovery_labs/shared/visualization/fixtures/commerce/index.html []
+PASS 1280 discovery_labs/shared/visualization/fixtures/mobility/index.html []
+FAIL: python discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --out /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/current

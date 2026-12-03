@@ -302,9 +302,9 @@ def main():
     # Shared resource references outside episode are named explicitly.
     outputs=[E/"research_guide.html",*(R/"figures").glob("*.svg"),HERE/"cluster_review.html",HERE/"cluster_review_manifest.json",
              *(p for p in (E/"human_feedback").glob("HF-*/v02/**/*") if p.is_file())]
-    write(R/"guide_build.json",{"version":"V5-integration-draft","renderer_sha256":sha(CODE),"inputs":{str(p.relative_to(E)):sha(p) for p in inputs},
+    write(R/"guide_build.json",{"version":"V5-integration-draft","renderer_sha256":sha(CODE),"inputs":{str(p.relative_to(E)):sha(p) for p in sorted(inputs)},
       "shared_inputs":{str(p.relative_to(REPO)):sha(p) for p in (CORE/"report_views.py",CORE/"adl-visual.js",CORE/"adl-visual.css")},
-      "outputs":{str(p.relative_to(E)):sha(p) for p in outputs},
+      "outputs":{str(p.relative_to(E)):sha(p) for p in sorted(outputs)},
       "gate":"HF-02 PENDING; O2 WITHHELD; PCA PLAN_ONLY; F1 PENDING"})
     print("V5 integrated guide, HF-00/01/02 v02 DRAFT; no experiments or approvals changed")
 if __name__=="__main__":main()

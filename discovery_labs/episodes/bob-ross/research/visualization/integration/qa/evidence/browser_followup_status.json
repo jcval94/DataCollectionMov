@@ -1,0 +1,43 @@
+{
+  "tested_commit": "287ed13d70e745d0ddc43d91ba10a37b36b0d309",
+  "run": 46355748152,
+  "artifact_id": 15348571885,
+  "artifact_files": 113,
+  "artifact_zip_sha256": "6606dd6fdeb84e1fe660b386b9e32c9f98a00dfd587945237e165092c82ec273",
+  "status": "PASS_AUTOMATED_AND_VISUAL_SPOT_CHECK",
+  "matrix": {
+    "documents": 15,
+    "viewports": [
+      360,
+      1280
+    ],
+    "pass": 30,
+    "fail": 0,
+    "downloads_tested": 136
+  },
+  "other_workflows": {
+    "shared_and_episode_contracts": 46355748123,
+    "catalog": 46355748145,
+    "status": "success"
+  },
+  "reader_candidate": {
+    "status": "PASS_360_1280",
+    "wrapper_sha256": "b14f735125d9413d3a8d06d5f9fdfecb1b9a211d9aeacf2a1031c10849eacfcb",
+    "prior_reader_version": 5,
+    "approval_ref": "human_feedback/HF-02/decisions/v03-2026-11-29.md",
+    "scope": "existing private site only; draft research, no public access"
+  },
+  "limitations": [
+    "Chromium actual; touch emulated, no physical device",
+    "No screen reader session; spot checks not WCAG certification",
+    "External links limited by source access; prior limitations retained",
+    "PCA fixture only; no scientific approval",
+    "Previous PCA and BR07 private draft tabs preserved, not revalidated as new research"
+  ],
+  "evidence_sha256": {
+    "browser_46355748152.log": "592e3ce9dc77b0461b8372ded49e44194d23e40b8ec237a57621cb064f3a2c77",
+    "browser_current_46355748152.json": "299d5112d1684ad62ab985a653214d2b13b466b9c76e69d397a1ad72da8c6402",
+    "browser_contact_46355748152.jpg": "09d609b92c3b2c45539dac85857071f635d90e275c31e19be7e60406fe04199f",
+    "browser_46355368425.log": "f2429a99e63eadb01742f9fb53a1651bbb2ea17c4a90718a34d714e880d818ab"
+  }
+}

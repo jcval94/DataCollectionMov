@@ -1,0 +1,181 @@
+{
+  "schema_version": "human-feedback-checkpoint-1.0",
+  "checkpoint_id": "HF-02",
+  "dataset_id": "bob-ross-elementos",
+  "version": 3,
+  "created_at": "2026-11-29",
+  "phase": "Fase 1; retrospective packet / current review",
+  "status": "DRAFT",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "previous_checkpoint": "HF-02/v02",
+  "report_path": "report.html",
+  "report_starts_with_summary": true,
+  "executive_summary": {
+    "summary": "No hemos descubierto cuatro estilos artísticos. El catálogo de 403 episodios contiene 381 registros sin invitado; el agrupamiento archivado de estos 381 en cuatro grupos incluye uno de solo tres registros con todas sus etiquetas en cero. El laboratorio recuperado añade los tamaños y representantes de cinco configuraciones (k=2 a 6, donde k es el número de grupos). La sensibilidad histórica de segundo orden, todavía retenida, muestra que al retirar esos tres registros el máximo de separación cambia de k=2 a k=3; cambiar la métrica reasigna 179 de 381 episodios. V03 mejora la lectura y verifica trazabilidad; no calcula nuevos modelos. Recomendamos resolver la anotación y comparar representaciones antes de decidir si profundizar en agrupamientos y componentes principales (PCA). La QA en navegador real sigue pendiente; no hay aprobación científica ni permiso de publicación.",
+    "delta": "V02 mostraba dos controles históricos; V03 incorpora el complemento #29 (O1: primer análisis exploratorio), explicita tamaños y representantes, recupera el insumo histórico V4 por hash y separa evidencia/decisión/QA. El banco contiene 17 preguntas; BR-15 a BR-17 siguen como planes. No se incorporan experimentos de ramas paralelas ni del PR #20.",
+    "surprise": "VERIFIED en datos archivados: a k=4, 236+106+36+3=381. Las tres observaciones S09E10, S15E04 y S26E10 tienen 67 indicadores en cero. Es una señal de medición, no una categoría artística ni prueba de que la anotación sea errónea.",
+    "recommendation": "Revisar primero las tres anotaciones; después decidir un protocolo acotado de comparación de algoritmos y PCA sin dar por válidos los estilos.",
+    "limitation": "El CSV codifica etiquetas binarias, no píxeles, colores, emociones, coordenadas ni cuadros físicos. Solo k=4 dispone de pertenencias por ID; los tamaños de otros k no prueban que los mismos miembros permanezcan juntos. Las etiquetas de agrupamiento no están alineadas automáticamente. PCA PLAN_ONLY; la sensibilidad O2 anterior sigue retenida. Sin imágenes autorizadas ni evidencia visual independiente; no certificamos accesibilidad ni interacción mientras falte Chromium."
+  },
+  "question_ids": [
+    "BR-09"
+  ],
+  "dataset_hash": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "changes_since_prior": [
+    {
+      "description": "V02 mostraba dos controles históricos; V03 incorpora el complemento #29 (O1: primer análisis exploratorio), explicita tamaños y representantes, recupera el insumo histórico V4 por hash y separa evidencia/decisión/QA. El banco contiene 17 preguntas; BR-15 a BR-17 siguen como planes. No se incorporan experimentos de ramas paralelas ni del PR #20.",
+      "previous": "HF-02/v02",
+      "current": "HF-02/v03",
+      "impact": "Revisión de presentación y procedencia, sin nuevo experimento.",
+      "evidence_ref": "data/visual_data.json"
+    }
+  ],
+  "insights": [
+    {
+      "id": "HF-02-I1",
+      "headline": "Grupo de tres registros sin marcas",
+      "status": "VERIFIED",
+      "how": "Contraste de tamaños y pertenencias k=4 con CSV y evidencia O1 archivada.",
+      "why": "Medimos anotaciones, no estilos.",
+      "what_for": "Priorizar auditoría de medición antes de ajustar modelos.",
+      "limitations": "El CSV codifica etiquetas binarias, no píxeles, colores, emociones, coordenadas ni cuadros físicos. Solo k=4 dispone de pertenencias por ID; los tamaños de otros k no prueban que los mismos miembros permanezcan juntos. Las etiquetas de agrupamiento no están alineadas automáticamente. PCA PLAN_ONLY; la sensibilidad O2 anterior sigue retenida. Sin imágenes autorizadas ni evidencia visual independiente; no certificamos accesibilidad ni interacción mientras falte Chromium.",
+      "evidence_refs": [
+        "data/visual_data.json"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "chart_id": "hf02-v03-k4",
+      "title": "¿Un grupo de tres es una familia artística?",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "29fa6fda2a6b3244354795bbbf078fc3fa67ecccb7b8490cafab0d613dc78a51",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/qa/build_hf03.py",
+      "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
+      "n": 381,
+      "denominator": "381 episodios; 4 grupos",
+      "unit": "episodios",
+      "baseline": "Tamaño 0; suma de grupos 381",
+      "uncertainty": "Tamaños y representantes archivados; asignación por ID únicamente k=4.",
+      "alt_text": "Cuatro grupos: 236, 106, 36 y 3 registros. El menor contiene tres filas de 67 ceros; no son cuadros vacíos verificados.",
+      "rights_status": "DATA_ONLY",
+      "desktop_checked": false,
+      "mobile_checked": false,
+      "adversarial": true
+    },
+    {
+      "chart_id": "hf02-v03-grid",
+      "title": "El máximo cambia al retirar tres registros (evidencia histórica retenida)",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "29fa6fda2a6b3244354795bbbf078fc3fa67ecccb7b8490cafab0d613dc78a51",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/qa/build_hf03.py",
+      "population": "GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios por k",
+      "unit": "silhouette (−1 a 1)",
+      "baseline": "Misma métrica Jaccard; mayor separación interna no valida estilos",
+      "uncertainty": "Sensibilidad histórica retenida; resultados de grid, no IC.",
+      "alt_text": "Máximo del grid k=2 para 381 registros y k=3 al retirar los tres ceros. No selecciona estilos.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    },
+    {
+      "chart_id": "hf02-v03-matching",
+      "title": "Cambios de asignación tras alinear nombres (revisión retenida)",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "29fa6fda2a6b3244354795bbbf078fc3fa67ecccb7b8490cafab0d613dc78a51",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/qa/build_hf03.py",
+      "population": "381 GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios en cada comparación; matching exacto",
+      "unit": "episodios reasignados",
+      "baseline": "Jaccard k=4 como referencia",
+      "uncertainty": "ARI descriptivo para particiones calculadas; IC condicional se explica en texto.",
+      "alt_text": "179/381 cambian por métrica, 75/381 al retirar árbol. Los 31 reajustes por temporada son otra perturbación y no otra barra comparable.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    }
+  ],
+  "user_questions": [
+    {
+      "id": "HF-02-Q1",
+      "question": "¿Qué línea priorizamos para decidir si hay familias o gradientes?",
+      "options": [
+        "Auditar ceros y representación; después comparar BR-09/PCA",
+        "Priorizar asociaciones BR-07",
+        "Aplazar"
+      ],
+      "recommended_option": "Auditar ceros y representación; después comparar BR-09/PCA",
+      "reason": "Bajo esfuerzo inicial; reduce riesgo de confundir codificación y estilo. Los reajustes requieren alcance explícito.",
+      "impact_if_postponed": "Sin promover O2 ni interpretar vectores PCA.",
+      "human_response": null,
+      "responded_at": null
+    },
+    {
+      "id": "HF-02-Q2",
+      "question": "¿Autorizamos iniciar búsqueda documental de imágenes o episodios con permisos explícitos para auditar los tres registros?",
+      "options": [
+        "Buscar evidencia autorizada (sin reutilizar imágenes)",
+        "Mantener análisis tabular"
+      ],
+      "recommended_option": "Buscar evidencia autorizada (sin reutilizar imágenes)",
+      "reason": "Esfuerzo moderado y derechos inciertos; distinguir discrepancia de anotación de ausencia real.",
+      "impact_if_postponed": "Ceros permanecen ambiguos; no se concluye error de anotación.",
+      "human_response": null,
+      "responded_at": null
+    },
+    {
+      "id": "HF-02-Q3",
+      "question": "Una vez resuelta la QA real, ¿autorizas actualizar el lector privado con este borrador exacto?",
+      "options": [
+        "Autorizar solo tras QA documentada de la versión exacta",
+        "Mantener lector actual"
+      ],
+      "recommended_option": "Autorizar solo tras QA documentada de la versión exacta",
+      "reason": "Bajo esfuerzo técnico posterior; conservar acceso privado, fuentes y versiones; no equivale a RESEARCH_APPROVED.",
+      "impact_if_postponed": "El lector existente conserva su versión sin sincronizar.",
+      "human_response": null,
+      "responded_at": null
+    }
+  ],
+  "recommendation": {
+    "proposed_action": "Revisar primero las tres anotaciones; después decidir un protocolo acotado de comparación de algoritmos y PCA sin dar por válidos los estilos.",
+    "default_action": "Mantener evidencia y lector sin cambios. O2/O3 y audiovisual no se activan.",
+    "next_action": "Resolver QA real y recibir decisiones explícitas.",
+    "prerequisites": [
+      "QA 360/1280, teclado, tacto, descarga y accesibilidad",
+      "Alcance de investigación autorizado por JC",
+      "Permisos explícitos para imágenes o sincronizar lector"
+    ]
+  },
+  "human_gate": "O2_PRIORITY_DECISION",
+  "decision_status": "PENDING",
+  "human_approval_ref": null,
+  "qa": {
+    "summary_first": true,
+    "chart_provenance_checked": true,
+    "uncertainty_checked": true,
+    "mobile_checked": false,
+    "desktop_checked": false,
+    "keyboard_checked": false,
+    "references_resolve": true,
+    "has_adversarial_review": true,
+    "no_unverified_surprise": true
+  }
+}

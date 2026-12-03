@@ -10,7 +10,7 @@ El protocolo se fusionó en PR #17 mientras la investigación ya se ejecutaba co
 |---|---|---|---|
 | **HF-00 — Brújula** | Auditoría y conciliación ya ejecutadas; paquete retrospectivo | [v02 · revisión](HF-00/v02/report.html) · [v01 · archivo](HF-00/v01/report.html) | `PENDING` |
 | **HF-01 — Descubrimientos O1** | Tres O1 y replicación; paquete retrospectivo | [v02 · revisión](HF-01/v02/report.html) · [v01 · archivo](HF-01/v01/report.html) | `PENDING` |
-| **HF-02 — Priorización O2** | DR-05a y controles previos; revisión humana actual | [v02 · revisión](HF-02/v02/report.html) · [v01 · archivo](HF-02/v01/report.html) | `PENDING` |
+| **HF-02 — Priorización O2** | DR-05a y controles previos; revisión humana actual | [v03 · revisión](HF-02/v03/report.html) · [v02 · archivo](HF-02/v02/report.html) · [v01 · archivo](HF-02/v01/report.html) | `PENDING` |
 | **HF-03 — Robustez** | O2/O3 pertinentes + DR-04 con controles adversariales | Aún no existe | `NOT_STARTED` |
 | **HF-04 — Aprobación F1** | DR-05b, HTML científico + pruebas y QA | Aún no existe | `NOT_STARTED` |
 
@@ -35,3 +35,7 @@ Crear carpeta **nueva** `HF-XX/v01/` (o `v02` para una revisión), con:
 - Actualizar este índice con enlace a la **última versión**, versión previa, cambios principales y decisión registrada, sin eliminar reportes anteriores.
 
 **No publicar gráficas ficticias** ni «insights» imaginados. HF-00 puede enseñar gráficas de cobertura y calidad si sus conteos se comprobaron; HF-01…HF-04 necesitarán resultados científicos reales para visualizaciones de descubrimiento.
+
+### HF-02 v03 (29-11-2026)
+
+[Revisión v03](HF-02/v03/report.html) y [QA #28–29](../research/visualization/integration/qa/report.html). Incluye complemento O1 reconstruido, controles históricos retenidos y tres decisiones separadas. V01/v02 y registro científico intactos. DRAFT / PENDING para activación científica. **Decisiones de JC registradas:** [acta v03](HF-02/decisions/v03-2026-11-29.md). Prioridad y búsqueda documental aprobadas; sincronización condicional a QA de versión exacta. El paquete v03 permanece intacto; no activar O2/O3 automáticamente. [Auditoría documental y de representación](../research/experiments/br09/annotation_audit/README.md) · [informe visual](../research/experiments/br09/annotation_audit/report.html).

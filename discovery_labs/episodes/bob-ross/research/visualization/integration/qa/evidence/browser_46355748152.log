@@ -1,0 +1,62 @@
+=== python discovery_labs/shared/visualization/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/shared
+Chromium 141.0.7390.37
+PASS commerce 360px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS mobility 360px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS commerce 1280px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+PASS mobility 1280px: layout, provenance, marks, views, inspector, CSV, fail closed, offline
+=== python discovery_labs/episodes/bob-ross/research/visualization/associations/tests/test_browser.py
+PASS browser 360px
+PASS browser 390px
+PASS browser 768px
+PASS browser 1280px
+PASS browser 1440px
+=== python discovery_labs/episodes/bob-ross/research/visualization/atlas/tests/browser_qa.py --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/atlas
+PASS 360px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG
+PASS 390px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG
+PASS 768px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG
+PASS 1280px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG
+PASS 1440px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG
+=== python discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/clusters
+PASS actual browser 360/1280, filters, keyboard, downloads, fallback
+=== python -m unittest discover -s discovery_labs/episodes/bob-ross/research/visualization/pca/tests -p test_browser.py -v
+test_offline_and_responsive (test_browser.Browser.test_offline_and_responsive) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.108s
+
+OK
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/browser_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --screenshots /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/integration
+PASS real browser, 2 viewports, 5 documents, no-JS fallback, keyboard and downloads
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/qa/browser_current.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --out /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/current
+PASS 360 discovery_labs/episodes/bob-ross/research_guide.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/associations/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/pca/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html []
+PASS 360 discovery_labs/episodes/bob-ross/research/experiments/br09/annotation_audit/report.html []
+PASS 360 discovery_labs/shared/visualization/fixtures/commerce/index.html []
+PASS 360 discovery_labs/shared/visualization/fixtures/mobility/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research_guide.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/associations/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/pca/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html []
+PASS 1280 discovery_labs/episodes/bob-ross/research/experiments/br09/annotation_audit/report.html []
+PASS 1280 discovery_labs/shared/visualization/fixtures/commerce/index.html []
+PASS 1280 discovery_labs/shared/visualization/fixtures/mobility/index.html []
+=== python discovery_labs/episodes/bob-ross/research/visualization/integration/qa/reader_qa.py --chromium /home/runner/.cache/ms-playwright/chromium-1194/chrome-linux/chrome --out /home/runner/work/DataCollectionMov/DataCollectionMov/qa-browser-evidence/reader
+PASS reader candidate 360/1280, default context, keyboard and touch, iframe downloads, reload, no external resources
