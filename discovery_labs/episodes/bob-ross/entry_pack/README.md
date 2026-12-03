@@ -40,7 +40,7 @@ Para cada pregunta, experimento y hallazgo explicar tres dimensiones explícitas
 | [START_HERE_NEW_CHAT.md](START_HERE_NEW_CHAT.md) | **Handoff** a otra conversación sin contexto |
 | [Plantilla general](../../../shared/templates/ENTRY_PACK_TEMPLATE.md) | **Plantilla general** para los otros 85 casos y futuros |
 | [Question Forge v2.1](../../../shared/skills/question-forge/SKILL.md) | **Skill reutilizable v2**: preguntas de 3 órdenes, un modelo y un ejercicio estadístico por pregunta |
-| [QUESTIONS_MASTER.md](QUESTIONS_MASTER.md) | **Único bloque editorial de 17 investigaciones**; incluye enfermedad y trazabilidad de las seis rutas antiguas |
+| [QUESTIONS_MASTER.md](QUESTIONS_MASTER.md) | **Único bloque editorial de 18 investigaciones**; incluye enfermedad y trazabilidad de las seis rutas antiguas |
 | [questions_master.json](questions_master.json) | Única fuente estructurada de preguntas; **deberá** alimentar la guía HTML integrada cuando se automatice la Fase 1 (V3 es snapshot estático) |
 | [Catálogo de 24 modelos](../../../shared/model_catalog/MODEL_SET.md) | 24 modelos/familias con adecuación, ejercicios estadísticos, validación, restricciones y ubicación |
 | [DEEP_RESEARCH_PROMPTS.md](DEEP_RESEARCH_PROMPTS.md) | DR-01…DR-04 y DR-05 de síntesis |
@@ -51,13 +51,13 @@ Para cada pregunta, experimento y hallazgo explicar tres dimensiones explícitas
 | [sample_raw.csv](sample_raw.csv) | 13 registros originales con 69 columnas |
 | [sample_features.csv](sample_features.csv) | Las mismas 13 filas derivadas con 12 familias |
 | [PROMPT_FASE1_V2.md](PROMPT_FASE1_V2.md) | Encargo local de guía científica y gates |
-| [validate_pack.py](validate_pack.py) | Comprobaciones sin entrenar modelos de una sola lista y 17 contratos modelo/estadística |
+| [validate_pack.py](validate_pack.py) | Comprobaciones sin entrenar modelos de una sola lista y 18 contratos modelo/estadística |
 | [QA_PACK_STATUS.md](QA_PACK_STATUS.md) | Validaciones estáticas realizadas y pruebas todavía pendientes |
-| [../research_guide.html](../research_guide.html) | Guía científica V5 propuesta, con las 17 preguntas en **una sola sección**; **pendiente de aprobación** |
+| [../research_guide.html](../research_guide.html) | Guía científica V5 propuesta, con las 18 preguntas en **una sola sección**; **pendiente de aprobación** |
 
 **Trazabilidad histórica, NO segundo banco:** [QUESTION_ARCS.md](QUESTION_ARCS.md) y [question_graph.json](question_graph.json) conservan 12 líneas previas y 33 nodos; se sustituyen editorialmente por `QUESTIONS_MASTER.*`. Las seis preguntas antiguas del `../questions.json` sirven a la interfaz actual, no se deben duplicar en la nueva guía.
 
-**Regla central:** la guía HTML debe tener un **solo bloque principal de preguntas**. Ni seis simples por un lado y nuevas en «2B», ni enfermedad relegada al final. Cada una de las 17 preguntas incluye un modelo y una prueba estadística planificados. **NO se han entrenado ni ejecutado.**
+**Regla central:** la guía HTML debe tener un **solo bloque principal de preguntas**. Ni seis simples por un lado y nuevas en «2B», ni enfermedad relegada al final. Cada una de las 18 preguntas incluye un modelo y una prueba estadística planificados. **NO se han entrenado ni ejecutado.**
 
 ## Qué cambió
 El primer inventario de Bob Ross contenía preguntas que podían resolverse mediante consultas sencillas. **Ahora las consultas son piezas de evidencia, no la investigación entera.**
@@ -97,6 +97,6 @@ Los CSV del paquete se extrajeron de la copia inmutable del episodio (`../data/e
 - [Wiley (2014)](https://doi.org/10.1002/meet.2014.14505101084): trabajo previo de visualización sobre datos de Bob Ross.
 
 ## Estado
-**PAQUETE DE ENTRADA = PREPARADO PARA REVISIÓN** (skill V2, 17 preguntas profundas, 24 modelos y planes estadísticos; no hay nuevos modelos entrenados ni investigación Deep Research completa). **Guía científica V5 propuesta = pendiente de consolidación, investigación, reproducción y aprobación**. **Storytelling audiovisual = BLOQUEADO**. **Video = BLOQUEADO**.
+**PAQUETE DE ENTRADA = PREPARADO PARA REVISIÓN** (skill V2, 18 preguntas profundas, 24 modelos y planes estadísticos; no hay nuevos modelos entrenados ni investigación Deep Research completa). **Guía científica V5 propuesta = pendiente de consolidación, investigación, reproducción y aprobación**. **Storytelling audiovisual = BLOQUEADO**. **Video = BLOQUEADO**.
 
 Ninguna fuente externa, pregunta condicional, agrupamiento o visualización de derechos dudosos debe transformarse en conclusión «verificada» por mera presencia en este paquete.

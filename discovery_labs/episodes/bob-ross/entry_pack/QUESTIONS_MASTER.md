@@ -7,7 +7,9 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 > **Ampliación 29-11-2026:** BR-15 propuesta por JC y BR-16/17 propuestas por ADL. Son diseños nuevos, no resultados ni decisión de HF-02. Se conservan BR-01…BR-14.
 
-## Un solo bloque: 17 investigaciones con rutas O1→O2→O3
+> **Ampliación 03-12-2026:** BR-18 propuesta por JC (comparación con otros pintores); bloqueada hasta disponer de corpus externo comparable y autorizado. Diseño únicamente.
+
+## Un solo bloque: 18 investigaciones con rutas O1→O2→O3
 
 ### BR-01 · ¿Cambió la pintura cuando cambió la vida de Bob Ross?
 
@@ -443,6 +445,32 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 **Estado:** `PLANNED_DATA_FEASIBLE` · PLAN_ONLY. **Advertencia:** Una diferencia de etiqueta no equivale a una pincelada ni decisión deliberada; las familias pueden solaparse. No llamar a registros de ceros cuadros vacíos. No inferir proximidad espacial, fecha de creación ni causalidad.
 
+### BR-18 · ¿Qué distingue a Bob Ross de otros pintores: es un outlier en alguna categoría?
+
+*Un paisaje puede ser típico dentro de su programa y extraordinario frente a otros artistas, o justo al revés.*
+
+**Pregunta principal:** ¿En qué motivos, combinaciones, diversidad compositiva o repetición de repertorio se sitúa Bob Ross en los extremos de distribuciones de pintores comparables, y qué diferencias persisten al controlar género, medio, periodo y procedencia?
+
+**Motivación:** JC propone contrastar a Ross con otros pintores. BR-04, BR-09, BR-16 y BR-17 estudian rareza y estructura dentro del catálogo televisivo; no pueden responder singularidad entre artistas. Una comparación externa podría separar un lenguaje individual del formato didáctico. **Evidencia de partida:** CSV fijado: 403 episodios, 381 sin indicador de invitado y 22 invitados; etiquetas binarias, no imágenes ni inventario de toda su obra. No existe aún un corpus externo homologado, medición común ni resultado interartistas.
+
+**Orden 1 — ¿Qué vemos?** Auditar fuentes y derechos; fijar antes de observar diferencias dos cohortes: pintores paisajistas de medio y periodo comparables (principal) y otros instructores/paisajistas de formato similar cuando haya cobertura (control de formato); el arte de otros géneros será solo contraste secundario estratificado. Construir una ontología común y verificar con doble anotación ciega al artista cuando sea posible. Definir obras distintas, versiones y duplicados; resumir por pintor prevalencias de motivos, afinidades preespecificadas, diversidad y repetición de repertorio ajustadas por tamaño de muestra. Comparar a Ross con la distribución de artistas, no con todas las obras agrupadas.
+
+**Orden 2 — ¿Qué nos obliga a preguntar el primer hallazgo?** Si Ross presenta una diferencia extrema estable en O1, ¿persiste tras emparejar género, periodo, medio, fuente y número de obras por pintor, variar codificación y excluir casos incompletos, o se explica por la colección/producción del programa?
+
+**Orden 3 — ¿Qué explicación rival, sesgo o mecanismo podría cambiar la conclusión?** Si la diferencia persiste con referencias independientes, ¿la contrastan otras colecciones o catálogos autorizados, y qué evidencia artística o de producción distingue una firma compositiva de un sesgo de selección o medición?
+
+**Modelo propuesto (M05):** Isolation Forest sobre perfiles por artista con comparador multivariante robusto y percentiles. **Por qué:** Identifica singularidad multivariante cuando hay suficientes artistas comparables; mantener los percentiles por atributo para explicar el resultado sin confundir rareza con mérito ni comparar una obra con un artista. **Dónde:** Gold corpus homologado por obra y artista → Research / perfiles de artista, referencia sin Ross y contraste fuera de muestra.
+
+**Ejercicio estadístico (distinto del modelo):** Contraste separado de diferencias de prevalencia ajustadas y percentiles/rangos empíricos respecto a artistas de referencia; bootstrap jerárquico artista→obra para intervalos, análisis de sensibilidad a remuestreo equilibrado y corrección BH sobre categorías previamente declaradas si procede. Reportar resolución de cola y no tratar obras del mismo pintor como independientes.
+
+**Contrato metodológico adicional (sin ejecutar):** CONDICIONAL: activar O2 solo si O1 documenta un extremo bajo el umbral de cola y soporte predefinidos, con concordancia de anotación y cobertura suficientes, y autorización humana específica. CONDICIONAL: activar O3 solo si O2 sostiene la dirección y la magnitud ante emparejamiento y sensibilidad, y existen fuentes independientes autorizadas y una hipótesis rival contrastable. **Hipótesis rival:** La aparente rareza se debe a la serie televisiva, al género, al medio, a selección de museos o a un diccionario de motivos creado para Ross, no a una firma del artista. **Baseline:** Distribuciones descriptivas de artistas equiponderados, distancias a mediana robusta y percentil por atributo en la cohorte comparable; Isolation Forest solo como contraste si el número y cobertura de artistas bastan. **Validación:** Preespecificar muestra por artista y criterios de comparabilidad antes de medir; aspirar a >=50 artistas de referencia y >=10 obras comparables por artista para la cola superior del 5%, sin forzar un score si no hay cobertura. Ajustar transformaciones y modelo solo en artistas de referencia; estimar scores de referencia dejando fuera al artista evaluado, apartar Ross hasta la evaluación final; remuestrear obras equilibradas, sensibilidad 381/378, fuentes y granularidad. Auditar calidad y representatividad; si no se satisface el soporte, solo descripción con límites o abstención. **Por qué el ejercicio:** Cuantifica incertidumbre de los extremos y la variación intra/interartista independientemente del algoritmo de anomalías. Evita pseudorreplicación y descubrimientos por búsqueda indiscriminada. **Dónde:** Research / comparación entre artistas con estratos de género, época, técnica y fuente; no entrenamiento en el paquete de entrada. **Estimando:** percentil por categoría, diferencia de prevalencia/diversidad y score multivariante calibrado en referencias; unidad: perfil por artista derivado de obras/episodios homologables; población: Ross (381 episodios GUEST=0, sensibilidad 378) y cohorte predefinida de paisajistas comparables; otras cohortes por separado; denominador: n artistas elegibles por cohorte y n obras distintas por artista; informar cobertura, faltantes y unidad de remuestreo; tiempo: fecha o intervalo verificable de la obra/episodio; no equiparar emisión y ejecución.
+
+**Datos necesarios:** CSV Ross y catálogos de obras externas de paisajistas con ID de artista/obra, fecha o rango, género, medio, fuente, cobertura y licencias verificadas; metadatos de museo/colecciones abiertas como candidatos por auditar, no fuentes confirmadas. Anotación común y muestra de calibración cruzada; imágenes solo si sus derechos permiten el uso. No confundir episodios con versiones físicas de una pintura.
+
+**Visualización:** Forest plot/dotplot de percentiles y magnitud por motivo, distribución de perfiles a nivel artista con Ross destacado y bandas de incertidumbre, tabla de cobertura por colección/cohorte, ejemplos y contraejemplos autorizados. Sin gráficas numéricas hasta tener datos reales.
+
+**Estado:** `BLOCKED_EXTERNAL_COMPARABLE_CORPUS` · PLAN_ONLY. **Advertencia:** PLAN_ONLY. No se comparará con «todos los pintores» ni se afirmará que Ross es excepcional, mejor o peor sin una población definida. Sesgo de supervivencia museística, selección de obras, época, género, medio, formato televisivo y anotación son rivales explícitos. Color, pincelada y técnica requieren medidas independientes autorizadas; la fama y la calidad artística no están observadas.
+
 ## Mapeo de las rutas antiguas: NO mostrar dos bloques
 
 | Ruta antigua | Integración correcta en esta lista |
@@ -464,12 +492,14 @@ Las nuevas preguntas sobre enfermedad (`BR-01`), historia (`BR-03`), atípicos m
 
 **Lote nuevo de preguntas (29-11):** BR-15 recepción IMDb (bloqueada hasta derechos/enlace/verificación), BR-16 arquetipo marginal, BR-17 variantes mínimas. Priorizar diseños con datos disponibles; no activar nuevos análisis sin autorización.
 
-**Dependencias externas importantes:** BR-06, BR-10 y BR-11, además de la fecha clínica/producción de BR-01.
+**Lote adicional (03-12):** BR-18 singularidad interartista, primero factibilidad y corpus comparable; no ajustar modelos ni retener el cierre del episodio si no hay comparación defendible.
+
+**Dependencias externas importantes:** BR-06, BR-10, BR-11 y BR-18, además de la fecha clínica/producción de BR-01.
 
 **Modelo LSTM, RL, Optuna, riesgo colectivo:** consultar `discovery_labs/shared/model_catalog/MODEL_SET.md` para condiciones de elegibilidad. No forzarlos en Bob Ross sin datos/target/reward suficientes; figurar como opciones futuras en otros episodios.
 
 ## Requisitos para el primer HTML
-El apartado **02 / Las preguntas de esta investigación** será UNA SOLA sección integrada que incluya las 17 opciones, filtros o tarjetas por tema y detalles de O1 + modelo + estadística + visualización + faltantes; O2/O3 quedan en el banco interno hasta sus gates. El prólogo debe narrar primero quién fue Bob Ross. El tema de enfermedad no puede quedar escondido en un detalle O3: `BR-01` es una investigación protagonista con advertencia de causalidad. La guía científica puede resumir técnicas, pero el banco estructurado es siempre `questions_master.json`.
+El apartado **02 / Las preguntas de esta investigación** será UNA SOLA sección integrada que incluya las 18 opciones, filtros o tarjetas por tema y detalles de O1 + modelo + estadística + visualización + faltantes; O2/O3 quedan en el banco interno hasta sus gates. El prólogo debe narrar primero quién fue Bob Ross. El tema de enfermedad no puede quedar escondido en un detalle O3: `BR-01` es una investigación protagonista con advertencia de causalidad. La guía científica puede resumir técnicas, pero el banco estructurado es siempre `questions_master.json`.
 
 **Gate:** Paquete de Entrada listo para revisión de preguntas; no guion/video hasta la aprobación explícita de `research_guide.html`.
 

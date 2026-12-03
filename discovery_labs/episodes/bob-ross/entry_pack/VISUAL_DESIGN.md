@@ -15,7 +15,7 @@ El primer HTML es una **investigación visual autosuficiente**, no una presentac
 | V7 | «Los rasgos aparecen juntos de manera no obvia» | Matriz de coocurrencias/lift con anotación de dependencia `SNOWY_MOUNTAIN` | Control de frecuencias base, múltiples comparaciones, no causalidad |
 | V8 | «Cómo la métrica cambia la conclusión» | Comparativa de proporciones, incertidumbre y denominadores vs conteos absolutos | GUEST n=22, host n=381; mostrar tamaños del grupo y sensibilidad |
 
-## Figuras propuestas el 29-11-2026 · sin resultados nuevos
+## Figuras propuestas el 29-11 y 03-12-2026 · sin resultados nuevos
 
 Extensión del mismo registro visual, vinculada a [las preguntas canónicas](QUESTIONS_MASTER.md) y al contrato compartido. No hay puntos ni valores simulados; ningún módulo nuevo se ejecuta.
 
@@ -24,6 +24,7 @@ Extensión del mismo registro visual, vinculada a [las preguntas canónicas](QUE
 | ross-rating-motifs / BR-15 | Diferencias de rating por motivo con IC y n; rating real vs predicho OOF y comparación de MAE de regresores | Episodios con join y rating válido; media de entrenamiento y temporada/autoría de referencia; motivos exclusivamente en predictores principales | Cobertura por temporada, sensibilidad al nº de votos, inspector por EPISODE; campos IMDb solo si se autoriza exposición | BLOCKED; documentación IMDb verificada, datos y permiso no verificados |
 | ross-profile-prototype / BR-16 | Perfiles marginal, cardinalidad típica y modal observado; soporte n/N | 381 anfitrión; sensibilidad 378; perfiles y distancias en holdout | Cambiar representación/cardinalidad, tabla de vecinos reales por ID; distinguir perfil no observado de imposibilidad | PLAN_ONLY; BR-07 es antecedente, no medida del prototipo |
 | ross-minimal-neighbors / BR-17 | Red de pares de distancia Hamming uno, discrepancia y cobertura | Episodios GUEST=0; pares únicos no ordenados; n/N de episodios; nulo preservando márgenes | Sensibilidad a ceros y Jaccard, distribución de distancia y tabla de pares, inspector comparativo por IDs | PLAN_ONLY; BR-09 y BR-07 son antecedentes; no imágenes ni pares verificados |
+| ross-artist-comparison / BR-18 | Percentiles por rasgo y rareza multivariante, distribuciones por artista | Cohortes comparables; n artistas y obras por artista; igualdad de peso, IC y cobertura | Sensibilidad a fuente, género, época, medio, ontología y tamaño de muestra; perfil/tabla y contraejemplos autorizados | PLAN_ONLY / BLOCKED_EXTERNAL_COMPARABLE_CORPUS; sin datos externos, sin gráficos numéricos |
 
 ## Patrón visual del explorador de clusters
 

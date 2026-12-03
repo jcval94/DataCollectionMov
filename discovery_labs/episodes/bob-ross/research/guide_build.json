@@ -3,7 +3,7 @@
   "renderer_sha256": "608a18f95552021f8d4a248aca14bd44ab4a1d12cff53021817e0e3beb6d916b",
   "inputs": {
     "research_guide.v4.html": "c8d24f24b4e8baadc1baaa6f3a0a7eec2368d730a879aed7efb30cea682b41ce",
-    "entry_pack/questions_master.json": "f9e986e34c1c1cb86e3f65b2eefc309387747a508d0a9c526a424c18ed2a28ab",
+    "entry_pack/questions_master.json": "ff196f9d0c1f52a1e6fb682dd9275db49edfdc6c0f742770bce055194255a307",
     "research/PROTOCOL_BR15_BR17.md": "c9f1a12f0f9ab97990d137817146ab7ce9daebafd8f43c59c5e5414f0587752d",
     "research/context_intro.html": "ef0870f8c7fd987cf62de87a93698fd21a551db7ac9c06811bf38362cc5a438c",
     "research/execution_registry.json": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615",
@@ -24,7 +24,7 @@
     "discovery_labs/shared/visualization/adl-visual.css": "ba1e62314dde4343972940e50ff69e92e525f19710b3895c4883f0fda065d3d8"
   },
   "outputs": {
-    "research_guide.html": "822d33e57650b176a0d92a42ccd69998173cba935241ce94029d758c84fc83c0",
+    "research_guide.html": "ca8bf4a93c252c1d788f49308d8e92fe47df7c39de666239182520f5f63fe339",
     "research/figures/cluster_sensitivity.svg": "9288831101518dea46c973f1b48a2d7a302cddda67211a2b774a3bc7c7126533",
     "research/figures/sequence_null.svg": "eb73d85a41f025f49b3831be22940c2a7f07fc5a0d52cc286c1b10676da19bc1",
     "research/visualization/integration/cluster_review.html": "47895e1ecf5f7b0e57b2a2d33db66ccaa86833bbf0d80cb6a5475ff3cf5f4c03",
