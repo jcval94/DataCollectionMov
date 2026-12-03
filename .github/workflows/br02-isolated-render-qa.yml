@@ -1,4 +1,4 @@
-name: BR-02 isolated rendering QA
+name: BR-02 isolated rendering QA (private evidence)
 on:
   push:
     branches: ['qa/ross-br02-browser-20261202']
