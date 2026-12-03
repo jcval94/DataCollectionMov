@@ -52,5 +52,6 @@ Python 3.10+ sin bibliotecas de datos externas. Para QA visual, instalar Playwri
 ## QA de esta ejecución
 
 - 15 pruebas Python pasaron (incluye contraste de los 403 registros CSV/atlas, categorías y referencias, cierre ante cambio de gate, etiquetas de Mt. McKinley, HTML sin recursos activos, outputs byte a byte).
-- El intento local anterior no inició Chromium (falta el binario). El script de QA se corrigió para derivar las categorías del JSON y cotejar el manifiesto; incluye teclado, toque, archivos descargados byte a byte, enlaces y transición al atlas. El resultado de navegador se registrará por corrida exacta, no se deduce de los tests estáticos.
+- Chromium real 141.0.7390.37: PASS en 360, 390, 768, 1280 y 1440 px, descargas byte a byte, teclado/toque/clic, enlaces locales y retorno de tres fichas desde el atlas; cero errores de página, HTTP y solicitudes externas. [Corrida aislada](https://github.com/jcval94/DataCollectionMov/actions/runs/47045939921), [evidencia y capturas](qa/README.md). El intento local sin binario fue sustituido por esta ejecución real; no se verificó el lector privado ni se publicó nada.
 - Los enlaces a archivos del repositorio y atlas se construyen relativos al episodio. La red se usó únicamente para leer metadatos y pasajes públicos; sin capturas ni activos de terceros.
+- [Cierre y traspaso al integrador](HANDOFF.md): búsquedas finales, límites, estado de gates y condiciones de reapertura.

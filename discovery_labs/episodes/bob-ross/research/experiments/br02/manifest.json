@@ -71,10 +71,29 @@
   "qa": {
     "deterministic_build": "PASS",
     "unit_tests": "PASS_15",
-    "browser": "PENDING_REAL_RUN; local Chromium binary absent; updated browser test derives categories and verifies actual exports and atlas navigation",
-    "desktop_checked": false,
-    "mobile_checked": false,
-    "reader_checked": false
+    "browser": "PASS_5_VIEWPORTS",
+    "desktop_checked": true,
+    "mobile_checked": true,
+    "reader_checked": false,
+    "full_atlas_qa": false,
+    "screen_reader_manual": false,
+    "browser_version": "141.0.7390.37",
+    "browser_module_commit": "32616534df777b4abe340fd9e7e3e881db2d6980",
+    "browser_workflow_commit": "d5ba383c9f5a8fb210df3bc263a756c2e07d4306",
+    "browser_run_id": 47045939921,
+    "browser_artifact_id": 15690586944,
+    "browser_artifact_zip_sha256": "ccdb4c024683c4c3b8f1bb1ff428941b7564792a1be91b42c2ce65ac7628b789",
+    "contracts_run_id": 47045879502,
+    "viewports": [
+      360,
+      390,
+      768,
+      1280,
+      1440
+    ],
+    "visual_review": "Four original snapshots at 360 and 1280 pixels (header and Clear Creek content); not full visual/a11y audit",
+    "record": "qa/README.md",
+    "result": "qa/browser.json"
   },
   "limitations": [
     "Selected documentary case review, not complete catalog attribution.",
@@ -84,7 +103,7 @@
     "Future integration by single maintainer, no scientific promotion."
   ],
   "files_sha256": {
-    "README.md": "be8901ece413d03b5dc9850ab00c795ae59fb5be8773108ea131c094632ae49f",
+    "README.md": "b0d0b7fe4b4c4a2fbfbe3959c69181dcaa684e41e6f9afddd3f522f07e8457de",
     "PROTOCOL.md": "4a87ebcd363b08c54cd9d6773b1aa6f99bb476533852e0a87e3182a54bdd0512",
     "candidates.json": "95a1d6f281799c1920772d66ab8b9edf4b71c3c20cb72bcdd9e2a14844ae772c",
     "sources.json": "f67b541b20c80d040e1e7824ebf927892237fce57cfe0bcaa4af7289877f03a8",
@@ -93,7 +112,14 @@
     "browser_qa.py": "f180be69b406e532ad58becd0e833877f983bb07de9fed094323eda38d9d52ee",
     "coverage.csv": "2e3b8f950fd59590747e2cd1a5a3a91183076d4fc1b7df35be30676f2b62ea21",
     "index.html": "da9488c3a7085f537e642a4026b44c8f9cb0e1842b32a8c17333822405081853",
-    "PROVENANCE_FOLLOWUP.md": "f2c4da5415055175d08050f0438c8171cdef81a1ff148fc9961d6d5bde121efc"
+    "PROVENANCE_FOLLOWUP.md": "f2c4da5415055175d08050f0438c8171cdef81a1ff148fc9961d6d5bde121efc",
+    "HANDOFF.md": "ef511df860aee092bc697e747ce2dc79278fa83c1860a5b6c645ee5a1f407751",
+    "qa/README.md": "3e6621228d69af1c847078cbf04fd5732c34678331e2347fa7410b41207d3906",
+    "qa/br02-1280-clear-creek.png": "7cfa4454b87ed460944c58e8c3fcf45cd7304f43ae3eab54279b83e5ab4b447c",
+    "qa/br02-1280-top.png": "ae67d48cafb4413531a8774584a342d18e022164d23d0af7afbe6fbc08b411d2",
+    "qa/br02-360-clear-creek.png": "d58612494b8fcdc1326f87d6957d3478e5b982f8e30f66a197ea2983b80b9e75",
+    "qa/br02-360-top.png": "65a77681e5f0476aa8ea42d1417d58188bb911af72dd08d72036b81c77462b08",
+    "qa/browser.json": "70637f3fdc36d8aa81c206958e26c2a29a5e8d9925f60a1c591793bff982063c"
   },
   "followup": {
     "previous_head": "77951249d7db8eea4e0ec5161109442d06928c34",
@@ -114,5 +140,12 @@
     "context_only_id": "S26E08",
     "reference_books": "catalog_metadata_only",
     "exact_views_verified": 0
+  },
+  "handoff": {
+    "path": "HANDOFF.md",
+    "date_local": "2026-12-02",
+    "task_status": "DELIVERED_DRAFT_O1",
+    "parent_question_status": "PARTIAL",
+    "integration": "SINGLE_INTEGRATOR_PENDING"
   }
 }
