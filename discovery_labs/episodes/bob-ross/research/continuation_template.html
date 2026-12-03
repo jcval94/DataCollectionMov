@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bob Ross · Una gramática del paisaje</title>
+<style>
+:root{color-scheme:light;--paper:#f9f7ef;--card:#fffef8;--ink:#162c28;--muted:#466058;--line:#ccdad0;--pine:#1e5c55;--rust:#963d31;--soft:#dfeee6}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+.mast{background:#173b36;color:white;padding:1.1rem max(1.2rem,calc((100vw - 1130px)/2))}
+.mast p{margin:0;color:#d7eddf;font-size:.92rem}
+.mast a{color:#fff}
+main{max-width:1130px;padding:1.25rem 1.2rem 5rem;margin:auto}
+section{margin:3rem 0;scroll-margin-top:1rem}
+#contexto{margin-top:.65rem}
+#contexto p{max-width:84ch}
+h1,h2{font-family:Georgia,serif;line-height:1.05;letter-spacing:-.028em}
+h1{font-size:clamp(2.25rem,6vw,4rem);max-width:19ch;margin:.4rem 0 1rem}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);margin:0 0 .8rem}
+h3{line-height:1.25}
+a{color:#175851;text-underline-offset:.15em}
+a:hover{color:var(--rust)}
+p{max-width:84ch}
+nav,.controls,.split,.poles{display:flex;flex-wrap:wrap;gap:.65rem 1rem}
+nav{border-block:1px solid var(--line);padding:.85rem 0}
+.split>*{flex:1 1 310px;min-width:0}
+.poles>*{flex:1 1 170px;min-width:0}
+.panel,figure,aside{border:1px solid var(--line);background:var(--card);border-radius:.7rem;padding:clamp(.8rem,2vw,1.35rem);min-width:0}
+figure{margin:1rem 0}
+figcaption,.meta{font-size:.92rem;color:var(--muted)}
+.summary{background:var(--soft)}
+strong{font-weight:680}
+.metric{font:700 2.15rem/1 Georgia,serif;letter-spacing:-.04em;display:block}
+button,select,input{font:inherit;color:var(--ink)}
+button,select,input:not([type=checkbox]){background:#fff;border:1px solid #718f83;border-radius:.35rem;padding:.28rem .5rem;max-width:100%}
+button{cursor:pointer}
+button:hover{background:#e6f1e9}
+button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-3px}
+:focus-visible{outline:3px solid #a14b31;outline-offset:3px}
+label{display:flex;flex-direction:column;font-weight:600;gap:.2rem}
+.scroll{overflow:auto;max-width:100%;margin:.5rem 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:left;line-height:1.45}
+th,td{border-bottom:1px solid var(--line);padding:.43rem .55rem;vertical-align:top}
+th{font-weight:650}
+.matrix{width:max-content;margin:auto}
+.matrix th,.matrix td{font-size:.82rem;text-align:center;padding:.13rem;border:0}
+.matrix button{min-width:37px;min-height:36px;padding:.1rem;font-size:.77rem;border:1px solid #b0c6b9}
+.negative{color:#762b20}
+.positive{color:#0f5546}
+.smallset{display:flex;gap:.3rem;flex-wrap:wrap;padding:.2rem 0}
+.smallset button{font-size:.87rem}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;padding:0;list-style:none}
+.tags li{background:var(--soft);border-radius:.25rem;padding:.12rem .45rem}
+.bars{display:grid;gap:.44rem;margin:.8rem 0}
+.barrow{display:grid;grid-template-columns:2.5rem 1fr minmax(7.2rem,max-content);gap:.6rem;align-items:center;font-size:.92rem}
+.track{position:relative;background:#e5ede7;height:1.2rem;border-radius:.15rem}
+.observed{height:100%;background:var(--pine);border-radius:.15rem}
+.baseline{position:absolute;top:-.2rem;height:1.6rem;border-left:3px dashed var(--rust)}
+svg{display:block;width:100%;height:auto}
+.plot-dot{fill:#25766a;opacity:.38;cursor:pointer}
+.plot-dot.is-zero{fill:#a54a36;opacity:.9}
+.plot-dot.selected{fill:#a54a36;opacity:1;stroke:#301d14;stroke-width:1.8}
+.plot-dot:hover{opacity:1}
+.weights td:nth-child(n+2){text-align:right}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem .7rem}
+dd{margin:0}
+details{margin:.8rem 0}
+summary{cursor:pointer;font-weight:650}
+.mark{display:inline-block;background:#e7eee6;color:#345349;padding:.12rem .5rem;border-radius:.25rem}
+@media(max-width:600px){main{padding-inline:.85rem}.split{gap:.65rem}.barrow{grid-template-columns:2.1rem 1fr 6.9rem;gap:.35rem}.matrix{margin:0}.mast{padding-inline:.85rem}}
+</style>
+<header class="mast"><strong>AI Discovery Labs · Episodio Ross</strong><p>Guía de investigación exploratoria · 28 de noviembre de 2026</p></header>
+<main>
+<!-- HISTORICAL_CONTEXT -->
+<section class="panel summary" id="resumen" aria-labelledby="summary-title">
+<h2 id="summary-title">Una gramática del paisaje</h2>
+<p>Estudiamos 381 episodios sin invitado de <i>The Joy of Painting</i>. Cabañas e invierno siguen apareciendo juntos más de lo esperado, pero la mayor diferencia de esta ronda va en dirección opuesta: lagos y ríos aparecen juntos en <strong>3 episodios frente a 37.5 esperados</strong> al conservar las frecuencias de cada temporada. La diferencia puede reflejar composición, anotación o ambas cosas.</p>
+<p>El análisis de componentes principales (PCA) recupera contrastes como <strong>costa frente a árboles y montaña</strong>, y <strong>ríos y cascadas frente a lagos</strong> en las familias estandarizadas. La selección de variables y la escala cambian qué dirección ocupa el primer lugar. Los algoritmos tampoco convergen en una partición que cumpla los criterios fijados para hablar de grupos defendibles.</p>
+<p>La revisión humana de las preguntas de segundo orden sigue pendiente. Esta página presenta cálculos de primera ronda y sus límites.</p>
+</section>
+<nav aria-label="Secciones de la guía">
+<a href="#asociaciones">Asociaciones</a><a href="#pca">PCA</a><a href="#grupos">Grupos</a><a href="#alaska">Alaska</a><a href="#lugares">Paisajes reales</a><a href="#inspector">Inspector</a><a href="#clase">Clase de 45 minutos</a>
+</nav>
+<section id="asociaciones">
+<h2>¿Qué motivos van juntos y cuáles se separan?</h2>
+<p>Comparamos las coincidencias anotadas con las que esperaríamos si dos marcas se combinaran al azar dentro de cada temporada, conservando el número de episodios con cada marca. Contamos <strong>91 parejas</strong> de 14 motivos. Tres dependen del diccionario y se muestran aparte del contraste. Entre las 88 restantes, 22 cumplen los criterios de magnitud, soporte y estabilidad de esta ronda. La corrección de Holm controla el error familiar de las 88 pruebas, incluso cuando comparten etiquetas.</p>
+<div class="split">
+<div class="panel"><span class="metric">3 de 381</span><p><strong>Lagos y ríos.</strong> Había 131 episodios con lago y 124 con río. Coincidieron en 3, frente a 37.5 esperados por temporada. Los tres casos son <i>Misty Waterfall</i>, <i>Splashes of Autumn</i> y <i>Mountain Lake Falls</i>. Revisarlos permite preguntar si la regla viene del paisaje o del anotador.</p></div>
+<div class="panel"><span class="metric">34 de 381</span><p><strong>Ríos y cascadas.</strong> De 38 episodios con cascada, 34 llevan río. Esperábamos 13.6 coincidencias en el catálogo bajo la referencia estacional. Es una afinidad del registro con cuatro excepciones anotadas.</p></div>
+<div class="panel"><span class="metric">28 de 381</span><p><strong>Cabañas e invierno.</strong> Se esperaban 12.0 con los totales globales y 13.1 al mantener prevalencias por temporada. El tamaño de la asociación equivale a 3.9 coincidencias adicionales por 100 episodios bajo la segunda referencia.</p></div>
+</div>
+<figure>
+<h3>Mapa de afinidades y evitaciones</h3>
+<figcaption>Filas y columnas identifican motivos. Cada celda muestra las coincidencias extra o faltantes por 100 episodios respecto de la referencia estacional. Verde indica exceso y terracota, déficit. «D» marca dependencia del diccionario. Selecciona una celda o una pareja en el menú para ver los márgenes, la incertidumbre y los casos individuales.</figcaption>
+<div class="scroll" tabindex="0" aria-label="Mapa desplazable horizontalmente"><table class="matrix" id="pair-matrix" aria-label="Mapa de asociaciones"></table></div>
+<label>Pareja de motivos<select id="pair-select"></select></label>
+<div id="pair-detail" aria-live="polite"></div>
+</figure>
+<p>Esta ronda mide coocurrencia de anotaciones y controla frecuencia, rareza, temporada y dependencias explícitas del diccionario. El siguiente contraste sería revisar con un segundo anotador las tres coincidencias de lago y río y una muestra de casos con una sola etiqueta. Replicar por épocas requiere la decisión de revisión humana.</p>
+</section>
+<section id="pca">
+<h2>¿Qué representa cada vector del PCA?</h2>
+<p>Una fila es un episodio y cada columna es una marca de presencia. Cada <strong>vector</strong> es una dirección con un peso por motivo. El <strong>score</strong> es la coordenada de un episodio en esa dirección. El <strong>autovalor</strong> mide cuánta varianza tiene esa coordenada. Dividirlo entre la varianza total da el porcentaje explicado. Las correlaciones entre variable y score se exportan por separado. El signo se puede invertir sin cambiar el eje. Los ejes son perpendiculares y sus scores no tienen correlación lineal en el ajuste.</p>
+<p>Centrar resta la frecuencia de cada motivo. Estandarizar también divide por su desviación estándar, lo que eleva el peso relativo de marcas raras. Probamos 12 familias y 60 etiquetas variables y distinguibles, cada una con ambas escalas y con 381 o 378 episodios. Las dos etiquetas constantes y los dos duplicados exactos se excluyen del ajuste de etiquetas, y siguen visibles en el inspector. Los duplicados son coincidencias en este archivo: <code>BUILDING</code> = <code>APPLE_FRAME</code>, <code>PERSON</code> = <code>FIRE</code>.</p>
+<div class="scroll" tabindex="0" aria-label="Comparación de interpretaciones">
+<table><thead><tr><th>Representación · 381 episodios</th><th>PC1</th><th>PC2</th><th>PC3</th><th>PC4</th></tr></thead><tbody>
+<tr><th>Familias centradas</th><td>23.7% · nieve, montaña y lago frente a río, roca y mar</td><td>16.7% · dirección inestable</td><td>15.8% · dirección inestable</td><td>11.0% · dentro del nulo</td></tr>
+<tr><th>Familias estandarizadas</th><td>20.9% · mar, roca y nubes frente a árboles, nieve y montaña</td><td>15.9% · río y cascada frente a lago y mar</td><td>12.0% · sensible a la definición de nieve</td><td>9.0% · dentro del nulo</td></tr>
+<tr><th>Etiquetas centradas</th><td>15.5% · montaña y coníferas frente a caducifolios y océano</td><td>11.9% · árboles caducifolios frente a nubes, océano y olas</td><td>10.4% · río, pasto y arbustos frente a nieve, invierno y estructuras</td><td>7.0% · dirección inestable</td></tr>
+<tr><th>Etiquetas estandarizadas</th><td>9.4% · océano, olas y playa frente a árboles y coníferas</td><td>5.6% · dirección inestable</td><td>5.1% · dirección inestable</td><td>3.5% · dentro del nulo</td></tr>
+</tbody></table>
+</div>
+<p>El ejemplo más fácil de inspeccionar está en el PC2 de familias estandarizadas. <i>Serenity</i> (S21E04), con río y cascada, está en un extremo. <i>Night Light</i> (S03E08), con mar, nubes y estructura, está en el otro. El peso de lago también apunta hacia ese segundo extremo, aunque <i>Night Light</i> carece de esa etiqueta. Cada score suma los pesos de muchos motivos.</p>
+<div class="controls">
+<label>Representación, escala y episodios<select id="pca-model"></select></label>
+<label>Componente para inspeccionar<select id="pca-component"><option value="0">PC1</option><option value="1">PC2</option><option value="2">PC3</option><option value="3">PC4</option></select></label>
+</div>
+<div class="split">
+<figure><h3>Varianza observada y referencia</h3><figcaption>Barra verde: porcentaje de varianza de cada eje. Marca terracota: percentil 95 de 99 catálogos simulados, con frecuencias por temporada y dependencias de diccionario dentro de cada bloque de etiquetas. Es una referencia por eje.</figcaption><div id="variance-bars" class="bars"></div><p class="meta" id="subspace"></p></figure>
+<figure><h3>Episodios en el plano PC1–PC2</h3><figcaption>Cada punto es un episodio. Sus ejes son coordenadas, no porcentajes. Selecciona un punto para abrir su ficha o usa el selector del inspector. Los registros íntegramente a cero se marcan en terracota.</figcaption><div id="scatter"></div></figure>
+</div>
+<div class="panel" id="pca-detail" aria-live="polite"></div>
+<p>Quitar los tres registros íntegramente a cero deja los cuatro primeros ejes casi en la misma orientación en cada variante, aunque cambia algunos episodios extremos y puede invertir el signo. Las cercanías de varianza y la rotación bajo remuestreo impiden dar nombre a todos los vectores. Para los ejes posteriores a PC4 se exportan pesos, scores y varianza. Queda pendiente saber si serían interpretables.</p>
+</section>
+<section id="grupos">
+<h2>¿Distintos algoritmos encuentran las mismas familias?</h2>
+<p>Probamos cuatro mecanismos. <i>K</i>-medoids elige episodios representantes. El jerárquico reúne episodios en un árbol con enlaces promedio o completo. Las clases latentes Bernoulli asignan probabilidades según el patrón de marcas. DBSCAN busca zonas densas del catálogo y puede dejar episodios sin asignar. Jaccard compara marcas compartidas respecto de todas las marcas presentes, y trata dos filas de ceros como idénticas.</p>
+<p>Con las 12 familias y 378 episodios, el acuerdo entre k-medoids y clases latentes a tres grupos fue <strong>0.36</strong> en el índice de Rand ajustado (ARI), que vale 1 para una misma partición y se aproxima a 0 con acuerdo por azar. Las clases latentes fueron estables al omitir bloques de temporadas (mediana 1.00). Con 60 etiquetas, los dos enlaces jerárquicos sí se parecen (0.97), pero cada uno produce un grupo de 5 o 6 episodios. DBSCAN y el jerárquico coinciden en los 361 casos asignados por ambos, con distinto número de grupos y 17 casos sin asignar por densidad. BIC es el criterio de información bayesiano, que penaliza el número de parámetros de la mezcla.</p>
+<figure>
+<h3>Separación, tamaño y acuerdo</h3>
+<figcaption>Se comparan los puntos fijados antes del análisis: tres grupos, o radio .40 y mínimo 5 para densidad. La silueta es separación medida con Jaccard. El nulo se construye con 19 simulaciones solo para 378 episodios. El acuerdo excluye casos sin asignación y muestra el número de episodios compartidos.</figcaption>
+<label>Datos para comparar<select id="cluster-model"></select></label>
+<div id="cluster-detail" class="scroll" tabindex="0"></div>
+<details><summary>Ver acuerdos entre métodos y la cuadrícula completa</summary><div id="cluster-grid" class="scroll" tabindex="0"></div></details>
+</figure>
+<p>Ningún par de mecanismos satisface a la vez los criterios de acuerdo, estabilidad, tamaño, cobertura y separación. Una sola solución puede ser útil para curar una clase. El catálogo sigue siendo compatible con gradientes de motivos y grupos condicionados a la representación. El paso siguiente para estilos requeriría una definición artística y evidencia independiente.</p>
+</section>
+<section id="alaska">
+<h2>Alaska y el repertorio televisivo</h2>
+<div class="split">
+<div class="panel"><h3>Semejanza geográfica</h3><p>Árboles y montaña coinciden en 146 de 381 episodios. Al exigir también nieve, quedan 101 con la familia amplia («SNOW» o «SNOWY_MOUNTAIN») y 28 si solo se acepta «SNOW». Son dos conteos del repertorio. Para estimar semejanza regional se necesitaría un corpus de paisajes comparable de Alaska y de regiones de contraste, con las mismas reglas de anotación.</p></div>
+<div class="panel"><h3>Emoción documentada</h3><p>El testimonio biográfico sobre Alaska da contexto. Para vincular emoción con una obra concreta, la evidencia sería una declaración localizable, identificada por episodio, fecha o minuto. El archivo de etiquetas no registra cómo se sentía Ross.</p></div>
+<div class="panel"><h3>Adaptación creativa</h3><p>Ejercicio para clase: elegir el bosque de oyamel de la Sierra Chincua y traducir a esa escena el contraste de masas y profundidad de la técnica. La región elegida define el ejercicio creativo. Para una comparación científica habría que medir relieve y vegetación con el mismo protocolo en ambas regiones. <a href="https://biodiversidad.gob.mx/especies/espPrioritaria/monarca/santuarios">Referencia del ecosistema: CONABIO</a>.</p></div>
+</div>
+</section>
+<section id="lugares" aria-labelledby="lugares-title">
+<h2 id="lugares-title">¿Qué paisajes de Bob Ross corresponden a lugares reales que podríamos reconocer?</h2>
+<p class="mark">BR-02 · Lugares reales · Piloto exploratorio</p>
+<p>En <i>Mt. McKinley</i> (S01E02), el canal oficial identifica a Denali como la montaña representada. Comparamos visualmente una reproducción del cuadro con tres fotografías de la montaña y una de Foraker, otro macizo de Alaska fotografiado en el área de Wonder Lake. Leímos el contorno alto, la forma del pico principal y el agua visible. <a href="https://www.youtube.com/watch?v=RInDWhYceLU">Episodio oficial</a> · <a href="https://www.twoinchbrush.com/painting/mt-mckinley">Reproducción de consulta</a>.</p>
+<figure>
+<img src="https://npgallery.nps.gov/GetAsset/2D26D223-1DD8-B71C-07C923F9B774BBB9/proxyhires.jpg" width="1000" height="664" loading="lazy" referrerpolicy="no-referrer" style="width:100%;height:auto;border-radius:.35rem" alt="Denali y sus laderas nevadas sobre un estanque que refleja el macizo.">
+<figcaption>Denali desde Reflection Pond. Compara el perfil alto y su reflejo con el cuadro enlazado arriba. Fotografía de Tim Rains, National Park Service, dominio público. <a href="https://npgallery.nps.gov/AssetDetail/2d26d223-1dd8-b71c-07c9-23f9b774bbb9">Ficha de la fotografía</a>.</figcaption>
+</figure>
+<figure>
+<h3>La escena se parece más por el agua que por la cresta</h3>
+<figcaption>Una lectura cualitativa de cinco imágenes. El agua ayuda a comparar la composición. El contorno es una pista más específica para reconocer una vista.</figcaption>
+<div class="scroll" tabindex="0" aria-label="Comparación de vistas y cuadros">
+<table><thead><tr><th scope="col">Vista</th><th scope="col">Cresta visible</th><th scope="col">Agua en la imagen</th></tr></thead><tbody>
+<tr><th scope="row">Cuadro de Ross</th><td>Una cima triangular domina la composición. A su derecha queda una silueta más baja.</td><td>Agua con vegetación cercana enmarca la montaña.</td></tr>
+<tr><th scope="row"><a href="https://npgallery.nps.gov/AssetDetail/2d26d223-1dd8-b71c-07c9-23f9b774bbb9">Reflection Pond</a></th><td>Macizo ancho con altos enlazados. El perfil se aparta de la punta dominante del lienzo.</td><td>Se ve el reflejo de Denali. Es un paralelo para el encuadre.</td></tr>
+<tr><th scope="row"><a href="https://home.nps.gov/articles/denali.htm">Wonder Lake, cara norte</a></th><td>Cresta ancha con más de una elevación alta visible.</td><td>La fuente identifica desde dónde se tomó la foto. La cresta aporta el contraste de esta vista.</td></tr>
+<tr><th scope="row"><a href="https://npgallery.nps.gov/AssetDetail/2C5A97C9-1DD8-B71C-0762857084D025D1">Cerca de Stony Dome</a></th><td>Varía el ángulo y se mantiene un perfil alto ancho, con montañas menores al frente.</td><td>El campo de visión se concentra en las montañas.</td></tr>
+<tr><th scope="row"><a href="https://photos.com/featured/1-mt-foraker-from-wonder-lake-area-john-elk.html?product=greeting-card">Foraker desde el área de Wonder Lake</a></th><td>Otro macizo nevado de Alaska sobre lomas y vegetación oscura. Control de motivos compartidos.</td><td>En esta foto usamos la montaña y la vegetación como contraste.</td></tr>
+</tbody></table>
+</div>
+</figure>
+<div class="panel"><p><strong>Resultado.</strong> Denali está identificado por la documentación del episodio. Reflection Pond reproduce la idea de montaña y agua en una misma vista, pero la forma del contorno en las tres fotos examinadas deja sin confirmar el mirador del cuadro. La comparación admite una vista diferente, recuerdos combinados o decisiones de composición.</p>
+<p class="meta">Una sola lectura visual, no ciega, con tres fotografías del mismo macizo y un control. Las tres vistas son comparaciones del mismo caso. Si aparece una foto de referencia fechada, una nota de producción o una mención específica del lugar, esa evidencia puede resolver la procedencia mejor que añadir fotos parecidas.</p></div>
+</section>
+<section id="inspector">
+<h2>Inspector de episodios</h2>
+<p>Busca por título o identificador. El inspector incluye los 403 episodios y conserva sus etiquetas positivas. Los 22 invitados se pueden consultar por separado del ajuste. Se muestran los scores y las asignaciones de las variantes seleccionadas arriba cuando el episodio entra en la población.</p>
+<div class="controls"><label>Buscar<input id="episode-search" type="search" placeholder="S21E04 o Serenity"></label><label>Episodio<select id="episode-select"></select></label></div>
+<div id="episode-detail" class="panel" aria-live="polite"></div>
+</section>
+<section id="clase">
+<h2>Una clase de 45 minutos</h2>
+<ol>
+<li><strong>7 min · Contexto y unidad.</strong> Comparar episodio, versión física y etiqueta. Preguntar qué variable podría hablar de una geografía y qué dato faltaría.</li>
+<li><strong>11 min · Frecuencia y excepciones.</strong> Reconstruir la tabla de lagos y ríos y comparar 3 con el nulo. Revisar los tres casos y proponer una hipótesis de anotación.</li>
+<li><strong>13 min · Dirección y proyección.</strong> Alternar centrado y estandarizado. Comparar <i>Night Light</i> y <i>Serenity</i> con los pesos y sus scores.</li>
+<li><strong>9 min · Particiones.</strong> Comparar k-medoids, clases latentes y densidad. Distinguir repetibilidad de una solución y acuerdo entre métodos.</li>
+<li><strong>5 min · Decisión.</strong> Elegir entre auditar las etiquetas de agua o ampliar el corpus geográfico. Justificar qué resultado cambiaría la conclusión.</li>
+</ol>
+<h3>Revisión pendiente</h3>
+<p>Queda decidir si se activa la comparación de segundo orden de asociaciones entre épocas, empezando por auditar las etiquetas de lago y río. Los motivos de secuencia consecutiva quedan archivados con los datos actuales. Se cierra en esta ronda la afirmación de estilos discretos. Los ejes de motivos y las excepciones concretas permiten seguir enseñando con evidencia reproducible.</p>
+<p class="meta">Datos de Walt Hickey / FiveThirtyEight, licencia CC BY 4.0. Figuras originales calculadas con el catálogo. La guía histórica previa y la evidencia reproducible se conservan en el <a href="https://github.com/jcval94/DataCollectionMov">repositorio del episodio</a>.</p>
+</section>
+</main>
+<script type="application/json" id="results"><!-- CALCULATED_DATA --></script>
+<script>
+'use strict';
+const data = JSON.parse(document.querySelector('#results').textContent);
+const el = id => document.getElementById(id);
+const escape = input => String(input).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const names = {arboles:'Árboles',montanas:'Montañas',lagos:'Lagos',rios:'Ríos',mar:'Mar',nieve:'Nieve',cascadas:'Cascadas',estructuras:'Estructuras',nubes:'Nubes',rocas:'Rocas',sol:'Sol',flores:'Flores',cabana:'Cabañas',invierno:'Invierno'};
+const short = {arboles:'Árb.',montanas:'Mnt.',lagos:'Lag.',rios:'Río',mar:'Mar',nieve:'Nie.',cascadas:'Cas.',estructuras:'Estr.',nubes:'Nub.',rocas:'Roc.',sol:'Sol',flores:'Flor',cabana:'Cab.',invierno:'Inv.'};
+const methods = {medoids:'K-medoids',average:'Jerárquico prom.',complete:'Jerárquico compl.',bernoulli:'Clases latentes',density:'DBSCAN'};
+const groupOrder = ['medoids','average','complete','bernoulli','density'];
+const pcaKeys = Object.keys(data.pca);
+const clusterKeys = Object.keys(data.clustering);
+const episodeById = new Map(data.episodes.map(row => [row.id,row]));
+const flags = row => row.labels.map(index => data.labels[index]);
+const readable = value => names[value] || value;
+const decimal = (value, digits=2) => value == null ? '—' : Number(value).toFixed(digits).replace('.', ',');
+const percent = value => decimal(100*value,1) + '%';
+const showP = value => value == null ? '—' : value < 0.001 ? value.toExponential(2).replace('.',',') : decimal(value,3);
+const signed = (value, digits=1) => (value > 0 ? '+' : '') + decimal(value,digits);
+const variant = key => key.split('_').map(v => v === '378' ? '378 episodios' : v === '381' ? '381 episodios' : v).join(' · ');
+const episodeButtons = ids => ids.map(id => `<button type="button" data-episode="${id}">${id} · ${escape(episodeById.get(id).title)}</button>`).join('');
+
+const motifNames = Object.keys(names);
+const pairLookup = new Map(data.pairs.map((row,i) => [[row.a,row.b].sort().join('|'),i]));
+el('pair-select').innerHTML = data.pairs.map((row,index) => `<option value="${index}">${names[row.a]} y ${names[row.b]}</option>`).join('');
+el('pair-matrix').innerHTML = '<thead><tr><th scope="col">Motivo</th>' +
+  motifNames.map(a => `<th scope="col" title="${names[a]}">${short[a]}</th>`).join('')+'</tr></thead><tbody>'+
+  motifNames.map((a,i) => `<tr><th scope="row">${names[a]}</th>`+motifNames.map((b,j) => {
+    if (j <= i) return '<td></td>';
+    const index = pairLookup.get([a,b].sort().join('|'));
+    const row = data.pairs[index];
+    const color = row.codebook_overlap ? '#ece9df' : row.delta_per_100 < 0 ?
+      `rgba(179,84,63,${.12+Math.min(.29,Math.abs(row.delta_per_100)/24)})` :
+      `rgba(35,137,110,${.12+Math.min(.29,Math.abs(row.delta_per_100)/24)})`;
+    return `<td><button type="button" data-pair="${index}" style="background:${color}" aria-label="${names[a]} y ${names[b]}: ${row.codebook_overlap ? 'dependencia' : signed(row.delta_per_100)}">${row.codebook_overlap ? 'D' : signed(row.delta_per_100)}</button></td>`;
+  }).join('')+'</tr>').join('')+'</tbody>';
+
+function showPair(index) {
+  el('pair-select').value = index;
+  for (const b of el('pair-matrix').querySelectorAll('button')) b.setAttribute('aria-pressed',String(Number(b.dataset.pair) === Number(index)));
+  const r = data.pairs[index];
+  const byCell = [
+    ['Ambos', row => row.motifs.includes(r.a) && row.motifs.includes(r.b),r.both],
+    ['Solo '+names[r.a], row => row.motifs.includes(r.a) && !row.motifs.includes(r.b),r.only_a],
+    ['Solo '+names[r.b], row => !row.motifs.includes(r.a) && row.motifs.includes(r.b),r.only_b],
+    ['Ninguno', row => !row.motifs.includes(r.a) && !row.motifs.includes(r.b),r.neither],
+  ];
+  const cells = byCell.map(([title, fn, count]) => {
+    const ids = data.episodes.filter(row => !row.guest && fn(row)).map(row => row.id);
+    return `<details><summary>${title} · ${count}</summary><div class="smallset">${episodeButtons(ids) || 'Sin casos en el catálogo.'}</div></details>`;
+  }).join('');
+  el('pair-detail').innerHTML = `<h3>${names[r.a]} y ${names[r.b]}</h3><p><strong>${r.both} de ${r.n}</strong> observados · ${decimal(r.global_expected)} esperados globalmente · ${decimal(r.season_expected)} al condicionar por temporada.</p>
+    <p><strong>${signed(r.delta_per_100,2)} por 100</strong> · intervalo del 95% por remuestreo de temporadas [${r.interval.map(v=>decimal(v)).join(' a ')}] · p con Holm ${showP(r.holm)}.</p>
+    <p class="meta">${r.codebook_overlap?'Dependencia del diccionario. Se excluye de las pruebas.':r.scarce?'Soporte escaso para priorizarla.':r.candidate?'Pasa los filtros exploratorios.':'Queda como resultado descriptivo.'} Se cuenta un episodio por fila.</p>`+cells;
+}
+el('pair-select').onchange = event => showPair(event.target.value);
+el('pair-matrix').onclick = event => {const b=event.target.closest('button'); if(b) showPair(b.dataset.pair);};
+showPair(pairLookup.get('lagos|rios'));
+
+el('pca-model').innerHTML = pcaKeys.map(k=>`<option value="${k}">${variant(k)}</option>`).join('');
+el('pca-model').value='familias_estandarizado_381';
+el('pca-component').value='1';
+el('cluster-model').innerHTML = clusterKeys.map(k=>`<option value="${k}">${variant(k)}</option>`).join('');
+el('cluster-model').value='familias_378';
+
+const pcaModel = () => data.pca[el('pca-model').value];
+function drawPca() {
+  const model=pcaModel();
+  const axis=model.pca[Number(el('pca-component').value)];
+  const scale=Math.max(...model.pca.map(r => Math.max(r.variance,r.null_p95)))*1.06;
+  el('variance-bars').innerHTML=model.pca.map(pc=>`<div class="barrow"><b>PC${pc.pc}</b><div class="track" aria-hidden="true"><div class="observed" style="width:${pc.variance/scale*100}%"></div><div class="baseline" style="left:${pc.null_p95/scale*100}%"></div></div><span>${percent(pc.variance)} / ${percent(pc.null_p95)}</span></div>`).join('');
+  el('subspace').textContent=`${model.n} episodios · similitud mínima del plano PC1–PC2 en el percentil 10 del remuestreo: ${decimal(model.top2_subspace_cosine_p10,3)}. Un valor próximo a 1 indica poca rotación del plano.`;
+  const index = pcaKeys.indexOf(model.name);
+  const points = data.episodes.filter(row=>row.pca[index]);
+  const xLim=Math.max(...points.map(row=>Math.abs(row.pca[index][0])))*1.04;
+  const yLim=Math.max(...points.map(row=>Math.abs(row.pca[index][1])))*1.04;
+  el('scatter').innerHTML=`<svg viewBox="0 0 450 302" role="img" aria-label="Dispersión de ${model.n} episodios en PC1 y PC2">
+    <rect x="40" y="18" width="380" height="242" fill="#f4f8f3"/><path d="M40 139H420M230 18V260" fill="none" stroke="#9bb2a6" stroke-dasharray="4 3"/>
+    <text x="230" y="290" text-anchor="middle" fill="#203b33">PC1 · ${percent(model.pca[0].variance)}</text>
+    <text x="15" y="139" text-anchor="middle" transform="rotate(-90 15 139)" fill="#203b33">PC2 · ${percent(model.pca[1].variance)}</text>
+    <text x="41" y="278" font-size="12">${decimal(-xLim,1)}</text><text x="420" y="278" text-anchor="end" font-size="12">${decimal(xLim,1)}</text>
+    <text x="421" y="27" font-size="12">${decimal(yLim,1)}</text><text x="421" y="259" font-size="12">${decimal(-yLim,1)}</text>
+    ${points.map(row=>{const [x,y]=row.pca[index];return `<circle data-episode="${row.id}" class="plot-dot${row.labels.length?'':' is-zero'}" cx="${(230+190*x/xLim).toFixed(2)}" cy="${(139-121*y/yLim).toFixed(2)}" r="${row.labels.length?'3.0':'4.5'}"><title>${row.id} · ${escape(row.title)} · PC1 ${decimal(x)}, PC2 ${decimal(y)}</title></circle>`;}).join('')}</svg>`;
+  const renderWeights = rows => rows.map(([name,value,prevalence])=>`<tr><th scope="row">${readable(name)}</th><td>${signed(value,3)}</td><td>${percent(prevalence)}</td></tr>`).join('');
+  const pole = (title, rows, ids) => `<div><h4>${title}</h4><table class="weights"><thead><tr><th>Motivo</th><th>Peso</th><th>Preval.</th></tr></thead><tbody>${renderWeights(rows)}</tbody></table><div class="smallset">${episodeButtons(ids)}</div></div>`;
+  el('pca-detail').innerHTML=`<h3>PC${axis.pc} · ${percent(axis.variance)} de varianza</h3>
+    <p class="meta">Brecha relativa al vecino ${percent(axis.gap)} · similitud de dirección (coseno P10) ${decimal(axis.bootstrap_cosine_p10,3)} · coincidencia media de pesos dominantes ${decimal(axis.bootstrap_top3_overlap_mean,2)} de 3 · correlación con número de marcas ${decimal(axis.count_corr,3)}.</p>
+    <p>${axis.passes_internal?'Pasa los tres criterios internos de orientación, brecha y referencia nula.':'Queda sin nombre estable según los criterios internos de esta ronda.'}
+    ${axis.snow_variant_same_rank_cosine == null ? '' : 'Con nieve estricta, similitud con el mismo eje: '+decimal(axis.snow_variant_same_rank_cosine,3)+'.'}
+    ${axis.zero_sensitivity_same_rank_cosine == null ? '' : 'Al excluir tres registros en cero: '+decimal(axis.zero_sensitivity_same_rank_cosine,3)+'.'}</p>
+    <div class="poles">${pole('Polo negativo',axis.loadings.negative,axis.low)}${pole('Polo positivo',axis.loadings.positive,axis.high)}</div>
+    <p class="meta">Casos próximos a cero:</p><div class="smallset">${episodeButtons(axis.middle)}</div>`;
+  showEpisode();
+}
+
+function table(headers, rows) {
+  return '<table><thead><tr>'+headers.map(h=>`<th scope="col">${h}</th>`).join('')+'</tr></thead><tbody>'+
+    rows.map(cells=>'<tr>'+cells.map((v,i)=>i===0?`<th scope="row">${v}</th>`:`<td>${v}</td>`).join('')+'</tr>').join('')+'</tbody></table>';
+}
+function drawCluster() {
+  const model=data.clustering[el('cluster-model').value];
+  const fixed=model.grid.filter(r=>r.params===3 || Array.isArray(r.params)&&r.params[0]===.40&&r.params[1]===5);
+  el('cluster-detail').innerHTML=table(['Método','Tamaños','Sin grupo','Silueta','Nulo P95','Reajuste ARI'],fixed.map(r=>{
+    const ref=model.reference[r.method];
+    return [methods[r.method],r.sizes.join(' / '),r.noise,decimal(r.silhouette,3),ref&&!ref.null_valid?'0/19 válidos':decimal(ref?.null_p95,3),decimal(ref?.refit_median_ari,3)];
+  }));
+  el('cluster-grid').innerHTML=table(['Método A','Método B','ARI','Episodios compartidos'],model.fixed_agreement.map(r=>
+    [methods[r.a],methods[r.b],decimal(r.ari,3),r.n]))+
+    table(['Método','Parámetro','Tamaños','Sin grupo','Silueta','ARI entre inicios','BIC','Probabilidad mediana'],model.grid.map(r=>
+    [methods[r.method],Array.isArray(r.params)?r.params.join(' / '):r.params,r.sizes.join(' / '),r.noise,decimal(r.silhouette,3),decimal(r.initialization_ari,3),decimal(r.bic,1),r.confidence_median==null?'—':percent(r.confidence_median)]));
+  showEpisode();
+}
+
+function listEpisodes(prefer) {
+  const q=el('episode-search').value.trim().toLocaleLowerCase('es');
+  const rows=data.episodes.filter(row=>`${row.id} ${row.title}`.toLocaleLowerCase('es').includes(q));
+  el('episode-select').innerHTML=rows.map(row=>`<option value="${row.id}">${row.id} · ${escape(row.title)}</option>`).join('');
+  if(rows.some(row=>row.id===prefer)) el('episode-select').value=prefer;
+  showEpisode();
+}
+function showEpisode() {
+  const row=episodeById.get(el('episode-select').value);
+  if(!row) {el('episode-detail').textContent='Sin coincidencias.';return;}
+  const coords=row.pca[pcaKeys.indexOf(el('pca-model').value)];
+  const memberships=row.groups[clusterKeys.indexOf(el('cluster-model').value)];
+  const scores=coords?coords.map((value,i)=>`PC${i+1} ${signed(value,3)}`).join(' · '):'Fuera de la población seleccionada.';
+  const assignments=memberships?groupOrder.map((key,i)=>methods[key]+': '+(memberships[i]<0?'sin grupo':memberships[i]+1)).join(' · '):'Fuera de la población seleccionada.';
+  el('episode-detail').innerHTML=`<h3>${row.id} · ${escape(row.title)}</h3><p class="mark">${row.guest?'Con invitado':'Sin invitado'}</p>
+    <ul class="tags" aria-label="Etiquetas originales">${flags(row).map(flag=>`<li>${escape(flag)}</li>`).join('')}</ul>
+    ${row.labels.length?'':'<p>Todas las etiquetas en cero. Estado visual pendiente de auditoría.</p>'}
+    <dl><dt>Scores</dt><dd>${scores}</dd><dt>Grupos</dt><dd>${assignments}</dd>${memberships?`<dt>Clase latente</dt><dd>Probabilidad de la clase asignada: ${percent(memberships[5])}.</dd>`:''}</dl>`;
+  for(const dot of el('scatter').querySelectorAll('[data-episode]')) dot.classList.toggle('selected',dot.dataset.episode===row.id);
+}
+document.addEventListener('click',event=>{
+  const item=event.target.closest('[data-episode]');
+  if(!item)return;
+  el('episode-search').value='';
+  listEpisodes(item.dataset.episode);
+  el('inspector').scrollIntoView();
+  el('episode-select').focus({preventScroll:true});
+});
+el('episode-search').oninput=event=>listEpisodes(el('episode-select').value);
+el('episode-select').onchange=showEpisode;
+el('pca-model').onchange=drawPca;
+el('pca-component').onchange=drawPca;
+el('cluster-model').onchange=drawCluster;
+listEpisodes('S21E04');
+drawPca();
+drawCluster();
+</script>
+</html>

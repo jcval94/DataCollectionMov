@@ -34,5 +34,27 @@
   },
   "human_feedback_protocol": "PR17 merged during session; no human checkpoint decision inferred",
   "HF02": "PENDING",
-  "O2_future_activation": "BLOCKED_PENDING_HF02"
+  "O2_future_activation": "BLOCKED_PENDING_HF02",
+  "continuation_2026_11_28": {
+    "approval": "PENDING",
+    "scope": "O1 exploratory",
+    "protocol": "CONTINUATION_PROTOCOL.md",
+    "report": "CONTINUATION.md",
+    "guide": "continuation_guide.html",
+    "manifest": "continuation_manifest.json",
+    "executions": {
+      "BR-07": "91 pairs, 381/378 episodes, conditional references and codebook audit",
+      "BR-09": "eight PCA specifications and comparative clustering grid",
+      "BR-02": "repertoire counts; regional similarity and documentary emotion pending",
+      "BR-02-GEO": {
+        "status": "EXECUTED_EXPLORATORY",
+        "scope": "S01E02; three Denali viewpoints and one comparison from the Wonder Lake area",
+        "evidence": "CONTINUATION.md#piloto-visual-de-denali",
+        "approval": "PENDING"
+      }
+    },
+    "HF02": "PENDING",
+    "new_O2_O3": "NOT_ACTIVATED",
+    "audiovisual": "BLOCKED"
+  }
 }

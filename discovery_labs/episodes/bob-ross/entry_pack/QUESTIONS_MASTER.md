@@ -57,6 +57,8 @@ Las fichas conservan los **diseños originales**. La ejecución progresiva está
 
 **Estado:** `PLANNED_DATA_FEASIBLE`. **Advertencia:** SNOWY_MOUNTAIN entra en montaña y nieve por construcción.
 
+**Subpregunta BR-02-GEO · ¿Qué paisajes de Bob Ross corresponden a lugares reales que podríamos reconocer?** El piloto comparó una reproducción de *Mt. McKinley* (S01E02) con tres vistas de Denali y una fotografía de Foraker. La documentación identifica Denali y la evidencia visual examinada deja el mirador sin confirmar. [Método, observaciones y fuentes](../research/CONTINUATION.md#piloto-visual-de-denali) · [Guía visual](../research/continuation_guide.html#lugares).
+
 ### BR-03 · ¿El estilo evolucionó, o solo cambió qué dibujaba en televisión?
 
 *Dos temporadas pueden parecer distintas sin haber cambiado el estilo pictórico.*
