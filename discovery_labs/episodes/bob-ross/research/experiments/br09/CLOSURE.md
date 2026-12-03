@@ -1,6 +1,6 @@
 # BR-09 · cierre de esta ronda (02-12-2026, CDMX)
 
-**Estado: ejecución acotada finalizada; revisión científica pendiente.** El experimento está guardado en el PR #31, independiente, sin fusionar. No se cambia el resultado científico, no se amplía el presupuesto ni se inicia una corrida confirmatoria. El [mapa consolidado](../../CURRENT_STATUS.md) y la [auditoría de preguntas](../../QUESTION_CLOSURE_AUDIT.md) de main ya reconocen BR-09 como parcial y enlazan el PR #31: no duplicar un registro canónico.
+**Estado: ejecución acotada finalizada; revisión científica pendiente.** El experimento está guardado en el PR #31, independiente, sin fusionar. No se cambia el resultado científico, no se amplía el presupuesto ni se inicia una corrida confirmatoria. El [mapa consolidado](https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/CURRENT_STATUS.md) y la [auditoría de preguntas](https://github.com/jcval94/DataCollectionMov/blob/main/discovery_labs/episodes/bob-ross/research/QUESTION_CLOSURE_AUDIT.md) de main ya reconocen BR-09 como parcial y enlazan el PR #31: no duplicar un registro canónico.
 
 ## Qué se cerró
 
