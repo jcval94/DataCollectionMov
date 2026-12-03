@@ -146,6 +146,15 @@ class TestDocumentaryReview(unittest.TestCase):
         self.assertIn("ninguna vista exacta verificada",s)
         self.assertFalse(any(set(c) & {"lat", "lon", "latitude", "longitude", "coordinates", "geometry"} for c in self.cards))
 
+    def test_download_links_and_manifest_counts(self):
+        html = build.render(self.episodes,self.sources,self.cards)
+        for file in ("coverage.csv","candidates.json"):
+            self.assertIn(f'href="{file}" download',html)
+        manifest=build.read(build.HERE/"manifest.json")
+        self.assertEqual(manifest["population"]["selected_cards"],len(self.cards))
+        self.assertEqual({str(k):v for k,v in Counter(c["category"] for c in self.cards).items()},
+                         {k:manifest["category_counts"][k] for k in ("1","2","3")})
+
     def test_deterministic_outputs(self):
         for name, content in build.outputs().items():
             self.assertEqual((build.HERE/name).read_bytes(),content.encode())

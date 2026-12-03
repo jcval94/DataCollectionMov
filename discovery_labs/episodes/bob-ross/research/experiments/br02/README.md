@@ -45,12 +45,12 @@ python -m unittest discover -s research/experiments/br02 -p 'test_*.py' -v
 python research/experiments/br02/browser_qa.py
 ```
 
-Python 3.10+ sin bibliotecas de datos externas. browser_qa.py requiere Playwright y Chromium funcionando; no descarga activos. El generador verifica hashes de CSV/atlas/registro, IDs, autoría, títulos, etiquetas de las fichas y referencias; reconstruye la cobertura y HTML de forma determinista. La selección manual y revisión de fuentes se reproducen consultando localizadores, **no** son inferencia automatizada. Si cambia el gate, se exige reconciliación explícita: no se activa un modelo automáticamente.
+Python 3.10+ sin bibliotecas de datos externas. Para QA visual, instalar Playwright y Chromium en un entorno autorizado o indicar un binario funcional mediante --chromium; --output guarda capturas y browser.json.  browser_qa.py requiere Playwright y Chromium funcionando; no descarga activos. El generador verifica hashes de CSV/atlas/registro, IDs, autoría, títulos, etiquetas de las fichas y referencias; reconstruye la cobertura y HTML de forma determinista. La selección manual y revisión de fuentes se reproducen consultando localizadores, **no** son inferencia automatizada. Si cambia el gate, se exige reconciliación explícita: no se activa un modelo automáticamente.
 
 **Siguiente decisión científica:** consultar legalmente el interior de los tres manuales oficiales R001/R024/R031 y recuperar narración primaria verificable de S01E02 y S24E03; comprobar procedencia fotográfica o histórica antes de cualquier atribución. Para S31E06, resolver título/arroyo con evidencia independiente, no con el análogo regional. Construir y verificar una colección de vistas georreferenciadas y debidamente licenciadas solo después de revisar el protocolo y autorizar la siguiente etapa; no entrenar con la ficha regional como etiqueta verdadera.
 
 ## QA de esta ejecución
 
-- 14 pruebas Python pasaron (incluye contraste de los 403 registros CSV/atlas, categorías y referencias, cierre ante cambio de gate, etiquetas de Mt. McKinley, HTML sin recursos activos, outputs byte a byte).
-- El intento real de Playwright no inició Chromium: existe el lanzador /usr/bin/chromium pero /usr/lib/chromium/chromium no está instalado (exit 127). No se certifica render a 360/1280 px, toque/teclado, ni sincronización del lector. Se preserva el script y se requiere QA visual del integrador.
+- 15 pruebas Python pasaron (incluye contraste de los 403 registros CSV/atlas, categorías y referencias, cierre ante cambio de gate, etiquetas de Mt. McKinley, HTML sin recursos activos, outputs byte a byte).
+- El intento local anterior no inició Chromium (falta el binario). El script de QA se corrigió para derivar las categorías del JSON y cotejar el manifiesto; incluye teclado, toque, archivos descargados byte a byte, enlaces y transición al atlas. El resultado de navegador se registrará por corrida exacta, no se deduce de los tests estáticos.
 - Los enlaces a archivos del repositorio y atlas se construyen relativos al episodio. La red se usó únicamente para leer metadatos y pasajes públicos; sin capturas ni activos de terceros.
