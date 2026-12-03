@@ -1,0 +1,36 @@
+{
+  "source_commit": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+  "status": "DRAFT_READ_ONLY_RECOVERY_NOT_SCIENTIFIC_APPROVAL",
+  "n_catalogue": 403,
+  "fixed_assignment_rows": {
+    "familias_381": 381,
+    "etiquetas_381": 381,
+    "familias_378": 378,
+    "etiquetas_378": 378
+  },
+  "archived_fixed_methods": [
+    "medoids",
+    "average",
+    "complete",
+    "bernoulli",
+    "density"
+  ],
+  "pca_score_rows": {
+    "familias_centrado_381": 381,
+    "familias_estandarizado_381": 381,
+    "etiquetas_centrado_381": 381,
+    "etiquetas_estandarizado_381": 381,
+    "familias_centrado_378": 378,
+    "familias_estandarizado_378": 378,
+    "etiquetas_centrado_378": 378,
+    "etiquetas_estandarizado_378": 378
+  },
+  "pca_components_per_row": [
+    4
+  ],
+  "full_grid_memberships_recovered": false,
+  "full_bernoulli_posteriors_recovered": false,
+  "original_derived_files_verified": false,
+  "new_real_data_models": 0,
+  "publication": "WITHHELD_PENDING_HF02"
+}
