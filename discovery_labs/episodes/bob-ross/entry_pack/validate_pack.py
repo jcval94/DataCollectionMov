@@ -31,8 +31,8 @@ def main() -> int:
     report, issues = module.validate(ROOT, CATALOG, EPISODE / "research_guide.html")
     questions = json.loads((ROOT / "questions_master.json").read_text(encoding="utf-8"))["questions"]
     qids = [q["id"] for q in questions]
-    if qids != [f"BR-{i:02d}" for i in range(1,18)]:
-        issues.append("BOB_ROSS_EXPECTED_17_UNIQUE_QUESTIONS")
+    if qids != [f"BR-{i:02d}" for i in range(1,19)]:
+        issues.append("BOB_ROSS_EXPECTED_18_UNIQUE_QUESTIONS")
     if "BR-01" not in qids:
         issues.append("BOB_ROSS_MISSING_BIOGRAPHICAL_QUESTION")
     for q in questions:

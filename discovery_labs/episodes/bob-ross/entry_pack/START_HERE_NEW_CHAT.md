@@ -6,7 +6,9 @@
 
 # START HERE — AI Discovery Labs · Bob Ross · Paquete de Entrada y Question Forge
 
-> **ACTUALIZACIÓN 29-11-2026:** el banco canónico vigente contiene 17 preguntas: BR-15 (IMDb, propuesta de JC), BR-16 (arquetipo marginal), BR-17 (vecinos de una diferencia). Las tres son PLAN_ONLY; no hay nueva aprobación. Consultar [QUESTIONS_MASTER.md](QUESTIONS_MASTER.md) y la guía V5 propuesta.
+> **ACTUALIZACIÓN 03-12-2026:** el banco contiene 18 preguntas. BR-18, solicitada por JC, compara la singularidad de Ross frente a otros pintores: pendiente de corpus homologable y autorización, sin ejecución. Consultar [banco canónico](QUESTIONS_MASTER.md) y [estado de cierre](../research/CURRENT_STATUS.md).
+
+> **ACTUALIZACIÓN HISTÓRICA 29-11-2026:** el banco pasó a 17 preguntas: BR-15 (IMDb, propuesta de JC), BR-16 (arquetipo marginal), BR-17 (vecinos de una diferencia). Las tres son PLAN_ONLY; no hay nueva aprobación. Consultar [QUESTIONS_MASTER.md](QUESTIONS_MASTER.md) y la guía V5 propuesta.
 
 > **ACTUALIZACIÓN 19-11-2026:** este archivo conserva contexto de etapas anteriores. **Para el estado ACTUAL y los próximos pasos usa primero [HANDOFF_2026-11-19.md](HANDOFF_2026-11-19.md) y copia [PROMPT_NEXT_CHAT_2026-11-19.md](PROMPT_NEXT_CHAT_2026-11-19.md).** PR #12, #14 y #15 ya fusionados en `main`; DR-01/02/03 recibidos y archivados como normalizaciones estructuradas, no hallazgos validados ni textos literales. Las secciones inferiores sobre «próxima conversación» deben leerse como contexto histórico, no como estado actual.
 

@@ -27,11 +27,11 @@ El sujeto es **la historia documentada de Bob Ross y de su obra televisiva**. La
 
 ## Contrato de modelos y pruebas estadísticas (planeación antes de ejecutar)
 
-**Cada una de las 17 preguntas canónicas** de `QUESTIONS_MASTER.md` debe incluir **al menos un modelo** y **un ejercicio estadístico diferente**, con qué, por qué, dónde, fuente, baseline, validación, riesgos y figura. La selección debe proceder de `discovery_labs/shared/model_catalog/MODEL_SET.md` (24 familias). No se entrena ninguno en este Paquete de Entrada. El HTML de Fase 1 muestra un bloque único de preguntas; las seis anteriores son subejercicios, no una sección «2B».
+**Cada una de las 18 preguntas canónicas** de `QUESTIONS_MASTER.md` debe incluir **al menos un modelo** y **un ejercicio estadístico diferente**, con qué, por qué, dónde, fuente, baseline, validación, riesgos y figura. La selección debe proceder de `discovery_labs/shared/model_catalog/MODEL_SET.md` (24 familias). No se entrena ninguno en este Paquete de Entrada. El HTML de Fase 1 muestra un bloque único de preguntas; las seis anteriores son subejercicios, no una sección «2B».
 
 ## Etapas de investigación y HTML incremental (Fase 0 → Fase 1)
 
-Las **17 investigaciones** se conservan como un único banco canónico; los diseños O2/O3 continúan en JSON/Markdown con `CONDICIONAL`, **no son preguntas activas ni resultados en el HTML inicial**. Concentrar ejecución profunda en 3–5 arcos seleccionados, sin forzar las 17.
+Las **18 investigaciones** se conservan como un único banco canónico; los diseños O2/O3 continúan en JSON/Markdown con `CONDICIONAL`, **no son preguntas activas ni resultados en el HTML inicial**. Concentrar ejecución profunda en 3–5 arcos seleccionados, sin forzar las 18.
 
 | Etapa | Trabajo y dependencia | Entrega/puerta |
 |---|---|---|
@@ -88,7 +88,7 @@ Una buena pregunta queda **bloqueada honestamente** si no alcanza evidencia; eso
 1. **Contexto general**: párrafo de apertura, quién era Bob Ross, cronología documentada y precauciones.
 2. **Misión CÓMO / POR QUÉ / PARA QUÉ**: qué insight innovador perseguimos, por qué podría importar y cómo lo refutaríamos.
 3. **El dataset y su frontera**: 403 episodios, unidad, fuentes, derechos, huéspedes, eventos externos sin fecha fiable.
-4. **Índice único de investigaciones y O1**: 17 candidatas, priorización, hipótesis, modelos y tests planificados; O2/O3 permanecen internos hasta tener gatillos medidos.
+4. **Índice único de investigaciones y O1**: 18 candidatas, priorización, hipótesis, modelos y tests planificados; O2/O3 permanecen internos hasta tener gatillos medidos.
 5. **Resultados acumulativos O1**: métodos, visualizaciones, incertidumbre, explicaciones rivales y estado de cada pregunta.
 6. **Nuevas O2 y O3 activadas**: se agrega esta parte dentro del **mismo bloque editorial** **después** de responder O1, cotejar Deep Research y obtener resultados O2; toda rama referencia su padre y evidencia.
 7. **Insights, contraargumentos y utilidad**: cada hallazgo responde Cómo/Por qué/Para qué con límites, nulos y alternativas, sin exagerar causalidad.
@@ -114,3 +114,7 @@ Solo al pasar **todas** las puertas necesarias y contar con aprobación humana p
 ## Extensión planificada BR-15–17
 
 [Protocolos metodológicos ampliados](../research/PROTOCOL_BR15_BR17.md): viabilidad y regresión supervisada de ratings IMDb (Elastic Net y Random Forest de contenido, validación fuera de temporada), prototipo conjunto frente al marginal y red de variantes mínimas. Los tres diseños son PLAN_ONLY; ninguna adquisición ni ejecución se autoriza por esta ampliación.
+
+## Extensión planificada BR-18 (03-12-2026)
+
+Comparación interartista, solicitada por JC: [ficha canónica](QUESTIONS_MASTER.md#br-18--qué-distingue-a-bob-ross-de-otros-pintores-es-un-outlier-en-alguna-categoría). Factibilidad bloqueada por corpus externo homogéneo y derechos. No forma parte de la ejecución actual; puede quedar como extensión si no cambia el cierre.

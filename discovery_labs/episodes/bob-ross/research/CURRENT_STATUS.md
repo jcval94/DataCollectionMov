@@ -4,7 +4,7 @@
 
 **Resumen:** la guía V5 y el laboratorio base ya están en `main`; la auditoría visual de la siguiente versión y los estudios acotados existen en ramas de revisión. Ya hubo una prueba integrada de navegador y una sincronización autorizada del lector privado. No hay aprobación científica global: esta página **orienta la revisión** y no modifica el [registro canónico de ejecución](execution_registry.json), los resultados, las decisiones humanas ni el lector.
 
-La [auditoría de las 17 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respuestas acotadas, límites y próximos pasos; incluye el origen del pendiente geográfico BR-02-GEO y del PCA.
+La [auditoría de las 18 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respuestas acotadas, límites y próximos pasos; incluye el origen del pendiente geográfico BR-02-GEO y del PCA.
 
 ## Mapa de evidencia: repositorio → revisión → aprobación
 
@@ -23,6 +23,10 @@ La [auditoría de las 17 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respues
 | [#20 · Rama científica histórica](https://github.com/jcval94/DataCollectionMov/pull/20) | Borrador abierto; no fusionar por arrastre | Material auditado, no sustituto de artefactos faltantes ni de aprobación específica. Mantener separado. |
 
 Para compatibilidad, los handoffs fechados se conservan. Cuando describen al lector v3, piden ejecutar por primera vez la prueba integrada o llaman a BR-16/17 «solo protocolo», se refieren al estado de ese momento o de `main`, no al estado combinado con las ramas actuales. Los hallazgos de borrador no se convierten en contenido de `main` por estar enlazados aquí.
+
+## Nueva pregunta del 03-12-2026
+
+BR-18 (propuesta por JC): ¿en qué categorías compositivas Bob Ross resulta atípico frente a pintores comparables? [Diseño canónico](../entry_pack/QUESTIONS_MASTER.md). Está bloqueada por falta de un corpus externo comparable y licenciado; no es un resultado ni una activación del checkpoint. Primero estudiar factibilidad; si no hay una cohorte defendible, conservarla como extensión futura y cerrar el episodio con la evidencia existente.
 
 ## Qué haría primero
 
