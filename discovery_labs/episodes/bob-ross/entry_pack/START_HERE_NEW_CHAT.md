@@ -1,3 +1,5 @@
+> **Para retomar ahora:** consultar primero el [estado verificado y la ruta de cierre](../research/CURRENT_STATUS.md). Distingue qué está en `main`, qué quedó en ramas de revisión y qué requiere decisión humana. Las actualizaciones fechadas que siguen conservan contexto histórico.
+
 > **Punto de entrada actualizado tras el reenfoque de JC:** leer primero [HANDOFF_CONTEXT_ASSOCIATIONS_CLUSTERS_PCA.md](HANDOFF_CONTEXT_ASSOCIATIONS_CLUSTERS_PCA.md) y usar [PROMPT_NEXT_CHAT_CONTEXT_PCA.md](PROMPT_NEXT_CHAT_CONTEXT_PCA.md). Incluyen el cierre de secuencia, asociaciones generales, ampliación de agrupamientos y la nueva pregunta obligatoria de PCA (sin ejecutar). Los handoffs fechados que siguen conservan el historial; no prevalecen sobre este resumen.
 
 > **Continuación científica:** [handoff O1/O2 del 19-11-2026](HANDOFF_2026-11-19_SCIENTIFIC_O1.md). Revisar antes de utilizar instrucciones históricas.
