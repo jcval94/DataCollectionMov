@@ -4,6 +4,8 @@
 
 **Resumen:** la guía V5 y el laboratorio base ya están en `main`; la auditoría visual de la siguiente versión y los estudios acotados existen en ramas de revisión. Ya hubo una prueba integrada de navegador y una sincronización autorizada del lector privado. No hay aprobación científica global: esta página **orienta la revisión** y no modifica el [registro canónico de ejecución](execution_registry.json), los resultados, las decisiones humanas ni el lector.
 
+La [auditoría de las 17 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respuestas acotadas, límites y próximos pasos; incluye el origen del pendiente geográfico BR-02-GEO y del PCA.
+
 ## Mapa de evidencia: repositorio → revisión → aprobación
 
 | Referencia | Estado verificado | Qué existe y qué no se debe concluir |
