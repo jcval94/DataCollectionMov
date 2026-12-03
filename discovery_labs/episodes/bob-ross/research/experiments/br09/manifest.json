@@ -25,8 +25,8 @@
   "outputs_sha256": {
     "AUDIT.md": "df5bd6209d637b7f585d7fec40d5a9d13488b0535c79a7da0aa221eb08bd8d4e",
     "PROTOCOL.md": "4a08053bfbc4cedde041c9a2c56bdd622adcc526c80288a30b2aa86f3c1b7271",
-    "QA.md": "20daffd0899b356d2535627dd6b70f088f351094e0af9c7f072f3428521cd346",
-    "README.md": "ac766de93ca048100f8c1d7761120d3d8e4ab2e2b8dc456283e14921bb6dc448",
+    "QA.md": "bf22d8b39a6c7647806516782bb08c11e79aa090f8030aeaf8a9ad023af788fc",
+    "README.md": "bed19bed0fd1434e28c14044031cc4ac71320e5b58a099f3362bc9655aa06a27",
     "RECOVERY.md": "10e742786adc24ba4ea31e43c6c4dac9ef862691ed91e5f514ac58471205d8f7",
     "audit_checks.json": "8b97e58493cc6c3e58e9dfeacdd5a9a6dfbfa29d7c486bbf40272122de59158f",
     "audit_pr20.py": "68721eae2a2b88562093a2e3c9e1a3a4d823d1d5f223722349b688b10183d045",
@@ -45,18 +45,25 @@
     "study/PROTOCOL_CORES.md": "b9b39ac393cda6669fe1ce90ddaf3425d3785bf0d0164d03930527923b686087",
     "study/DECISION.json": "3c4dc4e8fd9252cbcd764a9858b8aec06c141beee9adfb8293ef963cdba0613f",
     "study/build_private.py": "9f32cd3fcfc5c6a8d4b4c5fa21fc832dace9656059d09e863f3dd007df32c0a3",
-    "study/execution_manifest.json": "b5eb00570830ca106b55d72e3cb0886763745cb5f1b02a9b98ba35a3846637e8"
+    "study/execution_manifest.json": "b5eb00570830ca106b55d72e3cb0886763745cb5f1b02a9b98ba35a3846637e8",
+    "CLOSURE.md": "a858a2a56a67c2f63fe35e3bf467ae9abe10e9608d9a764cd2b4d958ee985b91",
+    "qa/closure_verification.json": "11cb4e40bd218032cf093a48160b46b4362015968a412029d839a44118e329c1",
+    "study/verify_delivery.py": "909785023cdd5ca78df390abd6cc700d5b329cfb62bfdeb8e083a576b5b672a0",
+    "qa/browser_checks_47046111868.json": "084ec2ec6c5f65914c8924d0a1545bf1fdf17e240c123beadbbbe12474c4b5d5"
   },
   "qa": {
     "python_tests": 22,
     "python_status": "PASS",
     "deterministic_html": "PASS",
     "links_against_pinned_main": "EXISTENCE_VERIFIED",
-    "browser_attempt": "BLOCKED_MISSING_CHROMIUM_BINARY",
-    "desktop_checked": false,
-    "mobile_checked": false,
+    "browser_attempt": "PASS_RUN_47046111868_ARCHIVED_O1_ONLY",
+    "desktop_checked": true,
+    "mobile_checked": true,
     "recovery_diagnostic_tests": 8,
-    "pr31_initial_ci": "PASS_RUN_46348962254"
+    "pr31_initial_ci": "PASS_RUN_46348962254",
+    "keyboard_first_focus_checked": true,
+    "tap_traversal_checked": false,
+    "study_private_browser": "BLOCKED"
   },
   "charts": [
     {
@@ -77,15 +84,15 @@
       "uncertainty": "Descriptivo O1 sin intervalo; el medoid de tres es un registro sin marcas positivas, ausencia visual no confirmada.",
       "alt_text": "Una barra proporcional muestra 378 frente a 3 episodios. El grupo de tres no prueba un estilo.",
       "rights_status": "DATA_ONLY",
-      "desktop_checked": false,
-      "mobile_checked": false,
+      "desktop_checked": true,
+      "mobile_checked": true,
       "adversarial": true
     }
   ],
   "limitations": [
     "PR20 borrador no fusionado; derivados principales no localizados en head; no todas las 43 huellas verificadas",
     "No nuevos ajustes, no métricas de PR20 incorporadas; comprobación de integridad no aprobación",
-    "QA de render y lector pendientes; sin imágenes; no se altera laboratorio ni atlas"
+    "HTML de auditoría O1 verificado en navegador; HTML privado y lector fuera de la verificación; sin imágenes de obras; no se altera laboratorio/atlas."
   ],
   "recovery": {
     "status": "PARTIAL_FROM_PINNED_HTML_ONLY",
@@ -104,5 +111,13 @@
     "global_hf02": "PENDING_UNCHANGED",
     "publication": "NOT_SYNCED",
     "note": "El scope O1 y new_real_data_models=0 superiores describen la auditoría histórica; la nueva ruta acotada está registrada por separado."
+  },
+  "closure": {
+    "status": "TECHNICAL_ROUND_COMPLETE_SCIENTIFIC_REVIEW_PENDING",
+    "report": "CLOSURE.md",
+    "verification": "qa/closure_verification.json",
+    "private_source_manifest_preserved": true,
+    "publication": "NOT_SYNCED",
+    "registry_unchanged": true
   }
 }

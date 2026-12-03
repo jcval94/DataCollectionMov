@@ -22,7 +22,7 @@ La prueba original agrupó 381 episodios del anfitrión mediante 12 familias bin
 
 ## QA
 
-Se ejecutaron 14 pruebas Python (incluidas las comprobaciones de derivados archivados y la generación determinista), y se verificaron los destinos de enlaces contra el commit de main. El navegador Playwright no pudo iniciarse: falta el binario real de Chromium bajo el wrapper instalado. No se certifican 360/1280, teclado ni tap, y no se sincroniza el lector. [QA](QA.md).
+Se ejecutaron 14 pruebas Python (incluidas las comprobaciones de derivados archivados y la generación determinista), y se verificaron los destinos de enlaces contra el commit de main. El intento inicial de Playwright no pudo iniciarse por falta de Chromium real. La comprobación posterior del HTML de auditoría O1 (2-12-2026) sí pasó a 360/1280 en Actions, incluida primera pulsación Tab, sin tap de enlaces. El HTML privado no está certificado en navegador y no se sincroniza el lector. [QA](QA.md).
 
 ## Reproducción sin ajustar modelos
 
@@ -58,3 +58,7 @@ No ejecutar `run_continuation.py`: es una corrida monolítica que también reaju
 ## Estudio específico autorizado · 29-11-2026
 
 La decisión de JC permite una ejecución O2 **acotada a BR-09**, programada en [study/PROTOCOL_CORES.md](study/PROTOCOL_CORES.md) antes de calcular. [Reproducción y alcance](study/README.md), [decisión](study/DECISION.json), [manifiesto técnico](study/execution_manifest.json). Se completó el presupuesto de ajustes fijos previsto; la evidencia científica detallada y la visualización se entregan únicamente para revisión privada. No se cambia el estado global de HF-02 ni la integración; se conserva el HTML anterior de auditoría con sólo O1 y metadatos.
+
+## Cierre de esta ronda · 02-12-2026
+
+[Cierre y traspaso](CLOSURE.md): QA de navegador del HTML histórico, verificación de recuperación de entregables privados y límites de reapertura. El mapa consolidado del episodio ya referencia este PR. No reinterpretar el HTML histórico O1 como informe del estudio privado.
