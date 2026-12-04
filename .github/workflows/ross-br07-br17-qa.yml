@@ -3,10 +3,13 @@ on:
   push:
     branches: [qa/ross-br07-br17-browser-2026-12-04]
     paths: ['.github/workflows/ross-br07-br17-qa.yml']
+  pull_request:
+    paths: ['.github/workflows/ross-br07-br17-qa.yml']
 permissions:
   contents: read
 jobs:
   exact-draft-browser:
+    if: github.event_name == 'push' || github.head_ref == 'qa/ross-br07-br17-browser-2026-12-04'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     strategy:
