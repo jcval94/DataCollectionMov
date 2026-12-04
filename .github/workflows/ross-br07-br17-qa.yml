@@ -1,0 +1,149 @@
+name: Bob Ross · exact-draft browser QA
+on:
+  push:
+    branches: [qa/ross-br07-br17-browser-2026-12-04]
+    paths: ['.github/workflows/ross-br07-br17-qa.yml']
+permissions:
+  contents: read
+jobs:
+  exact-draft-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - module: br07
+            sha: baad252d20630b28f2c301fd6fa248c344b96040
+          - module: br17
+            sha: 598af40042ea4e9574f0f95f47fe1f3d54b3eaca
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chromium for Playwright
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Test module in Chromium at 360 and 1280 px
+        env:
+          MODULE: ${{ matrix.module }}
+          PIN: ${{ matrix.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$PIN"
+          python - <<'PY'
+          import csv, hashlib, json, os, threading
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+          from playwright.sync_api import sync_playwright
+          
+          module, pin = os.environ["MODULE"],os.environ["PIN"]
+          artifact=Path(f"discovery_labs/episodes/bob-ross/research/experiments/{module}/index.html")
+          out=Path(os.environ["RUNNER_TEMP"])/"ross-browser"
+          out.mkdir()
+          result={"module":module,"commit":pin,"html_sha256":hashlib.sha256(artifact.read_bytes()).hexdigest(),"checks":[]}
+          server=ThreadingHTTPServer(("127.0.0.1",0),SimpleHTTPRequestHandler)
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          url=base+artifact.as_posix()
+          failures=[]
+          def check(width,name,action):
+              try:
+                  detail=action()
+                  result["checks"].append({"width":width,"check":name,"status":"PASS","detail":detail})
+              except Exception as e:
+                  failures.append(f"{width} {name}: {str(e)[:380]}")
+                  result["checks"].append({"width":width,"check":name,"status":"FAIL","error":str(e)[:380]})
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            result["chromium"]=b.version
+            for width in (360,1280):
+              page=b.new_page(viewport={"width":width,"height":900},has_touch=width==360,accept_downloads=True)
+              errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
+              page.set_default_timeout(3000)
+              def render():
+                  response=page.goto(url)
+                  assert response.status==200,response.status
+                  if module=="br17": page.wait_for_selector("#mosaic button")
+                  assert page.locator("h1").first.is_visible()
+                  assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"),page.evaluate("({width:innerWidth,scroll:document.documentElement.scrollWidth})")
+                  num=page.locator("svg").count()
+                  assert num>=3,num
+                  if module=="br17":
+                      assert page.locator("#mosaic button").count()==403
+                      assert page.locator("#ego circle").count()>1
+                      assert all(page.locator(f"#{k} svg").count()>0 for k in ("br17-representation","br17-motifs","br17-seasons"))
+                  return {"svg":num,"width":page.evaluate("innerWidth")}
+              check(width,"render without page overflow",render)
+              def keyboard():
+                  if module=="br07":
+                      s=page.locator("summary").first
+                      d=page.locator("details").first
+                      initial=d.get_attribute("open") is not None
+                      s.focus();page.keyboard.press("Enter")
+                      assert (d.get_attribute("open") is not None)!=initial
+                  else:
+                      page.select_option("#focus","S01E01")
+                      bt=page.locator('#neighbors button[data-id="S02E10"]')
+                      bt.focus();page.keyboard.press("Enter")
+                      assert "BUSHES" in page.locator("#pair").inner_text()
+                  return "Enter changed the visible panel"
+              check(width,"keyboard activation",keyboard)
+              if width==360:
+                  def touch():
+                      if module=="br07":
+                          d=page.locator("details").first
+                          initial=d.get_attribute("open") is not None
+                          page.locator("summary").first.tap()
+                          assert (d.get_attribute("open") is not None)!=initial
+                      else:
+                          page.select_option("#focus","S01E01")
+                          page.locator('#neighbors button[data-id="S02E10"]').tap()
+                          assert "BUSHES" in page.locator("#pair").inner_text()
+                      return "Chromium touch emulation"
+                  check(width,"touch activation",touch)
+              def download():
+                  sel='a[download][href="pairs.csv"]' if module=="br07" else "#download"
+                  with page.expect_download(timeout=8000) as caught:
+                      page.locator(sel).first.click()
+                  d=caught.value
+                  assert d.suggested_filename.endswith(".csv"),d.suggested_filename
+                  with d.path().open(encoding="utf-8-sig",newline="") as f:
+                      data=list(csv.reader(f))
+                  assert len(data)>1 and len(data[0])>1, data[:1]
+                  return {"filename":d.suggested_filename,"data_rows":len(data)-1,"header":data[0]}
+              check(width,"actual CSV download and parse",download)
+              def atlas():
+                  episode="S07E06" if module=="br07" else "S01E01"
+                  found=page.locator(f'a[href*="atlas/index.html#observation={episode}"]:visible').first
+                  assert found.count()>0
+                  href=found.get_attribute("href")
+                  target=page.context.new_page()
+                  response=target.goto(found.evaluate("(link) => link.href"))
+                  assert response.status==200,response.status
+                  assert target.url.endswith("#observation="+episode),target.url
+                  target.wait_for_selector("#inspector",state="visible")
+                  assert episode in target.locator("#inspector").inner_text(),target.locator("#inspector").inner_text()[:220]
+                  target.close()
+                  return {"href":href,"episode_selected":episode}
+              check(width,"atlas opens exact selected observation",atlas)
+              check(width,"no page JavaScript errors",lambda: not errors or (_ for _ in ()).throw(AssertionError(errors)))
+              page.screenshot(path=str(out/f"{module}-{width}.png"))
+              page.close()
+            b.close()
+          server.shutdown()
+          (out/"results.json").write_text(json.dumps(result,indent=2)+"\n")
+          print(json.dumps(result,indent=2))
+          if failures: raise SystemExit("\n".join(failures))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ross-${{ matrix.module }}-qa
+          path: ${{ runner.temp }}/ross-browser/
+          if-no-files-found: warn
+          retention-days: 14
