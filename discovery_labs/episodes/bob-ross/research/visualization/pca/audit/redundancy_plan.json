@@ -1,0 +1,37 @@
+{
+  "version": "BR09-PCA-redundancy-control-v1",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "question_id": "BR-09",
+  "dataset_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "population": {"reference": 381, "sensitivity": 378, "filter": "GUEST=0", "zero_ids": ["S09E10", "S15E04", "S26E10"]},
+  "excluded": {
+    "BUILDING": "Exact snapshot duplicate of APPLE_FRAME in the historical 60-tag matrix; not a semantic synonym",
+    "PERSON": "Exact snapshot duplicate of FIRE in the historical 60-tag matrix; not a semantic synonym",
+    "LAKES": "Constant zero in the host population",
+    "PORTRAIT": "Constant zero in the host population"
+  },
+  "aggregation": "binary OR, no counts; each retained raw tag belongs to exactly one group or singleton",
+  "groups": {
+    "TREE_ANY": ["TREE", "TREES", "CONIFER", "DECIDUOUS", "PALM_TREES"],
+    "MOUNTAIN_ANY": ["MOUNTAIN", "MOUNTAINS", "SNOWY_MOUNTAIN"],
+    "SNOW_WINTER_ANY": ["SNOW", "WINTER"],
+    "BUILT_ANY": ["STRUCTURE", "CABIN", "BARN", "BRIDGE", "DOCK", "FARM", "FENCE", "LIGHTHOUSE", "MILL", "WINDMILL"],
+    "CLOUD_ANY": ["CLOUDS", "CIRRUS", "CUMULUS"],
+    "FRAME_ANY": ["APPLE_FRAME", "CIRCLE_FRAME", "DOUBLE_OVAL_FRAME", "FLORIDA_FRAME", "FRAMED", "HALF_CIRCLE_FRAME", "HALF_OVAL_FRAME", "OVAL_FRAME", "RECTANGLE_3D_FRAME", "RECTANGULAR_FRAME", "SEASHELL_FRAME", "SPLIT_FRAME", "TOMB_FRAME", "TRIPLE_FRAME", "WINDOW_FRAME", "WOOD_FRAMED"]
+  },
+  "singletons": ["AURORA_BOREALIS", "BEACH", "BOAT", "BUSHES", "CACTUS", "CLIFF", "FIRE", "FLOWERS", "FOG", "GRASS", "HILLS", "LAKE", "MOON", "NIGHT", "OCEAN", "PATH", "RIVER", "ROCKS", "SUN", "WATERFALL", "WAVES"],
+  "variants": [
+    {"id": "reduced_with_frame", "drop": []},
+    {"id": "reduced_without_frame", "drop": ["FRAME_ANY"]}
+  ],
+  "scales": ["centered", "standardized"],
+  "interpretation_limits": [
+    "Broad terrain, vegetation and built-motif groups intentionally lose subtype detail; this is a sensitivity, not a replacement of the 60-label reference.",
+    "SNOWY_MOUNTAIN contributes only to MOUNTAIN_ANY, never to SNOW_WINTER_ANY. Obtain independent snow sensitivity with raw SNOW alone under the historical families separately.",
+    "Groups are disjoint in source flags, not statistically independent: correlations between distinct motifs can be real or annotation-dependent.",
+    "Keep OCEAN, WAVES and BEACH separate; their association is not by itself a deterministic codebook rule.",
+    "No inclusion by score, eigenvalue or appeal. If transformed columns become constant or exact duplicates, freeze exclusions using 381 only; test same columns on 378 and mark noncalculable if scaling becomes undefined.",
+    "Retain rare tags in main analysis; sensitivity excludes prevalence below 5/n or above 1-5/n, defined on 381 and applied consistently."
+  ],
+  "activation": "Requires explicit recorded HF-02 PCA-scope decision and reviewed execution plan. This JSON is not approval."
+}

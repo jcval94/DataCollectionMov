@@ -6,6 +6,10 @@
 
 La [auditoría de las 18 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respuestas acotadas, límites y próximos pasos; incluye el origen del pendiente geográfico BR-02-GEO y del PCA.
 
+## Actualización del 05-12-2026 · cierre de prioridades
+
+[Decisiones, resultados y sensibilidad de autoría](PRIORITY_CLOSURE_2026-12-05.md). BR-16/17: cerrar O1 para el relato actual, sin promover O2. BR-03: O1 descriptivo ejecutado. BR-07: evidencia descriptiva suficiente, interpretación artística condicionada; S29E06 se documenta como discrepancia de autoría y se analiza en sensibilidad. BR-02-GEO concluye su ronda documental; BR-09/PCA conserva auditoría provisional, BR-18/15 siguen bloqueadas. El mapa anterior de ramas y su corte del 03-12 se conserva como procedencia histórica. No se infiere HF-02 ni aprobación científica.
+
 ## Mapa de evidencia: repositorio → revisión → aprobación
 
 | Referencia | Estado verificado | Qué existe y qué no se debe concluir |

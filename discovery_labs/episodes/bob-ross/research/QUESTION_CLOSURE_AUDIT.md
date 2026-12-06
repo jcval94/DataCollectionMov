@@ -6,6 +6,10 @@
 
 El **artefacto canónico** es [QUESTIONS_MASTER.md](../entry_pack/QUESTIONS_MASTER.md), con su espejo [questions_master.json](../entry_pack/questions_master.json). El [registro original](execution_registry.json) y los [resultados iniciales congelados](results/o1_results.json) preservan estados de ejecución; el [mapa de revisión](CURRENT_STATUS.md) explica lo que existe en cada rama. No son cuatro bancos de preguntas. `QUESTION_BANK.md`, los grafos del intake y los handoffs de 14 preguntas son históricos; el banco activo contiene 18 IDs.
 
+## Actualización editorial del 05-12-2026
+
+Consúltese [cierre de prioridades](PRIORITY_CLOSURE_2026-12-05.md). Balance conciliado: **3 líneas cerradas como prioridad** (BR-14, 16, 17; BR-16/17 son O1 acotadas), **1 O1 descriptiva completada** (BR-03), **5 parciales** (BR-02, 05, 07, 08, 09), **6 bloqueadas** (BR-01, 06, 10, 11, 15, 18), **3 pendientes/diferidas** (BR-04, 12, 13). El cuadro del corte 03-12 se conserva como historia; las decisiones de esta actualización prevalecen para priorizar, no cambian la aprobación ni el registro congelado. La cifra 381 indica GUEST=0; la discrepancia documental de S29E06 obliga a evitar atribución individual sin reconciliar créditos.
+
 ## Qué falta para cada pregunta
 
 | ID / pregunta resumida | Balance | Evidencia, límite y siguiente paso |

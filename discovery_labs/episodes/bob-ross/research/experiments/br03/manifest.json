@@ -1,0 +1,12 @@
+{
+  "question_id": "BR-03",
+  "status": "O1_DRAFT",
+  "source_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "protocol_sha256": "2048d82b63df3539733fdaf9cf822efa2d7dc7773ce8ab4a1bad116fd5bb8190",
+  "code_sha256": "dd9b9ad3789407b7c0c03210cb6adf77fcb74ce2d14914de07f01edbe8569ecb",
+  "outputs": {
+    "results.json.gz": "0f383f83a858fa134bbc869f2772441450ba030fc1541c3dc3658ac8920e6dea",
+    "season_era.csv.gz": "b1ac81f816667dfa401eb592831bc3500bd00da362769e9c85e613aa22bb0709",
+    "index.html": "fd4d8fc1e91757209c1f92f3f056b00cbef7b2966adc51eecdd6ec5c622c398f"
+  }
+}
