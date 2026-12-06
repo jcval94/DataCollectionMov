@@ -1,0 +1,3049 @@
+pair,cell,episode,title,zero_record
+arboles--mar,10,S01E01,A WALK IN THE WOODS,False
+arboles--mar,10,S01E02,MT. MCKINLEY,False
+arboles--mar,10,S01E03,EBONY SUNSET,False
+arboles--mar,10,S01E04,WINTER MIST,False
+arboles--mar,10,S01E05,QUIET STREAM,False
+arboles--mar,10,S01E06,WINTER MOON,False
+arboles--mar,10,S01E07,AUTUMN MOUNTAINS,False
+arboles--mar,10,S01E08,PEACEFUL VALLEY,False
+arboles--mar,01,S01E09,SEASCAPE,False
+arboles--mar,10,S01E10,MOUNTAIN LAKE,False
+arboles--mar,10,S01E11,WINTER GLOW,False
+arboles--mar,10,S01E12,SNOWFALL,False
+arboles--mar,10,S01E13,FINAL REFLECTIONS,False
+arboles--mar,10,S02E01,MEADOW LAKE,False
+arboles--mar,10,S02E02,WINTER SUN,False
+arboles--mar,11,S02E03,EBONY SEA,False
+arboles--mar,10,S02E04,SHADES OF GREY,False
+arboles--mar,10,S02E05,AUTUMN SPLENDOR,False
+arboles--mar,10,S02E06,BLACK RIVER,False
+arboles--mar,10,S02E07,BROWN MOUNTAIN,False
+arboles--mar,10,S02E08,REFLECTIONS,False
+arboles--mar,11,S02E09,BLACK & WHITE SEASCAPE,False
+arboles--mar,10,S02E10,LAZY RIVER,False
+arboles--mar,10,S02E11,BLACK WATERFALL,False
+arboles--mar,10,S02E12,MOUNTAIN WATERFALL,False
+arboles--mar,10,S02E13,FINAL GRACE,False
+arboles--mar,10,S03E01,MOUNTAIN RETREAT,False
+arboles--mar,11,S03E02,BLUE MOON,False
+arboles--mar,10,S03E03,BUBBLING STREAM,False
+arboles--mar,10,S03E04,WINTER NIGHT,False
+arboles--mar,10,S03E05,DISTANT HILLS,False
+arboles--mar,10,S03E06,COVERED BRIDGE,False
+arboles--mar,10,S03E07,QUIET INLET,False
+arboles--mar,01,S03E08,NIGHT LIGHT,False
+arboles--mar,10,S03E09,THE OLD MILL,False
+arboles--mar,10,S03E10,CAMPFIRE,False
+arboles--mar,10,S03E11,RUSTIC BARN,False
+arboles--mar,10,S03E12,HIDDEN LAKE,False
+arboles--mar,10,S04E01,PURPLE SPLENDOR,False
+arboles--mar,10,S04E02,TRANQUIL VALLEY,False
+arboles--mar,10,S04E03,MAJESTIC MOUNTAINS,False
+arboles--mar,11,S04E05,EVENING SEASCAPE,False
+arboles--mar,10,S04E06,WARM SUMMER DAY,False
+arboles--mar,10,S04E07,CABIN IN THE WOODS,False
+arboles--mar,10,S04E08,WETLANDS,False
+arboles--mar,10,S04E09,COOL WATERS,False
+arboles--mar,10,S04E10,QUIET WOODS,False
+arboles--mar,10,S04E12,AUTUMN DAYS,False
+arboles--mar,10,S04E13,MOUNTAIN CHALLENGE,False
+arboles--mar,10,S05E01,MOUNTAIN WATERFALL,False
+arboles--mar,10,S05E02,TWILIGHT MEADOW,False
+arboles--mar,10,S05E04,WINTER STILLNESS,False
+arboles--mar,10,S05E05,QUIET POND,False
+arboles--mar,10,S05E07,BUBBLING BROOK,False
+arboles--mar,10,S05E08,ARIZONA SPLENDOR,False
+arboles--mar,10,S05E10,THE WINDMILL,False
+arboles--mar,10,S05E11,AUTUMN GLORY,False
+arboles--mar,10,S05E13,MEADOW STREAM,False
+arboles--mar,10,S06E01,BLUE RIVER,False
+arboles--mar,10,S06E02,NATURE'S EDGE,False
+arboles--mar,10,S06E03,MORNING MIST,False
+arboles--mar,10,S06E04,WHISPERING STREAM,False
+arboles--mar,10,S06E05,SECLUDED FOREST,False
+arboles--mar,10,S06E06,SNOW TRAIL,False
+arboles--mar,10,S06E07,ARCTIC BEAUTY,False
+arboles--mar,10,S06E08,HORIZONS WEST,False
+arboles--mar,10,S06E09,HIGH CHATEAU,False
+arboles--mar,00,S06E10,COUNTRY LIFE,False
+arboles--mar,10,S06E11,WESTERN EXPANSE,False
+arboles--mar,10,S06E12,MARSHLANDS,False
+arboles--mar,10,S06E13,BLAZE OF COLOR,False
+arboles--mar,10,S07E01,WINTER CABIN,False
+arboles--mar,10,S07E02,SECLUDED LAKE,False
+arboles--mar,10,S07E03,EVERGREENS AT SUNSET,False
+arboles--mar,10,S07E04,MOUNTAIN CABIN,False
+arboles--mar,10,S07E06,MISTY WATERFALL,False
+arboles--mar,10,S07E07,BARN AT SUNSET,False
+arboles--mar,10,S07E08,MOUNTAIN SPLENDOR,False
+arboles--mar,10,S07E10,MOUNTAIN GLORY,False
+arboles--mar,10,S07E11,GREY WINTER,False
+arboles--mar,10,S07E12,DOCK SCENE,False
+arboles--mar,10,S07E13,DARK WATERFALL,False
+arboles--mar,10,S08E01,MISTY ROLLING HILLS,False
+arboles--mar,10,S08E02,LAKESIDE CABIN,False
+arboles--mar,10,S08E03,WARM WINTER DAY,False
+arboles--mar,10,S08E04,WATERSIDE WAY,False
+arboles--mar,10,S08E05,HUNTER'S HAVEN,False
+arboles--mar,10,S08E06,BUBBLING MOUNTAIN BROOK,False
+arboles--mar,10,S08E07,WINTER HIDEAWAY,False
+arboles--mar,10,S08E08,FOOT OF THE MOUNTAIN,False
+arboles--mar,10,S08E09,MAJESTIC PINE,False
+arboles--mar,00,S08E10,CACTUS AT SUNSET,False
+arboles--mar,10,S08E12,LONELY RETREAT,False
+arboles--mar,10,S08E13,NORTHERN LIGHTS,False
+arboles--mar,10,S09E01,WINTER EVERGREENS,False
+arboles--mar,01,S09E02,SURF'S UP,False
+arboles--mar,10,S09E03,RED SUNSET,False
+arboles--mar,10,S09E04,MEADOW ROAD,False
+arboles--mar,10,S09E05,WINTER OVAL,False
+arboles--mar,01,S09E06,SECLUDED BEACH,False
+arboles--mar,10,S09E07,FOREST HILLS,False
+arboles--mar,10,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+arboles--mar,10,S09E09,MOUNTAIN PATH,False
+arboles--mar,00,S09E10,COUNTRY CHARM,True
+arboles--mar,10,S09E11,NATURE'S PARADISE,False
+arboles--mar,11,S09E12,MOUNTAIN-BY-THE-SEA,False
+arboles--mar,10,S09E13,MOUNTAIN HIDE-AWAY,False
+arboles--mar,10,S10E01,TOWERING PEAKS,False
+arboles--mar,10,S10E02,CABIN AT SUNSET,False
+arboles--mar,10,S10E03,TWIN FALLS,False
+arboles--mar,10,S10E04,SECLUDED BRIDGE,False
+arboles--mar,01,S10E05,OCEAN BREEZE,False
+arboles--mar,10,S10E06,AUTUMN WOODS,False
+arboles--mar,10,S10E07,WINTER SOLITUDE,False
+arboles--mar,10,S10E08,GOLDEN SUNSET,False
+arboles--mar,01,S10E10,OCEAN SUNSET,False
+arboles--mar,10,S10E11,TRIPLE VIEW,False
+arboles--mar,10,S10E12,WINTER FROST,False
+arboles--mar,10,S10E13,LAKESIDE CABIN,False
+arboles--mar,10,S11E01,MOUNTAIN STREAM,False
+arboles--mar,10,S11E02,COUNTRY CABIN,False
+arboles--mar,10,S11E03,DAISY DELIGHT,False
+arboles--mar,10,S11E04,HIDDEN STREAM,False
+arboles--mar,10,S11E05,TOWERING GLACIER,False
+arboles--mar,10,S11E06,OVAL BARN,False
+arboles--mar,10,S11E07,LAKESIDE PATH,False
+arboles--mar,10,S11E08,SUNSET OVAL,False
+arboles--mar,10,S11E09,WINTER BARN,False
+arboles--mar,01,S11E10,SUNSET OVER THE WAVES,False
+arboles--mar,10,S11E11,GOLDEN GLOW,False
+arboles--mar,10,S11E12,ROADSIDE BARN,False
+arboles--mar,10,S11E13,HAPPY ACCIDENT,False
+arboles--mar,10,S12E01,GOLDEN KNOLL,False
+arboles--mar,10,S12E02,MOUNTAIN REFLECTIONS,False
+arboles--mar,10,S12E03,SECLUDED MOUNTAIN,False
+arboles--mar,10,S12E04,BRIGHT AUTUMN TREES,False
+arboles--mar,01,S12E05,BLACK SEASCAPE,False
+arboles--mar,10,S12E06,STEEP MOUNTAINS,False
+arboles--mar,10,S12E07,QUIET MOUNTAIN RIVER,False
+arboles--mar,10,S12E08,EVENING WATERFALL,False
+arboles--mar,01,S12E09,TROPICAL SEASCAPE,False
+arboles--mar,10,S12E10,MOUNTAIN AT SUNSET,False
+arboles--mar,10,S12E11,SOFT MOUNTAIN GLOW,False
+arboles--mar,10,S12E12,MOUNTAIN IN AN OVAL,False
+arboles--mar,10,S12E13,WINTER MOUNTAIN,False
+arboles--mar,10,S13E01,ROLLING HILLS,False
+arboles--mar,10,S13E02,FROZEN SOLITUDE,False
+arboles--mar,10,S13E03,MEADOW BROOK,False
+arboles--mar,10,S13E04,EVENING AT SUNSET,False
+arboles--mar,10,S13E05,MOUNTAIN VIEW,False
+arboles--mar,10,S13E06,HIDDEN CREEK,False
+arboles--mar,10,S13E07,PEACEFUL HAVEN,False
+arboles--mar,10,S13E08,MOUNTAIN EXHIBITION,False
+arboles--mar,10,S13E09,EMERALD WATERS,False
+arboles--mar,10,S13E10,MOUNTAIN SUMMIT,False
+arboles--mar,10,S13E11,CABIN HIDEAWAY,False
+arboles--mar,11,S13E12,OVAL ESSENCE,False
+arboles--mar,10,S13E13,LOST LAKE,False
+arboles--mar,10,S14E01,DISTANT MOUNTAINS,False
+arboles--mar,10,S14E02,MEADOW BROOK SURPRISE,False
+arboles--mar,10,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+arboles--mar,10,S14E04,SNOWY SOLITUDE,False
+arboles--mar,10,S14E05,MOUNTAIN RIVER,False
+arboles--mar,10,S14E06,GRACEFUL MOUNTAINS,False
+arboles--mar,01,S14E07,WINDY WAVES,False
+arboles--mar,10,S14E08,ON A CLEAR DAY,False
+arboles--mar,10,S14E09,RIVERSIDE ESCAPE OVAL,False
+arboles--mar,10,S14E11,SHADOW POND,False
+arboles--mar,10,S14E12,MISTY FOREST OVAL,False
+arboles--mar,10,S14E13,NATURAL WONDER,False
+arboles--mar,10,S15E01,SPLENDOR OF WINTER,False
+arboles--mar,10,S15E02,COLORS OF NATURE,False
+arboles--mar,10,S15E03,GRANDPA'S BARN,False
+arboles--mar,00,S15E04,PEACEFUL REFLECTIONS,True
+arboles--mar,10,S15E05,HIDDEN WINTER MOON OVAL,False
+arboles--mar,01,S15E06,WAVES OF WONDER,False
+arboles--mar,10,S15E07,CABIN BY THE POND,False
+arboles--mar,10,S15E08,FALL STREAM,False
+arboles--mar,10,S15E09,CHRISTMAS EVE SNOW,False
+arboles--mar,10,S15E10,FOREST DAWN OVAL,False
+arboles--mar,10,S15E11,PATHWAY TO AUTUMN,False
+arboles--mar,10,S15E12,DEEP FOREST LAKE,False
+arboles--mar,10,S15E13,PEAKS OF MAJESTY,False
+arboles--mar,10,S16E01,TWO SEASONS,False
+arboles--mar,10,S16E02,NESTLED CABIN,False
+arboles--mar,10,S16E03,WINTERTIME DISCOVERY,False
+arboles--mar,10,S16E04,MOUNTAIN MIRAGE,False
+arboles--mar,10,S16E05,DOUBLE OVAL FANTASY,False
+arboles--mar,10,S16E07,DEEP WOODS,False
+arboles--mar,01,S16E08,HIGH TIDE,False
+arboles--mar,10,S16E09,BARN IN SNOW OVAL,False
+arboles--mar,10,S16E11,WATERFALL WONDER,False
+arboles--mar,00,S16E12,MIGHTY MOUNTAIN LAKE,False
+arboles--mar,10,S16E13,WOODED STREAM OVAL,False
+arboles--mar,10,S17E01,GOLDEN MIST OVAL,False
+arboles--mar,10,S17E02,THE OLD HOME PLACE,False
+arboles--mar,10,S17E03,SOOTHING VISTA,False
+arboles--mar,01,S17E04,STORMY SEAS,False
+arboles--mar,10,S17E05,COUNTRY TIME,False
+arboles--mar,10,S17E06,A MILD WINTER'S DAY,False
+arboles--mar,10,S17E07,SPECTACULAR WATERFALL,False
+arboles--mar,10,S17E08,VIEW FROM THE PARK,False
+arboles--mar,10,S17E10,OLD COUNTRY MILL,False
+arboles--mar,10,S17E11,MORNING WALK,False
+arboles--mar,10,S17E12,NATURE'S SPLENDOR,False
+arboles--mar,10,S18E01,HALF-OVAL VIGNETTE,False
+arboles--mar,10,S18E02,ABSOLUTELY AUTUMN,False
+arboles--mar,10,S18E03,MOUNTAIN SECLUSION,False
+arboles--mar,10,S18E04,CRIMSON OVAL,False
+arboles--mar,10,S18E05,AUTUMN EXHIBITION,False
+arboles--mar,10,S18E06,MAJESTIC PEAKS,False
+arboles--mar,10,S18E07,GOLDEN MORNING MIST,False
+arboles--mar,10,S18E08,WINTER LACE,False
+arboles--mar,01,S18E09,SEASCAPE FANTASY,False
+arboles--mar,10,S18E10,DOUBLE OVAL STREAM,False
+arboles--mar,10,S18E11,ENCHANTED FOREST,False
+arboles--mar,00,S18E12,SOUTHWEST SERENITY,False
+arboles--mar,10,S18E13,RIPPLING WATERS,False
+arboles--mar,10,S19E01,SNOWFALL MAGIC,False
+arboles--mar,10,S19E02,QUIET MOUNTAIN LAKE,False
+arboles--mar,10,S19E03,FINAL EMBERS OF SUNLIGHT,False
+arboles--mar,10,S19E04,SNOWY MORN,False
+arboles--mar,10,S19E05,CAMPER'S HAVEN,False
+arboles--mar,10,S19E06,WATERFALL IN THE WOODS,False
+arboles--mar,10,S19E07,COVERED BRIDGE OVAL,False
+arboles--mar,10,S19E08,SCENIC SECLUSION,False
+arboles--mar,01,S19E09,EBB TIDE,False
+arboles--mar,10,S19E10,AFTER THE RAIN,False
+arboles--mar,10,S19E11,WINTER'S ELEGANCE,False
+arboles--mar,10,S19E12,EVENING'S PEACE,False
+arboles--mar,10,S19E13,VALLEY OF TRANQUILITY,False
+arboles--mar,10,S20E01,MYSTIC MOUNTAIN,False
+arboles--mar,10,S20E02,NEW DAY'S DAWN,False
+arboles--mar,10,S20E03,PASTEL WINTER,False
+arboles--mar,10,S20E04,HAZY DAY,False
+arboles--mar,10,S20E05,DIVINE ELEGANCE,False
+arboles--mar,01,S20E06,CLIFFSIDE,False
+arboles--mar,10,S20E07,AUTUMN FANTASY,False
+arboles--mar,10,S20E08,THE OLD OAK TREE,False
+arboles--mar,10,S20E09,WINTER'S PARADISE,False
+arboles--mar,10,S20E10,DAYS GONE BY,False
+arboles--mar,10,S20E11,CHANGE OF SEASONS,False
+arboles--mar,10,S20E12,HIDDEN DELIGHT,False
+arboles--mar,10,S20E13,DOUBLE TAKE,False
+arboles--mar,10,S21E01,VALLEY VIEW,False
+arboles--mar,10,S21E02,TRANQUIL DAWN,False
+arboles--mar,10,S21E03,ROYAL MAJESTY,False
+arboles--mar,10,S21E04,SERENITY,False
+arboles--mar,10,S21E05,CABIN AT TRAIL'S END,False
+arboles--mar,10,S21E06,MOUNTAIN RHAPSODY,False
+arboles--mar,10,S21E07,WILDERNESS CABIN,False
+arboles--mar,11,S21E08,BY THE SEA,False
+arboles--mar,10,S21E09,INDIAN SUMMER,False
+arboles--mar,10,S21E10,BLUE WINTER,False
+arboles--mar,00,S21E11,DESERT GLOW,False
+arboles--mar,10,S21E12,LONE MOUNTAIN,False
+arboles--mar,01,S21E13,FLORIDA'S GLORY,False
+arboles--mar,10,S22E01,AUTUMN IMAGES,False
+arboles--mar,10,S22E02,HINT OF SPRINGTIME,False
+arboles--mar,10,S22E03,AROUND THE BEND,False
+arboles--mar,10,S22E04,COUNTRYSIDE OVAL,False
+arboles--mar,10,S22E05,RUSSET WINTER,False
+arboles--mar,10,S22E06,PURPLE HAZE,False
+arboles--mar,10,S22E07,DIMENSIONS,False
+arboles--mar,10,S22E08,DEEP WILDERNESS HOME,False
+arboles--mar,10,S22E09,HAVEN IN THE VALLEY,False
+arboles--mar,10,S22E10,WINTERTIME BLUES,False
+arboles--mar,01,S22E11,PASTEL SEASCAPE,False
+arboles--mar,10,S22E12,COUNTRY CREEK,False
+arboles--mar,10,S22E13,SILENT FOREST,False
+arboles--mar,10,S23E01,FROSTY WINTER MORN,False
+arboles--mar,10,S23E02,FOREST EDGE,False
+arboles--mar,10,S23E03,MOUNTAIN RIDGE LAKE,False
+arboles--mar,10,S23E04,REFLECTIONS OF GOLD,False
+arboles--mar,10,S23E05,QUIET COVE,False
+arboles--mar,10,S23E06,RIVER'S PEACE,False
+arboles--mar,10,S23E07,AT DAWN'S LIGHT,False
+arboles--mar,10,S23E08,VALLEY WATERFALL,False
+arboles--mar,10,S23E09,TOWARD DAY'S END,False
+arboles--mar,10,S23E10,FALLS IN THE GLEN,False
+arboles--mar,10,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+arboles--mar,01,S23E12,CRIMSON TIDE,False
+arboles--mar,10,S23E13,WINTER BLISS,False
+arboles--mar,10,S24E01,GRAY MOUNTAIN,False
+arboles--mar,10,S24E02,WAYSIDE POND,False
+arboles--mar,10,S24E03,TETON WINTER,False
+arboles--mar,10,S24E04,LITTLE HOME IN THE MEADOW,False
+arboles--mar,10,S24E05,A PRETTY AUTUMN DAY,False
+arboles--mar,10,S24E06,MIRRORED IMAGES,False
+arboles--mar,10,S24E07,BACK COUNTRY,False
+arboles--mar,10,S24E08,GRACEFUL WATERFALL,False
+arboles--mar,01,S24E10,ROWBOAT ON THE BEACH,False
+arboles--mar,10,S24E11,PORTRAIT OF WINTER,False
+arboles--mar,10,S24E12,THE FOOTBRIDGE,False
+arboles--mar,10,S24E13,SNOWBOUND CABIN,False
+arboles--mar,10,S25E01,HIDE-A-WAY COVE,False
+arboles--mar,10,S25E02,ENCHANTED FALLS OVAL,False
+arboles--mar,10,S25E03,NOT QUITE SPRING,False
+arboles--mar,10,S25E04,SPLASHES OF AUTUMN,False
+arboles--mar,10,S25E06,ORIENTAL FALLS,False
+arboles--mar,10,S25E07,AUTUMN PALETTE,False
+arboles--mar,10,S25E08,CYPRESS SWAMP,False
+arboles--mar,10,S25E09,DOWNSTREAM VIEW,False
+arboles--mar,01,S25E10,JUST BEFORE THE STORM,False
+arboles--mar,10,S25E11,FISHERMAN'S PARADISE,False
+arboles--mar,00,S25E12,DESERT HUES,False
+arboles--mar,10,S25E13,THE PROPERTY LINE,False
+arboles--mar,10,S26E01,IN THE STILLNESS OF MORNING,False
+arboles--mar,10,S26E02,DELIGHTFUL MEADOW HOME,False
+arboles--mar,10,S26E03,FIRST SNOW,False
+arboles--mar,10,S26E04,LAKE IN THE VALLEY,False
+arboles--mar,10,S26E05,TRACE OF SPRING,False
+arboles--mar,10,S26E06,ARCTIC WINTER DAY,False
+arboles--mar,10,S26E07,SNOW BIRCH,False
+arboles--mar,10,S26E08,EARLY AUTUMN,False
+arboles--mar,10,S26E09,TRANQUIL WOODED STREAM,False
+arboles--mar,00,S26E10,PURPLE MOUNTAIN RANGE,True
+arboles--mar,01,S26E11,STORM'S A COMIN',False
+arboles--mar,10,S26E12,SUNSET AGLOW,False
+arboles--mar,10,S26E13,EVENING AT THE FALLS,False
+arboles--mar,10,S27E01,TWILIGHT BEAUTY,False
+arboles--mar,10,S27E02,ANGLER'S HAVEN,False
+arboles--mar,10,S27E03,RUSTIC WINTER WOODS,False
+arboles--mar,10,S27E04,WILDERNESS FALLS,False
+arboles--mar,10,S27E05,WINTER AT THE FARM,False
+arboles--mar,10,S27E06,DAISIES AT DAWN,False
+arboles--mar,10,S27E07,SPECTACULAR VIEW,False
+arboles--mar,10,S27E08,DAYBREAK,False
+arboles--mar,01,S27E09,ISLAND PARADISE,False
+arboles--mar,10,S27E11,SPLENDOR OF A SNOWY WHITE,False
+arboles--mar,10,S27E12,FOREST RIVER,False
+arboles--mar,10,S27E13,GOLDEN GLOW OF MORNING,False
+arboles--mar,10,S28E01,FISHERMAN'S TRAIL,False
+arboles--mar,10,S28E02,TO A WARM WINTER,False
+arboles--mar,10,S28E03,UNDER PASTEL SKIES,False
+arboles--mar,10,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+arboles--mar,10,S28E05,MAGIC OF FALL,False
+arboles--mar,10,S28E06,GLACIER LAKE,False
+arboles--mar,10,S28E07,THE OLD WEATHERED BARN,False
+arboles--mar,10,S28E08,DEEP FOREST FALLS,False
+arboles--mar,10,S28E09,WINTER'S GRACE,False
+arboles--mar,10,S28E10,SPLENDOR OF AUTUMN,False
+arboles--mar,01,S28E11,TRANQUIL SEAS,False
+arboles--mar,10,S28E12,MOUNTAIN SERENITY,False
+arboles--mar,10,S28E13,HOME BEFORE NIGHTFALL,False
+arboles--mar,10,S29E01,ISLAND IN THE WILDERNESS,False
+arboles--mar,10,S29E02,AUTUMN OVAL,False
+arboles--mar,10,S29E03,SEASONAL PROGRESSION,False
+arboles--mar,10,S29E04,LIGHT AT THE SUMMIT,False
+arboles--mar,10,S29E05,COUNTRYSIDE BARN,False
+arboles--mar,10,S29E06,MOUNTAIN LAKE FALLS,False
+arboles--mar,10,S29E07,CYPRESS CREEK,False
+arboles--mar,10,S29E08,TRAPPER'S CABIN,False
+arboles--mar,01,S29E09,STORM ON THE HORIZON,False
+arboles--mar,10,S29E11,PERFECT WINTER'S DAY,False
+arboles--mar,10,S29E12,AURORA'S DANCE,False
+arboles--mar,10,S29E13,THE WOODMAN'S RETREAT,False
+arboles--mar,10,S30E01,BABBLING BROOK,False
+arboles--mar,10,S30E02,WOODGRAIN VIEW,False
+arboles--mar,10,S30E03,WINTER'S PEACE,False
+arboles--mar,10,S30E04,WILDERNESS TRAIL,False
+arboles--mar,10,S30E05,COPPER WINTER,False
+arboles--mar,10,S30E06,MISTY FOOTHILLS,False
+arboles--mar,10,S30E07,THROUGH THE WINDOW,False
+arboles--mar,10,S30E08,HOME IN THE VALLEY,False
+arboles--mar,01,S30E10,SEASIDE HARMONY,False
+arboles--mar,10,S30E11,COLD SPRING DAY,False
+arboles--mar,10,S30E12,EVENING'S GLOW,False
+arboles--mar,10,S30E13,BLUE RIDGE FALLS,False
+arboles--mar,10,S31E01,REFLECTIONS OF CALM,False
+arboles--mar,10,S31E02,BEFORE THE SNOWFALL,False
+arboles--mar,10,S31E03,WINDING STREAM,False
+arboles--mar,10,S31E04,TRANQUILITY COVE,False
+arboles--mar,10,S31E05,CABIN IN THE HOLLOW,False
+arboles--mar,10,S31E06,VIEW FROM CLEAR CREEK,False
+arboles--mar,10,S31E07,BRIDGE TO AUTUMN,False
+arboles--mar,10,S31E08,TRAIL'S END,False
+arboles--mar,10,S31E09,EVERGREEN VALLEY,False
+arboles--mar,01,S31E10,BALMY BEACH,False
+arboles--mar,10,S31E12,IN THE MIDST OF WINTER,False
+arboles--mar,10,S31E13,WILDERNESS DAY,False
+montanas--lagos,00,S01E01,A WALK IN THE WOODS,False
+montanas--lagos,10,S01E02,MT. MCKINLEY,False
+montanas--lagos,10,S01E03,EBONY SUNSET,False
+montanas--lagos,11,S01E04,WINTER MIST,False
+montanas--lagos,00,S01E05,QUIET STREAM,False
+montanas--lagos,11,S01E06,WINTER MOON,False
+montanas--lagos,11,S01E07,AUTUMN MOUNTAINS,False
+montanas--lagos,11,S01E08,PEACEFUL VALLEY,False
+montanas--lagos,00,S01E09,SEASCAPE,False
+montanas--lagos,11,S01E10,MOUNTAIN LAKE,False
+montanas--lagos,01,S01E11,WINTER GLOW,False
+montanas--lagos,11,S01E12,SNOWFALL,False
+montanas--lagos,10,S01E13,FINAL REFLECTIONS,False
+montanas--lagos,11,S02E01,MEADOW LAKE,False
+montanas--lagos,01,S02E02,WINTER SUN,False
+montanas--lagos,00,S02E03,EBONY SEA,False
+montanas--lagos,11,S02E04,SHADES OF GREY,False
+montanas--lagos,01,S02E05,AUTUMN SPLENDOR,False
+montanas--lagos,00,S02E06,BLACK RIVER,False
+montanas--lagos,11,S02E07,BROWN MOUNTAIN,False
+montanas--lagos,11,S02E08,REFLECTIONS,False
+montanas--lagos,00,S02E09,BLACK & WHITE SEASCAPE,False
+montanas--lagos,00,S02E10,LAZY RIVER,False
+montanas--lagos,00,S02E11,BLACK WATERFALL,False
+montanas--lagos,11,S02E12,MOUNTAIN WATERFALL,False
+montanas--lagos,11,S02E13,FINAL GRACE,False
+montanas--lagos,11,S03E01,MOUNTAIN RETREAT,False
+montanas--lagos,00,S03E02,BLUE MOON,False
+montanas--lagos,00,S03E03,BUBBLING STREAM,False
+montanas--lagos,00,S03E04,WINTER NIGHT,False
+montanas--lagos,11,S03E05,DISTANT HILLS,False
+montanas--lagos,00,S03E06,COVERED BRIDGE,False
+montanas--lagos,11,S03E07,QUIET INLET,False
+montanas--lagos,00,S03E08,NIGHT LIGHT,False
+montanas--lagos,00,S03E09,THE OLD MILL,False
+montanas--lagos,01,S03E10,CAMPFIRE,False
+montanas--lagos,01,S03E11,RUSTIC BARN,False
+montanas--lagos,11,S03E12,HIDDEN LAKE,False
+montanas--lagos,01,S04E01,PURPLE SPLENDOR,False
+montanas--lagos,11,S04E02,TRANQUIL VALLEY,False
+montanas--lagos,10,S04E03,MAJESTIC MOUNTAINS,False
+montanas--lagos,00,S04E05,EVENING SEASCAPE,False
+montanas--lagos,01,S04E06,WARM SUMMER DAY,False
+montanas--lagos,00,S04E07,CABIN IN THE WOODS,False
+montanas--lagos,01,S04E08,WETLANDS,False
+montanas--lagos,11,S04E09,COOL WATERS,False
+montanas--lagos,00,S04E10,QUIET WOODS,False
+montanas--lagos,01,S04E12,AUTUMN DAYS,False
+montanas--lagos,11,S04E13,MOUNTAIN CHALLENGE,False
+montanas--lagos,11,S05E01,MOUNTAIN WATERFALL,False
+montanas--lagos,01,S05E02,TWILIGHT MEADOW,False
+montanas--lagos,01,S05E04,WINTER STILLNESS,False
+montanas--lagos,01,S05E05,QUIET POND,False
+montanas--lagos,00,S05E07,BUBBLING BROOK,False
+montanas--lagos,10,S05E08,ARIZONA SPLENDOR,False
+montanas--lagos,00,S05E10,THE WINDMILL,False
+montanas--lagos,11,S05E11,AUTUMN GLORY,False
+montanas--lagos,00,S05E13,MEADOW STREAM,False
+montanas--lagos,00,S06E01,BLUE RIVER,False
+montanas--lagos,01,S06E02,NATURE'S EDGE,False
+montanas--lagos,11,S06E03,MORNING MIST,False
+montanas--lagos,00,S06E04,WHISPERING STREAM,False
+montanas--lagos,00,S06E05,SECLUDED FOREST,False
+montanas--lagos,00,S06E06,SNOW TRAIL,False
+montanas--lagos,10,S06E07,ARCTIC BEAUTY,False
+montanas--lagos,11,S06E08,HORIZONS WEST,False
+montanas--lagos,00,S06E09,HIGH CHATEAU,False
+montanas--lagos,00,S06E10,COUNTRY LIFE,False
+montanas--lagos,10,S06E11,WESTERN EXPANSE,False
+montanas--lagos,01,S06E12,MARSHLANDS,False
+montanas--lagos,00,S06E13,BLAZE OF COLOR,False
+montanas--lagos,00,S07E01,WINTER CABIN,False
+montanas--lagos,01,S07E02,SECLUDED LAKE,False
+montanas--lagos,00,S07E03,EVERGREENS AT SUNSET,False
+montanas--lagos,10,S07E04,MOUNTAIN CABIN,False
+montanas--lagos,01,S07E06,MISTY WATERFALL,False
+montanas--lagos,00,S07E07,BARN AT SUNSET,False
+montanas--lagos,10,S07E08,MOUNTAIN SPLENDOR,False
+montanas--lagos,10,S07E10,MOUNTAIN GLORY,False
+montanas--lagos,01,S07E11,GREY WINTER,False
+montanas--lagos,01,S07E12,DOCK SCENE,False
+montanas--lagos,00,S07E13,DARK WATERFALL,False
+montanas--lagos,10,S08E01,MISTY ROLLING HILLS,False
+montanas--lagos,01,S08E02,LAKESIDE CABIN,False
+montanas--lagos,00,S08E03,WARM WINTER DAY,False
+montanas--lagos,01,S08E04,WATERSIDE WAY,False
+montanas--lagos,00,S08E05,HUNTER'S HAVEN,False
+montanas--lagos,10,S08E06,BUBBLING MOUNTAIN BROOK,False
+montanas--lagos,00,S08E07,WINTER HIDEAWAY,False
+montanas--lagos,10,S08E08,FOOT OF THE MOUNTAIN,False
+montanas--lagos,00,S08E09,MAJESTIC PINE,False
+montanas--lagos,00,S08E10,CACTUS AT SUNSET,False
+montanas--lagos,00,S08E12,LONELY RETREAT,False
+montanas--lagos,11,S08E13,NORTHERN LIGHTS,False
+montanas--lagos,10,S09E01,WINTER EVERGREENS,False
+montanas--lagos,00,S09E02,SURF'S UP,False
+montanas--lagos,01,S09E03,RED SUNSET,False
+montanas--lagos,10,S09E04,MEADOW ROAD,False
+montanas--lagos,10,S09E05,WINTER OVAL,False
+montanas--lagos,00,S09E06,SECLUDED BEACH,False
+montanas--lagos,10,S09E07,FOREST HILLS,False
+montanas--lagos,10,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+montanas--lagos,10,S09E09,MOUNTAIN PATH,False
+montanas--lagos,00,S09E10,COUNTRY CHARM,True
+montanas--lagos,10,S09E11,NATURE'S PARADISE,False
+montanas--lagos,10,S09E12,MOUNTAIN-BY-THE-SEA,False
+montanas--lagos,10,S09E13,MOUNTAIN HIDE-AWAY,False
+montanas--lagos,11,S10E01,TOWERING PEAKS,False
+montanas--lagos,00,S10E02,CABIN AT SUNSET,False
+montanas--lagos,00,S10E03,TWIN FALLS,False
+montanas--lagos,00,S10E04,SECLUDED BRIDGE,False
+montanas--lagos,00,S10E05,OCEAN BREEZE,False
+montanas--lagos,11,S10E06,AUTUMN WOODS,False
+montanas--lagos,00,S10E07,WINTER SOLITUDE,False
+montanas--lagos,01,S10E08,GOLDEN SUNSET,False
+montanas--lagos,00,S10E10,OCEAN SUNSET,False
+montanas--lagos,10,S10E11,TRIPLE VIEW,False
+montanas--lagos,10,S10E12,WINTER FROST,False
+montanas--lagos,01,S10E13,LAKESIDE CABIN,False
+montanas--lagos,10,S11E01,MOUNTAIN STREAM,False
+montanas--lagos,00,S11E02,COUNTRY CABIN,False
+montanas--lagos,00,S11E03,DAISY DELIGHT,False
+montanas--lagos,00,S11E04,HIDDEN STREAM,False
+montanas--lagos,10,S11E05,TOWERING GLACIER,False
+montanas--lagos,00,S11E06,OVAL BARN,False
+montanas--lagos,01,S11E07,LAKESIDE PATH,False
+montanas--lagos,11,S11E08,SUNSET OVAL,False
+montanas--lagos,00,S11E09,WINTER BARN,False
+montanas--lagos,00,S11E10,SUNSET OVER THE WAVES,False
+montanas--lagos,01,S11E11,GOLDEN GLOW,False
+montanas--lagos,01,S11E12,ROADSIDE BARN,False
+montanas--lagos,00,S11E13,HAPPY ACCIDENT,False
+montanas--lagos,00,S12E01,GOLDEN KNOLL,False
+montanas--lagos,10,S12E02,MOUNTAIN REFLECTIONS,False
+montanas--lagos,11,S12E03,SECLUDED MOUNTAIN,False
+montanas--lagos,00,S12E04,BRIGHT AUTUMN TREES,False
+montanas--lagos,00,S12E05,BLACK SEASCAPE,False
+montanas--lagos,11,S12E06,STEEP MOUNTAINS,False
+montanas--lagos,10,S12E07,QUIET MOUNTAIN RIVER,False
+montanas--lagos,00,S12E08,EVENING WATERFALL,False
+montanas--lagos,00,S12E09,TROPICAL SEASCAPE,False
+montanas--lagos,10,S12E10,MOUNTAIN AT SUNSET,False
+montanas--lagos,10,S12E11,SOFT MOUNTAIN GLOW,False
+montanas--lagos,10,S12E12,MOUNTAIN IN AN OVAL,False
+montanas--lagos,10,S12E13,WINTER MOUNTAIN,False
+montanas--lagos,01,S13E01,ROLLING HILLS,False
+montanas--lagos,11,S13E02,FROZEN SOLITUDE,False
+montanas--lagos,10,S13E03,MEADOW BROOK,False
+montanas--lagos,00,S13E04,EVENING AT SUNSET,False
+montanas--lagos,10,S13E05,MOUNTAIN VIEW,False
+montanas--lagos,00,S13E06,HIDDEN CREEK,False
+montanas--lagos,00,S13E07,PEACEFUL HAVEN,False
+montanas--lagos,10,S13E08,MOUNTAIN EXHIBITION,False
+montanas--lagos,01,S13E09,EMERALD WATERS,False
+montanas--lagos,10,S13E10,MOUNTAIN SUMMIT,False
+montanas--lagos,11,S13E11,CABIN HIDEAWAY,False
+montanas--lagos,00,S13E12,OVAL ESSENCE,False
+montanas--lagos,11,S13E13,LOST LAKE,False
+montanas--lagos,11,S14E01,DISTANT MOUNTAINS,False
+montanas--lagos,00,S14E02,MEADOW BROOK SURPRISE,False
+montanas--lagos,10,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+montanas--lagos,00,S14E04,SNOWY SOLITUDE,False
+montanas--lagos,10,S14E05,MOUNTAIN RIVER,False
+montanas--lagos,10,S14E06,GRACEFUL MOUNTAINS,False
+montanas--lagos,00,S14E07,WINDY WAVES,False
+montanas--lagos,10,S14E08,ON A CLEAR DAY,False
+montanas--lagos,00,S14E09,RIVERSIDE ESCAPE OVAL,False
+montanas--lagos,01,S14E11,SHADOW POND,False
+montanas--lagos,00,S14E12,MISTY FOREST OVAL,False
+montanas--lagos,11,S14E13,NATURAL WONDER,False
+montanas--lagos,00,S15E01,SPLENDOR OF WINTER,False
+montanas--lagos,00,S15E02,COLORS OF NATURE,False
+montanas--lagos,00,S15E03,GRANDPA'S BARN,False
+montanas--lagos,00,S15E04,PEACEFUL REFLECTIONS,True
+montanas--lagos,11,S15E05,HIDDEN WINTER MOON OVAL,False
+montanas--lagos,00,S15E06,WAVES OF WONDER,False
+montanas--lagos,01,S15E07,CABIN BY THE POND,False
+montanas--lagos,10,S15E08,FALL STREAM,False
+montanas--lagos,10,S15E09,CHRISTMAS EVE SNOW,False
+montanas--lagos,00,S15E10,FOREST DAWN OVAL,False
+montanas--lagos,00,S15E11,PATHWAY TO AUTUMN,False
+montanas--lagos,01,S15E12,DEEP FOREST LAKE,False
+montanas--lagos,11,S15E13,PEAKS OF MAJESTY,False
+montanas--lagos,11,S16E01,TWO SEASONS,False
+montanas--lagos,00,S16E02,NESTLED CABIN,False
+montanas--lagos,00,S16E03,WINTERTIME DISCOVERY,False
+montanas--lagos,00,S16E04,MOUNTAIN MIRAGE,False
+montanas--lagos,11,S16E05,DOUBLE OVAL FANTASY,False
+montanas--lagos,00,S16E07,DEEP WOODS,False
+montanas--lagos,00,S16E08,HIGH TIDE,False
+montanas--lagos,00,S16E09,BARN IN SNOW OVAL,False
+montanas--lagos,00,S16E11,WATERFALL WONDER,False
+montanas--lagos,11,S16E12,MIGHTY MOUNTAIN LAKE,False
+montanas--lagos,00,S16E13,WOODED STREAM OVAL,False
+montanas--lagos,00,S17E01,GOLDEN MIST OVAL,False
+montanas--lagos,00,S17E02,THE OLD HOME PLACE,False
+montanas--lagos,11,S17E03,SOOTHING VISTA,False
+montanas--lagos,00,S17E04,STORMY SEAS,False
+montanas--lagos,01,S17E05,COUNTRY TIME,False
+montanas--lagos,00,S17E06,A MILD WINTER'S DAY,False
+montanas--lagos,10,S17E07,SPECTACULAR WATERFALL,False
+montanas--lagos,01,S17E08,VIEW FROM THE PARK,False
+montanas--lagos,00,S17E10,OLD COUNTRY MILL,False
+montanas--lagos,00,S17E11,MORNING WALK,False
+montanas--lagos,10,S17E12,NATURE'S SPLENDOR,False
+montanas--lagos,11,S18E01,HALF-OVAL VIGNETTE,False
+montanas--lagos,00,S18E02,ABSOLUTELY AUTUMN,False
+montanas--lagos,10,S18E03,MOUNTAIN SECLUSION,False
+montanas--lagos,00,S18E04,CRIMSON OVAL,False
+montanas--lagos,01,S18E05,AUTUMN EXHIBITION,False
+montanas--lagos,11,S18E06,MAJESTIC PEAKS,False
+montanas--lagos,00,S18E07,GOLDEN MORNING MIST,False
+montanas--lagos,01,S18E08,WINTER LACE,False
+montanas--lagos,00,S18E09,SEASCAPE FANTASY,False
+montanas--lagos,00,S18E10,DOUBLE OVAL STREAM,False
+montanas--lagos,00,S18E11,ENCHANTED FOREST,False
+montanas--lagos,10,S18E12,SOUTHWEST SERENITY,False
+montanas--lagos,00,S18E13,RIPPLING WATERS,False
+montanas--lagos,00,S19E01,SNOWFALL MAGIC,False
+montanas--lagos,11,S19E02,QUIET MOUNTAIN LAKE,False
+montanas--lagos,00,S19E03,FINAL EMBERS OF SUNLIGHT,False
+montanas--lagos,00,S19E04,SNOWY MORN,False
+montanas--lagos,11,S19E05,CAMPER'S HAVEN,False
+montanas--lagos,00,S19E06,WATERFALL IN THE WOODS,False
+montanas--lagos,00,S19E07,COVERED BRIDGE OVAL,False
+montanas--lagos,10,S19E08,SCENIC SECLUSION,False
+montanas--lagos,00,S19E09,EBB TIDE,False
+montanas--lagos,00,S19E10,AFTER THE RAIN,False
+montanas--lagos,01,S19E11,WINTER'S ELEGANCE,False
+montanas--lagos,00,S19E12,EVENING'S PEACE,False
+montanas--lagos,10,S19E13,VALLEY OF TRANQUILITY,False
+montanas--lagos,11,S20E01,MYSTIC MOUNTAIN,False
+montanas--lagos,00,S20E02,NEW DAY'S DAWN,False
+montanas--lagos,10,S20E03,PASTEL WINTER,False
+montanas--lagos,00,S20E04,HAZY DAY,False
+montanas--lagos,11,S20E05,DIVINE ELEGANCE,False
+montanas--lagos,00,S20E06,CLIFFSIDE,False
+montanas--lagos,10,S20E07,AUTUMN FANTASY,False
+montanas--lagos,00,S20E08,THE OLD OAK TREE,False
+montanas--lagos,10,S20E09,WINTER'S PARADISE,False
+montanas--lagos,00,S20E10,DAYS GONE BY,False
+montanas--lagos,10,S20E11,CHANGE OF SEASONS,False
+montanas--lagos,00,S20E12,HIDDEN DELIGHT,False
+montanas--lagos,11,S20E13,DOUBLE TAKE,False
+montanas--lagos,11,S21E01,VALLEY VIEW,False
+montanas--lagos,00,S21E02,TRANQUIL DAWN,False
+montanas--lagos,10,S21E03,ROYAL MAJESTY,False
+montanas--lagos,00,S21E04,SERENITY,False
+montanas--lagos,00,S21E05,CABIN AT TRAIL'S END,False
+montanas--lagos,11,S21E06,MOUNTAIN RHAPSODY,False
+montanas--lagos,01,S21E07,WILDERNESS CABIN,False
+montanas--lagos,00,S21E08,BY THE SEA,False
+montanas--lagos,00,S21E09,INDIAN SUMMER,False
+montanas--lagos,10,S21E10,BLUE WINTER,False
+montanas--lagos,10,S21E11,DESERT GLOW,False
+montanas--lagos,11,S21E12,LONE MOUNTAIN,False
+montanas--lagos,00,S21E13,FLORIDA'S GLORY,False
+montanas--lagos,00,S22E01,AUTUMN IMAGES,False
+montanas--lagos,10,S22E02,HINT OF SPRINGTIME,False
+montanas--lagos,00,S22E03,AROUND THE BEND,False
+montanas--lagos,00,S22E04,COUNTRYSIDE OVAL,False
+montanas--lagos,00,S22E05,RUSSET WINTER,False
+montanas--lagos,00,S22E06,PURPLE HAZE,False
+montanas--lagos,10,S22E07,DIMENSIONS,False
+montanas--lagos,00,S22E08,DEEP WILDERNESS HOME,False
+montanas--lagos,11,S22E09,HAVEN IN THE VALLEY,False
+montanas--lagos,10,S22E10,WINTERTIME BLUES,False
+montanas--lagos,00,S22E11,PASTEL SEASCAPE,False
+montanas--lagos,00,S22E12,COUNTRY CREEK,False
+montanas--lagos,00,S22E13,SILENT FOREST,False
+montanas--lagos,00,S23E01,FROSTY WINTER MORN,False
+montanas--lagos,00,S23E02,FOREST EDGE,False
+montanas--lagos,11,S23E03,MOUNTAIN RIDGE LAKE,False
+montanas--lagos,00,S23E04,REFLECTIONS OF GOLD,False
+montanas--lagos,01,S23E05,QUIET COVE,False
+montanas--lagos,00,S23E06,RIVER'S PEACE,False
+montanas--lagos,01,S23E07,AT DAWN'S LIGHT,False
+montanas--lagos,10,S23E08,VALLEY WATERFALL,False
+montanas--lagos,00,S23E09,TOWARD DAY'S END,False
+montanas--lagos,10,S23E10,FALLS IN THE GLEN,False
+montanas--lagos,01,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+montanas--lagos,00,S23E12,CRIMSON TIDE,False
+montanas--lagos,11,S23E13,WINTER BLISS,False
+montanas--lagos,10,S24E01,GRAY MOUNTAIN,False
+montanas--lagos,01,S24E02,WAYSIDE POND,False
+montanas--lagos,10,S24E03,TETON WINTER,False
+montanas--lagos,00,S24E04,LITTLE HOME IN THE MEADOW,False
+montanas--lagos,10,S24E05,A PRETTY AUTUMN DAY,False
+montanas--lagos,11,S24E06,MIRRORED IMAGES,False
+montanas--lagos,00,S24E07,BACK COUNTRY,False
+montanas--lagos,00,S24E08,GRACEFUL WATERFALL,False
+montanas--lagos,00,S24E10,ROWBOAT ON THE BEACH,False
+montanas--lagos,11,S24E11,PORTRAIT OF WINTER,False
+montanas--lagos,00,S24E12,THE FOOTBRIDGE,False
+montanas--lagos,00,S24E13,SNOWBOUND CABIN,False
+montanas--lagos,11,S25E01,HIDE-A-WAY COVE,False
+montanas--lagos,00,S25E02,ENCHANTED FALLS OVAL,False
+montanas--lagos,11,S25E03,NOT QUITE SPRING,False
+montanas--lagos,01,S25E04,SPLASHES OF AUTUMN,False
+montanas--lagos,00,S25E06,ORIENTAL FALLS,False
+montanas--lagos,01,S25E07,AUTUMN PALETTE,False
+montanas--lagos,01,S25E08,CYPRESS SWAMP,False
+montanas--lagos,00,S25E09,DOWNSTREAM VIEW,False
+montanas--lagos,00,S25E10,JUST BEFORE THE STORM,False
+montanas--lagos,01,S25E11,FISHERMAN'S PARADISE,False
+montanas--lagos,10,S25E12,DESERT HUES,False
+montanas--lagos,00,S25E13,THE PROPERTY LINE,False
+montanas--lagos,00,S26E01,IN THE STILLNESS OF MORNING,False
+montanas--lagos,00,S26E02,DELIGHTFUL MEADOW HOME,False
+montanas--lagos,10,S26E03,FIRST SNOW,False
+montanas--lagos,11,S26E04,LAKE IN THE VALLEY,False
+montanas--lagos,00,S26E05,TRACE OF SPRING,False
+montanas--lagos,11,S26E06,ARCTIC WINTER DAY,False
+montanas--lagos,01,S26E07,SNOW BIRCH,False
+montanas--lagos,11,S26E08,EARLY AUTUMN,False
+montanas--lagos,00,S26E09,TRANQUIL WOODED STREAM,False
+montanas--lagos,00,S26E10,PURPLE MOUNTAIN RANGE,True
+montanas--lagos,00,S26E11,STORM'S A COMIN',False
+montanas--lagos,11,S26E12,SUNSET AGLOW,False
+montanas--lagos,00,S26E13,EVENING AT THE FALLS,False
+montanas--lagos,01,S27E01,TWILIGHT BEAUTY,False
+montanas--lagos,11,S27E02,ANGLER'S HAVEN,False
+montanas--lagos,00,S27E03,RUSTIC WINTER WOODS,False
+montanas--lagos,10,S27E04,WILDERNESS FALLS,False
+montanas--lagos,00,S27E05,WINTER AT THE FARM,False
+montanas--lagos,01,S27E06,DAISIES AT DAWN,False
+montanas--lagos,10,S27E07,SPECTACULAR VIEW,False
+montanas--lagos,00,S27E08,DAYBREAK,False
+montanas--lagos,00,S27E09,ISLAND PARADISE,False
+montanas--lagos,10,S27E11,SPLENDOR OF A SNOWY WHITE,False
+montanas--lagos,00,S27E12,FOREST RIVER,False
+montanas--lagos,01,S27E13,GOLDEN GLOW OF MORNING,False
+montanas--lagos,11,S28E01,FISHERMAN'S TRAIL,False
+montanas--lagos,00,S28E02,TO A WARM WINTER,False
+montanas--lagos,10,S28E03,UNDER PASTEL SKIES,False
+montanas--lagos,00,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+montanas--lagos,00,S28E05,MAGIC OF FALL,False
+montanas--lagos,11,S28E06,GLACIER LAKE,False
+montanas--lagos,00,S28E07,THE OLD WEATHERED BARN,False
+montanas--lagos,00,S28E08,DEEP FOREST FALLS,False
+montanas--lagos,10,S28E09,WINTER'S GRACE,False
+montanas--lagos,01,S28E10,SPLENDOR OF AUTUMN,False
+montanas--lagos,00,S28E11,TRANQUIL SEAS,False
+montanas--lagos,11,S28E12,MOUNTAIN SERENITY,False
+montanas--lagos,00,S28E13,HOME BEFORE NIGHTFALL,False
+montanas--lagos,01,S29E01,ISLAND IN THE WILDERNESS,False
+montanas--lagos,11,S29E02,AUTUMN OVAL,False
+montanas--lagos,11,S29E03,SEASONAL PROGRESSION,False
+montanas--lagos,10,S29E04,LIGHT AT THE SUMMIT,False
+montanas--lagos,00,S29E05,COUNTRYSIDE BARN,False
+montanas--lagos,11,S29E06,MOUNTAIN LAKE FALLS,False
+montanas--lagos,00,S29E07,CYPRESS CREEK,False
+montanas--lagos,11,S29E08,TRAPPER'S CABIN,False
+montanas--lagos,00,S29E09,STORM ON THE HORIZON,False
+montanas--lagos,10,S29E11,PERFECT WINTER'S DAY,False
+montanas--lagos,01,S29E12,AURORA'S DANCE,False
+montanas--lagos,11,S29E13,THE WOODMAN'S RETREAT,False
+montanas--lagos,00,S30E01,BABBLING BROOK,False
+montanas--lagos,11,S30E02,WOODGRAIN VIEW,False
+montanas--lagos,01,S30E03,WINTER'S PEACE,False
+montanas--lagos,00,S30E04,WILDERNESS TRAIL,False
+montanas--lagos,01,S30E05,COPPER WINTER,False
+montanas--lagos,11,S30E06,MISTY FOOTHILLS,False
+montanas--lagos,00,S30E07,THROUGH THE WINDOW,False
+montanas--lagos,01,S30E08,HOME IN THE VALLEY,False
+montanas--lagos,00,S30E10,SEASIDE HARMONY,False
+montanas--lagos,11,S30E11,COLD SPRING DAY,False
+montanas--lagos,00,S30E12,EVENING'S GLOW,False
+montanas--lagos,10,S30E13,BLUE RIDGE FALLS,False
+montanas--lagos,11,S31E01,REFLECTIONS OF CALM,False
+montanas--lagos,00,S31E02,BEFORE THE SNOWFALL,False
+montanas--lagos,00,S31E03,WINDING STREAM,False
+montanas--lagos,01,S31E04,TRANQUILITY COVE,False
+montanas--lagos,00,S31E05,CABIN IN THE HOLLOW,False
+montanas--lagos,10,S31E06,VIEW FROM CLEAR CREEK,False
+montanas--lagos,01,S31E07,BRIDGE TO AUTUMN,False
+montanas--lagos,00,S31E08,TRAIL'S END,False
+montanas--lagos,10,S31E09,EVERGREEN VALLEY,False
+montanas--lagos,00,S31E10,BALMY BEACH,False
+montanas--lagos,00,S31E12,IN THE MIDST OF WINTER,False
+montanas--lagos,10,S31E13,WILDERNESS DAY,False
+montanas--nieve,00,S01E01,A WALK IN THE WOODS,False
+montanas--nieve,11,S01E02,MT. MCKINLEY,False
+montanas--nieve,10,S01E03,EBONY SUNSET,False
+montanas--nieve,11,S01E04,WINTER MIST,False
+montanas--nieve,00,S01E05,QUIET STREAM,False
+montanas--nieve,11,S01E06,WINTER MOON,False
+montanas--nieve,11,S01E07,AUTUMN MOUNTAINS,False
+montanas--nieve,10,S01E08,PEACEFUL VALLEY,False
+montanas--nieve,00,S01E09,SEASCAPE,False
+montanas--nieve,10,S01E10,MOUNTAIN LAKE,False
+montanas--nieve,00,S01E11,WINTER GLOW,False
+montanas--nieve,11,S01E12,SNOWFALL,False
+montanas--nieve,11,S01E13,FINAL REFLECTIONS,False
+montanas--nieve,11,S02E01,MEADOW LAKE,False
+montanas--nieve,01,S02E02,WINTER SUN,False
+montanas--nieve,00,S02E03,EBONY SEA,False
+montanas--nieve,11,S02E04,SHADES OF GREY,False
+montanas--nieve,00,S02E05,AUTUMN SPLENDOR,False
+montanas--nieve,00,S02E06,BLACK RIVER,False
+montanas--nieve,10,S02E07,BROWN MOUNTAIN,False
+montanas--nieve,11,S02E08,REFLECTIONS,False
+montanas--nieve,00,S02E09,BLACK & WHITE SEASCAPE,False
+montanas--nieve,00,S02E10,LAZY RIVER,False
+montanas--nieve,00,S02E11,BLACK WATERFALL,False
+montanas--nieve,11,S02E12,MOUNTAIN WATERFALL,False
+montanas--nieve,11,S02E13,FINAL GRACE,False
+montanas--nieve,10,S03E01,MOUNTAIN RETREAT,False
+montanas--nieve,00,S03E02,BLUE MOON,False
+montanas--nieve,00,S03E03,BUBBLING STREAM,False
+montanas--nieve,01,S03E04,WINTER NIGHT,False
+montanas--nieve,10,S03E05,DISTANT HILLS,False
+montanas--nieve,00,S03E06,COVERED BRIDGE,False
+montanas--nieve,10,S03E07,QUIET INLET,False
+montanas--nieve,00,S03E08,NIGHT LIGHT,False
+montanas--nieve,00,S03E09,THE OLD MILL,False
+montanas--nieve,00,S03E10,CAMPFIRE,False
+montanas--nieve,00,S03E11,RUSTIC BARN,False
+montanas--nieve,10,S03E12,HIDDEN LAKE,False
+montanas--nieve,01,S04E01,PURPLE SPLENDOR,False
+montanas--nieve,10,S04E02,TRANQUIL VALLEY,False
+montanas--nieve,11,S04E03,MAJESTIC MOUNTAINS,False
+montanas--nieve,00,S04E05,EVENING SEASCAPE,False
+montanas--nieve,00,S04E06,WARM SUMMER DAY,False
+montanas--nieve,00,S04E07,CABIN IN THE WOODS,False
+montanas--nieve,00,S04E08,WETLANDS,False
+montanas--nieve,11,S04E09,COOL WATERS,False
+montanas--nieve,00,S04E10,QUIET WOODS,False
+montanas--nieve,00,S04E12,AUTUMN DAYS,False
+montanas--nieve,11,S04E13,MOUNTAIN CHALLENGE,False
+montanas--nieve,11,S05E01,MOUNTAIN WATERFALL,False
+montanas--nieve,00,S05E02,TWILIGHT MEADOW,False
+montanas--nieve,01,S05E04,WINTER STILLNESS,False
+montanas--nieve,00,S05E05,QUIET POND,False
+montanas--nieve,00,S05E07,BUBBLING BROOK,False
+montanas--nieve,10,S05E08,ARIZONA SPLENDOR,False
+montanas--nieve,00,S05E10,THE WINDMILL,False
+montanas--nieve,11,S05E11,AUTUMN GLORY,False
+montanas--nieve,00,S05E13,MEADOW STREAM,False
+montanas--nieve,00,S06E01,BLUE RIVER,False
+montanas--nieve,00,S06E02,NATURE'S EDGE,False
+montanas--nieve,11,S06E03,MORNING MIST,False
+montanas--nieve,00,S06E04,WHISPERING STREAM,False
+montanas--nieve,00,S06E05,SECLUDED FOREST,False
+montanas--nieve,01,S06E06,SNOW TRAIL,False
+montanas--nieve,11,S06E07,ARCTIC BEAUTY,False
+montanas--nieve,11,S06E08,HORIZONS WEST,False
+montanas--nieve,00,S06E09,HIGH CHATEAU,False
+montanas--nieve,00,S06E10,COUNTRY LIFE,False
+montanas--nieve,10,S06E11,WESTERN EXPANSE,False
+montanas--nieve,00,S06E12,MARSHLANDS,False
+montanas--nieve,00,S06E13,BLAZE OF COLOR,False
+montanas--nieve,01,S07E01,WINTER CABIN,False
+montanas--nieve,00,S07E02,SECLUDED LAKE,False
+montanas--nieve,00,S07E03,EVERGREENS AT SUNSET,False
+montanas--nieve,11,S07E04,MOUNTAIN CABIN,False
+montanas--nieve,00,S07E06,MISTY WATERFALL,False
+montanas--nieve,01,S07E07,BARN AT SUNSET,False
+montanas--nieve,11,S07E08,MOUNTAIN SPLENDOR,False
+montanas--nieve,11,S07E10,MOUNTAIN GLORY,False
+montanas--nieve,01,S07E11,GREY WINTER,False
+montanas--nieve,00,S07E12,DOCK SCENE,False
+montanas--nieve,00,S07E13,DARK WATERFALL,False
+montanas--nieve,10,S08E01,MISTY ROLLING HILLS,False
+montanas--nieve,00,S08E02,LAKESIDE CABIN,False
+montanas--nieve,01,S08E03,WARM WINTER DAY,False
+montanas--nieve,00,S08E04,WATERSIDE WAY,False
+montanas--nieve,00,S08E05,HUNTER'S HAVEN,False
+montanas--nieve,10,S08E06,BUBBLING MOUNTAIN BROOK,False
+montanas--nieve,01,S08E07,WINTER HIDEAWAY,False
+montanas--nieve,11,S08E08,FOOT OF THE MOUNTAIN,False
+montanas--nieve,00,S08E09,MAJESTIC PINE,False
+montanas--nieve,00,S08E10,CACTUS AT SUNSET,False
+montanas--nieve,01,S08E12,LONELY RETREAT,False
+montanas--nieve,11,S08E13,NORTHERN LIGHTS,False
+montanas--nieve,11,S09E01,WINTER EVERGREENS,False
+montanas--nieve,00,S09E02,SURF'S UP,False
+montanas--nieve,00,S09E03,RED SUNSET,False
+montanas--nieve,11,S09E04,MEADOW ROAD,False
+montanas--nieve,11,S09E05,WINTER OVAL,False
+montanas--nieve,00,S09E06,SECLUDED BEACH,False
+montanas--nieve,11,S09E07,FOREST HILLS,False
+montanas--nieve,10,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+montanas--nieve,11,S09E09,MOUNTAIN PATH,False
+montanas--nieve,00,S09E10,COUNTRY CHARM,True
+montanas--nieve,10,S09E11,NATURE'S PARADISE,False
+montanas--nieve,11,S09E12,MOUNTAIN-BY-THE-SEA,False
+montanas--nieve,11,S09E13,MOUNTAIN HIDE-AWAY,False
+montanas--nieve,11,S10E01,TOWERING PEAKS,False
+montanas--nieve,00,S10E02,CABIN AT SUNSET,False
+montanas--nieve,00,S10E03,TWIN FALLS,False
+montanas--nieve,00,S10E04,SECLUDED BRIDGE,False
+montanas--nieve,00,S10E05,OCEAN BREEZE,False
+montanas--nieve,11,S10E06,AUTUMN WOODS,False
+montanas--nieve,01,S10E07,WINTER SOLITUDE,False
+montanas--nieve,01,S10E08,GOLDEN SUNSET,False
+montanas--nieve,00,S10E10,OCEAN SUNSET,False
+montanas--nieve,11,S10E11,TRIPLE VIEW,False
+montanas--nieve,11,S10E12,WINTER FROST,False
+montanas--nieve,00,S10E13,LAKESIDE CABIN,False
+montanas--nieve,11,S11E01,MOUNTAIN STREAM,False
+montanas--nieve,01,S11E02,COUNTRY CABIN,False
+montanas--nieve,00,S11E03,DAISY DELIGHT,False
+montanas--nieve,00,S11E04,HIDDEN STREAM,False
+montanas--nieve,11,S11E05,TOWERING GLACIER,False
+montanas--nieve,01,S11E06,OVAL BARN,False
+montanas--nieve,00,S11E07,LAKESIDE PATH,False
+montanas--nieve,11,S11E08,SUNSET OVAL,False
+montanas--nieve,01,S11E09,WINTER BARN,False
+montanas--nieve,00,S11E10,SUNSET OVER THE WAVES,False
+montanas--nieve,01,S11E11,GOLDEN GLOW,False
+montanas--nieve,00,S11E12,ROADSIDE BARN,False
+montanas--nieve,00,S11E13,HAPPY ACCIDENT,False
+montanas--nieve,00,S12E01,GOLDEN KNOLL,False
+montanas--nieve,11,S12E02,MOUNTAIN REFLECTIONS,False
+montanas--nieve,10,S12E03,SECLUDED MOUNTAIN,False
+montanas--nieve,00,S12E04,BRIGHT AUTUMN TREES,False
+montanas--nieve,00,S12E05,BLACK SEASCAPE,False
+montanas--nieve,10,S12E06,STEEP MOUNTAINS,False
+montanas--nieve,11,S12E07,QUIET MOUNTAIN RIVER,False
+montanas--nieve,00,S12E08,EVENING WATERFALL,False
+montanas--nieve,00,S12E09,TROPICAL SEASCAPE,False
+montanas--nieve,11,S12E10,MOUNTAIN AT SUNSET,False
+montanas--nieve,11,S12E11,SOFT MOUNTAIN GLOW,False
+montanas--nieve,10,S12E12,MOUNTAIN IN AN OVAL,False
+montanas--nieve,11,S12E13,WINTER MOUNTAIN,False
+montanas--nieve,00,S13E01,ROLLING HILLS,False
+montanas--nieve,11,S13E02,FROZEN SOLITUDE,False
+montanas--nieve,10,S13E03,MEADOW BROOK,False
+montanas--nieve,00,S13E04,EVENING AT SUNSET,False
+montanas--nieve,10,S13E05,MOUNTAIN VIEW,False
+montanas--nieve,00,S13E06,HIDDEN CREEK,False
+montanas--nieve,00,S13E07,PEACEFUL HAVEN,False
+montanas--nieve,11,S13E08,MOUNTAIN EXHIBITION,False
+montanas--nieve,00,S13E09,EMERALD WATERS,False
+montanas--nieve,11,S13E10,MOUNTAIN SUMMIT,False
+montanas--nieve,11,S13E11,CABIN HIDEAWAY,False
+montanas--nieve,00,S13E12,OVAL ESSENCE,False
+montanas--nieve,11,S13E13,LOST LAKE,False
+montanas--nieve,11,S14E01,DISTANT MOUNTAINS,False
+montanas--nieve,00,S14E02,MEADOW BROOK SURPRISE,False
+montanas--nieve,10,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+montanas--nieve,01,S14E04,SNOWY SOLITUDE,False
+montanas--nieve,10,S14E05,MOUNTAIN RIVER,False
+montanas--nieve,11,S14E06,GRACEFUL MOUNTAINS,False
+montanas--nieve,00,S14E07,WINDY WAVES,False
+montanas--nieve,11,S14E08,ON A CLEAR DAY,False
+montanas--nieve,00,S14E09,RIVERSIDE ESCAPE OVAL,False
+montanas--nieve,00,S14E11,SHADOW POND,False
+montanas--nieve,00,S14E12,MISTY FOREST OVAL,False
+montanas--nieve,11,S14E13,NATURAL WONDER,False
+montanas--nieve,01,S15E01,SPLENDOR OF WINTER,False
+montanas--nieve,00,S15E02,COLORS OF NATURE,False
+montanas--nieve,00,S15E03,GRANDPA'S BARN,False
+montanas--nieve,00,S15E04,PEACEFUL REFLECTIONS,True
+montanas--nieve,11,S15E05,HIDDEN WINTER MOON OVAL,False
+montanas--nieve,00,S15E06,WAVES OF WONDER,False
+montanas--nieve,00,S15E07,CABIN BY THE POND,False
+montanas--nieve,10,S15E08,FALL STREAM,False
+montanas--nieve,11,S15E09,CHRISTMAS EVE SNOW,False
+montanas--nieve,00,S15E10,FOREST DAWN OVAL,False
+montanas--nieve,00,S15E11,PATHWAY TO AUTUMN,False
+montanas--nieve,00,S15E12,DEEP FOREST LAKE,False
+montanas--nieve,10,S15E13,PEAKS OF MAJESTY,False
+montanas--nieve,11,S16E01,TWO SEASONS,False
+montanas--nieve,00,S16E02,NESTLED CABIN,False
+montanas--nieve,01,S16E03,WINTERTIME DISCOVERY,False
+montanas--nieve,01,S16E04,MOUNTAIN MIRAGE,False
+montanas--nieve,11,S16E05,DOUBLE OVAL FANTASY,False
+montanas--nieve,00,S16E07,DEEP WOODS,False
+montanas--nieve,00,S16E08,HIGH TIDE,False
+montanas--nieve,01,S16E09,BARN IN SNOW OVAL,False
+montanas--nieve,00,S16E11,WATERFALL WONDER,False
+montanas--nieve,11,S16E12,MIGHTY MOUNTAIN LAKE,False
+montanas--nieve,00,S16E13,WOODED STREAM OVAL,False
+montanas--nieve,00,S17E01,GOLDEN MIST OVAL,False
+montanas--nieve,00,S17E02,THE OLD HOME PLACE,False
+montanas--nieve,10,S17E03,SOOTHING VISTA,False
+montanas--nieve,00,S17E04,STORMY SEAS,False
+montanas--nieve,00,S17E05,COUNTRY TIME,False
+montanas--nieve,01,S17E06,A MILD WINTER'S DAY,False
+montanas--nieve,10,S17E07,SPECTACULAR WATERFALL,False
+montanas--nieve,00,S17E08,VIEW FROM THE PARK,False
+montanas--nieve,00,S17E10,OLD COUNTRY MILL,False
+montanas--nieve,00,S17E11,MORNING WALK,False
+montanas--nieve,11,S17E12,NATURE'S SPLENDOR,False
+montanas--nieve,10,S18E01,HALF-OVAL VIGNETTE,False
+montanas--nieve,00,S18E02,ABSOLUTELY AUTUMN,False
+montanas--nieve,11,S18E03,MOUNTAIN SECLUSION,False
+montanas--nieve,00,S18E04,CRIMSON OVAL,False
+montanas--nieve,00,S18E05,AUTUMN EXHIBITION,False
+montanas--nieve,11,S18E06,MAJESTIC PEAKS,False
+montanas--nieve,00,S18E07,GOLDEN MORNING MIST,False
+montanas--nieve,01,S18E08,WINTER LACE,False
+montanas--nieve,00,S18E09,SEASCAPE FANTASY,False
+montanas--nieve,00,S18E10,DOUBLE OVAL STREAM,False
+montanas--nieve,00,S18E11,ENCHANTED FOREST,False
+montanas--nieve,10,S18E12,SOUTHWEST SERENITY,False
+montanas--nieve,00,S18E13,RIPPLING WATERS,False
+montanas--nieve,01,S19E01,SNOWFALL MAGIC,False
+montanas--nieve,10,S19E02,QUIET MOUNTAIN LAKE,False
+montanas--nieve,00,S19E03,FINAL EMBERS OF SUNLIGHT,False
+montanas--nieve,01,S19E04,SNOWY MORN,False
+montanas--nieve,10,S19E05,CAMPER'S HAVEN,False
+montanas--nieve,00,S19E06,WATERFALL IN THE WOODS,False
+montanas--nieve,01,S19E07,COVERED BRIDGE OVAL,False
+montanas--nieve,10,S19E08,SCENIC SECLUSION,False
+montanas--nieve,00,S19E09,EBB TIDE,False
+montanas--nieve,00,S19E10,AFTER THE RAIN,False
+montanas--nieve,01,S19E11,WINTER'S ELEGANCE,False
+montanas--nieve,01,S19E12,EVENING'S PEACE,False
+montanas--nieve,11,S19E13,VALLEY OF TRANQUILITY,False
+montanas--nieve,11,S20E01,MYSTIC MOUNTAIN,False
+montanas--nieve,00,S20E02,NEW DAY'S DAWN,False
+montanas--nieve,11,S20E03,PASTEL WINTER,False
+montanas--nieve,00,S20E04,HAZY DAY,False
+montanas--nieve,11,S20E05,DIVINE ELEGANCE,False
+montanas--nieve,00,S20E06,CLIFFSIDE,False
+montanas--nieve,11,S20E07,AUTUMN FANTASY,False
+montanas--nieve,00,S20E08,THE OLD OAK TREE,False
+montanas--nieve,11,S20E09,WINTER'S PARADISE,False
+montanas--nieve,00,S20E10,DAYS GONE BY,False
+montanas--nieve,11,S20E11,CHANGE OF SEASONS,False
+montanas--nieve,00,S20E12,HIDDEN DELIGHT,False
+montanas--nieve,11,S20E13,DOUBLE TAKE,False
+montanas--nieve,11,S21E01,VALLEY VIEW,False
+montanas--nieve,00,S21E02,TRANQUIL DAWN,False
+montanas--nieve,11,S21E03,ROYAL MAJESTY,False
+montanas--nieve,00,S21E04,SERENITY,False
+montanas--nieve,00,S21E05,CABIN AT TRAIL'S END,False
+montanas--nieve,11,S21E06,MOUNTAIN RHAPSODY,False
+montanas--nieve,00,S21E07,WILDERNESS CABIN,False
+montanas--nieve,00,S21E08,BY THE SEA,False
+montanas--nieve,00,S21E09,INDIAN SUMMER,False
+montanas--nieve,11,S21E10,BLUE WINTER,False
+montanas--nieve,10,S21E11,DESERT GLOW,False
+montanas--nieve,11,S21E12,LONE MOUNTAIN,False
+montanas--nieve,00,S21E13,FLORIDA'S GLORY,False
+montanas--nieve,00,S22E01,AUTUMN IMAGES,False
+montanas--nieve,11,S22E02,HINT OF SPRINGTIME,False
+montanas--nieve,00,S22E03,AROUND THE BEND,False
+montanas--nieve,00,S22E04,COUNTRYSIDE OVAL,False
+montanas--nieve,01,S22E05,RUSSET WINTER,False
+montanas--nieve,00,S22E06,PURPLE HAZE,False
+montanas--nieve,11,S22E07,DIMENSIONS,False
+montanas--nieve,00,S22E08,DEEP WILDERNESS HOME,False
+montanas--nieve,11,S22E09,HAVEN IN THE VALLEY,False
+montanas--nieve,11,S22E10,WINTERTIME BLUES,False
+montanas--nieve,00,S22E11,PASTEL SEASCAPE,False
+montanas--nieve,00,S22E12,COUNTRY CREEK,False
+montanas--nieve,00,S22E13,SILENT FOREST,False
+montanas--nieve,01,S23E01,FROSTY WINTER MORN,False
+montanas--nieve,00,S23E02,FOREST EDGE,False
+montanas--nieve,10,S23E03,MOUNTAIN RIDGE LAKE,False
+montanas--nieve,01,S23E04,REFLECTIONS OF GOLD,False
+montanas--nieve,00,S23E05,QUIET COVE,False
+montanas--nieve,00,S23E06,RIVER'S PEACE,False
+montanas--nieve,00,S23E07,AT DAWN'S LIGHT,False
+montanas--nieve,11,S23E08,VALLEY WATERFALL,False
+montanas--nieve,00,S23E09,TOWARD DAY'S END,False
+montanas--nieve,10,S23E10,FALLS IN THE GLEN,False
+montanas--nieve,01,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+montanas--nieve,00,S23E12,CRIMSON TIDE,False
+montanas--nieve,11,S23E13,WINTER BLISS,False
+montanas--nieve,11,S24E01,GRAY MOUNTAIN,False
+montanas--nieve,00,S24E02,WAYSIDE POND,False
+montanas--nieve,11,S24E03,TETON WINTER,False
+montanas--nieve,00,S24E04,LITTLE HOME IN THE MEADOW,False
+montanas--nieve,11,S24E05,A PRETTY AUTUMN DAY,False
+montanas--nieve,10,S24E06,MIRRORED IMAGES,False
+montanas--nieve,00,S24E07,BACK COUNTRY,False
+montanas--nieve,00,S24E08,GRACEFUL WATERFALL,False
+montanas--nieve,00,S24E10,ROWBOAT ON THE BEACH,False
+montanas--nieve,11,S24E11,PORTRAIT OF WINTER,False
+montanas--nieve,00,S24E12,THE FOOTBRIDGE,False
+montanas--nieve,01,S24E13,SNOWBOUND CABIN,False
+montanas--nieve,11,S25E01,HIDE-A-WAY COVE,False
+montanas--nieve,00,S25E02,ENCHANTED FALLS OVAL,False
+montanas--nieve,11,S25E03,NOT QUITE SPRING,False
+montanas--nieve,00,S25E04,SPLASHES OF AUTUMN,False
+montanas--nieve,00,S25E06,ORIENTAL FALLS,False
+montanas--nieve,00,S25E07,AUTUMN PALETTE,False
+montanas--nieve,00,S25E08,CYPRESS SWAMP,False
+montanas--nieve,00,S25E09,DOWNSTREAM VIEW,False
+montanas--nieve,00,S25E10,JUST BEFORE THE STORM,False
+montanas--nieve,00,S25E11,FISHERMAN'S PARADISE,False
+montanas--nieve,10,S25E12,DESERT HUES,False
+montanas--nieve,01,S25E13,THE PROPERTY LINE,False
+montanas--nieve,00,S26E01,IN THE STILLNESS OF MORNING,False
+montanas--nieve,00,S26E02,DELIGHTFUL MEADOW HOME,False
+montanas--nieve,11,S26E03,FIRST SNOW,False
+montanas--nieve,11,S26E04,LAKE IN THE VALLEY,False
+montanas--nieve,00,S26E05,TRACE OF SPRING,False
+montanas--nieve,11,S26E06,ARCTIC WINTER DAY,False
+montanas--nieve,01,S26E07,SNOW BIRCH,False
+montanas--nieve,10,S26E08,EARLY AUTUMN,False
+montanas--nieve,00,S26E09,TRANQUIL WOODED STREAM,False
+montanas--nieve,00,S26E10,PURPLE MOUNTAIN RANGE,True
+montanas--nieve,00,S26E11,STORM'S A COMIN',False
+montanas--nieve,10,S26E12,SUNSET AGLOW,False
+montanas--nieve,00,S26E13,EVENING AT THE FALLS,False
+montanas--nieve,00,S27E01,TWILIGHT BEAUTY,False
+montanas--nieve,11,S27E02,ANGLER'S HAVEN,False
+montanas--nieve,01,S27E03,RUSTIC WINTER WOODS,False
+montanas--nieve,10,S27E04,WILDERNESS FALLS,False
+montanas--nieve,01,S27E05,WINTER AT THE FARM,False
+montanas--nieve,00,S27E06,DAISIES AT DAWN,False
+montanas--nieve,10,S27E07,SPECTACULAR VIEW,False
+montanas--nieve,01,S27E08,DAYBREAK,False
+montanas--nieve,00,S27E09,ISLAND PARADISE,False
+montanas--nieve,11,S27E11,SPLENDOR OF A SNOWY WHITE,False
+montanas--nieve,00,S27E12,FOREST RIVER,False
+montanas--nieve,00,S27E13,GOLDEN GLOW OF MORNING,False
+montanas--nieve,11,S28E01,FISHERMAN'S TRAIL,False
+montanas--nieve,01,S28E02,TO A WARM WINTER,False
+montanas--nieve,11,S28E03,UNDER PASTEL SKIES,False
+montanas--nieve,00,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+montanas--nieve,00,S28E05,MAGIC OF FALL,False
+montanas--nieve,11,S28E06,GLACIER LAKE,False
+montanas--nieve,00,S28E07,THE OLD WEATHERED BARN,False
+montanas--nieve,00,S28E08,DEEP FOREST FALLS,False
+montanas--nieve,11,S28E09,WINTER'S GRACE,False
+montanas--nieve,00,S28E10,SPLENDOR OF AUTUMN,False
+montanas--nieve,00,S28E11,TRANQUIL SEAS,False
+montanas--nieve,11,S28E12,MOUNTAIN SERENITY,False
+montanas--nieve,00,S28E13,HOME BEFORE NIGHTFALL,False
+montanas--nieve,00,S29E01,ISLAND IN THE WILDERNESS,False
+montanas--nieve,10,S29E02,AUTUMN OVAL,False
+montanas--nieve,11,S29E03,SEASONAL PROGRESSION,False
+montanas--nieve,10,S29E04,LIGHT AT THE SUMMIT,False
+montanas--nieve,00,S29E05,COUNTRYSIDE BARN,False
+montanas--nieve,11,S29E06,MOUNTAIN LAKE FALLS,False
+montanas--nieve,00,S29E07,CYPRESS CREEK,False
+montanas--nieve,10,S29E08,TRAPPER'S CABIN,False
+montanas--nieve,00,S29E09,STORM ON THE HORIZON,False
+montanas--nieve,11,S29E11,PERFECT WINTER'S DAY,False
+montanas--nieve,01,S29E12,AURORA'S DANCE,False
+montanas--nieve,11,S29E13,THE WOODMAN'S RETREAT,False
+montanas--nieve,00,S30E01,BABBLING BROOK,False
+montanas--nieve,11,S30E02,WOODGRAIN VIEW,False
+montanas--nieve,00,S30E03,WINTER'S PEACE,False
+montanas--nieve,00,S30E04,WILDERNESS TRAIL,False
+montanas--nieve,00,S30E05,COPPER WINTER,False
+montanas--nieve,10,S30E06,MISTY FOOTHILLS,False
+montanas--nieve,01,S30E07,THROUGH THE WINDOW,False
+montanas--nieve,00,S30E08,HOME IN THE VALLEY,False
+montanas--nieve,00,S30E10,SEASIDE HARMONY,False
+montanas--nieve,11,S30E11,COLD SPRING DAY,False
+montanas--nieve,00,S30E12,EVENING'S GLOW,False
+montanas--nieve,10,S30E13,BLUE RIDGE FALLS,False
+montanas--nieve,10,S31E01,REFLECTIONS OF CALM,False
+montanas--nieve,00,S31E02,BEFORE THE SNOWFALL,False
+montanas--nieve,00,S31E03,WINDING STREAM,False
+montanas--nieve,00,S31E04,TRANQUILITY COVE,False
+montanas--nieve,01,S31E05,CABIN IN THE HOLLOW,False
+montanas--nieve,10,S31E06,VIEW FROM CLEAR CREEK,False
+montanas--nieve,00,S31E07,BRIDGE TO AUTUMN,False
+montanas--nieve,00,S31E08,TRAIL'S END,False
+montanas--nieve,11,S31E09,EVERGREEN VALLEY,False
+montanas--nieve,00,S31E10,BALMY BEACH,False
+montanas--nieve,01,S31E12,IN THE MIDST OF WINTER,False
+montanas--nieve,10,S31E13,WILDERNESS DAY,False
+lagos--rios,01,S01E01,A WALK IN THE WOODS,False
+lagos--rios,00,S01E02,MT. MCKINLEY,False
+lagos--rios,00,S01E03,EBONY SUNSET,False
+lagos--rios,10,S01E04,WINTER MIST,False
+lagos--rios,01,S01E05,QUIET STREAM,False
+lagos--rios,10,S01E06,WINTER MOON,False
+lagos--rios,10,S01E07,AUTUMN MOUNTAINS,False
+lagos--rios,10,S01E08,PEACEFUL VALLEY,False
+lagos--rios,00,S01E09,SEASCAPE,False
+lagos--rios,10,S01E10,MOUNTAIN LAKE,False
+lagos--rios,10,S01E11,WINTER GLOW,False
+lagos--rios,10,S01E12,SNOWFALL,False
+lagos--rios,00,S01E13,FINAL REFLECTIONS,False
+lagos--rios,10,S02E01,MEADOW LAKE,False
+lagos--rios,10,S02E02,WINTER SUN,False
+lagos--rios,00,S02E03,EBONY SEA,False
+lagos--rios,10,S02E04,SHADES OF GREY,False
+lagos--rios,10,S02E05,AUTUMN SPLENDOR,False
+lagos--rios,01,S02E06,BLACK RIVER,False
+lagos--rios,10,S02E07,BROWN MOUNTAIN,False
+lagos--rios,10,S02E08,REFLECTIONS,False
+lagos--rios,00,S02E09,BLACK & WHITE SEASCAPE,False
+lagos--rios,01,S02E10,LAZY RIVER,False
+lagos--rios,01,S02E11,BLACK WATERFALL,False
+lagos--rios,10,S02E12,MOUNTAIN WATERFALL,False
+lagos--rios,10,S02E13,FINAL GRACE,False
+lagos--rios,10,S03E01,MOUNTAIN RETREAT,False
+lagos--rios,00,S03E02,BLUE MOON,False
+lagos--rios,01,S03E03,BUBBLING STREAM,False
+lagos--rios,00,S03E04,WINTER NIGHT,False
+lagos--rios,10,S03E05,DISTANT HILLS,False
+lagos--rios,00,S03E06,COVERED BRIDGE,False
+lagos--rios,10,S03E07,QUIET INLET,False
+lagos--rios,00,S03E08,NIGHT LIGHT,False
+lagos--rios,01,S03E09,THE OLD MILL,False
+lagos--rios,10,S03E10,CAMPFIRE,False
+lagos--rios,10,S03E11,RUSTIC BARN,False
+lagos--rios,10,S03E12,HIDDEN LAKE,False
+lagos--rios,10,S04E01,PURPLE SPLENDOR,False
+lagos--rios,10,S04E02,TRANQUIL VALLEY,False
+lagos--rios,00,S04E03,MAJESTIC MOUNTAINS,False
+lagos--rios,00,S04E05,EVENING SEASCAPE,False
+lagos--rios,10,S04E06,WARM SUMMER DAY,False
+lagos--rios,00,S04E07,CABIN IN THE WOODS,False
+lagos--rios,10,S04E08,WETLANDS,False
+lagos--rios,10,S04E09,COOL WATERS,False
+lagos--rios,01,S04E10,QUIET WOODS,False
+lagos--rios,10,S04E12,AUTUMN DAYS,False
+lagos--rios,10,S04E13,MOUNTAIN CHALLENGE,False
+lagos--rios,10,S05E01,MOUNTAIN WATERFALL,False
+lagos--rios,10,S05E02,TWILIGHT MEADOW,False
+lagos--rios,10,S05E04,WINTER STILLNESS,False
+lagos--rios,10,S05E05,QUIET POND,False
+lagos--rios,01,S05E07,BUBBLING BROOK,False
+lagos--rios,01,S05E08,ARIZONA SPLENDOR,False
+lagos--rios,00,S05E10,THE WINDMILL,False
+lagos--rios,10,S05E11,AUTUMN GLORY,False
+lagos--rios,01,S05E13,MEADOW STREAM,False
+lagos--rios,01,S06E01,BLUE RIVER,False
+lagos--rios,10,S06E02,NATURE'S EDGE,False
+lagos--rios,10,S06E03,MORNING MIST,False
+lagos--rios,01,S06E04,WHISPERING STREAM,False
+lagos--rios,01,S06E05,SECLUDED FOREST,False
+lagos--rios,00,S06E06,SNOW TRAIL,False
+lagos--rios,01,S06E07,ARCTIC BEAUTY,False
+lagos--rios,10,S06E08,HORIZONS WEST,False
+lagos--rios,00,S06E09,HIGH CHATEAU,False
+lagos--rios,00,S06E10,COUNTRY LIFE,False
+lagos--rios,01,S06E11,WESTERN EXPANSE,False
+lagos--rios,10,S06E12,MARSHLANDS,False
+lagos--rios,01,S06E13,BLAZE OF COLOR,False
+lagos--rios,00,S07E01,WINTER CABIN,False
+lagos--rios,10,S07E02,SECLUDED LAKE,False
+lagos--rios,01,S07E03,EVERGREENS AT SUNSET,False
+lagos--rios,01,S07E04,MOUNTAIN CABIN,False
+lagos--rios,11,S07E06,MISTY WATERFALL,False
+lagos--rios,00,S07E07,BARN AT SUNSET,False
+lagos--rios,01,S07E08,MOUNTAIN SPLENDOR,False
+lagos--rios,00,S07E10,MOUNTAIN GLORY,False
+lagos--rios,10,S07E11,GREY WINTER,False
+lagos--rios,10,S07E12,DOCK SCENE,False
+lagos--rios,01,S07E13,DARK WATERFALL,False
+lagos--rios,00,S08E01,MISTY ROLLING HILLS,False
+lagos--rios,10,S08E02,LAKESIDE CABIN,False
+lagos--rios,00,S08E03,WARM WINTER DAY,False
+lagos--rios,10,S08E04,WATERSIDE WAY,False
+lagos--rios,01,S08E05,HUNTER'S HAVEN,False
+lagos--rios,01,S08E06,BUBBLING MOUNTAIN BROOK,False
+lagos--rios,00,S08E07,WINTER HIDEAWAY,False
+lagos--rios,01,S08E08,FOOT OF THE MOUNTAIN,False
+lagos--rios,00,S08E09,MAJESTIC PINE,False
+lagos--rios,00,S08E10,CACTUS AT SUNSET,False
+lagos--rios,00,S08E12,LONELY RETREAT,False
+lagos--rios,10,S08E13,NORTHERN LIGHTS,False
+lagos--rios,00,S09E01,WINTER EVERGREENS,False
+lagos--rios,00,S09E02,SURF'S UP,False
+lagos--rios,10,S09E03,RED SUNSET,False
+lagos--rios,00,S09E04,MEADOW ROAD,False
+lagos--rios,01,S09E05,WINTER OVAL,False
+lagos--rios,00,S09E06,SECLUDED BEACH,False
+lagos--rios,01,S09E07,FOREST HILLS,False
+lagos--rios,00,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+lagos--rios,01,S09E09,MOUNTAIN PATH,False
+lagos--rios,00,S09E10,COUNTRY CHARM,True
+lagos--rios,01,S09E11,NATURE'S PARADISE,False
+lagos--rios,00,S09E12,MOUNTAIN-BY-THE-SEA,False
+lagos--rios,01,S09E13,MOUNTAIN HIDE-AWAY,False
+lagos--rios,10,S10E01,TOWERING PEAKS,False
+lagos--rios,00,S10E02,CABIN AT SUNSET,False
+lagos--rios,01,S10E03,TWIN FALLS,False
+lagos--rios,01,S10E04,SECLUDED BRIDGE,False
+lagos--rios,00,S10E05,OCEAN BREEZE,False
+lagos--rios,10,S10E06,AUTUMN WOODS,False
+lagos--rios,00,S10E07,WINTER SOLITUDE,False
+lagos--rios,10,S10E08,GOLDEN SUNSET,False
+lagos--rios,00,S10E10,OCEAN SUNSET,False
+lagos--rios,00,S10E11,TRIPLE VIEW,False
+lagos--rios,00,S10E12,WINTER FROST,False
+lagos--rios,10,S10E13,LAKESIDE CABIN,False
+lagos--rios,01,S11E01,MOUNTAIN STREAM,False
+lagos--rios,00,S11E02,COUNTRY CABIN,False
+lagos--rios,00,S11E03,DAISY DELIGHT,False
+lagos--rios,01,S11E04,HIDDEN STREAM,False
+lagos--rios,01,S11E05,TOWERING GLACIER,False
+lagos--rios,00,S11E06,OVAL BARN,False
+lagos--rios,10,S11E07,LAKESIDE PATH,False
+lagos--rios,10,S11E08,SUNSET OVAL,False
+lagos--rios,00,S11E09,WINTER BARN,False
+lagos--rios,00,S11E10,SUNSET OVER THE WAVES,False
+lagos--rios,10,S11E11,GOLDEN GLOW,False
+lagos--rios,10,S11E12,ROADSIDE BARN,False
+lagos--rios,01,S11E13,HAPPY ACCIDENT,False
+lagos--rios,00,S12E01,GOLDEN KNOLL,False
+lagos--rios,01,S12E02,MOUNTAIN REFLECTIONS,False
+lagos--rios,10,S12E03,SECLUDED MOUNTAIN,False
+lagos--rios,01,S12E04,BRIGHT AUTUMN TREES,False
+lagos--rios,00,S12E05,BLACK SEASCAPE,False
+lagos--rios,10,S12E06,STEEP MOUNTAINS,False
+lagos--rios,01,S12E07,QUIET MOUNTAIN RIVER,False
+lagos--rios,01,S12E08,EVENING WATERFALL,False
+lagos--rios,00,S12E09,TROPICAL SEASCAPE,False
+lagos--rios,01,S12E10,MOUNTAIN AT SUNSET,False
+lagos--rios,01,S12E11,SOFT MOUNTAIN GLOW,False
+lagos--rios,01,S12E12,MOUNTAIN IN AN OVAL,False
+lagos--rios,01,S12E13,WINTER MOUNTAIN,False
+lagos--rios,10,S13E01,ROLLING HILLS,False
+lagos--rios,10,S13E02,FROZEN SOLITUDE,False
+lagos--rios,01,S13E03,MEADOW BROOK,False
+lagos--rios,01,S13E04,EVENING AT SUNSET,False
+lagos--rios,01,S13E05,MOUNTAIN VIEW,False
+lagos--rios,01,S13E06,HIDDEN CREEK,False
+lagos--rios,01,S13E07,PEACEFUL HAVEN,False
+lagos--rios,01,S13E08,MOUNTAIN EXHIBITION,False
+lagos--rios,10,S13E09,EMERALD WATERS,False
+lagos--rios,01,S13E10,MOUNTAIN SUMMIT,False
+lagos--rios,10,S13E11,CABIN HIDEAWAY,False
+lagos--rios,00,S13E12,OVAL ESSENCE,False
+lagos--rios,10,S13E13,LOST LAKE,False
+lagos--rios,10,S14E01,DISTANT MOUNTAINS,False
+lagos--rios,01,S14E02,MEADOW BROOK SURPRISE,False
+lagos--rios,00,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+lagos--rios,00,S14E04,SNOWY SOLITUDE,False
+lagos--rios,01,S14E05,MOUNTAIN RIVER,False
+lagos--rios,01,S14E06,GRACEFUL MOUNTAINS,False
+lagos--rios,00,S14E07,WINDY WAVES,False
+lagos--rios,01,S14E08,ON A CLEAR DAY,False
+lagos--rios,01,S14E09,RIVERSIDE ESCAPE OVAL,False
+lagos--rios,10,S14E11,SHADOW POND,False
+lagos--rios,00,S14E12,MISTY FOREST OVAL,False
+lagos--rios,10,S14E13,NATURAL WONDER,False
+lagos--rios,00,S15E01,SPLENDOR OF WINTER,False
+lagos--rios,01,S15E02,COLORS OF NATURE,False
+lagos--rios,00,S15E03,GRANDPA'S BARN,False
+lagos--rios,00,S15E04,PEACEFUL REFLECTIONS,True
+lagos--rios,10,S15E05,HIDDEN WINTER MOON OVAL,False
+lagos--rios,00,S15E06,WAVES OF WONDER,False
+lagos--rios,10,S15E07,CABIN BY THE POND,False
+lagos--rios,01,S15E08,FALL STREAM,False
+lagos--rios,00,S15E09,CHRISTMAS EVE SNOW,False
+lagos--rios,00,S15E10,FOREST DAWN OVAL,False
+lagos--rios,00,S15E11,PATHWAY TO AUTUMN,False
+lagos--rios,10,S15E12,DEEP FOREST LAKE,False
+lagos--rios,10,S15E13,PEAKS OF MAJESTY,False
+lagos--rios,10,S16E01,TWO SEASONS,False
+lagos--rios,00,S16E02,NESTLED CABIN,False
+lagos--rios,00,S16E03,WINTERTIME DISCOVERY,False
+lagos--rios,00,S16E04,MOUNTAIN MIRAGE,False
+lagos--rios,10,S16E05,DOUBLE OVAL FANTASY,False
+lagos--rios,01,S16E07,DEEP WOODS,False
+lagos--rios,00,S16E08,HIGH TIDE,False
+lagos--rios,00,S16E09,BARN IN SNOW OVAL,False
+lagos--rios,01,S16E11,WATERFALL WONDER,False
+lagos--rios,10,S16E12,MIGHTY MOUNTAIN LAKE,False
+lagos--rios,01,S16E13,WOODED STREAM OVAL,False
+lagos--rios,01,S17E01,GOLDEN MIST OVAL,False
+lagos--rios,00,S17E02,THE OLD HOME PLACE,False
+lagos--rios,10,S17E03,SOOTHING VISTA,False
+lagos--rios,00,S17E04,STORMY SEAS,False
+lagos--rios,10,S17E05,COUNTRY TIME,False
+lagos--rios,01,S17E06,A MILD WINTER'S DAY,False
+lagos--rios,01,S17E07,SPECTACULAR WATERFALL,False
+lagos--rios,10,S17E08,VIEW FROM THE PARK,False
+lagos--rios,01,S17E10,OLD COUNTRY MILL,False
+lagos--rios,00,S17E11,MORNING WALK,False
+lagos--rios,01,S17E12,NATURE'S SPLENDOR,False
+lagos--rios,10,S18E01,HALF-OVAL VIGNETTE,False
+lagos--rios,01,S18E02,ABSOLUTELY AUTUMN,False
+lagos--rios,01,S18E03,MOUNTAIN SECLUSION,False
+lagos--rios,01,S18E04,CRIMSON OVAL,False
+lagos--rios,10,S18E05,AUTUMN EXHIBITION,False
+lagos--rios,10,S18E06,MAJESTIC PEAKS,False
+lagos--rios,01,S18E07,GOLDEN MORNING MIST,False
+lagos--rios,10,S18E08,WINTER LACE,False
+lagos--rios,00,S18E09,SEASCAPE FANTASY,False
+lagos--rios,01,S18E10,DOUBLE OVAL STREAM,False
+lagos--rios,00,S18E11,ENCHANTED FOREST,False
+lagos--rios,00,S18E12,SOUTHWEST SERENITY,False
+lagos--rios,01,S18E13,RIPPLING WATERS,False
+lagos--rios,01,S19E01,SNOWFALL MAGIC,False
+lagos--rios,10,S19E02,QUIET MOUNTAIN LAKE,False
+lagos--rios,01,S19E03,FINAL EMBERS OF SUNLIGHT,False
+lagos--rios,00,S19E04,SNOWY MORN,False
+lagos--rios,10,S19E05,CAMPER'S HAVEN,False
+lagos--rios,01,S19E06,WATERFALL IN THE WOODS,False
+lagos--rios,01,S19E07,COVERED BRIDGE OVAL,False
+lagos--rios,01,S19E08,SCENIC SECLUSION,False
+lagos--rios,00,S19E09,EBB TIDE,False
+lagos--rios,00,S19E10,AFTER THE RAIN,False
+lagos--rios,10,S19E11,WINTER'S ELEGANCE,False
+lagos--rios,00,S19E12,EVENING'S PEACE,False
+lagos--rios,01,S19E13,VALLEY OF TRANQUILITY,False
+lagos--rios,10,S20E01,MYSTIC MOUNTAIN,False
+lagos--rios,00,S20E02,NEW DAY'S DAWN,False
+lagos--rios,00,S20E03,PASTEL WINTER,False
+lagos--rios,01,S20E04,HAZY DAY,False
+lagos--rios,10,S20E05,DIVINE ELEGANCE,False
+lagos--rios,00,S20E06,CLIFFSIDE,False
+lagos--rios,01,S20E07,AUTUMN FANTASY,False
+lagos--rios,01,S20E08,THE OLD OAK TREE,False
+lagos--rios,01,S20E09,WINTER'S PARADISE,False
+lagos--rios,00,S20E10,DAYS GONE BY,False
+lagos--rios,01,S20E11,CHANGE OF SEASONS,False
+lagos--rios,01,S20E12,HIDDEN DELIGHT,False
+lagos--rios,10,S20E13,DOUBLE TAKE,False
+lagos--rios,10,S21E01,VALLEY VIEW,False
+lagos--rios,01,S21E02,TRANQUIL DAWN,False
+lagos--rios,01,S21E03,ROYAL MAJESTY,False
+lagos--rios,01,S21E04,SERENITY,False
+lagos--rios,00,S21E05,CABIN AT TRAIL'S END,False
+lagos--rios,10,S21E06,MOUNTAIN RHAPSODY,False
+lagos--rios,10,S21E07,WILDERNESS CABIN,False
+lagos--rios,00,S21E08,BY THE SEA,False
+lagos--rios,00,S21E09,INDIAN SUMMER,False
+lagos--rios,01,S21E10,BLUE WINTER,False
+lagos--rios,00,S21E11,DESERT GLOW,False
+lagos--rios,10,S21E12,LONE MOUNTAIN,False
+lagos--rios,00,S21E13,FLORIDA'S GLORY,False
+lagos--rios,01,S22E01,AUTUMN IMAGES,False
+lagos--rios,01,S22E02,HINT OF SPRINGTIME,False
+lagos--rios,01,S22E03,AROUND THE BEND,False
+lagos--rios,01,S22E04,COUNTRYSIDE OVAL,False
+lagos--rios,00,S22E05,RUSSET WINTER,False
+lagos--rios,01,S22E06,PURPLE HAZE,False
+lagos--rios,01,S22E07,DIMENSIONS,False
+lagos--rios,01,S22E08,DEEP WILDERNESS HOME,False
+lagos--rios,10,S22E09,HAVEN IN THE VALLEY,False
+lagos--rios,00,S22E10,WINTERTIME BLUES,False
+lagos--rios,00,S22E11,PASTEL SEASCAPE,False
+lagos--rios,01,S22E12,COUNTRY CREEK,False
+lagos--rios,01,S22E13,SILENT FOREST,False
+lagos--rios,00,S23E01,FROSTY WINTER MORN,False
+lagos--rios,00,S23E02,FOREST EDGE,False
+lagos--rios,10,S23E03,MOUNTAIN RIDGE LAKE,False
+lagos--rios,01,S23E04,REFLECTIONS OF GOLD,False
+lagos--rios,10,S23E05,QUIET COVE,False
+lagos--rios,01,S23E06,RIVER'S PEACE,False
+lagos--rios,10,S23E07,AT DAWN'S LIGHT,False
+lagos--rios,01,S23E08,VALLEY WATERFALL,False
+lagos--rios,01,S23E09,TOWARD DAY'S END,False
+lagos--rios,01,S23E10,FALLS IN THE GLEN,False
+lagos--rios,10,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+lagos--rios,00,S23E12,CRIMSON TIDE,False
+lagos--rios,10,S23E13,WINTER BLISS,False
+lagos--rios,01,S24E01,GRAY MOUNTAIN,False
+lagos--rios,10,S24E02,WAYSIDE POND,False
+lagos--rios,00,S24E03,TETON WINTER,False
+lagos--rios,00,S24E04,LITTLE HOME IN THE MEADOW,False
+lagos--rios,01,S24E05,A PRETTY AUTUMN DAY,False
+lagos--rios,10,S24E06,MIRRORED IMAGES,False
+lagos--rios,00,S24E07,BACK COUNTRY,False
+lagos--rios,01,S24E08,GRACEFUL WATERFALL,False
+lagos--rios,00,S24E10,ROWBOAT ON THE BEACH,False
+lagos--rios,10,S24E11,PORTRAIT OF WINTER,False
+lagos--rios,01,S24E12,THE FOOTBRIDGE,False
+lagos--rios,00,S24E13,SNOWBOUND CABIN,False
+lagos--rios,10,S25E01,HIDE-A-WAY COVE,False
+lagos--rios,01,S25E02,ENCHANTED FALLS OVAL,False
+lagos--rios,10,S25E03,NOT QUITE SPRING,False
+lagos--rios,11,S25E04,SPLASHES OF AUTUMN,False
+lagos--rios,00,S25E06,ORIENTAL FALLS,False
+lagos--rios,10,S25E07,AUTUMN PALETTE,False
+lagos--rios,10,S25E08,CYPRESS SWAMP,False
+lagos--rios,01,S25E09,DOWNSTREAM VIEW,False
+lagos--rios,00,S25E10,JUST BEFORE THE STORM,False
+lagos--rios,10,S25E11,FISHERMAN'S PARADISE,False
+lagos--rios,00,S25E12,DESERT HUES,False
+lagos--rios,00,S25E13,THE PROPERTY LINE,False
+lagos--rios,01,S26E01,IN THE STILLNESS OF MORNING,False
+lagos--rios,00,S26E02,DELIGHTFUL MEADOW HOME,False
+lagos--rios,00,S26E03,FIRST SNOW,False
+lagos--rios,10,S26E04,LAKE IN THE VALLEY,False
+lagos--rios,01,S26E05,TRACE OF SPRING,False
+lagos--rios,10,S26E06,ARCTIC WINTER DAY,False
+lagos--rios,10,S26E07,SNOW BIRCH,False
+lagos--rios,10,S26E08,EARLY AUTUMN,False
+lagos--rios,01,S26E09,TRANQUIL WOODED STREAM,False
+lagos--rios,00,S26E10,PURPLE MOUNTAIN RANGE,True
+lagos--rios,00,S26E11,STORM'S A COMIN',False
+lagos--rios,10,S26E12,SUNSET AGLOW,False
+lagos--rios,01,S26E13,EVENING AT THE FALLS,False
+lagos--rios,10,S27E01,TWILIGHT BEAUTY,False
+lagos--rios,10,S27E02,ANGLER'S HAVEN,False
+lagos--rios,00,S27E03,RUSTIC WINTER WOODS,False
+lagos--rios,01,S27E04,WILDERNESS FALLS,False
+lagos--rios,00,S27E05,WINTER AT THE FARM,False
+lagos--rios,10,S27E06,DAISIES AT DAWN,False
+lagos--rios,00,S27E07,SPECTACULAR VIEW,False
+lagos--rios,00,S27E08,DAYBREAK,False
+lagos--rios,00,S27E09,ISLAND PARADISE,False
+lagos--rios,00,S27E11,SPLENDOR OF A SNOWY WHITE,False
+lagos--rios,01,S27E12,FOREST RIVER,False
+lagos--rios,10,S27E13,GOLDEN GLOW OF MORNING,False
+lagos--rios,10,S28E01,FISHERMAN'S TRAIL,False
+lagos--rios,00,S28E02,TO A WARM WINTER,False
+lagos--rios,00,S28E03,UNDER PASTEL SKIES,False
+lagos--rios,00,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+lagos--rios,00,S28E05,MAGIC OF FALL,False
+lagos--rios,10,S28E06,GLACIER LAKE,False
+lagos--rios,00,S28E07,THE OLD WEATHERED BARN,False
+lagos--rios,01,S28E08,DEEP FOREST FALLS,False
+lagos--rios,00,S28E09,WINTER'S GRACE,False
+lagos--rios,10,S28E10,SPLENDOR OF AUTUMN,False
+lagos--rios,00,S28E11,TRANQUIL SEAS,False
+lagos--rios,10,S28E12,MOUNTAIN SERENITY,False
+lagos--rios,00,S28E13,HOME BEFORE NIGHTFALL,False
+lagos--rios,10,S29E01,ISLAND IN THE WILDERNESS,False
+lagos--rios,10,S29E02,AUTUMN OVAL,False
+lagos--rios,10,S29E03,SEASONAL PROGRESSION,False
+lagos--rios,00,S29E04,LIGHT AT THE SUMMIT,False
+lagos--rios,00,S29E05,COUNTRYSIDE BARN,False
+lagos--rios,11,S29E06,MOUNTAIN LAKE FALLS,False
+lagos--rios,01,S29E07,CYPRESS CREEK,False
+lagos--rios,10,S29E08,TRAPPER'S CABIN,False
+lagos--rios,00,S29E09,STORM ON THE HORIZON,False
+lagos--rios,00,S29E11,PERFECT WINTER'S DAY,False
+lagos--rios,10,S29E12,AURORA'S DANCE,False
+lagos--rios,10,S29E13,THE WOODMAN'S RETREAT,False
+lagos--rios,01,S30E01,BABBLING BROOK,False
+lagos--rios,10,S30E02,WOODGRAIN VIEW,False
+lagos--rios,10,S30E03,WINTER'S PEACE,False
+lagos--rios,00,S30E04,WILDERNESS TRAIL,False
+lagos--rios,10,S30E05,COPPER WINTER,False
+lagos--rios,10,S30E06,MISTY FOOTHILLS,False
+lagos--rios,00,S30E07,THROUGH THE WINDOW,False
+lagos--rios,10,S30E08,HOME IN THE VALLEY,False
+lagos--rios,00,S30E10,SEASIDE HARMONY,False
+lagos--rios,10,S30E11,COLD SPRING DAY,False
+lagos--rios,00,S30E12,EVENING'S GLOW,False
+lagos--rios,01,S30E13,BLUE RIDGE FALLS,False
+lagos--rios,10,S31E01,REFLECTIONS OF CALM,False
+lagos--rios,01,S31E02,BEFORE THE SNOWFALL,False
+lagos--rios,01,S31E03,WINDING STREAM,False
+lagos--rios,10,S31E04,TRANQUILITY COVE,False
+lagos--rios,01,S31E05,CABIN IN THE HOLLOW,False
+lagos--rios,01,S31E06,VIEW FROM CLEAR CREEK,False
+lagos--rios,10,S31E07,BRIDGE TO AUTUMN,False
+lagos--rios,00,S31E08,TRAIL'S END,False
+lagos--rios,00,S31E09,EVERGREEN VALLEY,False
+lagos--rios,00,S31E10,BALMY BEACH,False
+lagos--rios,00,S31E12,IN THE MIDST OF WINTER,False
+lagos--rios,00,S31E13,WILDERNESS DAY,False
+lagos--mar,00,S01E01,A WALK IN THE WOODS,False
+lagos--mar,00,S01E02,MT. MCKINLEY,False
+lagos--mar,00,S01E03,EBONY SUNSET,False
+lagos--mar,10,S01E04,WINTER MIST,False
+lagos--mar,00,S01E05,QUIET STREAM,False
+lagos--mar,10,S01E06,WINTER MOON,False
+lagos--mar,10,S01E07,AUTUMN MOUNTAINS,False
+lagos--mar,10,S01E08,PEACEFUL VALLEY,False
+lagos--mar,01,S01E09,SEASCAPE,False
+lagos--mar,10,S01E10,MOUNTAIN LAKE,False
+lagos--mar,10,S01E11,WINTER GLOW,False
+lagos--mar,10,S01E12,SNOWFALL,False
+lagos--mar,00,S01E13,FINAL REFLECTIONS,False
+lagos--mar,10,S02E01,MEADOW LAKE,False
+lagos--mar,10,S02E02,WINTER SUN,False
+lagos--mar,01,S02E03,EBONY SEA,False
+lagos--mar,10,S02E04,SHADES OF GREY,False
+lagos--mar,10,S02E05,AUTUMN SPLENDOR,False
+lagos--mar,00,S02E06,BLACK RIVER,False
+lagos--mar,10,S02E07,BROWN MOUNTAIN,False
+lagos--mar,10,S02E08,REFLECTIONS,False
+lagos--mar,01,S02E09,BLACK & WHITE SEASCAPE,False
+lagos--mar,00,S02E10,LAZY RIVER,False
+lagos--mar,00,S02E11,BLACK WATERFALL,False
+lagos--mar,10,S02E12,MOUNTAIN WATERFALL,False
+lagos--mar,10,S02E13,FINAL GRACE,False
+lagos--mar,10,S03E01,MOUNTAIN RETREAT,False
+lagos--mar,01,S03E02,BLUE MOON,False
+lagos--mar,00,S03E03,BUBBLING STREAM,False
+lagos--mar,00,S03E04,WINTER NIGHT,False
+lagos--mar,10,S03E05,DISTANT HILLS,False
+lagos--mar,00,S03E06,COVERED BRIDGE,False
+lagos--mar,10,S03E07,QUIET INLET,False
+lagos--mar,01,S03E08,NIGHT LIGHT,False
+lagos--mar,00,S03E09,THE OLD MILL,False
+lagos--mar,10,S03E10,CAMPFIRE,False
+lagos--mar,10,S03E11,RUSTIC BARN,False
+lagos--mar,10,S03E12,HIDDEN LAKE,False
+lagos--mar,10,S04E01,PURPLE SPLENDOR,False
+lagos--mar,10,S04E02,TRANQUIL VALLEY,False
+lagos--mar,00,S04E03,MAJESTIC MOUNTAINS,False
+lagos--mar,01,S04E05,EVENING SEASCAPE,False
+lagos--mar,10,S04E06,WARM SUMMER DAY,False
+lagos--mar,00,S04E07,CABIN IN THE WOODS,False
+lagos--mar,10,S04E08,WETLANDS,False
+lagos--mar,10,S04E09,COOL WATERS,False
+lagos--mar,00,S04E10,QUIET WOODS,False
+lagos--mar,10,S04E12,AUTUMN DAYS,False
+lagos--mar,10,S04E13,MOUNTAIN CHALLENGE,False
+lagos--mar,10,S05E01,MOUNTAIN WATERFALL,False
+lagos--mar,10,S05E02,TWILIGHT MEADOW,False
+lagos--mar,10,S05E04,WINTER STILLNESS,False
+lagos--mar,10,S05E05,QUIET POND,False
+lagos--mar,00,S05E07,BUBBLING BROOK,False
+lagos--mar,00,S05E08,ARIZONA SPLENDOR,False
+lagos--mar,00,S05E10,THE WINDMILL,False
+lagos--mar,10,S05E11,AUTUMN GLORY,False
+lagos--mar,00,S05E13,MEADOW STREAM,False
+lagos--mar,00,S06E01,BLUE RIVER,False
+lagos--mar,10,S06E02,NATURE'S EDGE,False
+lagos--mar,10,S06E03,MORNING MIST,False
+lagos--mar,00,S06E04,WHISPERING STREAM,False
+lagos--mar,00,S06E05,SECLUDED FOREST,False
+lagos--mar,00,S06E06,SNOW TRAIL,False
+lagos--mar,00,S06E07,ARCTIC BEAUTY,False
+lagos--mar,10,S06E08,HORIZONS WEST,False
+lagos--mar,00,S06E09,HIGH CHATEAU,False
+lagos--mar,00,S06E10,COUNTRY LIFE,False
+lagos--mar,00,S06E11,WESTERN EXPANSE,False
+lagos--mar,10,S06E12,MARSHLANDS,False
+lagos--mar,00,S06E13,BLAZE OF COLOR,False
+lagos--mar,00,S07E01,WINTER CABIN,False
+lagos--mar,10,S07E02,SECLUDED LAKE,False
+lagos--mar,00,S07E03,EVERGREENS AT SUNSET,False
+lagos--mar,00,S07E04,MOUNTAIN CABIN,False
+lagos--mar,10,S07E06,MISTY WATERFALL,False
+lagos--mar,00,S07E07,BARN AT SUNSET,False
+lagos--mar,00,S07E08,MOUNTAIN SPLENDOR,False
+lagos--mar,00,S07E10,MOUNTAIN GLORY,False
+lagos--mar,10,S07E11,GREY WINTER,False
+lagos--mar,10,S07E12,DOCK SCENE,False
+lagos--mar,00,S07E13,DARK WATERFALL,False
+lagos--mar,00,S08E01,MISTY ROLLING HILLS,False
+lagos--mar,10,S08E02,LAKESIDE CABIN,False
+lagos--mar,00,S08E03,WARM WINTER DAY,False
+lagos--mar,10,S08E04,WATERSIDE WAY,False
+lagos--mar,00,S08E05,HUNTER'S HAVEN,False
+lagos--mar,00,S08E06,BUBBLING MOUNTAIN BROOK,False
+lagos--mar,00,S08E07,WINTER HIDEAWAY,False
+lagos--mar,00,S08E08,FOOT OF THE MOUNTAIN,False
+lagos--mar,00,S08E09,MAJESTIC PINE,False
+lagos--mar,00,S08E10,CACTUS AT SUNSET,False
+lagos--mar,00,S08E12,LONELY RETREAT,False
+lagos--mar,10,S08E13,NORTHERN LIGHTS,False
+lagos--mar,00,S09E01,WINTER EVERGREENS,False
+lagos--mar,01,S09E02,SURF'S UP,False
+lagos--mar,10,S09E03,RED SUNSET,False
+lagos--mar,00,S09E04,MEADOW ROAD,False
+lagos--mar,00,S09E05,WINTER OVAL,False
+lagos--mar,01,S09E06,SECLUDED BEACH,False
+lagos--mar,00,S09E07,FOREST HILLS,False
+lagos--mar,00,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+lagos--mar,00,S09E09,MOUNTAIN PATH,False
+lagos--mar,00,S09E10,COUNTRY CHARM,True
+lagos--mar,00,S09E11,NATURE'S PARADISE,False
+lagos--mar,01,S09E12,MOUNTAIN-BY-THE-SEA,False
+lagos--mar,00,S09E13,MOUNTAIN HIDE-AWAY,False
+lagos--mar,10,S10E01,TOWERING PEAKS,False
+lagos--mar,00,S10E02,CABIN AT SUNSET,False
+lagos--mar,00,S10E03,TWIN FALLS,False
+lagos--mar,00,S10E04,SECLUDED BRIDGE,False
+lagos--mar,01,S10E05,OCEAN BREEZE,False
+lagos--mar,10,S10E06,AUTUMN WOODS,False
+lagos--mar,00,S10E07,WINTER SOLITUDE,False
+lagos--mar,10,S10E08,GOLDEN SUNSET,False
+lagos--mar,01,S10E10,OCEAN SUNSET,False
+lagos--mar,00,S10E11,TRIPLE VIEW,False
+lagos--mar,00,S10E12,WINTER FROST,False
+lagos--mar,10,S10E13,LAKESIDE CABIN,False
+lagos--mar,00,S11E01,MOUNTAIN STREAM,False
+lagos--mar,00,S11E02,COUNTRY CABIN,False
+lagos--mar,00,S11E03,DAISY DELIGHT,False
+lagos--mar,00,S11E04,HIDDEN STREAM,False
+lagos--mar,00,S11E05,TOWERING GLACIER,False
+lagos--mar,00,S11E06,OVAL BARN,False
+lagos--mar,10,S11E07,LAKESIDE PATH,False
+lagos--mar,10,S11E08,SUNSET OVAL,False
+lagos--mar,00,S11E09,WINTER BARN,False
+lagos--mar,01,S11E10,SUNSET OVER THE WAVES,False
+lagos--mar,10,S11E11,GOLDEN GLOW,False
+lagos--mar,10,S11E12,ROADSIDE BARN,False
+lagos--mar,00,S11E13,HAPPY ACCIDENT,False
+lagos--mar,00,S12E01,GOLDEN KNOLL,False
+lagos--mar,00,S12E02,MOUNTAIN REFLECTIONS,False
+lagos--mar,10,S12E03,SECLUDED MOUNTAIN,False
+lagos--mar,00,S12E04,BRIGHT AUTUMN TREES,False
+lagos--mar,01,S12E05,BLACK SEASCAPE,False
+lagos--mar,10,S12E06,STEEP MOUNTAINS,False
+lagos--mar,00,S12E07,QUIET MOUNTAIN RIVER,False
+lagos--mar,00,S12E08,EVENING WATERFALL,False
+lagos--mar,01,S12E09,TROPICAL SEASCAPE,False
+lagos--mar,00,S12E10,MOUNTAIN AT SUNSET,False
+lagos--mar,00,S12E11,SOFT MOUNTAIN GLOW,False
+lagos--mar,00,S12E12,MOUNTAIN IN AN OVAL,False
+lagos--mar,00,S12E13,WINTER MOUNTAIN,False
+lagos--mar,10,S13E01,ROLLING HILLS,False
+lagos--mar,10,S13E02,FROZEN SOLITUDE,False
+lagos--mar,00,S13E03,MEADOW BROOK,False
+lagos--mar,00,S13E04,EVENING AT SUNSET,False
+lagos--mar,00,S13E05,MOUNTAIN VIEW,False
+lagos--mar,00,S13E06,HIDDEN CREEK,False
+lagos--mar,00,S13E07,PEACEFUL HAVEN,False
+lagos--mar,00,S13E08,MOUNTAIN EXHIBITION,False
+lagos--mar,10,S13E09,EMERALD WATERS,False
+lagos--mar,00,S13E10,MOUNTAIN SUMMIT,False
+lagos--mar,10,S13E11,CABIN HIDEAWAY,False
+lagos--mar,01,S13E12,OVAL ESSENCE,False
+lagos--mar,10,S13E13,LOST LAKE,False
+lagos--mar,10,S14E01,DISTANT MOUNTAINS,False
+lagos--mar,00,S14E02,MEADOW BROOK SURPRISE,False
+lagos--mar,00,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+lagos--mar,00,S14E04,SNOWY SOLITUDE,False
+lagos--mar,00,S14E05,MOUNTAIN RIVER,False
+lagos--mar,00,S14E06,GRACEFUL MOUNTAINS,False
+lagos--mar,01,S14E07,WINDY WAVES,False
+lagos--mar,00,S14E08,ON A CLEAR DAY,False
+lagos--mar,00,S14E09,RIVERSIDE ESCAPE OVAL,False
+lagos--mar,10,S14E11,SHADOW POND,False
+lagos--mar,00,S14E12,MISTY FOREST OVAL,False
+lagos--mar,10,S14E13,NATURAL WONDER,False
+lagos--mar,00,S15E01,SPLENDOR OF WINTER,False
+lagos--mar,00,S15E02,COLORS OF NATURE,False
+lagos--mar,00,S15E03,GRANDPA'S BARN,False
+lagos--mar,00,S15E04,PEACEFUL REFLECTIONS,True
+lagos--mar,10,S15E05,HIDDEN WINTER MOON OVAL,False
+lagos--mar,01,S15E06,WAVES OF WONDER,False
+lagos--mar,10,S15E07,CABIN BY THE POND,False
+lagos--mar,00,S15E08,FALL STREAM,False
+lagos--mar,00,S15E09,CHRISTMAS EVE SNOW,False
+lagos--mar,00,S15E10,FOREST DAWN OVAL,False
+lagos--mar,00,S15E11,PATHWAY TO AUTUMN,False
+lagos--mar,10,S15E12,DEEP FOREST LAKE,False
+lagos--mar,10,S15E13,PEAKS OF MAJESTY,False
+lagos--mar,10,S16E01,TWO SEASONS,False
+lagos--mar,00,S16E02,NESTLED CABIN,False
+lagos--mar,00,S16E03,WINTERTIME DISCOVERY,False
+lagos--mar,00,S16E04,MOUNTAIN MIRAGE,False
+lagos--mar,10,S16E05,DOUBLE OVAL FANTASY,False
+lagos--mar,00,S16E07,DEEP WOODS,False
+lagos--mar,01,S16E08,HIGH TIDE,False
+lagos--mar,00,S16E09,BARN IN SNOW OVAL,False
+lagos--mar,00,S16E11,WATERFALL WONDER,False
+lagos--mar,10,S16E12,MIGHTY MOUNTAIN LAKE,False
+lagos--mar,00,S16E13,WOODED STREAM OVAL,False
+lagos--mar,00,S17E01,GOLDEN MIST OVAL,False
+lagos--mar,00,S17E02,THE OLD HOME PLACE,False
+lagos--mar,10,S17E03,SOOTHING VISTA,False
+lagos--mar,01,S17E04,STORMY SEAS,False
+lagos--mar,10,S17E05,COUNTRY TIME,False
+lagos--mar,00,S17E06,A MILD WINTER'S DAY,False
+lagos--mar,00,S17E07,SPECTACULAR WATERFALL,False
+lagos--mar,10,S17E08,VIEW FROM THE PARK,False
+lagos--mar,00,S17E10,OLD COUNTRY MILL,False
+lagos--mar,00,S17E11,MORNING WALK,False
+lagos--mar,00,S17E12,NATURE'S SPLENDOR,False
+lagos--mar,10,S18E01,HALF-OVAL VIGNETTE,False
+lagos--mar,00,S18E02,ABSOLUTELY AUTUMN,False
+lagos--mar,00,S18E03,MOUNTAIN SECLUSION,False
+lagos--mar,00,S18E04,CRIMSON OVAL,False
+lagos--mar,10,S18E05,AUTUMN EXHIBITION,False
+lagos--mar,10,S18E06,MAJESTIC PEAKS,False
+lagos--mar,00,S18E07,GOLDEN MORNING MIST,False
+lagos--mar,10,S18E08,WINTER LACE,False
+lagos--mar,01,S18E09,SEASCAPE FANTASY,False
+lagos--mar,00,S18E10,DOUBLE OVAL STREAM,False
+lagos--mar,00,S18E11,ENCHANTED FOREST,False
+lagos--mar,00,S18E12,SOUTHWEST SERENITY,False
+lagos--mar,00,S18E13,RIPPLING WATERS,False
+lagos--mar,00,S19E01,SNOWFALL MAGIC,False
+lagos--mar,10,S19E02,QUIET MOUNTAIN LAKE,False
+lagos--mar,00,S19E03,FINAL EMBERS OF SUNLIGHT,False
+lagos--mar,00,S19E04,SNOWY MORN,False
+lagos--mar,10,S19E05,CAMPER'S HAVEN,False
+lagos--mar,00,S19E06,WATERFALL IN THE WOODS,False
+lagos--mar,00,S19E07,COVERED BRIDGE OVAL,False
+lagos--mar,00,S19E08,SCENIC SECLUSION,False
+lagos--mar,01,S19E09,EBB TIDE,False
+lagos--mar,00,S19E10,AFTER THE RAIN,False
+lagos--mar,10,S19E11,WINTER'S ELEGANCE,False
+lagos--mar,00,S19E12,EVENING'S PEACE,False
+lagos--mar,00,S19E13,VALLEY OF TRANQUILITY,False
+lagos--mar,10,S20E01,MYSTIC MOUNTAIN,False
+lagos--mar,00,S20E02,NEW DAY'S DAWN,False
+lagos--mar,00,S20E03,PASTEL WINTER,False
+lagos--mar,00,S20E04,HAZY DAY,False
+lagos--mar,10,S20E05,DIVINE ELEGANCE,False
+lagos--mar,01,S20E06,CLIFFSIDE,False
+lagos--mar,00,S20E07,AUTUMN FANTASY,False
+lagos--mar,00,S20E08,THE OLD OAK TREE,False
+lagos--mar,00,S20E09,WINTER'S PARADISE,False
+lagos--mar,00,S20E10,DAYS GONE BY,False
+lagos--mar,00,S20E11,CHANGE OF SEASONS,False
+lagos--mar,00,S20E12,HIDDEN DELIGHT,False
+lagos--mar,10,S20E13,DOUBLE TAKE,False
+lagos--mar,10,S21E01,VALLEY VIEW,False
+lagos--mar,00,S21E02,TRANQUIL DAWN,False
+lagos--mar,00,S21E03,ROYAL MAJESTY,False
+lagos--mar,00,S21E04,SERENITY,False
+lagos--mar,00,S21E05,CABIN AT TRAIL'S END,False
+lagos--mar,10,S21E06,MOUNTAIN RHAPSODY,False
+lagos--mar,10,S21E07,WILDERNESS CABIN,False
+lagos--mar,01,S21E08,BY THE SEA,False
+lagos--mar,00,S21E09,INDIAN SUMMER,False
+lagos--mar,00,S21E10,BLUE WINTER,False
+lagos--mar,00,S21E11,DESERT GLOW,False
+lagos--mar,10,S21E12,LONE MOUNTAIN,False
+lagos--mar,01,S21E13,FLORIDA'S GLORY,False
+lagos--mar,00,S22E01,AUTUMN IMAGES,False
+lagos--mar,00,S22E02,HINT OF SPRINGTIME,False
+lagos--mar,00,S22E03,AROUND THE BEND,False
+lagos--mar,00,S22E04,COUNTRYSIDE OVAL,False
+lagos--mar,00,S22E05,RUSSET WINTER,False
+lagos--mar,00,S22E06,PURPLE HAZE,False
+lagos--mar,00,S22E07,DIMENSIONS,False
+lagos--mar,00,S22E08,DEEP WILDERNESS HOME,False
+lagos--mar,10,S22E09,HAVEN IN THE VALLEY,False
+lagos--mar,00,S22E10,WINTERTIME BLUES,False
+lagos--mar,01,S22E11,PASTEL SEASCAPE,False
+lagos--mar,00,S22E12,COUNTRY CREEK,False
+lagos--mar,00,S22E13,SILENT FOREST,False
+lagos--mar,00,S23E01,FROSTY WINTER MORN,False
+lagos--mar,00,S23E02,FOREST EDGE,False
+lagos--mar,10,S23E03,MOUNTAIN RIDGE LAKE,False
+lagos--mar,00,S23E04,REFLECTIONS OF GOLD,False
+lagos--mar,10,S23E05,QUIET COVE,False
+lagos--mar,00,S23E06,RIVER'S PEACE,False
+lagos--mar,10,S23E07,AT DAWN'S LIGHT,False
+lagos--mar,00,S23E08,VALLEY WATERFALL,False
+lagos--mar,00,S23E09,TOWARD DAY'S END,False
+lagos--mar,00,S23E10,FALLS IN THE GLEN,False
+lagos--mar,10,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+lagos--mar,01,S23E12,CRIMSON TIDE,False
+lagos--mar,10,S23E13,WINTER BLISS,False
+lagos--mar,00,S24E01,GRAY MOUNTAIN,False
+lagos--mar,10,S24E02,WAYSIDE POND,False
+lagos--mar,00,S24E03,TETON WINTER,False
+lagos--mar,00,S24E04,LITTLE HOME IN THE MEADOW,False
+lagos--mar,00,S24E05,A PRETTY AUTUMN DAY,False
+lagos--mar,10,S24E06,MIRRORED IMAGES,False
+lagos--mar,00,S24E07,BACK COUNTRY,False
+lagos--mar,00,S24E08,GRACEFUL WATERFALL,False
+lagos--mar,01,S24E10,ROWBOAT ON THE BEACH,False
+lagos--mar,10,S24E11,PORTRAIT OF WINTER,False
+lagos--mar,00,S24E12,THE FOOTBRIDGE,False
+lagos--mar,00,S24E13,SNOWBOUND CABIN,False
+lagos--mar,10,S25E01,HIDE-A-WAY COVE,False
+lagos--mar,00,S25E02,ENCHANTED FALLS OVAL,False
+lagos--mar,10,S25E03,NOT QUITE SPRING,False
+lagos--mar,10,S25E04,SPLASHES OF AUTUMN,False
+lagos--mar,00,S25E06,ORIENTAL FALLS,False
+lagos--mar,10,S25E07,AUTUMN PALETTE,False
+lagos--mar,10,S25E08,CYPRESS SWAMP,False
+lagos--mar,00,S25E09,DOWNSTREAM VIEW,False
+lagos--mar,01,S25E10,JUST BEFORE THE STORM,False
+lagos--mar,10,S25E11,FISHERMAN'S PARADISE,False
+lagos--mar,00,S25E12,DESERT HUES,False
+lagos--mar,00,S25E13,THE PROPERTY LINE,False
+lagos--mar,00,S26E01,IN THE STILLNESS OF MORNING,False
+lagos--mar,00,S26E02,DELIGHTFUL MEADOW HOME,False
+lagos--mar,00,S26E03,FIRST SNOW,False
+lagos--mar,10,S26E04,LAKE IN THE VALLEY,False
+lagos--mar,00,S26E05,TRACE OF SPRING,False
+lagos--mar,10,S26E06,ARCTIC WINTER DAY,False
+lagos--mar,10,S26E07,SNOW BIRCH,False
+lagos--mar,10,S26E08,EARLY AUTUMN,False
+lagos--mar,00,S26E09,TRANQUIL WOODED STREAM,False
+lagos--mar,00,S26E10,PURPLE MOUNTAIN RANGE,True
+lagos--mar,01,S26E11,STORM'S A COMIN',False
+lagos--mar,10,S26E12,SUNSET AGLOW,False
+lagos--mar,00,S26E13,EVENING AT THE FALLS,False
+lagos--mar,10,S27E01,TWILIGHT BEAUTY,False
+lagos--mar,10,S27E02,ANGLER'S HAVEN,False
+lagos--mar,00,S27E03,RUSTIC WINTER WOODS,False
+lagos--mar,00,S27E04,WILDERNESS FALLS,False
+lagos--mar,00,S27E05,WINTER AT THE FARM,False
+lagos--mar,10,S27E06,DAISIES AT DAWN,False
+lagos--mar,00,S27E07,SPECTACULAR VIEW,False
+lagos--mar,00,S27E08,DAYBREAK,False
+lagos--mar,01,S27E09,ISLAND PARADISE,False
+lagos--mar,00,S27E11,SPLENDOR OF A SNOWY WHITE,False
+lagos--mar,00,S27E12,FOREST RIVER,False
+lagos--mar,10,S27E13,GOLDEN GLOW OF MORNING,False
+lagos--mar,10,S28E01,FISHERMAN'S TRAIL,False
+lagos--mar,00,S28E02,TO A WARM WINTER,False
+lagos--mar,00,S28E03,UNDER PASTEL SKIES,False
+lagos--mar,00,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+lagos--mar,00,S28E05,MAGIC OF FALL,False
+lagos--mar,10,S28E06,GLACIER LAKE,False
+lagos--mar,00,S28E07,THE OLD WEATHERED BARN,False
+lagos--mar,00,S28E08,DEEP FOREST FALLS,False
+lagos--mar,00,S28E09,WINTER'S GRACE,False
+lagos--mar,10,S28E10,SPLENDOR OF AUTUMN,False
+lagos--mar,01,S28E11,TRANQUIL SEAS,False
+lagos--mar,10,S28E12,MOUNTAIN SERENITY,False
+lagos--mar,00,S28E13,HOME BEFORE NIGHTFALL,False
+lagos--mar,10,S29E01,ISLAND IN THE WILDERNESS,False
+lagos--mar,10,S29E02,AUTUMN OVAL,False
+lagos--mar,10,S29E03,SEASONAL PROGRESSION,False
+lagos--mar,00,S29E04,LIGHT AT THE SUMMIT,False
+lagos--mar,00,S29E05,COUNTRYSIDE BARN,False
+lagos--mar,10,S29E06,MOUNTAIN LAKE FALLS,False
+lagos--mar,00,S29E07,CYPRESS CREEK,False
+lagos--mar,10,S29E08,TRAPPER'S CABIN,False
+lagos--mar,01,S29E09,STORM ON THE HORIZON,False
+lagos--mar,00,S29E11,PERFECT WINTER'S DAY,False
+lagos--mar,10,S29E12,AURORA'S DANCE,False
+lagos--mar,10,S29E13,THE WOODMAN'S RETREAT,False
+lagos--mar,00,S30E01,BABBLING BROOK,False
+lagos--mar,10,S30E02,WOODGRAIN VIEW,False
+lagos--mar,10,S30E03,WINTER'S PEACE,False
+lagos--mar,00,S30E04,WILDERNESS TRAIL,False
+lagos--mar,10,S30E05,COPPER WINTER,False
+lagos--mar,10,S30E06,MISTY FOOTHILLS,False
+lagos--mar,00,S30E07,THROUGH THE WINDOW,False
+lagos--mar,10,S30E08,HOME IN THE VALLEY,False
+lagos--mar,01,S30E10,SEASIDE HARMONY,False
+lagos--mar,10,S30E11,COLD SPRING DAY,False
+lagos--mar,00,S30E12,EVENING'S GLOW,False
+lagos--mar,00,S30E13,BLUE RIDGE FALLS,False
+lagos--mar,10,S31E01,REFLECTIONS OF CALM,False
+lagos--mar,00,S31E02,BEFORE THE SNOWFALL,False
+lagos--mar,00,S31E03,WINDING STREAM,False
+lagos--mar,10,S31E04,TRANQUILITY COVE,False
+lagos--mar,00,S31E05,CABIN IN THE HOLLOW,False
+lagos--mar,00,S31E06,VIEW FROM CLEAR CREEK,False
+lagos--mar,10,S31E07,BRIDGE TO AUTUMN,False
+lagos--mar,00,S31E08,TRAIL'S END,False
+lagos--mar,00,S31E09,EVERGREEN VALLEY,False
+lagos--mar,01,S31E10,BALMY BEACH,False
+lagos--mar,00,S31E12,IN THE MIDST OF WINTER,False
+lagos--mar,00,S31E13,WILDERNESS DAY,False
+rios--cascadas,10,S01E01,A WALK IN THE WOODS,False
+rios--cascadas,00,S01E02,MT. MCKINLEY,False
+rios--cascadas,00,S01E03,EBONY SUNSET,False
+rios--cascadas,00,S01E04,WINTER MIST,False
+rios--cascadas,10,S01E05,QUIET STREAM,False
+rios--cascadas,00,S01E06,WINTER MOON,False
+rios--cascadas,00,S01E07,AUTUMN MOUNTAINS,False
+rios--cascadas,00,S01E08,PEACEFUL VALLEY,False
+rios--cascadas,00,S01E09,SEASCAPE,False
+rios--cascadas,00,S01E10,MOUNTAIN LAKE,False
+rios--cascadas,00,S01E11,WINTER GLOW,False
+rios--cascadas,00,S01E12,SNOWFALL,False
+rios--cascadas,00,S01E13,FINAL REFLECTIONS,False
+rios--cascadas,00,S02E01,MEADOW LAKE,False
+rios--cascadas,00,S02E02,WINTER SUN,False
+rios--cascadas,00,S02E03,EBONY SEA,False
+rios--cascadas,00,S02E04,SHADES OF GREY,False
+rios--cascadas,00,S02E05,AUTUMN SPLENDOR,False
+rios--cascadas,10,S02E06,BLACK RIVER,False
+rios--cascadas,00,S02E07,BROWN MOUNTAIN,False
+rios--cascadas,00,S02E08,REFLECTIONS,False
+rios--cascadas,00,S02E09,BLACK & WHITE SEASCAPE,False
+rios--cascadas,10,S02E10,LAZY RIVER,False
+rios--cascadas,11,S02E11,BLACK WATERFALL,False
+rios--cascadas,01,S02E12,MOUNTAIN WATERFALL,False
+rios--cascadas,00,S02E13,FINAL GRACE,False
+rios--cascadas,00,S03E01,MOUNTAIN RETREAT,False
+rios--cascadas,00,S03E02,BLUE MOON,False
+rios--cascadas,10,S03E03,BUBBLING STREAM,False
+rios--cascadas,00,S03E04,WINTER NIGHT,False
+rios--cascadas,00,S03E05,DISTANT HILLS,False
+rios--cascadas,00,S03E06,COVERED BRIDGE,False
+rios--cascadas,00,S03E07,QUIET INLET,False
+rios--cascadas,00,S03E08,NIGHT LIGHT,False
+rios--cascadas,10,S03E09,THE OLD MILL,False
+rios--cascadas,00,S03E10,CAMPFIRE,False
+rios--cascadas,00,S03E11,RUSTIC BARN,False
+rios--cascadas,00,S03E12,HIDDEN LAKE,False
+rios--cascadas,00,S04E01,PURPLE SPLENDOR,False
+rios--cascadas,00,S04E02,TRANQUIL VALLEY,False
+rios--cascadas,00,S04E03,MAJESTIC MOUNTAINS,False
+rios--cascadas,00,S04E05,EVENING SEASCAPE,False
+rios--cascadas,00,S04E06,WARM SUMMER DAY,False
+rios--cascadas,00,S04E07,CABIN IN THE WOODS,False
+rios--cascadas,00,S04E08,WETLANDS,False
+rios--cascadas,00,S04E09,COOL WATERS,False
+rios--cascadas,10,S04E10,QUIET WOODS,False
+rios--cascadas,00,S04E12,AUTUMN DAYS,False
+rios--cascadas,00,S04E13,MOUNTAIN CHALLENGE,False
+rios--cascadas,01,S05E01,MOUNTAIN WATERFALL,False
+rios--cascadas,00,S05E02,TWILIGHT MEADOW,False
+rios--cascadas,00,S05E04,WINTER STILLNESS,False
+rios--cascadas,00,S05E05,QUIET POND,False
+rios--cascadas,10,S05E07,BUBBLING BROOK,False
+rios--cascadas,10,S05E08,ARIZONA SPLENDOR,False
+rios--cascadas,00,S05E10,THE WINDMILL,False
+rios--cascadas,00,S05E11,AUTUMN GLORY,False
+rios--cascadas,10,S05E13,MEADOW STREAM,False
+rios--cascadas,10,S06E01,BLUE RIVER,False
+rios--cascadas,00,S06E02,NATURE'S EDGE,False
+rios--cascadas,00,S06E03,MORNING MIST,False
+rios--cascadas,10,S06E04,WHISPERING STREAM,False
+rios--cascadas,10,S06E05,SECLUDED FOREST,False
+rios--cascadas,00,S06E06,SNOW TRAIL,False
+rios--cascadas,11,S06E07,ARCTIC BEAUTY,False
+rios--cascadas,00,S06E08,HORIZONS WEST,False
+rios--cascadas,00,S06E09,HIGH CHATEAU,False
+rios--cascadas,00,S06E10,COUNTRY LIFE,False
+rios--cascadas,10,S06E11,WESTERN EXPANSE,False
+rios--cascadas,00,S06E12,MARSHLANDS,False
+rios--cascadas,10,S06E13,BLAZE OF COLOR,False
+rios--cascadas,00,S07E01,WINTER CABIN,False
+rios--cascadas,00,S07E02,SECLUDED LAKE,False
+rios--cascadas,10,S07E03,EVERGREENS AT SUNSET,False
+rios--cascadas,10,S07E04,MOUNTAIN CABIN,False
+rios--cascadas,11,S07E06,MISTY WATERFALL,False
+rios--cascadas,00,S07E07,BARN AT SUNSET,False
+rios--cascadas,10,S07E08,MOUNTAIN SPLENDOR,False
+rios--cascadas,00,S07E10,MOUNTAIN GLORY,False
+rios--cascadas,00,S07E11,GREY WINTER,False
+rios--cascadas,00,S07E12,DOCK SCENE,False
+rios--cascadas,11,S07E13,DARK WATERFALL,False
+rios--cascadas,00,S08E01,MISTY ROLLING HILLS,False
+rios--cascadas,00,S08E02,LAKESIDE CABIN,False
+rios--cascadas,00,S08E03,WARM WINTER DAY,False
+rios--cascadas,00,S08E04,WATERSIDE WAY,False
+rios--cascadas,10,S08E05,HUNTER'S HAVEN,False
+rios--cascadas,10,S08E06,BUBBLING MOUNTAIN BROOK,False
+rios--cascadas,00,S08E07,WINTER HIDEAWAY,False
+rios--cascadas,10,S08E08,FOOT OF THE MOUNTAIN,False
+rios--cascadas,00,S08E09,MAJESTIC PINE,False
+rios--cascadas,00,S08E10,CACTUS AT SUNSET,False
+rios--cascadas,00,S08E12,LONELY RETREAT,False
+rios--cascadas,00,S08E13,NORTHERN LIGHTS,False
+rios--cascadas,00,S09E01,WINTER EVERGREENS,False
+rios--cascadas,00,S09E02,SURF'S UP,False
+rios--cascadas,00,S09E03,RED SUNSET,False
+rios--cascadas,00,S09E04,MEADOW ROAD,False
+rios--cascadas,10,S09E05,WINTER OVAL,False
+rios--cascadas,00,S09E06,SECLUDED BEACH,False
+rios--cascadas,10,S09E07,FOREST HILLS,False
+rios--cascadas,00,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+rios--cascadas,10,S09E09,MOUNTAIN PATH,False
+rios--cascadas,00,S09E10,COUNTRY CHARM,True
+rios--cascadas,10,S09E11,NATURE'S PARADISE,False
+rios--cascadas,00,S09E12,MOUNTAIN-BY-THE-SEA,False
+rios--cascadas,10,S09E13,MOUNTAIN HIDE-AWAY,False
+rios--cascadas,00,S10E01,TOWERING PEAKS,False
+rios--cascadas,00,S10E02,CABIN AT SUNSET,False
+rios--cascadas,11,S10E03,TWIN FALLS,False
+rios--cascadas,10,S10E04,SECLUDED BRIDGE,False
+rios--cascadas,00,S10E05,OCEAN BREEZE,False
+rios--cascadas,00,S10E06,AUTUMN WOODS,False
+rios--cascadas,00,S10E07,WINTER SOLITUDE,False
+rios--cascadas,00,S10E08,GOLDEN SUNSET,False
+rios--cascadas,00,S10E10,OCEAN SUNSET,False
+rios--cascadas,00,S10E11,TRIPLE VIEW,False
+rios--cascadas,00,S10E12,WINTER FROST,False
+rios--cascadas,00,S10E13,LAKESIDE CABIN,False
+rios--cascadas,10,S11E01,MOUNTAIN STREAM,False
+rios--cascadas,00,S11E02,COUNTRY CABIN,False
+rios--cascadas,00,S11E03,DAISY DELIGHT,False
+rios--cascadas,11,S11E04,HIDDEN STREAM,False
+rios--cascadas,11,S11E05,TOWERING GLACIER,False
+rios--cascadas,00,S11E06,OVAL BARN,False
+rios--cascadas,00,S11E07,LAKESIDE PATH,False
+rios--cascadas,00,S11E08,SUNSET OVAL,False
+rios--cascadas,00,S11E09,WINTER BARN,False
+rios--cascadas,00,S11E10,SUNSET OVER THE WAVES,False
+rios--cascadas,01,S11E11,GOLDEN GLOW,False
+rios--cascadas,00,S11E12,ROADSIDE BARN,False
+rios--cascadas,10,S11E13,HAPPY ACCIDENT,False
+rios--cascadas,00,S12E01,GOLDEN KNOLL,False
+rios--cascadas,10,S12E02,MOUNTAIN REFLECTIONS,False
+rios--cascadas,00,S12E03,SECLUDED MOUNTAIN,False
+rios--cascadas,10,S12E04,BRIGHT AUTUMN TREES,False
+rios--cascadas,00,S12E05,BLACK SEASCAPE,False
+rios--cascadas,00,S12E06,STEEP MOUNTAINS,False
+rios--cascadas,10,S12E07,QUIET MOUNTAIN RIVER,False
+rios--cascadas,11,S12E08,EVENING WATERFALL,False
+rios--cascadas,00,S12E09,TROPICAL SEASCAPE,False
+rios--cascadas,10,S12E10,MOUNTAIN AT SUNSET,False
+rios--cascadas,10,S12E11,SOFT MOUNTAIN GLOW,False
+rios--cascadas,10,S12E12,MOUNTAIN IN AN OVAL,False
+rios--cascadas,10,S12E13,WINTER MOUNTAIN,False
+rios--cascadas,00,S13E01,ROLLING HILLS,False
+rios--cascadas,00,S13E02,FROZEN SOLITUDE,False
+rios--cascadas,10,S13E03,MEADOW BROOK,False
+rios--cascadas,10,S13E04,EVENING AT SUNSET,False
+rios--cascadas,10,S13E05,MOUNTAIN VIEW,False
+rios--cascadas,10,S13E06,HIDDEN CREEK,False
+rios--cascadas,10,S13E07,PEACEFUL HAVEN,False
+rios--cascadas,10,S13E08,MOUNTAIN EXHIBITION,False
+rios--cascadas,00,S13E09,EMERALD WATERS,False
+rios--cascadas,10,S13E10,MOUNTAIN SUMMIT,False
+rios--cascadas,00,S13E11,CABIN HIDEAWAY,False
+rios--cascadas,00,S13E12,OVAL ESSENCE,False
+rios--cascadas,00,S13E13,LOST LAKE,False
+rios--cascadas,00,S14E01,DISTANT MOUNTAINS,False
+rios--cascadas,10,S14E02,MEADOW BROOK SURPRISE,False
+rios--cascadas,00,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+rios--cascadas,00,S14E04,SNOWY SOLITUDE,False
+rios--cascadas,10,S14E05,MOUNTAIN RIVER,False
+rios--cascadas,10,S14E06,GRACEFUL MOUNTAINS,False
+rios--cascadas,00,S14E07,WINDY WAVES,False
+rios--cascadas,10,S14E08,ON A CLEAR DAY,False
+rios--cascadas,10,S14E09,RIVERSIDE ESCAPE OVAL,False
+rios--cascadas,00,S14E11,SHADOW POND,False
+rios--cascadas,00,S14E12,MISTY FOREST OVAL,False
+rios--cascadas,00,S14E13,NATURAL WONDER,False
+rios--cascadas,00,S15E01,SPLENDOR OF WINTER,False
+rios--cascadas,10,S15E02,COLORS OF NATURE,False
+rios--cascadas,00,S15E03,GRANDPA'S BARN,False
+rios--cascadas,00,S15E04,PEACEFUL REFLECTIONS,True
+rios--cascadas,00,S15E05,HIDDEN WINTER MOON OVAL,False
+rios--cascadas,00,S15E06,WAVES OF WONDER,False
+rios--cascadas,00,S15E07,CABIN BY THE POND,False
+rios--cascadas,10,S15E08,FALL STREAM,False
+rios--cascadas,00,S15E09,CHRISTMAS EVE SNOW,False
+rios--cascadas,00,S15E10,FOREST DAWN OVAL,False
+rios--cascadas,00,S15E11,PATHWAY TO AUTUMN,False
+rios--cascadas,00,S15E12,DEEP FOREST LAKE,False
+rios--cascadas,00,S15E13,PEAKS OF MAJESTY,False
+rios--cascadas,00,S16E01,TWO SEASONS,False
+rios--cascadas,00,S16E02,NESTLED CABIN,False
+rios--cascadas,00,S16E03,WINTERTIME DISCOVERY,False
+rios--cascadas,00,S16E04,MOUNTAIN MIRAGE,False
+rios--cascadas,00,S16E05,DOUBLE OVAL FANTASY,False
+rios--cascadas,11,S16E07,DEEP WOODS,False
+rios--cascadas,00,S16E08,HIGH TIDE,False
+rios--cascadas,00,S16E09,BARN IN SNOW OVAL,False
+rios--cascadas,11,S16E11,WATERFALL WONDER,False
+rios--cascadas,00,S16E12,MIGHTY MOUNTAIN LAKE,False
+rios--cascadas,10,S16E13,WOODED STREAM OVAL,False
+rios--cascadas,10,S17E01,GOLDEN MIST OVAL,False
+rios--cascadas,00,S17E02,THE OLD HOME PLACE,False
+rios--cascadas,00,S17E03,SOOTHING VISTA,False
+rios--cascadas,00,S17E04,STORMY SEAS,False
+rios--cascadas,00,S17E05,COUNTRY TIME,False
+rios--cascadas,10,S17E06,A MILD WINTER'S DAY,False
+rios--cascadas,11,S17E07,SPECTACULAR WATERFALL,False
+rios--cascadas,00,S17E08,VIEW FROM THE PARK,False
+rios--cascadas,11,S17E10,OLD COUNTRY MILL,False
+rios--cascadas,00,S17E11,MORNING WALK,False
+rios--cascadas,10,S17E12,NATURE'S SPLENDOR,False
+rios--cascadas,00,S18E01,HALF-OVAL VIGNETTE,False
+rios--cascadas,10,S18E02,ABSOLUTELY AUTUMN,False
+rios--cascadas,10,S18E03,MOUNTAIN SECLUSION,False
+rios--cascadas,11,S18E04,CRIMSON OVAL,False
+rios--cascadas,00,S18E05,AUTUMN EXHIBITION,False
+rios--cascadas,00,S18E06,MAJESTIC PEAKS,False
+rios--cascadas,10,S18E07,GOLDEN MORNING MIST,False
+rios--cascadas,00,S18E08,WINTER LACE,False
+rios--cascadas,00,S18E09,SEASCAPE FANTASY,False
+rios--cascadas,10,S18E10,DOUBLE OVAL STREAM,False
+rios--cascadas,00,S18E11,ENCHANTED FOREST,False
+rios--cascadas,00,S18E12,SOUTHWEST SERENITY,False
+rios--cascadas,11,S18E13,RIPPLING WATERS,False
+rios--cascadas,10,S19E01,SNOWFALL MAGIC,False
+rios--cascadas,00,S19E02,QUIET MOUNTAIN LAKE,False
+rios--cascadas,10,S19E03,FINAL EMBERS OF SUNLIGHT,False
+rios--cascadas,00,S19E04,SNOWY MORN,False
+rios--cascadas,00,S19E05,CAMPER'S HAVEN,False
+rios--cascadas,11,S19E06,WATERFALL IN THE WOODS,False
+rios--cascadas,10,S19E07,COVERED BRIDGE OVAL,False
+rios--cascadas,11,S19E08,SCENIC SECLUSION,False
+rios--cascadas,00,S19E09,EBB TIDE,False
+rios--cascadas,00,S19E10,AFTER THE RAIN,False
+rios--cascadas,00,S19E11,WINTER'S ELEGANCE,False
+rios--cascadas,00,S19E12,EVENING'S PEACE,False
+rios--cascadas,11,S19E13,VALLEY OF TRANQUILITY,False
+rios--cascadas,00,S20E01,MYSTIC MOUNTAIN,False
+rios--cascadas,00,S20E02,NEW DAY'S DAWN,False
+rios--cascadas,00,S20E03,PASTEL WINTER,False
+rios--cascadas,10,S20E04,HAZY DAY,False
+rios--cascadas,00,S20E05,DIVINE ELEGANCE,False
+rios--cascadas,00,S20E06,CLIFFSIDE,False
+rios--cascadas,10,S20E07,AUTUMN FANTASY,False
+rios--cascadas,10,S20E08,THE OLD OAK TREE,False
+rios--cascadas,10,S20E09,WINTER'S PARADISE,False
+rios--cascadas,00,S20E10,DAYS GONE BY,False
+rios--cascadas,10,S20E11,CHANGE OF SEASONS,False
+rios--cascadas,10,S20E12,HIDDEN DELIGHT,False
+rios--cascadas,00,S20E13,DOUBLE TAKE,False
+rios--cascadas,00,S21E01,VALLEY VIEW,False
+rios--cascadas,10,S21E02,TRANQUIL DAWN,False
+rios--cascadas,11,S21E03,ROYAL MAJESTY,False
+rios--cascadas,11,S21E04,SERENITY,False
+rios--cascadas,00,S21E05,CABIN AT TRAIL'S END,False
+rios--cascadas,00,S21E06,MOUNTAIN RHAPSODY,False
+rios--cascadas,00,S21E07,WILDERNESS CABIN,False
+rios--cascadas,00,S21E08,BY THE SEA,False
+rios--cascadas,00,S21E09,INDIAN SUMMER,False
+rios--cascadas,10,S21E10,BLUE WINTER,False
+rios--cascadas,00,S21E11,DESERT GLOW,False
+rios--cascadas,00,S21E12,LONE MOUNTAIN,False
+rios--cascadas,00,S21E13,FLORIDA'S GLORY,False
+rios--cascadas,10,S22E01,AUTUMN IMAGES,False
+rios--cascadas,11,S22E02,HINT OF SPRINGTIME,False
+rios--cascadas,10,S22E03,AROUND THE BEND,False
+rios--cascadas,10,S22E04,COUNTRYSIDE OVAL,False
+rios--cascadas,00,S22E05,RUSSET WINTER,False
+rios--cascadas,11,S22E06,PURPLE HAZE,False
+rios--cascadas,10,S22E07,DIMENSIONS,False
+rios--cascadas,11,S22E08,DEEP WILDERNESS HOME,False
+rios--cascadas,00,S22E09,HAVEN IN THE VALLEY,False
+rios--cascadas,00,S22E10,WINTERTIME BLUES,False
+rios--cascadas,00,S22E11,PASTEL SEASCAPE,False
+rios--cascadas,10,S22E12,COUNTRY CREEK,False
+rios--cascadas,10,S22E13,SILENT FOREST,False
+rios--cascadas,00,S23E01,FROSTY WINTER MORN,False
+rios--cascadas,00,S23E02,FOREST EDGE,False
+rios--cascadas,00,S23E03,MOUNTAIN RIDGE LAKE,False
+rios--cascadas,10,S23E04,REFLECTIONS OF GOLD,False
+rios--cascadas,00,S23E05,QUIET COVE,False
+rios--cascadas,11,S23E06,RIVER'S PEACE,False
+rios--cascadas,00,S23E07,AT DAWN'S LIGHT,False
+rios--cascadas,11,S23E08,VALLEY WATERFALL,False
+rios--cascadas,10,S23E09,TOWARD DAY'S END,False
+rios--cascadas,11,S23E10,FALLS IN THE GLEN,False
+rios--cascadas,00,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+rios--cascadas,00,S23E12,CRIMSON TIDE,False
+rios--cascadas,00,S23E13,WINTER BLISS,False
+rios--cascadas,10,S24E01,GRAY MOUNTAIN,False
+rios--cascadas,00,S24E02,WAYSIDE POND,False
+rios--cascadas,00,S24E03,TETON WINTER,False
+rios--cascadas,00,S24E04,LITTLE HOME IN THE MEADOW,False
+rios--cascadas,10,S24E05,A PRETTY AUTUMN DAY,False
+rios--cascadas,00,S24E06,MIRRORED IMAGES,False
+rios--cascadas,00,S24E07,BACK COUNTRY,False
+rios--cascadas,11,S24E08,GRACEFUL WATERFALL,False
+rios--cascadas,00,S24E10,ROWBOAT ON THE BEACH,False
+rios--cascadas,00,S24E11,PORTRAIT OF WINTER,False
+rios--cascadas,10,S24E12,THE FOOTBRIDGE,False
+rios--cascadas,00,S24E13,SNOWBOUND CABIN,False
+rios--cascadas,00,S25E01,HIDE-A-WAY COVE,False
+rios--cascadas,11,S25E02,ENCHANTED FALLS OVAL,False
+rios--cascadas,00,S25E03,NOT QUITE SPRING,False
+rios--cascadas,11,S25E04,SPLASHES OF AUTUMN,False
+rios--cascadas,01,S25E06,ORIENTAL FALLS,False
+rios--cascadas,00,S25E07,AUTUMN PALETTE,False
+rios--cascadas,00,S25E08,CYPRESS SWAMP,False
+rios--cascadas,10,S25E09,DOWNSTREAM VIEW,False
+rios--cascadas,00,S25E10,JUST BEFORE THE STORM,False
+rios--cascadas,00,S25E11,FISHERMAN'S PARADISE,False
+rios--cascadas,00,S25E12,DESERT HUES,False
+rios--cascadas,00,S25E13,THE PROPERTY LINE,False
+rios--cascadas,10,S26E01,IN THE STILLNESS OF MORNING,False
+rios--cascadas,00,S26E02,DELIGHTFUL MEADOW HOME,False
+rios--cascadas,00,S26E03,FIRST SNOW,False
+rios--cascadas,00,S26E04,LAKE IN THE VALLEY,False
+rios--cascadas,10,S26E05,TRACE OF SPRING,False
+rios--cascadas,00,S26E06,ARCTIC WINTER DAY,False
+rios--cascadas,00,S26E07,SNOW BIRCH,False
+rios--cascadas,00,S26E08,EARLY AUTUMN,False
+rios--cascadas,10,S26E09,TRANQUIL WOODED STREAM,False
+rios--cascadas,00,S26E10,PURPLE MOUNTAIN RANGE,True
+rios--cascadas,00,S26E11,STORM'S A COMIN',False
+rios--cascadas,00,S26E12,SUNSET AGLOW,False
+rios--cascadas,11,S26E13,EVENING AT THE FALLS,False
+rios--cascadas,00,S27E01,TWILIGHT BEAUTY,False
+rios--cascadas,00,S27E02,ANGLER'S HAVEN,False
+rios--cascadas,00,S27E03,RUSTIC WINTER WOODS,False
+rios--cascadas,11,S27E04,WILDERNESS FALLS,False
+rios--cascadas,00,S27E05,WINTER AT THE FARM,False
+rios--cascadas,00,S27E06,DAISIES AT DAWN,False
+rios--cascadas,00,S27E07,SPECTACULAR VIEW,False
+rios--cascadas,00,S27E08,DAYBREAK,False
+rios--cascadas,00,S27E09,ISLAND PARADISE,False
+rios--cascadas,00,S27E11,SPLENDOR OF A SNOWY WHITE,False
+rios--cascadas,10,S27E12,FOREST RIVER,False
+rios--cascadas,00,S27E13,GOLDEN GLOW OF MORNING,False
+rios--cascadas,00,S28E01,FISHERMAN'S TRAIL,False
+rios--cascadas,00,S28E02,TO A WARM WINTER,False
+rios--cascadas,00,S28E03,UNDER PASTEL SKIES,False
+rios--cascadas,00,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+rios--cascadas,00,S28E05,MAGIC OF FALL,False
+rios--cascadas,00,S28E06,GLACIER LAKE,False
+rios--cascadas,00,S28E07,THE OLD WEATHERED BARN,False
+rios--cascadas,11,S28E08,DEEP FOREST FALLS,False
+rios--cascadas,00,S28E09,WINTER'S GRACE,False
+rios--cascadas,00,S28E10,SPLENDOR OF AUTUMN,False
+rios--cascadas,00,S28E11,TRANQUIL SEAS,False
+rios--cascadas,00,S28E12,MOUNTAIN SERENITY,False
+rios--cascadas,00,S28E13,HOME BEFORE NIGHTFALL,False
+rios--cascadas,00,S29E01,ISLAND IN THE WILDERNESS,False
+rios--cascadas,00,S29E02,AUTUMN OVAL,False
+rios--cascadas,00,S29E03,SEASONAL PROGRESSION,False
+rios--cascadas,00,S29E04,LIGHT AT THE SUMMIT,False
+rios--cascadas,00,S29E05,COUNTRYSIDE BARN,False
+rios--cascadas,11,S29E06,MOUNTAIN LAKE FALLS,False
+rios--cascadas,10,S29E07,CYPRESS CREEK,False
+rios--cascadas,00,S29E08,TRAPPER'S CABIN,False
+rios--cascadas,00,S29E09,STORM ON THE HORIZON,False
+rios--cascadas,00,S29E11,PERFECT WINTER'S DAY,False
+rios--cascadas,00,S29E12,AURORA'S DANCE,False
+rios--cascadas,00,S29E13,THE WOODMAN'S RETREAT,False
+rios--cascadas,11,S30E01,BABBLING BROOK,False
+rios--cascadas,00,S30E02,WOODGRAIN VIEW,False
+rios--cascadas,00,S30E03,WINTER'S PEACE,False
+rios--cascadas,00,S30E04,WILDERNESS TRAIL,False
+rios--cascadas,00,S30E05,COPPER WINTER,False
+rios--cascadas,00,S30E06,MISTY FOOTHILLS,False
+rios--cascadas,00,S30E07,THROUGH THE WINDOW,False
+rios--cascadas,00,S30E08,HOME IN THE VALLEY,False
+rios--cascadas,00,S30E10,SEASIDE HARMONY,False
+rios--cascadas,00,S30E11,COLD SPRING DAY,False
+rios--cascadas,00,S30E12,EVENING'S GLOW,False
+rios--cascadas,11,S30E13,BLUE RIDGE FALLS,False
+rios--cascadas,00,S31E01,REFLECTIONS OF CALM,False
+rios--cascadas,10,S31E02,BEFORE THE SNOWFALL,False
+rios--cascadas,10,S31E03,WINDING STREAM,False
+rios--cascadas,00,S31E04,TRANQUILITY COVE,False
+rios--cascadas,10,S31E05,CABIN IN THE HOLLOW,False
+rios--cascadas,10,S31E06,VIEW FROM CLEAR CREEK,False
+rios--cascadas,00,S31E07,BRIDGE TO AUTUMN,False
+rios--cascadas,00,S31E08,TRAIL'S END,False
+rios--cascadas,00,S31E09,EVERGREEN VALLEY,False
+rios--cascadas,00,S31E10,BALMY BEACH,False
+rios--cascadas,00,S31E12,IN THE MIDST OF WINTER,False
+rios--cascadas,00,S31E13,WILDERNESS DAY,False
+estructuras--sol,00,S01E01,A WALK IN THE WOODS,False
+estructuras--sol,00,S01E02,MT. MCKINLEY,False
+estructuras--sol,11,S01E03,EBONY SUNSET,False
+estructuras--sol,00,S01E04,WINTER MIST,False
+estructuras--sol,00,S01E05,QUIET STREAM,False
+estructuras--sol,10,S01E06,WINTER MOON,False
+estructuras--sol,00,S01E07,AUTUMN MOUNTAINS,False
+estructuras--sol,00,S01E08,PEACEFUL VALLEY,False
+estructuras--sol,00,S01E09,SEASCAPE,False
+estructuras--sol,00,S01E10,MOUNTAIN LAKE,False
+estructuras--sol,00,S01E11,WINTER GLOW,False
+estructuras--sol,00,S01E12,SNOWFALL,False
+estructuras--sol,00,S01E13,FINAL REFLECTIONS,False
+estructuras--sol,00,S02E01,MEADOW LAKE,False
+estructuras--sol,01,S02E02,WINTER SUN,False
+estructuras--sol,01,S02E03,EBONY SEA,False
+estructuras--sol,10,S02E04,SHADES OF GREY,False
+estructuras--sol,00,S02E05,AUTUMN SPLENDOR,False
+estructuras--sol,00,S02E06,BLACK RIVER,False
+estructuras--sol,00,S02E07,BROWN MOUNTAIN,False
+estructuras--sol,00,S02E08,REFLECTIONS,False
+estructuras--sol,01,S02E09,BLACK & WHITE SEASCAPE,False
+estructuras--sol,00,S02E10,LAZY RIVER,False
+estructuras--sol,00,S02E11,BLACK WATERFALL,False
+estructuras--sol,00,S02E12,MOUNTAIN WATERFALL,False
+estructuras--sol,00,S02E13,FINAL GRACE,False
+estructuras--sol,10,S03E01,MOUNTAIN RETREAT,False
+estructuras--sol,00,S03E02,BLUE MOON,False
+estructuras--sol,00,S03E03,BUBBLING STREAM,False
+estructuras--sol,10,S03E04,WINTER NIGHT,False
+estructuras--sol,00,S03E05,DISTANT HILLS,False
+estructuras--sol,10,S03E06,COVERED BRIDGE,False
+estructuras--sol,00,S03E07,QUIET INLET,False
+estructuras--sol,10,S03E08,NIGHT LIGHT,False
+estructuras--sol,10,S03E09,THE OLD MILL,False
+estructuras--sol,00,S03E10,CAMPFIRE,False
+estructuras--sol,10,S03E11,RUSTIC BARN,False
+estructuras--sol,00,S03E12,HIDDEN LAKE,False
+estructuras--sol,10,S04E01,PURPLE SPLENDOR,False
+estructuras--sol,00,S04E02,TRANQUIL VALLEY,False
+estructuras--sol,00,S04E03,MAJESTIC MOUNTAINS,False
+estructuras--sol,00,S04E05,EVENING SEASCAPE,False
+estructuras--sol,00,S04E06,WARM SUMMER DAY,False
+estructuras--sol,10,S04E07,CABIN IN THE WOODS,False
+estructuras--sol,00,S04E08,WETLANDS,False
+estructuras--sol,00,S04E09,COOL WATERS,False
+estructuras--sol,00,S04E10,QUIET WOODS,False
+estructuras--sol,00,S04E12,AUTUMN DAYS,False
+estructuras--sol,00,S04E13,MOUNTAIN CHALLENGE,False
+estructuras--sol,00,S05E01,MOUNTAIN WATERFALL,False
+estructuras--sol,00,S05E02,TWILIGHT MEADOW,False
+estructuras--sol,00,S05E04,WINTER STILLNESS,False
+estructuras--sol,00,S05E05,QUIET POND,False
+estructuras--sol,00,S05E07,BUBBLING BROOK,False
+estructuras--sol,00,S05E08,ARIZONA SPLENDOR,False
+estructuras--sol,10,S05E10,THE WINDMILL,False
+estructuras--sol,00,S05E11,AUTUMN GLORY,False
+estructuras--sol,10,S05E13,MEADOW STREAM,False
+estructuras--sol,00,S06E01,BLUE RIVER,False
+estructuras--sol,10,S06E02,NATURE'S EDGE,False
+estructuras--sol,00,S06E03,MORNING MIST,False
+estructuras--sol,00,S06E04,WHISPERING STREAM,False
+estructuras--sol,00,S06E05,SECLUDED FOREST,False
+estructuras--sol,00,S06E06,SNOW TRAIL,False
+estructuras--sol,00,S06E07,ARCTIC BEAUTY,False
+estructuras--sol,00,S06E08,HORIZONS WEST,False
+estructuras--sol,00,S06E09,HIGH CHATEAU,False
+estructuras--sol,00,S06E10,COUNTRY LIFE,False
+estructuras--sol,00,S06E11,WESTERN EXPANSE,False
+estructuras--sol,00,S06E12,MARSHLANDS,False
+estructuras--sol,00,S06E13,BLAZE OF COLOR,False
+estructuras--sol,10,S07E01,WINTER CABIN,False
+estructuras--sol,00,S07E02,SECLUDED LAKE,False
+estructuras--sol,01,S07E03,EVERGREENS AT SUNSET,False
+estructuras--sol,10,S07E04,MOUNTAIN CABIN,False
+estructuras--sol,00,S07E06,MISTY WATERFALL,False
+estructuras--sol,10,S07E07,BARN AT SUNSET,False
+estructuras--sol,00,S07E08,MOUNTAIN SPLENDOR,False
+estructuras--sol,00,S07E10,MOUNTAIN GLORY,False
+estructuras--sol,00,S07E11,GREY WINTER,False
+estructuras--sol,10,S07E12,DOCK SCENE,False
+estructuras--sol,00,S07E13,DARK WATERFALL,False
+estructuras--sol,00,S08E01,MISTY ROLLING HILLS,False
+estructuras--sol,10,S08E02,LAKESIDE CABIN,False
+estructuras--sol,11,S08E03,WARM WINTER DAY,False
+estructuras--sol,00,S08E04,WATERSIDE WAY,False
+estructuras--sol,10,S08E05,HUNTER'S HAVEN,False
+estructuras--sol,00,S08E06,BUBBLING MOUNTAIN BROOK,False
+estructuras--sol,10,S08E07,WINTER HIDEAWAY,False
+estructuras--sol,00,S08E08,FOOT OF THE MOUNTAIN,False
+estructuras--sol,00,S08E09,MAJESTIC PINE,False
+estructuras--sol,00,S08E10,CACTUS AT SUNSET,False
+estructuras--sol,10,S08E12,LONELY RETREAT,False
+estructuras--sol,10,S08E13,NORTHERN LIGHTS,False
+estructuras--sol,01,S09E01,WINTER EVERGREENS,False
+estructuras--sol,00,S09E02,SURF'S UP,False
+estructuras--sol,00,S09E03,RED SUNSET,False
+estructuras--sol,00,S09E04,MEADOW ROAD,False
+estructuras--sol,10,S09E05,WINTER OVAL,False
+estructuras--sol,00,S09E06,SECLUDED BEACH,False
+estructuras--sol,00,S09E07,FOREST HILLS,False
+estructuras--sol,10,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+estructuras--sol,00,S09E09,MOUNTAIN PATH,False
+estructuras--sol,00,S09E10,COUNTRY CHARM,True
+estructuras--sol,00,S09E11,NATURE'S PARADISE,False
+estructuras--sol,00,S09E12,MOUNTAIN-BY-THE-SEA,False
+estructuras--sol,00,S09E13,MOUNTAIN HIDE-AWAY,False
+estructuras--sol,00,S10E01,TOWERING PEAKS,False
+estructuras--sol,10,S10E02,CABIN AT SUNSET,False
+estructuras--sol,00,S10E03,TWIN FALLS,False
+estructuras--sol,10,S10E04,SECLUDED BRIDGE,False
+estructuras--sol,00,S10E05,OCEAN BREEZE,False
+estructuras--sol,00,S10E06,AUTUMN WOODS,False
+estructuras--sol,00,S10E07,WINTER SOLITUDE,False
+estructuras--sol,01,S10E08,GOLDEN SUNSET,False
+estructuras--sol,00,S10E10,OCEAN SUNSET,False
+estructuras--sol,10,S10E11,TRIPLE VIEW,False
+estructuras--sol,01,S10E12,WINTER FROST,False
+estructuras--sol,10,S10E13,LAKESIDE CABIN,False
+estructuras--sol,00,S11E01,MOUNTAIN STREAM,False
+estructuras--sol,10,S11E02,COUNTRY CABIN,False
+estructuras--sol,00,S11E03,DAISY DELIGHT,False
+estructuras--sol,00,S11E04,HIDDEN STREAM,False
+estructuras--sol,00,S11E05,TOWERING GLACIER,False
+estructuras--sol,10,S11E06,OVAL BARN,False
+estructuras--sol,00,S11E07,LAKESIDE PATH,False
+estructuras--sol,00,S11E08,SUNSET OVAL,False
+estructuras--sol,10,S11E09,WINTER BARN,False
+estructuras--sol,01,S11E10,SUNSET OVER THE WAVES,False
+estructuras--sol,00,S11E11,GOLDEN GLOW,False
+estructuras--sol,10,S11E12,ROADSIDE BARN,False
+estructuras--sol,00,S11E13,HAPPY ACCIDENT,False
+estructuras--sol,11,S12E01,GOLDEN KNOLL,False
+estructuras--sol,00,S12E02,MOUNTAIN REFLECTIONS,False
+estructuras--sol,00,S12E03,SECLUDED MOUNTAIN,False
+estructuras--sol,00,S12E04,BRIGHT AUTUMN TREES,False
+estructuras--sol,00,S12E05,BLACK SEASCAPE,False
+estructuras--sol,10,S12E06,STEEP MOUNTAINS,False
+estructuras--sol,00,S12E07,QUIET MOUNTAIN RIVER,False
+estructuras--sol,00,S12E08,EVENING WATERFALL,False
+estructuras--sol,00,S12E09,TROPICAL SEASCAPE,False
+estructuras--sol,00,S12E10,MOUNTAIN AT SUNSET,False
+estructuras--sol,00,S12E11,SOFT MOUNTAIN GLOW,False
+estructuras--sol,01,S12E12,MOUNTAIN IN AN OVAL,False
+estructuras--sol,00,S12E13,WINTER MOUNTAIN,False
+estructuras--sol,00,S13E01,ROLLING HILLS,False
+estructuras--sol,10,S13E02,FROZEN SOLITUDE,False
+estructuras--sol,00,S13E03,MEADOW BROOK,False
+estructuras--sol,10,S13E04,EVENING AT SUNSET,False
+estructuras--sol,00,S13E05,MOUNTAIN VIEW,False
+estructuras--sol,00,S13E06,HIDDEN CREEK,False
+estructuras--sol,00,S13E07,PEACEFUL HAVEN,False
+estructuras--sol,00,S13E08,MOUNTAIN EXHIBITION,False
+estructuras--sol,00,S13E09,EMERALD WATERS,False
+estructuras--sol,00,S13E10,MOUNTAIN SUMMIT,False
+estructuras--sol,10,S13E11,CABIN HIDEAWAY,False
+estructuras--sol,00,S13E12,OVAL ESSENCE,False
+estructuras--sol,00,S13E13,LOST LAKE,False
+estructuras--sol,00,S14E01,DISTANT MOUNTAINS,False
+estructuras--sol,00,S14E02,MEADOW BROOK SURPRISE,False
+estructuras--sol,00,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+estructuras--sol,00,S14E04,SNOWY SOLITUDE,False
+estructuras--sol,00,S14E05,MOUNTAIN RIVER,False
+estructuras--sol,00,S14E06,GRACEFUL MOUNTAINS,False
+estructuras--sol,00,S14E07,WINDY WAVES,False
+estructuras--sol,01,S14E08,ON A CLEAR DAY,False
+estructuras--sol,00,S14E09,RIVERSIDE ESCAPE OVAL,False
+estructuras--sol,00,S14E11,SHADOW POND,False
+estructuras--sol,00,S14E12,MISTY FOREST OVAL,False
+estructuras--sol,00,S14E13,NATURAL WONDER,False
+estructuras--sol,01,S15E01,SPLENDOR OF WINTER,False
+estructuras--sol,00,S15E02,COLORS OF NATURE,False
+estructuras--sol,10,S15E03,GRANDPA'S BARN,False
+estructuras--sol,00,S15E04,PEACEFUL REFLECTIONS,True
+estructuras--sol,10,S15E05,HIDDEN WINTER MOON OVAL,False
+estructuras--sol,00,S15E06,WAVES OF WONDER,False
+estructuras--sol,10,S15E07,CABIN BY THE POND,False
+estructuras--sol,00,S15E08,FALL STREAM,False
+estructuras--sol,10,S15E09,CHRISTMAS EVE SNOW,False
+estructuras--sol,00,S15E10,FOREST DAWN OVAL,False
+estructuras--sol,10,S15E11,PATHWAY TO AUTUMN,False
+estructuras--sol,00,S15E12,DEEP FOREST LAKE,False
+estructuras--sol,00,S15E13,PEAKS OF MAJESTY,False
+estructuras--sol,00,S16E01,TWO SEASONS,False
+estructuras--sol,10,S16E02,NESTLED CABIN,False
+estructuras--sol,10,S16E03,WINTERTIME DISCOVERY,False
+estructuras--sol,00,S16E04,MOUNTAIN MIRAGE,False
+estructuras--sol,00,S16E05,DOUBLE OVAL FANTASY,False
+estructuras--sol,00,S16E07,DEEP WOODS,False
+estructuras--sol,00,S16E08,HIGH TIDE,False
+estructuras--sol,10,S16E09,BARN IN SNOW OVAL,False
+estructuras--sol,00,S16E11,WATERFALL WONDER,False
+estructuras--sol,00,S16E12,MIGHTY MOUNTAIN LAKE,False
+estructuras--sol,00,S16E13,WOODED STREAM OVAL,False
+estructuras--sol,00,S17E01,GOLDEN MIST OVAL,False
+estructuras--sol,10,S17E02,THE OLD HOME PLACE,False
+estructuras--sol,00,S17E03,SOOTHING VISTA,False
+estructuras--sol,01,S17E04,STORMY SEAS,False
+estructuras--sol,10,S17E05,COUNTRY TIME,False
+estructuras--sol,00,S17E06,A MILD WINTER'S DAY,False
+estructuras--sol,00,S17E07,SPECTACULAR WATERFALL,False
+estructuras--sol,10,S17E08,VIEW FROM THE PARK,False
+estructuras--sol,10,S17E10,OLD COUNTRY MILL,False
+estructuras--sol,00,S17E11,MORNING WALK,False
+estructuras--sol,00,S17E12,NATURE'S SPLENDOR,False
+estructuras--sol,00,S18E01,HALF-OVAL VIGNETTE,False
+estructuras--sol,00,S18E02,ABSOLUTELY AUTUMN,False
+estructuras--sol,10,S18E03,MOUNTAIN SECLUSION,False
+estructuras--sol,00,S18E04,CRIMSON OVAL,False
+estructuras--sol,00,S18E05,AUTUMN EXHIBITION,False
+estructuras--sol,00,S18E06,MAJESTIC PEAKS,False
+estructuras--sol,00,S18E07,GOLDEN MORNING MIST,False
+estructuras--sol,00,S18E08,WINTER LACE,False
+estructuras--sol,00,S18E09,SEASCAPE FANTASY,False
+estructuras--sol,00,S18E10,DOUBLE OVAL STREAM,False
+estructuras--sol,00,S18E11,ENCHANTED FOREST,False
+estructuras--sol,00,S18E12,SOUTHWEST SERENITY,False
+estructuras--sol,01,S18E13,RIPPLING WATERS,False
+estructuras--sol,00,S19E01,SNOWFALL MAGIC,False
+estructuras--sol,00,S19E02,QUIET MOUNTAIN LAKE,False
+estructuras--sol,01,S19E03,FINAL EMBERS OF SUNLIGHT,False
+estructuras--sol,10,S19E04,SNOWY MORN,False
+estructuras--sol,00,S19E05,CAMPER'S HAVEN,False
+estructuras--sol,00,S19E06,WATERFALL IN THE WOODS,False
+estructuras--sol,10,S19E07,COVERED BRIDGE OVAL,False
+estructuras--sol,00,S19E08,SCENIC SECLUSION,False
+estructuras--sol,01,S19E09,EBB TIDE,False
+estructuras--sol,00,S19E10,AFTER THE RAIN,False
+estructuras--sol,00,S19E11,WINTER'S ELEGANCE,False
+estructuras--sol,10,S19E12,EVENING'S PEACE,False
+estructuras--sol,00,S19E13,VALLEY OF TRANQUILITY,False
+estructuras--sol,00,S20E01,MYSTIC MOUNTAIN,False
+estructuras--sol,11,S20E02,NEW DAY'S DAWN,False
+estructuras--sol,00,S20E03,PASTEL WINTER,False
+estructuras--sol,00,S20E04,HAZY DAY,False
+estructuras--sol,00,S20E05,DIVINE ELEGANCE,False
+estructuras--sol,00,S20E06,CLIFFSIDE,False
+estructuras--sol,00,S20E07,AUTUMN FANTASY,False
+estructuras--sol,00,S20E08,THE OLD OAK TREE,False
+estructuras--sol,00,S20E09,WINTER'S PARADISE,False
+estructuras--sol,10,S20E10,DAYS GONE BY,False
+estructuras--sol,00,S20E11,CHANGE OF SEASONS,False
+estructuras--sol,01,S20E12,HIDDEN DELIGHT,False
+estructuras--sol,00,S20E13,DOUBLE TAKE,False
+estructuras--sol,00,S21E01,VALLEY VIEW,False
+estructuras--sol,01,S21E02,TRANQUIL DAWN,False
+estructuras--sol,00,S21E03,ROYAL MAJESTY,False
+estructuras--sol,00,S21E04,SERENITY,False
+estructuras--sol,10,S21E05,CABIN AT TRAIL'S END,False
+estructuras--sol,00,S21E06,MOUNTAIN RHAPSODY,False
+estructuras--sol,10,S21E07,WILDERNESS CABIN,False
+estructuras--sol,01,S21E08,BY THE SEA,False
+estructuras--sol,00,S21E09,INDIAN SUMMER,False
+estructuras--sol,00,S21E10,BLUE WINTER,False
+estructuras--sol,00,S21E11,DESERT GLOW,False
+estructuras--sol,00,S21E12,LONE MOUNTAIN,False
+estructuras--sol,00,S21E13,FLORIDA'S GLORY,False
+estructuras--sol,00,S22E01,AUTUMN IMAGES,False
+estructuras--sol,00,S22E02,HINT OF SPRINGTIME,False
+estructuras--sol,00,S22E03,AROUND THE BEND,False
+estructuras--sol,00,S22E04,COUNTRYSIDE OVAL,False
+estructuras--sol,10,S22E05,RUSSET WINTER,False
+estructuras--sol,00,S22E06,PURPLE HAZE,False
+estructuras--sol,00,S22E07,DIMENSIONS,False
+estructuras--sol,00,S22E08,DEEP WILDERNESS HOME,False
+estructuras--sol,10,S22E09,HAVEN IN THE VALLEY,False
+estructuras--sol,00,S22E10,WINTERTIME BLUES,False
+estructuras--sol,01,S22E11,PASTEL SEASCAPE,False
+estructuras--sol,00,S22E12,COUNTRY CREEK,False
+estructuras--sol,00,S22E13,SILENT FOREST,False
+estructuras--sol,00,S23E01,FROSTY WINTER MORN,False
+estructuras--sol,00,S23E02,FOREST EDGE,False
+estructuras--sol,00,S23E03,MOUNTAIN RIDGE LAKE,False
+estructuras--sol,01,S23E04,REFLECTIONS OF GOLD,False
+estructuras--sol,00,S23E05,QUIET COVE,False
+estructuras--sol,00,S23E06,RIVER'S PEACE,False
+estructuras--sol,00,S23E07,AT DAWN'S LIGHT,False
+estructuras--sol,00,S23E08,VALLEY WATERFALL,False
+estructuras--sol,10,S23E09,TOWARD DAY'S END,False
+estructuras--sol,00,S23E10,FALLS IN THE GLEN,False
+estructuras--sol,10,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+estructuras--sol,01,S23E12,CRIMSON TIDE,False
+estructuras--sol,00,S23E13,WINTER BLISS,False
+estructuras--sol,00,S24E01,GRAY MOUNTAIN,False
+estructuras--sol,00,S24E02,WAYSIDE POND,False
+estructuras--sol,10,S24E03,TETON WINTER,False
+estructuras--sol,10,S24E04,LITTLE HOME IN THE MEADOW,False
+estructuras--sol,00,S24E05,A PRETTY AUTUMN DAY,False
+estructuras--sol,00,S24E06,MIRRORED IMAGES,False
+estructuras--sol,00,S24E07,BACK COUNTRY,False
+estructuras--sol,00,S24E08,GRACEFUL WATERFALL,False
+estructuras--sol,01,S24E10,ROWBOAT ON THE BEACH,False
+estructuras--sol,00,S24E11,PORTRAIT OF WINTER,False
+estructuras--sol,10,S24E12,THE FOOTBRIDGE,False
+estructuras--sol,00,S24E13,SNOWBOUND CABIN,False
+estructuras--sol,00,S25E01,HIDE-A-WAY COVE,False
+estructuras--sol,00,S25E02,ENCHANTED FALLS OVAL,False
+estructuras--sol,00,S25E03,NOT QUITE SPRING,False
+estructuras--sol,00,S25E04,SPLASHES OF AUTUMN,False
+estructuras--sol,00,S25E06,ORIENTAL FALLS,False
+estructuras--sol,00,S25E07,AUTUMN PALETTE,False
+estructuras--sol,00,S25E08,CYPRESS SWAMP,False
+estructuras--sol,00,S25E09,DOWNSTREAM VIEW,False
+estructuras--sol,00,S25E10,JUST BEFORE THE STORM,False
+estructuras--sol,11,S25E11,FISHERMAN'S PARADISE,False
+estructuras--sol,00,S25E12,DESERT HUES,False
+estructuras--sol,00,S25E13,THE PROPERTY LINE,False
+estructuras--sol,00,S26E01,IN THE STILLNESS OF MORNING,False
+estructuras--sol,10,S26E02,DELIGHTFUL MEADOW HOME,False
+estructuras--sol,00,S26E03,FIRST SNOW,False
+estructuras--sol,01,S26E04,LAKE IN THE VALLEY,False
+estructuras--sol,00,S26E05,TRACE OF SPRING,False
+estructuras--sol,10,S26E06,ARCTIC WINTER DAY,False
+estructuras--sol,00,S26E07,SNOW BIRCH,False
+estructuras--sol,00,S26E08,EARLY AUTUMN,False
+estructuras--sol,00,S26E09,TRANQUIL WOODED STREAM,False
+estructuras--sol,00,S26E10,PURPLE MOUNTAIN RANGE,True
+estructuras--sol,00,S26E11,STORM'S A COMIN',False
+estructuras--sol,00,S26E12,SUNSET AGLOW,False
+estructuras--sol,00,S26E13,EVENING AT THE FALLS,False
+estructuras--sol,01,S27E01,TWILIGHT BEAUTY,False
+estructuras--sol,00,S27E02,ANGLER'S HAVEN,False
+estructuras--sol,01,S27E03,RUSTIC WINTER WOODS,False
+estructuras--sol,00,S27E04,WILDERNESS FALLS,False
+estructuras--sol,10,S27E05,WINTER AT THE FARM,False
+estructuras--sol,10,S27E06,DAISIES AT DAWN,False
+estructuras--sol,10,S27E07,SPECTACULAR VIEW,False
+estructuras--sol,10,S27E08,DAYBREAK,False
+estructuras--sol,00,S27E09,ISLAND PARADISE,False
+estructuras--sol,10,S27E11,SPLENDOR OF A SNOWY WHITE,False
+estructuras--sol,01,S27E12,FOREST RIVER,False
+estructuras--sol,01,S27E13,GOLDEN GLOW OF MORNING,False
+estructuras--sol,00,S28E01,FISHERMAN'S TRAIL,False
+estructuras--sol,11,S28E02,TO A WARM WINTER,False
+estructuras--sol,00,S28E03,UNDER PASTEL SKIES,False
+estructuras--sol,01,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+estructuras--sol,00,S28E05,MAGIC OF FALL,False
+estructuras--sol,00,S28E06,GLACIER LAKE,False
+estructuras--sol,00,S28E07,THE OLD WEATHERED BARN,False
+estructuras--sol,00,S28E08,DEEP FOREST FALLS,False
+estructuras--sol,00,S28E09,WINTER'S GRACE,False
+estructuras--sol,01,S28E10,SPLENDOR OF AUTUMN,False
+estructuras--sol,01,S28E11,TRANQUIL SEAS,False
+estructuras--sol,00,S28E12,MOUNTAIN SERENITY,False
+estructuras--sol,10,S28E13,HOME BEFORE NIGHTFALL,False
+estructuras--sol,00,S29E01,ISLAND IN THE WILDERNESS,False
+estructuras--sol,00,S29E02,AUTUMN OVAL,False
+estructuras--sol,00,S29E03,SEASONAL PROGRESSION,False
+estructuras--sol,01,S29E04,LIGHT AT THE SUMMIT,False
+estructuras--sol,10,S29E05,COUNTRYSIDE BARN,False
+estructuras--sol,00,S29E06,MOUNTAIN LAKE FALLS,False
+estructuras--sol,00,S29E07,CYPRESS CREEK,False
+estructuras--sol,10,S29E08,TRAPPER'S CABIN,False
+estructuras--sol,00,S29E09,STORM ON THE HORIZON,False
+estructuras--sol,10,S29E11,PERFECT WINTER'S DAY,False
+estructuras--sol,00,S29E12,AURORA'S DANCE,False
+estructuras--sol,00,S29E13,THE WOODMAN'S RETREAT,False
+estructuras--sol,00,S30E01,BABBLING BROOK,False
+estructuras--sol,00,S30E02,WOODGRAIN VIEW,False
+estructuras--sol,10,S30E03,WINTER'S PEACE,False
+estructuras--sol,00,S30E04,WILDERNESS TRAIL,False
+estructuras--sol,00,S30E05,COPPER WINTER,False
+estructuras--sol,00,S30E06,MISTY FOOTHILLS,False
+estructuras--sol,00,S30E07,THROUGH THE WINDOW,False
+estructuras--sol,10,S30E08,HOME IN THE VALLEY,False
+estructuras--sol,00,S30E10,SEASIDE HARMONY,False
+estructuras--sol,00,S30E11,COLD SPRING DAY,False
+estructuras--sol,01,S30E12,EVENING'S GLOW,False
+estructuras--sol,00,S30E13,BLUE RIDGE FALLS,False
+estructuras--sol,00,S31E01,REFLECTIONS OF CALM,False
+estructuras--sol,10,S31E02,BEFORE THE SNOWFALL,False
+estructuras--sol,00,S31E03,WINDING STREAM,False
+estructuras--sol,00,S31E04,TRANQUILITY COVE,False
+estructuras--sol,00,S31E05,CABIN IN THE HOLLOW,False
+estructuras--sol,00,S31E06,VIEW FROM CLEAR CREEK,False
+estructuras--sol,10,S31E07,BRIDGE TO AUTUMN,False
+estructuras--sol,00,S31E08,TRAIL'S END,False
+estructuras--sol,00,S31E09,EVERGREEN VALLEY,False
+estructuras--sol,00,S31E10,BALMY BEACH,False
+estructuras--sol,10,S31E12,IN THE MIDST OF WINTER,False
+estructuras--sol,00,S31E13,WILDERNESS DAY,False
+cabin--winter,00,S01E01,A WALK IN THE WOODS,False
+cabin--winter,11,S01E02,MT. MCKINLEY,False
+cabin--winter,11,S01E03,EBONY SUNSET,False
+cabin--winter,00,S01E04,WINTER MIST,False
+cabin--winter,00,S01E05,QUIET STREAM,False
+cabin--winter,11,S01E06,WINTER MOON,False
+cabin--winter,00,S01E07,AUTUMN MOUNTAINS,False
+cabin--winter,00,S01E08,PEACEFUL VALLEY,False
+cabin--winter,00,S01E09,SEASCAPE,False
+cabin--winter,00,S01E10,MOUNTAIN LAKE,False
+cabin--winter,00,S01E11,WINTER GLOW,False
+cabin--winter,00,S01E12,SNOWFALL,False
+cabin--winter,00,S01E13,FINAL REFLECTIONS,False
+cabin--winter,00,S02E01,MEADOW LAKE,False
+cabin--winter,00,S02E02,WINTER SUN,False
+cabin--winter,00,S02E03,EBONY SEA,False
+cabin--winter,10,S02E04,SHADES OF GREY,False
+cabin--winter,00,S02E05,AUTUMN SPLENDOR,False
+cabin--winter,00,S02E06,BLACK RIVER,False
+cabin--winter,00,S02E07,BROWN MOUNTAIN,False
+cabin--winter,00,S02E08,REFLECTIONS,False
+cabin--winter,00,S02E09,BLACK & WHITE SEASCAPE,False
+cabin--winter,00,S02E10,LAZY RIVER,False
+cabin--winter,00,S02E11,BLACK WATERFALL,False
+cabin--winter,00,S02E12,MOUNTAIN WATERFALL,False
+cabin--winter,00,S02E13,FINAL GRACE,False
+cabin--winter,10,S03E01,MOUNTAIN RETREAT,False
+cabin--winter,00,S03E02,BLUE MOON,False
+cabin--winter,00,S03E03,BUBBLING STREAM,False
+cabin--winter,11,S03E04,WINTER NIGHT,False
+cabin--winter,00,S03E05,DISTANT HILLS,False
+cabin--winter,00,S03E06,COVERED BRIDGE,False
+cabin--winter,00,S03E07,QUIET INLET,False
+cabin--winter,00,S03E08,NIGHT LIGHT,False
+cabin--winter,10,S03E09,THE OLD MILL,False
+cabin--winter,00,S03E10,CAMPFIRE,False
+cabin--winter,00,S03E11,RUSTIC BARN,False
+cabin--winter,00,S03E12,HIDDEN LAKE,False
+cabin--winter,11,S04E01,PURPLE SPLENDOR,False
+cabin--winter,00,S04E02,TRANQUIL VALLEY,False
+cabin--winter,00,S04E03,MAJESTIC MOUNTAINS,False
+cabin--winter,00,S04E05,EVENING SEASCAPE,False
+cabin--winter,00,S04E06,WARM SUMMER DAY,False
+cabin--winter,10,S04E07,CABIN IN THE WOODS,False
+cabin--winter,00,S04E08,WETLANDS,False
+cabin--winter,00,S04E09,COOL WATERS,False
+cabin--winter,00,S04E10,QUIET WOODS,False
+cabin--winter,00,S04E12,AUTUMN DAYS,False
+cabin--winter,00,S04E13,MOUNTAIN CHALLENGE,False
+cabin--winter,00,S05E01,MOUNTAIN WATERFALL,False
+cabin--winter,00,S05E02,TWILIGHT MEADOW,False
+cabin--winter,01,S05E04,WINTER STILLNESS,False
+cabin--winter,00,S05E05,QUIET POND,False
+cabin--winter,00,S05E07,BUBBLING BROOK,False
+cabin--winter,00,S05E08,ARIZONA SPLENDOR,False
+cabin--winter,00,S05E10,THE WINDMILL,False
+cabin--winter,00,S05E11,AUTUMN GLORY,False
+cabin--winter,00,S05E13,MEADOW STREAM,False
+cabin--winter,00,S06E01,BLUE RIVER,False
+cabin--winter,10,S06E02,NATURE'S EDGE,False
+cabin--winter,00,S06E03,MORNING MIST,False
+cabin--winter,00,S06E04,WHISPERING STREAM,False
+cabin--winter,00,S06E05,SECLUDED FOREST,False
+cabin--winter,00,S06E06,SNOW TRAIL,False
+cabin--winter,00,S06E07,ARCTIC BEAUTY,False
+cabin--winter,00,S06E08,HORIZONS WEST,False
+cabin--winter,10,S06E09,HIGH CHATEAU,False
+cabin--winter,00,S06E10,COUNTRY LIFE,False
+cabin--winter,00,S06E11,WESTERN EXPANSE,False
+cabin--winter,00,S06E12,MARSHLANDS,False
+cabin--winter,00,S06E13,BLAZE OF COLOR,False
+cabin--winter,11,S07E01,WINTER CABIN,False
+cabin--winter,00,S07E02,SECLUDED LAKE,False
+cabin--winter,00,S07E03,EVERGREENS AT SUNSET,False
+cabin--winter,10,S07E04,MOUNTAIN CABIN,False
+cabin--winter,00,S07E06,MISTY WATERFALL,False
+cabin--winter,00,S07E07,BARN AT SUNSET,False
+cabin--winter,00,S07E08,MOUNTAIN SPLENDOR,False
+cabin--winter,00,S07E10,MOUNTAIN GLORY,False
+cabin--winter,01,S07E11,GREY WINTER,False
+cabin--winter,00,S07E12,DOCK SCENE,False
+cabin--winter,00,S07E13,DARK WATERFALL,False
+cabin--winter,00,S08E01,MISTY ROLLING HILLS,False
+cabin--winter,10,S08E02,LAKESIDE CABIN,False
+cabin--winter,11,S08E03,WARM WINTER DAY,False
+cabin--winter,00,S08E04,WATERSIDE WAY,False
+cabin--winter,10,S08E05,HUNTER'S HAVEN,False
+cabin--winter,00,S08E06,BUBBLING MOUNTAIN BROOK,False
+cabin--winter,11,S08E07,WINTER HIDEAWAY,False
+cabin--winter,00,S08E08,FOOT OF THE MOUNTAIN,False
+cabin--winter,00,S08E09,MAJESTIC PINE,False
+cabin--winter,00,S08E10,CACTUS AT SUNSET,False
+cabin--winter,11,S08E12,LONELY RETREAT,False
+cabin--winter,11,S08E13,NORTHERN LIGHTS,False
+cabin--winter,01,S09E01,WINTER EVERGREENS,False
+cabin--winter,00,S09E02,SURF'S UP,False
+cabin--winter,00,S09E03,RED SUNSET,False
+cabin--winter,00,S09E04,MEADOW ROAD,False
+cabin--winter,10,S09E05,WINTER OVAL,False
+cabin--winter,00,S09E06,SECLUDED BEACH,False
+cabin--winter,00,S09E07,FOREST HILLS,False
+cabin--winter,10,S09E08,LITTLE HOUSE BY-THE-ROAD,False
+cabin--winter,00,S09E09,MOUNTAIN PATH,False
+cabin--winter,00,S09E10,COUNTRY CHARM,True
+cabin--winter,00,S09E11,NATURE'S PARADISE,False
+cabin--winter,00,S09E12,MOUNTAIN-BY-THE-SEA,False
+cabin--winter,00,S09E13,MOUNTAIN HIDE-AWAY,False
+cabin--winter,00,S10E01,TOWERING PEAKS,False
+cabin--winter,10,S10E02,CABIN AT SUNSET,False
+cabin--winter,00,S10E03,TWIN FALLS,False
+cabin--winter,00,S10E04,SECLUDED BRIDGE,False
+cabin--winter,00,S10E05,OCEAN BREEZE,False
+cabin--winter,00,S10E06,AUTUMN WOODS,False
+cabin--winter,01,S10E07,WINTER SOLITUDE,False
+cabin--winter,00,S10E08,GOLDEN SUNSET,False
+cabin--winter,00,S10E10,OCEAN SUNSET,False
+cabin--winter,10,S10E11,TRIPLE VIEW,False
+cabin--winter,01,S10E12,WINTER FROST,False
+cabin--winter,10,S10E13,LAKESIDE CABIN,False
+cabin--winter,00,S11E01,MOUNTAIN STREAM,False
+cabin--winter,11,S11E02,COUNTRY CABIN,False
+cabin--winter,00,S11E03,DAISY DELIGHT,False
+cabin--winter,00,S11E04,HIDDEN STREAM,False
+cabin--winter,00,S11E05,TOWERING GLACIER,False
+cabin--winter,01,S11E06,OVAL BARN,False
+cabin--winter,00,S11E07,LAKESIDE PATH,False
+cabin--winter,00,S11E08,SUNSET OVAL,False
+cabin--winter,01,S11E09,WINTER BARN,False
+cabin--winter,00,S11E10,SUNSET OVER THE WAVES,False
+cabin--winter,00,S11E11,GOLDEN GLOW,False
+cabin--winter,00,S11E12,ROADSIDE BARN,False
+cabin--winter,00,S11E13,HAPPY ACCIDENT,False
+cabin--winter,10,S12E01,GOLDEN KNOLL,False
+cabin--winter,00,S12E02,MOUNTAIN REFLECTIONS,False
+cabin--winter,00,S12E03,SECLUDED MOUNTAIN,False
+cabin--winter,00,S12E04,BRIGHT AUTUMN TREES,False
+cabin--winter,00,S12E05,BLACK SEASCAPE,False
+cabin--winter,10,S12E06,STEEP MOUNTAINS,False
+cabin--winter,00,S12E07,QUIET MOUNTAIN RIVER,False
+cabin--winter,00,S12E08,EVENING WATERFALL,False
+cabin--winter,00,S12E09,TROPICAL SEASCAPE,False
+cabin--winter,00,S12E10,MOUNTAIN AT SUNSET,False
+cabin--winter,00,S12E11,SOFT MOUNTAIN GLOW,False
+cabin--winter,00,S12E12,MOUNTAIN IN AN OVAL,False
+cabin--winter,01,S12E13,WINTER MOUNTAIN,False
+cabin--winter,00,S13E01,ROLLING HILLS,False
+cabin--winter,11,S13E02,FROZEN SOLITUDE,False
+cabin--winter,00,S13E03,MEADOW BROOK,False
+cabin--winter,10,S13E04,EVENING AT SUNSET,False
+cabin--winter,00,S13E05,MOUNTAIN VIEW,False
+cabin--winter,00,S13E06,HIDDEN CREEK,False
+cabin--winter,00,S13E07,PEACEFUL HAVEN,False
+cabin--winter,00,S13E08,MOUNTAIN EXHIBITION,False
+cabin--winter,00,S13E09,EMERALD WATERS,False
+cabin--winter,00,S13E10,MOUNTAIN SUMMIT,False
+cabin--winter,11,S13E11,CABIN HIDEAWAY,False
+cabin--winter,00,S13E12,OVAL ESSENCE,False
+cabin--winter,00,S13E13,LOST LAKE,False
+cabin--winter,00,S14E01,DISTANT MOUNTAINS,False
+cabin--winter,00,S14E02,MEADOW BROOK SURPRISE,False
+cabin--winter,00,S14E03,MOUNTAIN MOONLIGHT OVAL,False
+cabin--winter,01,S14E04,SNOWY SOLITUDE,False
+cabin--winter,00,S14E05,MOUNTAIN RIVER,False
+cabin--winter,00,S14E06,GRACEFUL MOUNTAINS,False
+cabin--winter,00,S14E07,WINDY WAVES,False
+cabin--winter,01,S14E08,ON A CLEAR DAY,False
+cabin--winter,00,S14E09,RIVERSIDE ESCAPE OVAL,False
+cabin--winter,00,S14E11,SHADOW POND,False
+cabin--winter,00,S14E12,MISTY FOREST OVAL,False
+cabin--winter,00,S14E13,NATURAL WONDER,False
+cabin--winter,01,S15E01,SPLENDOR OF WINTER,False
+cabin--winter,00,S15E02,COLORS OF NATURE,False
+cabin--winter,00,S15E03,GRANDPA'S BARN,False
+cabin--winter,00,S15E04,PEACEFUL REFLECTIONS,True
+cabin--winter,11,S15E05,HIDDEN WINTER MOON OVAL,False
+cabin--winter,00,S15E06,WAVES OF WONDER,False
+cabin--winter,10,S15E07,CABIN BY THE POND,False
+cabin--winter,00,S15E08,FALL STREAM,False
+cabin--winter,11,S15E09,CHRISTMAS EVE SNOW,False
+cabin--winter,00,S15E10,FOREST DAWN OVAL,False
+cabin--winter,10,S15E11,PATHWAY TO AUTUMN,False
+cabin--winter,00,S15E12,DEEP FOREST LAKE,False
+cabin--winter,00,S15E13,PEAKS OF MAJESTY,False
+cabin--winter,00,S16E01,TWO SEASONS,False
+cabin--winter,10,S16E02,NESTLED CABIN,False
+cabin--winter,11,S16E03,WINTERTIME DISCOVERY,False
+cabin--winter,01,S16E04,MOUNTAIN MIRAGE,False
+cabin--winter,00,S16E05,DOUBLE OVAL FANTASY,False
+cabin--winter,00,S16E07,DEEP WOODS,False
+cabin--winter,00,S16E08,HIGH TIDE,False
+cabin--winter,01,S16E09,BARN IN SNOW OVAL,False
+cabin--winter,00,S16E11,WATERFALL WONDER,False
+cabin--winter,00,S16E12,MIGHTY MOUNTAIN LAKE,False
+cabin--winter,00,S16E13,WOODED STREAM OVAL,False
+cabin--winter,00,S17E01,GOLDEN MIST OVAL,False
+cabin--winter,10,S17E02,THE OLD HOME PLACE,False
+cabin--winter,00,S17E03,SOOTHING VISTA,False
+cabin--winter,00,S17E04,STORMY SEAS,False
+cabin--winter,10,S17E05,COUNTRY TIME,False
+cabin--winter,01,S17E06,A MILD WINTER'S DAY,False
+cabin--winter,00,S17E07,SPECTACULAR WATERFALL,False
+cabin--winter,00,S17E08,VIEW FROM THE PARK,False
+cabin--winter,00,S17E10,OLD COUNTRY MILL,False
+cabin--winter,00,S17E11,MORNING WALK,False
+cabin--winter,00,S17E12,NATURE'S SPLENDOR,False
+cabin--winter,00,S18E01,HALF-OVAL VIGNETTE,False
+cabin--winter,00,S18E02,ABSOLUTELY AUTUMN,False
+cabin--winter,11,S18E03,MOUNTAIN SECLUSION,False
+cabin--winter,00,S18E04,CRIMSON OVAL,False
+cabin--winter,00,S18E05,AUTUMN EXHIBITION,False
+cabin--winter,00,S18E06,MAJESTIC PEAKS,False
+cabin--winter,00,S18E07,GOLDEN MORNING MIST,False
+cabin--winter,01,S18E08,WINTER LACE,False
+cabin--winter,00,S18E09,SEASCAPE FANTASY,False
+cabin--winter,00,S18E10,DOUBLE OVAL STREAM,False
+cabin--winter,00,S18E11,ENCHANTED FOREST,False
+cabin--winter,00,S18E12,SOUTHWEST SERENITY,False
+cabin--winter,00,S18E13,RIPPLING WATERS,False
+cabin--winter,01,S19E01,SNOWFALL MAGIC,False
+cabin--winter,00,S19E02,QUIET MOUNTAIN LAKE,False
+cabin--winter,00,S19E03,FINAL EMBERS OF SUNLIGHT,False
+cabin--winter,11,S19E04,SNOWY MORN,False
+cabin--winter,00,S19E05,CAMPER'S HAVEN,False
+cabin--winter,00,S19E06,WATERFALL IN THE WOODS,False
+cabin--winter,01,S19E07,COVERED BRIDGE OVAL,False
+cabin--winter,00,S19E08,SCENIC SECLUSION,False
+cabin--winter,00,S19E09,EBB TIDE,False
+cabin--winter,00,S19E10,AFTER THE RAIN,False
+cabin--winter,01,S19E11,WINTER'S ELEGANCE,False
+cabin--winter,01,S19E12,EVENING'S PEACE,False
+cabin--winter,00,S19E13,VALLEY OF TRANQUILITY,False
+cabin--winter,00,S20E01,MYSTIC MOUNTAIN,False
+cabin--winter,00,S20E02,NEW DAY'S DAWN,False
+cabin--winter,01,S20E03,PASTEL WINTER,False
+cabin--winter,00,S20E04,HAZY DAY,False
+cabin--winter,00,S20E05,DIVINE ELEGANCE,False
+cabin--winter,00,S20E06,CLIFFSIDE,False
+cabin--winter,00,S20E07,AUTUMN FANTASY,False
+cabin--winter,00,S20E08,THE OLD OAK TREE,False
+cabin--winter,01,S20E09,WINTER'S PARADISE,False
+cabin--winter,10,S20E10,DAYS GONE BY,False
+cabin--winter,00,S20E11,CHANGE OF SEASONS,False
+cabin--winter,10,S20E12,HIDDEN DELIGHT,False
+cabin--winter,01,S20E13,DOUBLE TAKE,False
+cabin--winter,00,S21E01,VALLEY VIEW,False
+cabin--winter,00,S21E02,TRANQUIL DAWN,False
+cabin--winter,00,S21E03,ROYAL MAJESTY,False
+cabin--winter,00,S21E04,SERENITY,False
+cabin--winter,10,S21E05,CABIN AT TRAIL'S END,False
+cabin--winter,01,S21E06,MOUNTAIN RHAPSODY,False
+cabin--winter,10,S21E07,WILDERNESS CABIN,False
+cabin--winter,00,S21E08,BY THE SEA,False
+cabin--winter,00,S21E09,INDIAN SUMMER,False
+cabin--winter,01,S21E10,BLUE WINTER,False
+cabin--winter,00,S21E11,DESERT GLOW,False
+cabin--winter,00,S21E12,LONE MOUNTAIN,False
+cabin--winter,00,S21E13,FLORIDA'S GLORY,False
+cabin--winter,00,S22E01,AUTUMN IMAGES,False
+cabin--winter,00,S22E02,HINT OF SPRINGTIME,False
+cabin--winter,00,S22E03,AROUND THE BEND,False
+cabin--winter,00,S22E04,COUNTRYSIDE OVAL,False
+cabin--winter,01,S22E05,RUSSET WINTER,False
+cabin--winter,00,S22E06,PURPLE HAZE,False
+cabin--winter,00,S22E07,DIMENSIONS,False
+cabin--winter,10,S22E08,DEEP WILDERNESS HOME,False
+cabin--winter,10,S22E09,HAVEN IN THE VALLEY,False
+cabin--winter,01,S22E10,WINTERTIME BLUES,False
+cabin--winter,00,S22E11,PASTEL SEASCAPE,False
+cabin--winter,00,S22E12,COUNTRY CREEK,False
+cabin--winter,00,S22E13,SILENT FOREST,False
+cabin--winter,11,S23E01,FROSTY WINTER MORN,False
+cabin--winter,00,S23E02,FOREST EDGE,False
+cabin--winter,00,S23E03,MOUNTAIN RIDGE LAKE,False
+cabin--winter,00,S23E04,REFLECTIONS OF GOLD,False
+cabin--winter,00,S23E05,QUIET COVE,False
+cabin--winter,00,S23E06,RIVER'S PEACE,False
+cabin--winter,00,S23E07,AT DAWN'S LIGHT,False
+cabin--winter,00,S23E08,VALLEY WATERFALL,False
+cabin--winter,10,S23E09,TOWARD DAY'S END,False
+cabin--winter,00,S23E10,FALLS IN THE GLEN,False
+cabin--winter,11,S23E11,FROZEN BEAUTY IN VIGNETTE,False
+cabin--winter,00,S23E12,CRIMSON TIDE,False
+cabin--winter,01,S23E13,WINTER BLISS,False
+cabin--winter,00,S24E01,GRAY MOUNTAIN,False
+cabin--winter,00,S24E02,WAYSIDE POND,False
+cabin--winter,11,S24E03,TETON WINTER,False
+cabin--winter,10,S24E04,LITTLE HOME IN THE MEADOW,False
+cabin--winter,00,S24E05,A PRETTY AUTUMN DAY,False
+cabin--winter,00,S24E06,MIRRORED IMAGES,False
+cabin--winter,00,S24E07,BACK COUNTRY,False
+cabin--winter,00,S24E08,GRACEFUL WATERFALL,False
+cabin--winter,00,S24E10,ROWBOAT ON THE BEACH,False
+cabin--winter,01,S24E11,PORTRAIT OF WINTER,False
+cabin--winter,00,S24E12,THE FOOTBRIDGE,False
+cabin--winter,11,S24E13,SNOWBOUND CABIN,False
+cabin--winter,00,S25E01,HIDE-A-WAY COVE,False
+cabin--winter,00,S25E02,ENCHANTED FALLS OVAL,False
+cabin--winter,01,S25E03,NOT QUITE SPRING,False
+cabin--winter,00,S25E04,SPLASHES OF AUTUMN,False
+cabin--winter,00,S25E06,ORIENTAL FALLS,False
+cabin--winter,00,S25E07,AUTUMN PALETTE,False
+cabin--winter,00,S25E08,CYPRESS SWAMP,False
+cabin--winter,00,S25E09,DOWNSTREAM VIEW,False
+cabin--winter,00,S25E10,JUST BEFORE THE STORM,False
+cabin--winter,10,S25E11,FISHERMAN'S PARADISE,False
+cabin--winter,00,S25E12,DESERT HUES,False
+cabin--winter,01,S25E13,THE PROPERTY LINE,False
+cabin--winter,00,S26E01,IN THE STILLNESS OF MORNING,False
+cabin--winter,10,S26E02,DELIGHTFUL MEADOW HOME,False
+cabin--winter,01,S26E03,FIRST SNOW,False
+cabin--winter,00,S26E04,LAKE IN THE VALLEY,False
+cabin--winter,00,S26E05,TRACE OF SPRING,False
+cabin--winter,11,S26E06,ARCTIC WINTER DAY,False
+cabin--winter,01,S26E07,SNOW BIRCH,False
+cabin--winter,00,S26E08,EARLY AUTUMN,False
+cabin--winter,00,S26E09,TRANQUIL WOODED STREAM,False
+cabin--winter,00,S26E10,PURPLE MOUNTAIN RANGE,True
+cabin--winter,00,S26E11,STORM'S A COMIN',False
+cabin--winter,00,S26E12,SUNSET AGLOW,False
+cabin--winter,00,S26E13,EVENING AT THE FALLS,False
+cabin--winter,00,S27E01,TWILIGHT BEAUTY,False
+cabin--winter,00,S27E02,ANGLER'S HAVEN,False
+cabin--winter,01,S27E03,RUSTIC WINTER WOODS,False
+cabin--winter,00,S27E04,WILDERNESS FALLS,False
+cabin--winter,01,S27E05,WINTER AT THE FARM,False
+cabin--winter,10,S27E06,DAISIES AT DAWN,False
+cabin--winter,10,S27E07,SPECTACULAR VIEW,False
+cabin--winter,11,S27E08,DAYBREAK,False
+cabin--winter,00,S27E09,ISLAND PARADISE,False
+cabin--winter,11,S27E11,SPLENDOR OF A SNOWY WHITE,False
+cabin--winter,00,S27E12,FOREST RIVER,False
+cabin--winter,00,S27E13,GOLDEN GLOW OF MORNING,False
+cabin--winter,00,S28E01,FISHERMAN'S TRAIL,False
+cabin--winter,01,S28E02,TO A WARM WINTER,False
+cabin--winter,00,S28E03,UNDER PASTEL SKIES,False
+cabin--winter,00,S28E04,GOLDEN RAYS OF SUNLIGHT,False
+cabin--winter,00,S28E05,MAGIC OF FALL,False
+cabin--winter,00,S28E06,GLACIER LAKE,False
+cabin--winter,00,S28E07,THE OLD WEATHERED BARN,False
+cabin--winter,00,S28E08,DEEP FOREST FALLS,False
+cabin--winter,01,S28E09,WINTER'S GRACE,False
+cabin--winter,00,S28E10,SPLENDOR OF AUTUMN,False
+cabin--winter,00,S28E11,TRANQUIL SEAS,False
+cabin--winter,00,S28E12,MOUNTAIN SERENITY,False
+cabin--winter,10,S28E13,HOME BEFORE NIGHTFALL,False
+cabin--winter,00,S29E01,ISLAND IN THE WILDERNESS,False
+cabin--winter,00,S29E02,AUTUMN OVAL,False
+cabin--winter,01,S29E03,SEASONAL PROGRESSION,False
+cabin--winter,00,S29E04,LIGHT AT THE SUMMIT,False
+cabin--winter,00,S29E05,COUNTRYSIDE BARN,False
+cabin--winter,00,S29E06,MOUNTAIN LAKE FALLS,False
+cabin--winter,00,S29E07,CYPRESS CREEK,False
+cabin--winter,10,S29E08,TRAPPER'S CABIN,False
+cabin--winter,00,S29E09,STORM ON THE HORIZON,False
+cabin--winter,11,S29E11,PERFECT WINTER'S DAY,False
+cabin--winter,11,S29E12,AURORA'S DANCE,False
+cabin--winter,00,S29E13,THE WOODMAN'S RETREAT,False
+cabin--winter,00,S30E01,BABBLING BROOK,False
+cabin--winter,00,S30E02,WOODGRAIN VIEW,False
+cabin--winter,10,S30E03,WINTER'S PEACE,False
+cabin--winter,00,S30E04,WILDERNESS TRAIL,False
+cabin--winter,00,S30E05,COPPER WINTER,False
+cabin--winter,00,S30E06,MISTY FOOTHILLS,False
+cabin--winter,01,S30E07,THROUGH THE WINDOW,False
+cabin--winter,10,S30E08,HOME IN THE VALLEY,False
+cabin--winter,00,S30E10,SEASIDE HARMONY,False
+cabin--winter,00,S30E11,COLD SPRING DAY,False
+cabin--winter,10,S30E12,EVENING'S GLOW,False
+cabin--winter,00,S30E13,BLUE RIDGE FALLS,False
+cabin--winter,00,S31E01,REFLECTIONS OF CALM,False
+cabin--winter,10,S31E02,BEFORE THE SNOWFALL,False
+cabin--winter,00,S31E03,WINDING STREAM,False
+cabin--winter,00,S31E04,TRANQUILITY COVE,False
+cabin--winter,11,S31E05,CABIN IN THE HOLLOW,False
+cabin--winter,00,S31E06,VIEW FROM CLEAR CREEK,False
+cabin--winter,00,S31E07,BRIDGE TO AUTUMN,False
+cabin--winter,00,S31E08,TRAIL'S END,False
+cabin--winter,00,S31E09,EVERGREEN VALLEY,False
+cabin--winter,00,S31E10,BALMY BEACH,False
+cabin--winter,01,S31E12,IN THE MIDST OF WINTER,False
+cabin--winter,00,S31E13,WILDERNESS DAY,False
