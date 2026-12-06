@@ -1,0 +1,560 @@
+[
+  {
+    "id": "BIO-VA",
+    "publisher": "VA News",
+    "url": "https://news.va.gov/29031/air-force-veteran-bob-ross/",
+    "locator": "Biografía institucional; servicio, destino Eielson, clases en Anchorage, paisajes posteriores. No inventario de lugares pintados.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "BIO-BRI",
+    "publisher": "Bob Ross Inc.",
+    "url": "https://www.bobross.com/about-bob-ross/",
+    "locator": "Biografía de la empresa; Florida, Alaska, influencia natural y técnica de William Alexander; interés comercial.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "BIO-SM",
+    "publisher": "Smithsonian NMAH",
+    "url": "https://americanhistory.si.edu/collections/object/nmah_1934709",
+    "locator": "Ficha ya auditada en CONTEXT_BRIEF: versión televisiva de On a Clear Day; no localización de la escena. Apertura directa no verificada en este trabajo.",
+    "accessed": "2026-11-29",
+    "access": "prior_repo_audit_only",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-0102",
+    "publisher": "Canal oficial Bob Ross (descripción S01E02)",
+    "url": "https://www.youtube.com/watch?v=RInDWhYceLU",
+    "locator": "Identifica explícitamente el monte de Alaska y menciona agua y árboles; no describe el punto de observación. Metadatos indexados, no visionado.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-APT",
+    "publisher": "American Public Television (distribuidor, catálogo temporadas 2–31)",
+    "url": "https://cdn.aptonline.org/Sites/APTWW/LIVE/Joy_of_Painting_with_Bob_Ross_The/The_Joy_of_Painting_with_Bob_Ross_-_Episode_Descriptions_-_Seasons_2_-_31_20241209100000.pdf",
+    "locator": "PDF consultado en índice y pasajes; localizadores por código original 405, 408, 409, 508, 612, 2113, 2208, 2403, 2512; descripciones promocionales, no fuentes independientes de la producción. Además código 3106: montes suavemente ondulados, arroyo y vegetación; código 2608: episodio Early Autumn.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-0813",
+    "publisher": "PBS, Northern Lights (reedición 37/3738)",
+    "url": "https://www.pbs.org/video/northern-lights-VvibQU/",
+    "locator": "Transcripción: apertura, antes de explicar la preparación del lienzo: declara intención de una escena de Alaska y auroras. Reedición, no usar 37/3738 como ID original.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-0813B",
+    "publisher": "PBS, Northern Lights (reedición 40/4038)",
+    "url": "https://www.pbs.org/video/northern-lights-PpVozy/",
+    "locator": "Transcripción indexada: cierre de la octava serie; ancla el enlace S08E13; no fuente independiente de EP-0813.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2113",
+    "publisher": "PBS, Florida’s Glory (reedición 41/4105)",
+    "url": "https://www.pbs.org/video/floridas-glory-n6eeP6/",
+    "locator": "Transcripción: apertura y cierre; final de la serie 21, mapa de Florida, residencia, homenaje y escena marítima simbólica. Menciona vegetación de duna.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-0508",
+    "publisher": "Canal oficial Bob Ross, Arizona Splendor (S05E08)",
+    "url": "https://www.youtube.com/watch?v=spFwCh2616s",
+    "locator": "Título y descripción de región suroeste árida con río; no ubicación puntual. Metadatos indexados.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2403",
+    "publisher": "Canal oficial Bob Ross, Teton Winter (S24E03)",
+    "url": "https://www.youtube.com/watch?v=I4h6TC4CPJY",
+    "locator": "Título y descripción de cabaña en montañas nevadas; el título sugiere Tetons, no confirma cordillera ni cabaña específica. Metadatos indexados.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-3013",
+    "publisher": "PBS, Blue Ridge Falls (reedición 36/3652)",
+    "url": "https://www.pbs.org/video/blue-ridge-falls-byqszj/",
+    "locator": "Título y sinopsis describen montañas del este y cascada entre coníferas; no identifica una cascada concreta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-3106",
+    "publisher": "PBS, View from Clear Creek (reedición 35/3545)",
+    "url": "https://www.pbs.org/video/view-from-clear-creek-an1dvd/",
+    "locator": "PBS reedición 35/3545, 25m38s; transcripción, entorno del párrafo que compara colinas de Carolina del Norte y Misuri (líneas 299–328 en índice consultado); construcción libre 343–408 y referencia hipotética al otoño 484–493. No identifica arroyo; búsquedas photograph, picture, Alaska, Colorado sin coincidencia. Pasajes, no visionado.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2208",
+    "publisher": "Arizona PBS, Deep Wilderness Home (reedición 39/3914)",
+    "url": "https://playpbs.azpm.org/video/deep-wilderness-home-WJkLwA/",
+    "locator": "Transcripción, tramo donde responde de dónde vienen ideas y decide construir la casa: distingue fotos de espectadores y relatos inventados; no afirma que toda obra sea imaginada.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-1601",
+    "publisher": "PBS, Two Seasons (reedición 42/4218)",
+    "url": "https://www.pbs.org/video/two-seasons-C86rxi/",
+    "locator": "Transcripción: apertura, construcción de montaña y árboles, motivación didáctica de dos escenas similares; recuerdo de Alaska no identifica el lugar.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-3011",
+    "publisher": "PBS, A Cold Spring Day (reedición 30/3046)",
+    "url": "https://www.pbs.org/video/a-cold-spring-day-WFiy3C/",
+    "locator": "Transcripción: al pintar el glaciar compara la escena con las montañas que conoció en Alaska y decide libremente su forma; analogía, no un referente identificado.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-1509",
+    "publisher": "PBS, Christmas Eve Snow (reedición 37/3712)",
+    "url": "https://www.pbs.org/video/christmas-eve-snow-SVg0Qr/",
+    "locator": "Transcripción indexada: le recuerda a su hogar en Alaska. No nombra lugar.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-1203",
+    "publisher": "PBS, Secluded Mountain (reedición 42/4207)",
+    "url": "https://www.pbs.org/video/secluded-mountain-EoRhrW/",
+    "locator": "Sinopsis: paisaje montañoso de costa este; no localidad concreta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-AK",
+    "publisher": "NPS, An Ecological Overview of Denali National Park and Preserve",
+    "url": "https://www.nps.gov/articles/aps-v5-i1-c2.htm",
+    "locator": "Relieve, glaciar, bosque boreal, cambios de cobertura con altitud, lagos y microclimas.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN",
+    "publisher": "NPS, The Alaska Range and Mount McKinley: Geology and Orogeny",
+    "url": "https://www.nps.gov/articles/denali.htm",
+    "locator": "Montaña identificada por sus nombres históricos; fotografía con perspectiva norte desde Wonder Lake y descripción de glaciares y lagos; no prueba relación con el lienzo.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-BAN",
+    "publisher": "Parks Canada, Ecosystems and habitat, Banff",
+    "url": "https://www.parks.canada.ca/pn-np/ab/banff/nature/environnement-environment/ecosystemes-ecosystems",
+    "locator": "Bosque conífero subalpino, altitud, roca, nieve, agua; análogo rival.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-BAN2",
+    "publisher": "Parks Canada, Climate summary, Banff",
+    "url": "https://www.parks.canada.ca/pn-np/ab/banff/info/gestion-management/climate-climatique",
+    "locator": "Picos, glaciares, lagos, ríos y estacionalidad en las Rocosas.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-LAP",
+    "publisher": "Metsähallitus/Luontoon, Seasons in Finland",
+    "url": "https://www.luontoon.fi/en/activities/hiking-and-outdoor-recreation/tips/plan-your-visit/seasons-in-finland",
+    "locator": "Nieve estacional, invierno oscuro, aurora en Finlandia septentrional.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-LAP2",
+    "publisher": "Metsähallitus/Luontoon, Muotkatunturi Wilderness Reserve",
+    "url": "https://www.luontoon.fi/en/destinations/muotkatunturi-wilderness-reserve/nature",
+    "locator": "Fells, abedules, bosque de pino, humedales y lago; contraste auroral, relieve distinto.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET",
+    "publisher": "NPS, Grand Teton: Plants",
+    "url": "https://www.nps.gov/grte/learn/nature/plants.htm",
+    "locator": "Coníferas en laderas, matorral de valle, álamos y sauces junto al Snake River.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET2",
+    "publisher": "NPS, Grand Teton: Weather",
+    "url": "https://www.nps.gov/grte/planyourvisit/weather.htm",
+    "locator": "Nieve invernal y clima continental frío; referencia climática de Moose (1958–2016).",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-FL",
+    "publisher": "NPS, Canaveral National Seashore: Plants",
+    "url": "https://www.nps.gov/cana/learn/nature/plants.htm",
+    "locator": "Dunas con sea oats, vegetación halófila y palmeras; no todas las especies coexisten en un solo encuadre.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-FL2",
+    "publisher": "NPS, Canaveral monitoring",
+    "url": "https://www.nps.gov/im/secn/cana.htm",
+    "locator": "Costa atlántica centro-este de Florida y laguna; referencia regional independiente.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-VI",
+    "publisher": "NPS, Honeymoon Beach, US Virgin Islands",
+    "url": "https://www.nps.gov/places/honeymoon-beach.htm",
+    "locator": "Playa y palmeras; contraste tropical fuera de Florida.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-SON",
+    "publisher": "NPS, Sonoran Desert Network Ecosystems",
+    "url": "https://home.nps.gov/im/sodn/ecosystems.htm",
+    "locator": "Región Sonora–Arizona–Baja California, matorral árido y variación altitudinal.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-CHIH",
+    "publisher": "NPS, Chihuahuan Desert Ecoregion",
+    "url": "https://www.nps.gov/im/chdn/ecoregion.htm?trk=public_post_comment-text",
+    "locator": "Cactáceas, sierras y matorral; alternativa mexicana-estadounidense.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-GRCA",
+    "publisher": "NPS, Grand Canyon: Natural Features and Ecosystems",
+    "url": "https://www.nps.gov/grca/learn/nature/naturalfeaturesandecosystems.htm?fullweb=1",
+    "locator": "Río Colorado y vegetación ribereña en entorno semiárido; no todas las cuencas áridas son el Colorado.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-OLY",
+    "publisher": "NPS, Olympic: Coastal Forest",
+    "url": "https://www.nps.gov/olym/learn/nature/coastal-forest.htm",
+    "locator": "Costa pacífica de bosque templado húmedo y mar.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-OLY2",
+    "publisher": "NPS, Geodiversity Atlas Olympic",
+    "url": "https://home.nps.gov/articles/nps-geodiversity-atlas-olympic-national-park-washington.htm",
+    "locator": "Costa con acantilados, rocas, montañas glaciares y lagos; no identidad.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-SHEN",
+    "publisher": "NPS, Shenandoah: Water",
+    "url": "https://home.nps.gov/shen/learn/nature/water.htm",
+    "locator": "Cabeceras con cascadas en la Blue Ridge de Virginia.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-SMOK",
+    "publisher": "NPS, Great Smoky Mountains: Natural Features & Ecosystems",
+    "url": "https://www.nps.gov/grsm/learn/nature/naturalfeaturesandecosystems.htm",
+    "locator": "Relieve oriental, bosques maduros y ríos/cascadas; alternativa.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-CYP",
+    "publisher": "NPS, Everglades: Cypress",
+    "url": "https://www.nps.gov/ever/learn/nature/cypress.htm",
+    "locator": "Taxodium, conífera caducifolia que tolera inundación; no identificar especie por etiqueta DECIDUOUS.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-LA",
+    "publisher": "NPS, Gulf Coast Network Ecosystems",
+    "url": "https://www.nps.gov/im/guln/ecosystems.htm",
+    "locator": "Pantanos de ciprés/tupelo y musgo español, Luisiana; alternativa a Florida.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "R-PBS",
+    "publisher": "PBS Help, reutilización de contenido",
+    "url": "https://help.pbs.org/support/solutions/articles/5000673769-i-want-to-use-pbs-org-content-images-text-clips-video-can-i-do-that-",
+    "locator": "Solicitar permiso a productores para reproducir imágenes/texto/otros contenidos; se enlaza y parafrasea, sin redistribuir activos.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "R-NPS",
+    "publisher": "NPS Disclaimer",
+    "url": "https://www.nps.gov/aboutus/disclaimer.htm",
+    "locator": "Contenido creado por NPS generalmente de dominio público salvo indicado, terceros pueden tener derechos. No se copian fotos.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "R-CSV",
+    "publisher": "FiveThirtyEight / Walt Hickey",
+    "url": "https://github.com/fivethirtyeight/data/blob/4c1ff5e3aef1816ae04af63218015066e186c147/LICENSE",
+    "locator": "CC BY 4.0 según manifest/atlas de main; solo datos tabulares. Atribución y fuente en atlas.",
+    "accessed": "2026-11-29",
+    "access": "prior_repo_atlas_license",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "D-DEM",
+    "publisher": "Copernicus DEM licencia GLO-30",
+    "url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+    "locator": "30 m, modelo de superficie, licencia abierta con atribución específica; verificar derecho de acceso y versión al descargar.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "D-WC",
+    "publisher": "ESA WorldCover data access",
+    "url": "https://esa-worldcover.org/en/data-access",
+    "locator": "10 m, 2020 v100 y 2021 v200; CC BY 4.0; posterior a Ross, no observación histórica ni especie.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "D-WATER",
+    "publisher": "EC JRC Global Surface Water",
+    "url": "https://global-surface-water.appspot.com/download",
+    "locator": "1984–2024; metadatos 15-10-2026; libre con atribución y cita; mensual 2022–24 requiere unión con históricos; desfase de registro y cobertura.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "D-CLIM",
+    "publisher": "WorldClim 2.1",
+    "url": "https://www.worldclim.org/data/worldclim21.html",
+    "locator": "Normales 1970–2000; temperatura y precipitación, no nieve observada en una escena.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "D-CLIM-R",
+    "publisher": "WorldClim licencia",
+    "url": "https://worldclim.org/about.html",
+    "locator": "Uso académico y no comercial; permiso comercial no presumido; resolver uso final ADL antes de ingesta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-0102-BOOK",
+    "publisher": "Bob Ross Inc., Joy Of Painting Book – Series 01",
+    "url": "https://www.bobross.com/joy-of-painting-book-series-01/",
+    "locator": "Descripción e índice de proyectos, núm. 2, SKU R001. No se consultó interior ni adquirió libro; título y existencia del manual, no prueba de fotografía de origen.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2403-BOOK",
+    "publisher": "Bob Ross Inc., Joy Of Painting Book – Series 24",
+    "url": "https://www.bobross.com/joy-of-painting-book-series-24/",
+    "locator": "Descripción e índice de proyectos, núm. 3, SKU R024. Sin acceso a páginas del proyecto; confirma título, no visita ni silueta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-3106-BOOK",
+    "publisher": "Bob Ross Inc., Joy Of Painting Book – Series 31",
+    "url": "https://www.bobross.com/joy-of-painting-book-series-31/",
+    "locator": "Descripción e índice de proyectos, núm. 6, SKU R031. Sin acceso al interior, no resuelve topónimo.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2608",
+    "publisher": "Canal oficial Bob Ross, Early Autumn (S26E08)",
+    "url": "https://www.youtube.com/watch?v=SLQXlFLoqQc",
+    "locator": "Título e ID original y descripción de montaña en óvalo otoñal; identificación cruzada con PBS reedición 41/4134. No visionado.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "EP-2608-PBS",
+    "publisher": "PBS, Early Autumn (reedición 41/4134)",
+    "url": "https://www.pbs.org/video/early-autumn-7ONJe9/",
+    "locator": "Transcripción: alrededor de líneas 337–341 elige forma y ángulos, 405–440 compara la montaña en construcción con McKinley y recuerda haber vivido cerca, sin afirmar que este cuadro lo represente. Contexto biográfico y control adversarial, no evidencia directa de S01E02.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN-WONDER",
+    "publisher": "NPS, Wonder Lake Area",
+    "url": "https://www.nps.gov/dena/planyourvisit/wonder-lake-area.htm",
+    "locator": "Descripción de Wonder Lake y Reflection Pond, foto de referencia geográfica del monte desde el estanque; no procedencia artística.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN-BYERS",
+    "publisher": "Alaska DNR, Byers Lake Campground",
+    "url": "https://dnr.alaska.gov/parks/aspunits/matsu/byerslkcamp.htm",
+    "locator": "Lago al pie de Kesugi Ridge, vistas a Denali y cabañas públicas actuales; no demuestra simultaneidad de lago, cabaña y monte en una vista ni su existencia en fecha histórica de pintura.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-DEN-SOUTH",
+    "publisher": "Alaska DNR, Denali View South",
+    "url": "https://dnr.alaska.gov/parks/aspunits/matsu/denaliviewso.htm",
+    "locator": "Mirador meridional dentro de Denali State Park, corredor Parks Highway; contraste de orientación; no vista del cuadro.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET-CABIN",
+    "publisher": "NPS, Trip Ideas – Grand Teton",
+    "url": "https://www.nps.gov/grte/planyourvisit/tripideas.htm",
+    "locator": "Cunningham Historic Cabin, excursión autoguiada y vistas de la cordillera; no identifica cabaña pintada ni condición invernal concreta.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET-MORMON",
+    "publisher": "NPS, Mormon Row Historic District Cultural Landscape",
+    "url": "https://www.nps.gov/articles/890056.htm",
+    "locator": "Inventario de paisaje cultural, edificios, campos y artemisa, contexto de granjas, no cabaña aislada identificada.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-TET-SNAKE",
+    "publisher": "NPS, Snake River Overlook",
+    "url": "https://www.nps.gov/places/000/snake-river-overlook.htm",
+    "locator": "Mirador de cordillera y río conocido también por imagen de Ansel Adams; río como rasgo discriminante, no relación con Ross.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-NC-HILLS",
+    "publisher": "NPS, Mountains – Blue Ridge Parkway",
+    "url": "https://www.nps.gov/blri/learn/nature/mountains.htm",
+    "locator": "Cadenas montañosas superpuestas, Black Mountains, Craggies, Pigsahs y Balsams en Carolina del Norte.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-NC-FOREST",
+    "publisher": "NPS, Forests – Blue Ridge Parkway",
+    "url": "https://www.nps.gov/blri/learn/nature/forests.htm",
+    "locator": "Comunidades de bosque y praderas, abetos y píceas en elevaciones mayores; diversidad de especies, no taxonomía del cuadro.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-NC-WATER",
+    "publisher": "NPS, Water Quality – Blue Ridge Parkway",
+    "url": "https://www.nps.gov/blri/learn/nature/waterquality.htm",
+    "locator": "Manantiales y arroyos iniciales del sistema hidrográfico de montaña; no prueba composición unitaria.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-MO-OZARK",
+    "publisher": "NPS, Geodiversity Atlas – Ozark National Scenic Riverways, Missouri",
+    "url": "https://home.nps.gov/articles/nps-geodiversity-atlas-ozark-national-scenic-riverways-missouri.htm",
+    "locator": "Current y Jacks Fork, agua alimentada por manantiales, colinas onduladas y valles con acantilados; no son Clear Creek ni prueba de visita de Ross.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-CC-TN",
+    "publisher": "NPS, Lilly Bluff Area – Obed Wild & Scenic River",
+    "url": "https://www.nps.gov/obed/planyourvisit/lilly-bluff-area.htm",
+    "locator": "Clear Creek de Tennessee: corriente libre en desfiladero boscoso, rocas y rápidos estacionales. Homónimo, control de ambigüedad.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  },
+  {
+    "id": "G-CC-CO",
+    "publisher": "USGS, Clear Creek at Golden, Colorado, 06719505",
+    "url": "https://waterdata.usgs.gov/monitoring-location/USGS-06719505/",
+    "locator": "Estación de aforo de un Clear Creek distinto; identidad nominal documentada, no evidencia de rasgos del cuadro ni procedencia.",
+    "accessed": "2026-11-29",
+    "access": "web_index_or_text",
+    "stored": "metadata_and_paraphrase_only"
+  }
+]
