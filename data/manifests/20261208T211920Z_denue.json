@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-08T21:20:38Z",
+  "source": "denue",
+  "snapshot_id": "20261208T211920Z",
+  "snapshot_date": "2026-12-08",
+  "tables": [
+    {
+      "table": "campus_cdmx_base",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 12,
+      "columns": 12,
+      "hash_sha256": "0ad2d9054b716ad13e96cab438908a81d156b964099274358b126198d4a252ae",
+      "cadence": "quarterly",
+      "current_path": "data/current/campus_cdmx_base.csv",
+      "snapshot_path": "data/history/campus_cdmx_base/20261208T211920Z.csv"
+    },
+    {
+      "table": "denue_cdmx_educacion_superior_universitaria",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 882,
+      "columns": 50,
+      "hash_sha256": "f059f125125385ee281a844195003df5fdd34be2880a42c474f7e519cba5fa28",
+      "cadence": "monthly",
+      "current_path": "data/current/denue_cdmx_educacion_superior_universitaria.csv",
+      "snapshot_path": "data/history/denue_cdmx_educacion_superior_universitaria/20261208T211920Z.csv"
+    },
+    {
+      "table": "denue_cdmx_sector_61_servicios_educativos",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 10594,
+      "columns": 50,
+      "hash_sha256": "d2cf74373b3918ec05d29f8f52d477c1b4c1426421fbe368d103eeb7d322e1f9",
+      "cadence": "monthly",
+      "current_path": "data/current/denue_cdmx_sector_61_servicios_educativos.csv",
+      "snapshot_path": "data/history/denue_cdmx_sector_61_servicios_educativos/20261208T211920Z.csv"
+    },
+    {
+      "table": "denue_establecimientos_alrededor_campus",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 5722,
+      "columns": 46,
+      "hash_sha256": "171aab2d13f406584a31cf80697b727e0d1b400afb9c3f1c088d08065ae18928",
+      "cadence": "monthly",
+      "current_path": "data/current/denue_establecimientos_alrededor_campus.csv",
+      "snapshot_path": "data/history/denue_establecimientos_alrededor_campus/20261208T211920Z.csv"
+    },
+    {
+      "table": "denue_metadata_reporte",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 159,
+      "columns": 13,
+      "hash_sha256": "5f48711797515ca6b5787188b3e074524e1241d18d67018880678a3ef9665e98",
+      "cadence": "monthly",
+      "current_path": "data/current/denue_metadata_reporte.csv",
+      "snapshot_path": "data/history/denue_metadata_reporte/20261208T211920Z.csv"
+    },
+    {
+      "table": "denue_resumen_por_nivel_educativo",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 186,
+      "columns": 12,
+      "hash_sha256": "84c8d87300b4199de4401e2442d556f686f2a91021228520245467c81d47983d",
+      "cadence": "monthly",
+      "current_path": "data/current/denue_resumen_por_nivel_educativo.csv",
+      "snapshot_path": "data/history/denue_resumen_por_nivel_educativo/20261208T211920Z.csv"
+    },
+    {
+      "table": "denue_resumen_zonas_universitarias",
+      "source": "denue",
+      "snapshot_id": "20261208T211920Z",
+      "snapshot_date": "2026-12-08",
+      "rows": 32,
+      "columns": 19,
+      "hash_sha256": "3d490cd8ef40b1303a2bca940e889a9d0ec8ffecc3beefb6b2583f86f3190580",
+      "cadence": "monthly",
+      "current_path": "data/current/denue_resumen_zonas_universitarias.csv",
+      "snapshot_path": "data/history/denue_resumen_zonas_universitarias/20261208T211920Z.csv"
+    }
+  ]
+}

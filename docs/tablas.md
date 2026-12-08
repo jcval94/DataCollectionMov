@@ -15,9 +15,9 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `campus_cdmx_base` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:39Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `campus_id` | `str` | Pendiente de documentar | `unam_cu` |
 | `universidad` | `str` | Pendiente de documentar | `UNAM` |
 | `campus` | `str` | Pendiente de documentar | `Ciudad Universitaria` |
@@ -38,13 +38,13 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `denue_cdmx_educacion_superior_universitaria` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:39Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `clee` | `str` | Pendiente de documentar | `09015611312000136000000000U1` |
 | `id_establecimiento` | `int64` | Pendiente de documentar | `1059370` |
 | `nombre` | `str` | Pendiente de documentar | `ACADEMIA DE SAN CARLOS` |
-| `razon_social` | `str` | Pendiente de documentar | `UNAM` |
+| `razon_social` | `str` | Pendiente de documentar | `UNAM ` |
 | `clase_actividad` | `str` | Pendiente de documentar | `Escuelas de educación superior del sector público` |
 | `estrato` | `str` | Pendiente de documentar | `101 a 250 personas` |
 | `tipo_vialidad` | `str` | Pendiente de documentar | `CALLE` |
@@ -66,7 +66,7 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | `ageb` | `int64` | Pendiente de documentar | `771` |
 | `manzana` | `int64` | Pendiente de documentar | `21` |
 | `CLASE_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `611312` |
-| `EDIFICIO_PISO` | `float64` | Pendiente de documentar | `1.0` |
+| `EDIFICIO_PISO` | `str` | Pendiente de documentar | `PLANTA BAJA` |
 | `SECTOR_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `61` |
 | `SUBSECTOR_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `611` |
 | `RAMA_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `6113` |
@@ -99,13 +99,13 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `denue_cdmx_sector_61_servicios_educativos` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:39Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `clee` | `str` | Pendiente de documentar | `09005611621001441000000000U9` |
 | `id_establecimiento` | `int64` | Pendiente de documentar | `9496872` |
 | `nombre` | `str` | Pendiente de documentar | `12 ROUNDS` |
-| `razon_social` | `str` | Pendiente de documentar | `SECRETARIA DE EDUCACION PUBLICA SEP` |
+| `razon_social` | `str` | Pendiente de documentar | `SECRETARIA DE EDUCACION PUBLICA SEP ` |
 | `clase_actividad` | `str` | Pendiente de documentar | `Escuelas de deporte del sector privado` |
 | `estrato` | `str` | Pendiente de documentar | `0 a 5 personas` |
 | `tipo_vialidad` | `str` | Pendiente de documentar | `AVENIDA` |
@@ -127,7 +127,7 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | `ageb` | `str` | Pendiente de documentar | `1716` |
 | `manzana` | `int64` | Pendiente de documentar | `6` |
 | `CLASE_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `611621` |
-| `EDIFICIO_PISO` | `float64` | Pendiente de documentar | `18.0` |
+| `EDIFICIO_PISO` | `str` | Pendiente de documentar | `PISO 2` |
 | `SECTOR_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `61` |
 | `SUBSECTOR_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `611` |
 | `RAMA_ACTIVIDAD_ID` | `int64` | Pendiente de documentar | `6116` |
@@ -160,13 +160,13 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `denue_establecimientos_alrededor_campus` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:40Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `clee` | `str` | Pendiente de documentar | `09003491110000063000041638S6` |
 | `id_establecimiento` | `int64` | Pendiente de documentar | `8631657` |
 | `nombre` | `str` | Pendiente de documentar | `CIUDAD UNIVERSITARIA CDMX` |
-| `razon_social` | `str` | Pendiente de documentar | `SERVICIO POSTAL MEXICANO` |
+| `razon_social` | `str` | Pendiente de documentar | `SERVICIO POSTAL MEXICANO ` |
 | `clase_actividad` | `str` | Pendiente de documentar | `Servicios postales` |
 | `estrato` | `str` | Pendiente de documentar | `11 a 30 personas` |
 | `tipo_vialidad` | `str` | Pendiente de documentar | `CIRCUITO` |
@@ -217,9 +217,9 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `denue_metadata_reporte` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:40Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `table_name` | `str` | Pendiente de documentar | `campus_cdmx_base` |
 | `column` | `str` | Pendiente de documentar | `campus_id` |
 | `dtype` | `str` | Pendiente de documentar | `str` |
@@ -241,9 +241,9 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `denue_resumen_por_nivel_educativo` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:40Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `campus_id` | `str` | Pendiente de documentar | `ibero_santa_fe` |
 | `universidad_base` | `str` | Pendiente de documentar | `Universidad Iberoamericana` |
 | `campus_base` | `str` | Pendiente de documentar | `Santa Fe` |
@@ -264,9 +264,9 @@ Complete en el catalogo los significados de columnas cuando el valor aparezca co
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `denue` |
 | `_source_table` | `str` | Pendiente de documentar | `denue_resumen_zonas_universitarias` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-11-08T15:57:40Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-11-08` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261108T155630Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-08T21:20:38Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-08` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261208T211920Z` |
 | `campus_id` | `str` | Pendiente de documentar | `unam_cu` |
 | `universidad_base` | `str` | Pendiente de documentar | `UNAM` |
 | `campus_base` | `str` | Pendiente de documentar | `Ciudad Universitaria` |
