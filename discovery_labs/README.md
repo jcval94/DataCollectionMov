@@ -22,8 +22,15 @@
 
 Después de elegir el tema provisional, **pero antes de definir o congelar preguntas**, Jake prepara y comparte el contexto para el presentador. Es una orientación apoyada en fuentes primarias, no un análisis para responder preguntas que todavía no existen. Se vale comprobar acceso, cronología y significado de la fuente; no buscar resultados para formular una pregunta retroactiva.
 
-- **PDF legible en teléfono**, con historia y contexto amplio, cronología, vocabulario mínimo, ejemplos e imágenes o gráficas existentes con enlaces. Distinguir hecho, interpretación y duda. Si una gráfica aún no existe, no inventarla; enlazar fuente o muestra y marcar el hueco.
-- **Audio corto si hay voz adecuada**, con el mismo mapa de contexto y referencias numeradas al PDF; no es la voz del episodio. Se comprueba que se reproduce.
+**El PDF y el audio cubren cuatro bloques, siempre antes de fijar preguntas:**
+
+1. **Contexto esencial.** Entra por una escena, un dato curioso verificado o una decisión concreta. Cuenta solo la historia, cronología y vocabulario que ayudan a entender el tema.
+2. **Lo útil del dataset.** Muestra qué representa una fila, qué variables importan, a quién y qué periodo cubre, y su principal punto ciego. Propón dos o tres usos concretos: qué compararías o qué decisión ayudarían a tomar y qué no se podría concluir. Son ideas para conversar, no preguntas fijadas ni resultados.
+3. **Chismecito con fuentes.** Cuenta una o dos historias públicas que expliquen cómo vive el tema fuera de los datos: una anécdota documentada, un fenómeno cultural, una reacción pública o algo que se volvió viral. Señala de dónde salió; una publicación viral prueba que algo circuló, no que sea verdadero ni que represente a toda la sociedad. No incluir rumores personales sin respaldo.
+4. **Polémicas recientes.** Cuenta qué detonó el debate, cuándo, quién sostiene qué y qué evidencia respalda cada postura. Parte de los últimos 12 meses, anota la fecha de corte y enlaza fuentes directas cuando existan. Distingue hechos comprobados, posturas y asuntos sin resolver; no des el mismo peso a afirmaciones con respaldos distintos. Si no hay una polémica reciente y pertinente que puedas verificar, dilo; no vendas una disputa histórica como noticia.
+
+- **PDF legible en teléfono**, con enlaces directos a las fuentes y a imágenes o gráficas existentes. Si una gráfica aún no existe, no inventarla; enlaza la fuente o la muestra y marca el hueco.
+- **Audio corto si hay voz adecuada**, con los cuatro bloques y referencias numeradas al PDF; no es la voz del episodio. Se comprueba que se reproduce.
 - **Cuando el presentador esté orientado**, convertir su curiosidad en preguntas con Question Forge. Guardar la versión y fecha del banco **antes** de ejecutar la investigación. Las preguntas que aparezcan al ver datos se etiquetan exploratorias y versionan por separado; nunca se presentan como hipótesis previas.
 - Tras investigar se puede añadir un repaso de hallazgos para el presentador antes del visto bueno, pero no sustituye el aprendizaje inicial ni cambia el orden.
 
@@ -98,7 +105,7 @@ Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo
 | Elegir tema y verificar fuente | Integrar fuentes públicas: procedencia, muestra y licencia. | **Jake** propone y comprueba; el presentador decide el enfoque si hay alternativas. |
 | Paquete y preguntas | [Question Forge](shared/skills/question-forge/SKILL.md): preguntas contrastables, banco único y prioridades. | **Jake** al preparar el episodio, o el agente que haga ese paso; Jake verifica el traspaso. |
 | Investigación, gráficas e informe | [Scientific Visual Storytelling](shared/skills/scientific-visual-storytelling/SKILL.md) para comparaciones que se puedan inspeccionar; investigación documental para cronología, versiones y fuentes contradictorias. | **Jake** audita evidencia y enlaces; quien implementa el análisis deja código y resultados reproducibles. |
-| Aprendizaje del presentador, antes de preguntas | Explicación guiada a partir de evidencia, edición PDF y síntesis de voz cuando haya un lector adecuado. | **Jake** prepara y comprueba el material; el **presentador** hace preguntas y explica el hallazgo con sus palabras. |
+| Aprendizaje del presentador, antes de preguntas | Investigación documental para contexto social y polémicas, exploración de usos del dataset, edición PDF y síntesis de voz. | **Jake** prepara y comprueba el material; el **presentador** hace preguntas y explica el hallazgo con sus palabras. |
 | Guion y storyboard | Receta editorial de siete actos, lectura en voz alta y selección de imágenes de referencia. | **Jake** arma y revisa el texto; un **revisor** distinto contrasta afirmaciones y comprensión; el **presentador** da el visto bueno de la versión. |
 | Revisión del script | Revisión de retención y Ojos frescos de audiencia. | **Jake** hace retención; **otro revisor** hace ojos frescos. |
 | Selección tardía de clips | Búsqueda multimedia específica, prueba técnica y verificación de derechos. | **Jake o el agente multimedia**, solo con lista de tomas concreta y aprobación aplicable. |
