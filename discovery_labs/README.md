@@ -2,7 +2,7 @@
 
 **Empieza aquí si todavía no hay dataset, análisis ni guion.** Esta es la receta actual para convertir una pregunta en una **guía científica reproducible** y, después de aprobarla, en un **guion hablado para video con storyboard**. El video renderizado es una fase posterior y no forma parte de este recorrido.
 
-> **Ruta:** idea → paquete de entrada → investigación y figuras → aprendizaje del presentador → guía científica aprobada → guion de video y storyboard revisados → selección de clips, solo al final.
+> **Ruta:** tema → contexto y aprendizaje del presentador → preguntas fijadas → investigación y figuras → guía científica aprobada → guion de video → retención y ojos frescos → storyboard aprobado → clips, solo al final.
 
 | Entregable | Para quién y qué resuelve | Señal de que está listo |
 | --- | --- | --- |
@@ -11,12 +11,23 @@
 
 ## 0. Si no tienes nada: elige el episodio
 
-1. Escribe una pregunta que le importe a alguien. Si ni siquiera hay tema, elige una decisión que quieras entender o una idea popular que te gustaría poner a prueba.
+1. Elige un tema provisional que le importe a alguien: una decisión, una escena o una idea popular que valga la pena entender. La pregunta formal llega después de que el presentador conozca el contexto.
 2. Decide la ruta editorial. En un **Business Case**, escribe quién decide, qué opciones tiene y con qué indicador las compararía. En **Ayudar a México**, nombra a la población o territorio, el beneficio público y quién podría actuar. Pueden coexistir; mide el resultado operativo y el público por separado. También caben casos de divulgación.
 3. Consulta el [catálogo](../docs/CATALOGO_DATASETS_REALES.md) y sus [pruebas de acceso](../source_tests/README.md). Si la fuente no existe ahí, encuentra al productor y prueba una muestra real. Una página informativa no es una descarga; acceso no equivale a licencia.
 4. Anota la unidad por fila, la población, periodo, cobertura, relación con la decisión y principal cosa que los datos **no** pueden mostrar. Si ninguna fuente sirve, reduce la pregunta o deja constancia de lo que falta; todavía no hay caso listo.
 
-**Salida:** ficha de una página con pregunta, audiencia, decisión, fuente candidata, evidencia de acceso y límite. Pasa a diseñar el paquete solo si se puede explicar qué respondería esa fuente.
+**Salida:** ficha provisional con tema, audiencia, decisión, fuente candidata, evidencia de acceso y límite. Pasa primero por aprendizaje; luego se escriben las preguntas y se diseña el paquete.
+
+## 0.5. Aprendizaje del presentador, antes de formular preguntas
+
+Después de elegir el tema provisional, **pero antes de definir o congelar preguntas**, Jake prepara y comparte el contexto para el presentador. Es una orientación apoyada en fuentes primarias, no un análisis para responder preguntas que todavía no existen. Se vale comprobar acceso, cronología y significado de la fuente; no buscar resultados para formular una pregunta retroactiva.
+
+- **PDF legible en teléfono**, con historia y contexto amplio, cronología, vocabulario mínimo, ejemplos e imágenes o gráficas existentes con enlaces. Distinguir hecho, interpretación y duda. Si una gráfica aún no existe, no inventarla; enlazar fuente o muestra y marcar el hueco.
+- **Audio corto si hay voz adecuada**, con el mismo mapa de contexto y referencias numeradas al PDF; no es la voz del episodio. Se comprueba que se reproduce.
+- **Cuando el presentador esté orientado**, convertir su curiosidad en preguntas con Question Forge. Guardar la versión y fecha del banco **antes** de ejecutar la investigación. Las preguntas que aparezcan al ver datos se etiquetan exploratorias y versionan por separado; nunca se presentan como hipótesis previas.
+- Tras investigar se puede añadir un repaso de hallazgos para el presentador antes del visto bueno, pero no sustituye el aprendizaje inicial ni cambia el orden.
+
+**Material desechable, referencias duraderas.** No subir PDF ni audio personal al historial de Git. Para artefactos que sí se puedan compartir en el repositorio, usar un [artefacto de GitHub Actions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/remove-workflow-artifacts) con retención de **7 días** (`retention-days: 7`), verificar su caducidad y compartir el enlace autenticado a la corrida. No cambiar la retención global. Si contiene notas privadas o derechos dudosos, entregar por el canal privado y no cargarlo al repo. Conservar solo fuentes, índice y receta que permiten reproducirlo. Retención del artefacto no equivale a privacidad.
 
 ## 1. Fase 0: construye el paquete de entrada
 
@@ -25,7 +36,7 @@ Crea `episodes/<slug>/` y sigue la [plantilla de entrada](shared/templates/ENTRY
 - **Fuente congelada:** guarda fecha, productor, URL y versión, archivo original o su referencia autorizada, hash, licencia, diccionario y cobertura. Separa **original**, **datos limpios** y **resultados**, de modo que otro agente pueda repetir el recorrido sin sustituir el insumo.
 - **Muestra comprobable:** `sample_raw.csv` con 10–20 registros reales y variados cuando el contrato y los derechos lo permitan; `sample_features.csv` con las transformaciones de esa misma muestra. No usarla como estimación poblacional. Si no se puede copiar el recurso, documenta el bloqueo o el acceso permitido en vez de inventar filas.
 - **Contexto humano:** `CONTEXT_CLAIMS.md` separa lo documentado, lo disputado y lo desconocido con fuente, fecha y afirmación. Lee al autor, institución o estudio original cuando esté disponible.
-- **Preguntas y visuales:** un solo `QUESTIONS_MASTER.md` y su `questions_master.json`. Usa [Question Forge](shared/skills/question-forge/SKILL.md), el [catálogo de modelos](shared/model_catalog/MODEL_SET.md) y el [contrato visual](shared/templates/VISUAL_DESIGN_TEMPLATE.md). Cada pregunta planea un modelo y un ejercicio estadístico distinto, su comparación de referencia y qué resultado la refutaría. No entrenes por defecto durante esta fase.
+- **Preguntas y visuales, antes de ejecutar la investigación:** un solo `QUESTIONS_MASTER.md` y su `questions_master.json`. Usa [Question Forge](shared/skills/question-forge/SKILL.md), el [catálogo de modelos](shared/model_catalog/MODEL_SET.md) y el [contrato visual](shared/templates/VISUAL_DESIGN_TEMPLATE.md). Cada pregunta planea un modelo y un ejercicio estadístico distinto, su comparación de referencia y qué resultado la refutaría. No entrenes por defecto durante esta fase.
 - **Traspaso:** `RESEARCH_PLAN.md`, prompts de investigación, `VISUAL_DESIGN.md` y `START_HERE_NEW_CHAT.md` dicen qué existe, qué falta, quién decide y cómo continuar. Sigue el [traspaso verificable](shared/templates/RESEARCH_HANDOFF_TEMPLATE.md).
 
 **Puerta:** `ENTRY_READY_FOR_REVIEW` significa que el diseño se puede ejecutar. No significa que ya hay un resultado ni que se aprobó la ciencia.
@@ -38,16 +49,9 @@ Crea `episodes/<slug>/` y sigue la [plantilla de entrada](shared/templates/ENTRY
 4. **Redacta la guía.** En `research_guide.html`, ordena contexto → pregunta → evidencia → conclusión y límite. Responde **cómo lo comprobamos, por qué importa y para qué sirve**. Cada figura aclara una comparación y conserva unidad, fuente, incertidumbre y alternativa accesible. Los detalles técnicos, resultados secundarios y causas no probadas van donde el revisor pueda encontrarlos, no en el relato principal.
 5. **Revisa y registra la decisión.** Usa los [checkpoints de revisión humana](shared/templates/HUMAN_FEEDBACK_CHECKPOINT_TEMPLATE.md): HF-00 prioridad/QA, HF-01 primeras respuestas, HF-02 decisión de profundizar, HF-03 robustez, HF-04 revisión y aprobación de la guía por versión. Comprueba el HTML abierto, figuras, enlaces, descargas, accesibilidad y permisos; mandar código HTML o pasar tests no reemplaza la prueba del lector.
 
+**Cierre robusto:** congela fuentes, preguntas, resultados y límites; otro revisor reproduce cifras clave e intenta refutar las conclusiones que sostienen la historia. Aplica el [registro de cierre y reaperturas](shared/RESEARCH_REOPEN_POLICY.md): −2 por causa distinta que obligue a volver tras el cierre, +5 por un video final aprobado y entregado sin reabrir. Cada vuelta tiene un «Por qué se vuelve» y alcance mínimo. Cambiar el guion no reactiva la ciencia. Un error material jamás se oculta por el puntaje.
+
 **Puerta:** para pasar a Fase 2 debe constar la aprobación explícita de la versión de la guía científica. Un PR fusionado, archivo visible, revisión técnica o conversación editorial no sustituyen esa decisión.
-
-## 2.5. Fase obligatoria: que el presentador aprenda el tema
-
-Preparar una **sesión privada de aprendizaje para el presentador** cuando haya contexto y evidencia suficientes, antes de pedir aprobación de la guía y de pasar al guion audiovisual. No es una clase para el público ni un sustituto de la investigación; permite al presentador decidir qué vale la pena contar y hacer preguntas sin tener que leer todos los informes.
-
-- **Entregable mínimo: PDF legible en teléfono.** Empieza por el contexto humano e histórico, la cronología y ejemplos que permitan imaginar lo que pasó. Sigue con las preguntas importantes, fuentes primarias comentadas, las gráficas que explican los hallazgos y los límites de cada uno. Marca hecho, interpretación y duda. Cierra con preguntas de repaso y dos decisiones que el presentador pueda discutir.
-- **Audio opcional, preferido si está disponible.** Una explicación corta y natural en el idioma del presentador, basada en la misma evidencia; no una lectura literal del informe ni locución del episodio. Nombra los visuales por su número para seguirlos con el PDF. Revisar pronunciación, decodificación y contenido; si no hay reproductor o voz adecuada, entregar el PDF sin afirmar que existe audio.
-- **Salida de aprendizaje.** El presentador puede explicar con sus propias palabras qué cambió al investigar, qué no sabe aún y cómo mostraría la prueba. Anotar preguntas y correcciones; si revelan un hueco material, volver a Fase 1. Este intercambio **no equivale** a aprobación científica o audiovisual.
-- **Material desechable, referencias duraderas.** No subir PDF ni audio personal al historial de Git. Para artefactos que sí se puedan compartir en el repositorio, usar un [artefacto de GitHub Actions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/remove-workflow-artifacts) con retención de **7 días** (`retention-days: 7`), verificar su caducidad y compartir el enlace autenticado a la corrida. No cambiar la retención global. Si contiene notas privadas o derechos dudosos, entregar por el canal privado y no cargarlo al repo. Conservar solo fuentes, índice y receta que permiten reproducirlo. Retención del artefacto no equivale a privacidad.
 
 ### Enlaces visuales obligatorios en cada reporte científico y guion
 
@@ -73,6 +77,12 @@ Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo
 
 **Entrega de Fase 2:** locución completa que se pueda leer de corrido; storyboard con tiempos aproximados, imagen/acción y enlace visual junto a cada momento decisivo; fuentes, activos y permisos en anexo separado. Como rutas de trabajo se pueden usar `storytelling/video_script.md`, `storytelling/storyboard.md` y `storytelling/evidence.md`; son nombres sugeridos, no archivos ya existentes ni un nuevo estándar de validación.
 
+**Doble pase obligatorio antes de entregar un script al presentador (solo video):**
+
+1. Jake aplica [Revisión de retención](shared/skills/video-retention-review/SKILL.md) a la versión completa: gancho, ritmo, fricciones, momentos memorables reales, visuales y CTA comprobable.
+2. Un revisor ajeno a la escritura aplica [Ojos frescos de audiencia](shared/skills/fresh-eyes-audience/SKILL.md) sin ver el informe ni la crítica anterior. Debe devolver de memoria qué se prometió, qué se demostró y qué acción se pidió. Un agente independiente es una lectura simulada, no un test de públicos.
+3. Reescribir lo que bloquee la comprensión, duplicar la lectura de los fragmentos afectados y registrar versión, cambios y veredictos. No entregar en crudo ni maquillar un fallo con una nota media. Si el guion promete una descarga, verifica que existe antes de la entrega. Las ideas de momentos fuertes se pueden anotar al cerrar investigación sin aplicar estas skills a la guía científica.
+
 **Control de calidad antes de pedir aprobación:**
 
 - [ ] Una lectura en voz alta funciona para la audiencia: gancho al inicio, frases hablables, palabras comunes y ejemplos concretos; no hace falta leer un informe para seguirla.
@@ -88,8 +98,9 @@ Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo
 | Elegir tema y verificar fuente | Integrar fuentes públicas: procedencia, muestra y licencia. | **Jake** propone y comprueba; el presentador decide el enfoque si hay alternativas. |
 | Paquete y preguntas | [Question Forge](shared/skills/question-forge/SKILL.md): preguntas contrastables, banco único y prioridades. | **Jake** al preparar el episodio, o el agente que haga ese paso; Jake verifica el traspaso. |
 | Investigación, gráficas e informe | [Scientific Visual Storytelling](shared/skills/scientific-visual-storytelling/SKILL.md) para comparaciones que se puedan inspeccionar; investigación documental para cronología, versiones y fuentes contradictorias. | **Jake** audita evidencia y enlaces; quien implementa el análisis deja código y resultados reproducibles. |
-| Aprendizaje del presentador | Explicación guiada a partir de evidencia, edición PDF y síntesis de voz cuando haya un lector adecuado. | **Jake** prepara y comprueba el material; el **presentador** hace preguntas y explica el hallazgo con sus palabras. |
+| Aprendizaje del presentador, antes de preguntas | Explicación guiada a partir de evidencia, edición PDF y síntesis de voz cuando haya un lector adecuado. | **Jake** prepara y comprueba el material; el **presentador** hace preguntas y explica el hallazgo con sus palabras. |
 | Guion y storyboard | Receta editorial de siete actos, lectura en voz alta y selección de imágenes de referencia. | **Jake** arma y revisa el texto; un **revisor** distinto contrasta afirmaciones y comprensión; el **presentador** da el visto bueno de la versión. |
+| Revisión del script | Revisión de retención y Ojos frescos de audiencia. | **Jake** hace retención; **otro revisor** hace ojos frescos. |
 | Selección tardía de clips | Búsqueda multimedia específica, prueba técnica y verificación de derechos. | **Jake o el agente multimedia**, solo con lista de tomas concreta y aprobación aplicable. |
 
 Las skills se leen y aplican en el paso indicado; no se cargan automáticamente por mencionarlas. Los agentes no sustituyen una decisión humana ni aprueban su propio guion.
