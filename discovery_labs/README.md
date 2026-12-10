@@ -30,7 +30,7 @@ Después de elegir el tema provisional, **pero antes de definir o congelar pregu
 4. **Polémicas recientes.** Cuenta qué detonó el debate, cuándo, quién sostiene qué y qué evidencia respalda cada postura. Parte de los últimos 12 meses, anota la fecha de corte y enlaza fuentes directas cuando existan. Distingue hechos comprobados, posturas y asuntos sin resolver; no des el mismo peso a afirmaciones con respaldos distintos. Si no hay una polémica reciente y pertinente que puedas verificar, dilo; no vendas una disputa histórica como noticia.
 
 - **PDF legible en teléfono**, con enlaces directos a las fuentes y a imágenes o gráficas existentes. Si una gráfica aún no existe, no inventarla; enlaza la fuente o la muestra y marca el hueco.
-- **Audio corto si hay voz adecuada**, con los cuatro bloques y referencias numeradas al PDF; no es la voz del episodio. Se comprueba que se reproduce.
+- **Audio corto si hay voz adecuada**, con los cuatro bloques y referencias numeradas al PDF; no es la voz del episodio. Entregar también el MP3 descargable y, cuando el chat lo deje solo como reproductor, acompañarlo con un ZIP. Mantener ritmo ágil sin subir el tono; probar la decodificación completa. En Android, [VLC](https://play.google.com/store/apps/details?id=org.videolan.vlc) ofrece controles de velocidad y de posición fuera del chat.
 - **Cuando el presentador esté orientado**, convertir su curiosidad en preguntas con Question Forge. Guardar la versión y fecha del banco **antes** de ejecutar la investigación. Las preguntas que aparezcan al ver datos se etiquetan exploratorias y versionan por separado; nunca se presentan como hipótesis previas.
 - Tras investigar se puede añadir un repaso de hallazgos para el presentador antes del visto bueno, pero no sustituye el aprendizaje inicial ni cambia el orden.
 
@@ -82,6 +82,12 @@ Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo
 | **6. Giro crítico** | Pon el propio descubrimiento a prueba con otra definición, comparación o excepción. | Muestra qué se sostiene y qué cambia; un giro puede confirmar el hallazgo, no tiene que desmentirlo. |
 | **7. Conclusión humana** | Vuelve al arranque, responde qué sabemos y reconoce el límite. | Deja al público con una decisión, una pregunta nueva o una forma distinta de mirar lo que vio al empezar. |
 
+**Apertura y desenlace:** aplica [Apertura de video](shared/skills/video-opening/SKILL.md) al diseñar el primer minuto, y [Desenlace de video](shared/skills/video-ending/SKILL.md) al escribir el último acto. Jake hace ambos pases, revisa que se paguen las promesas y luego se aplican retención y ojos frescos. El gancho va antes de la presentación de JC.
+
+### Datos: la firma de JC
+
+Cada script de video tiene un bloque identificado como **Datos**, dentro del acto donde la evidencia cambia la historia, normalmente descubrimiento o giro. Abre con **«Soy JC, maestro en ciencia de datos, y estos son los datos»**. Es la parte técnicamente más fuerte del video, no una lista de cifras: plantea una comparación que el público pueda ver, de dónde sale y qué no demuestra. Pon junto a la locución un enlace directo a la figura o imagen y otro al respaldo cuando sean distintos. Si hubo un modelo y de verdad ayuda a contestar la pregunta, explica en dos frases qué vio y qué intentó averiguar, con un ejemplo aplicado; deja siglas, fórmulas y resultados secundarios para la guía científica. Nunca añadas un modelo por llenar el bloque.
+
 **Entrega de Fase 2:** locución completa que se pueda leer de corrido; storyboard con tiempos aproximados, imagen/acción y enlace visual junto a cada momento decisivo; fuentes, activos y permisos en anexo separado. Como rutas de trabajo se pueden usar `storytelling/video_script.md`, `storytelling/storyboard.md` y `storytelling/evidence.md`; son nombres sugeridos, no archivos ya existentes ni un nuevo estándar de validación.
 
 **Doble pase obligatorio antes de entregar un script al presentador (solo video):**
@@ -106,7 +112,7 @@ Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo
 | Paquete y preguntas | [Question Forge](shared/skills/question-forge/SKILL.md): preguntas contrastables, banco único y prioridades. | **Jake** al preparar el episodio, o el agente que haga ese paso; Jake verifica el traspaso. |
 | Investigación, gráficas e informe | [Scientific Visual Storytelling](shared/skills/scientific-visual-storytelling/SKILL.md) para comparaciones que se puedan inspeccionar; investigación documental para cronología, versiones y fuentes contradictorias. | **Jake** audita evidencia y enlaces; quien implementa el análisis deja código y resultados reproducibles. |
 | Aprendizaje del presentador, antes de preguntas | Investigación documental para contexto social y polémicas, exploración de usos del dataset, edición PDF y síntesis de voz. | **Jake** prepara y comprueba el material; el **presentador** hace preguntas y explica el hallazgo con sus palabras. |
-| Guion y storyboard | Receta editorial de siete actos, lectura en voz alta y selección de imágenes de referencia. | **Jake** arma y revisa el texto; un **revisor** distinto contrasta afirmaciones y comprensión; el **presentador** da el visto bueno de la versión. |
+| Guion y storyboard | Receta de siete actos, Apertura de video, Desenlace de video y Scientific Visual Storytelling para el bloque Datos. | **Jake** arma y revisa el texto; un **revisor** distinto contrasta afirmaciones y comprensión; el **presentador** da el visto bueno de la versión. |
 | Revisión del script | Revisión de retención y Ojos frescos de audiencia. | **Jake** hace retención; **otro revisor** hace ojos frescos. |
 | Selección tardía de clips | Búsqueda multimedia específica, prueba técnica y verificación de derechos. | **Jake o el agente multimedia**, solo con lista de tomas concreta y aprobación aplicable. |
 
