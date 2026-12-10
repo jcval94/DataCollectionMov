@@ -2,7 +2,7 @@
 
 **Empieza aquí si todavía no hay dataset, análisis ni guion.** Esta es la receta actual para convertir una pregunta en una **guía científica reproducible** y, después de aprobarla, en un **guion hablado para video con storyboard**. El video renderizado es una fase posterior y no forma parte de este recorrido.
 
-> **Ruta:** idea → paquete de entrada → investigación y figuras → guía científica aprobada → guion de video y storyboard revisados.
+> **Ruta:** idea → paquete de entrada → investigación y figuras → aprendizaje del presentador → guía científica aprobada → guion de video y storyboard revisados → selección de clips, solo al final.
 
 | Entregable | Para quién y qué resuelve | Señal de que está listo |
 | --- | --- | --- |
@@ -40,6 +40,23 @@ Crea `episodes/<slug>/` y sigue la [plantilla de entrada](shared/templates/ENTRY
 
 **Puerta:** para pasar a Fase 2 debe constar la aprobación explícita de la versión de la guía científica. Un PR fusionado, archivo visible, revisión técnica o conversación editorial no sustituyen esa decisión.
 
+## 2.5. Fase obligatoria: que el presentador aprenda el tema
+
+Preparar una **sesión privada de aprendizaje para el presentador** cuando haya contexto y evidencia suficientes, antes de pedir aprobación de la guía y de pasar al guion audiovisual. No es una clase para el público ni un sustituto de la investigación; permite al presentador decidir qué vale la pena contar y hacer preguntas sin tener que leer todos los informes.
+
+- **Entregable mínimo: PDF legible en teléfono.** Empieza por el contexto humano e histórico, la cronología y ejemplos que permitan imaginar lo que pasó. Sigue con las preguntas importantes, fuentes primarias comentadas, las gráficas que explican los hallazgos y los límites de cada uno. Marca hecho, interpretación y duda. Cierra con preguntas de repaso y dos decisiones que el presentador pueda discutir.
+- **Audio opcional, preferido si está disponible.** Una explicación corta y natural en el idioma del presentador, basada en la misma evidencia; no una lectura literal del informe ni locución del episodio. Nombra los visuales por su número para seguirlos con el PDF. Revisar pronunciación, decodificación y contenido; si no hay reproductor o voz adecuada, entregar el PDF sin afirmar que existe audio.
+- **Salida de aprendizaje.** El presentador puede explicar con sus propias palabras qué cambió al investigar, qué no sabe aún y cómo mostraría la prueba. Anotar preguntas y correcciones; si revelan un hueco material, volver a Fase 1. Este intercambio **no equivale** a aprobación científica o audiovisual.
+- **Material desechable, referencias duraderas.** No subir PDF ni audio personal al historial de Git. Para artefactos que sí se puedan compartir en el repositorio, usar un [artefacto de GitHub Actions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/remove-workflow-artifacts) con retención de **7 días** (`retention-days: 7`), verificar su caducidad y compartir el enlace autenticado a la corrida. No cambiar la retención global. Si contiene notas privadas o derechos dudosos, entregar por el canal privado y no cargarlo al repo. Conservar solo fuentes, índice y receta que permiten reproducirlo. Retención del artefacto no equivale a privacidad.
+
+### Enlaces visuales obligatorios en cada reporte científico y guion
+
+Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo en una bibliografía. Un espectador o revisor debe poder pasar de «¿de qué habla?» a la figura, imagen o ficha exacta sin buscarla.
+
+- **Reporte/guía:** enlazar la gráfica renderizada o su página y, cuando exista, enlazar el dato o cálculo que la reproduce. Probar apertura, legibilidad móvil, título, unidades y procedencia.
+- **Guion:** cada bloque visual clave enlaza a la imagen, ficha de museo, foto de archivo o gráfico pertinente. Separar «referencia para mirar» de «recurso autorizado para editar». Si no hay fuente verificable, marcar «visual pendiente» y usar un diagrama propio claramente rotulado cuando resuelva la explicación. No enlazar HTML que solo muestra código.
+- **Sin videos en esta etapa.** No buscar, descargar ni seleccionar clips para reportes, aprendizaje o guion preliminar. La dramaturgia se puede definir con fotos, gráficas y notas de pantalla.
+
 ## 3. Fase 2: convierte la investigación en un video que se pueda escuchar
 
 **Antes de escribir:** recupera esta receta, `START_HERE_NEW_CHAT.md`, la guía aprobada y los perfiles editoriales del episodio, si existen. Si no constan, no improvises una segunda metodología ni escribas el guion formal. Define audiencia, duración, promesa y una pregunta principal con dos o tres incógnitas **solo si** tienen un desenlace comprobable o un límite honesto.
@@ -54,15 +71,32 @@ Crea `episodes/<slug>/` y sigue la [plantilla de entrada](shared/templates/ENTRY
 | **6. Giro crítico** | Pon el propio descubrimiento a prueba con otra definición, comparación o excepción. | Muestra qué se sostiene y qué cambia; un giro puede confirmar el hallazgo, no tiene que desmentirlo. |
 | **7. Conclusión humana** | Vuelve al arranque, responde qué sabemos y reconoce el límite. | Deja al público con una decisión, una pregunta nueva o una forma distinta de mirar lo que vio al empezar. |
 
-**Entrega de Fase 2:** locución completa que se pueda leer de corrido; storyboard con tiempos aproximados, imagen/acción en cada momento y respaldo de las afirmaciones; fuentes, activos y permisos en anexo separado. Como rutas de trabajo se pueden usar `storytelling/video_script.md`, `storytelling/storyboard.md` y `storytelling/evidence.md`; son nombres sugeridos, no archivos ya existentes ni un nuevo estándar de validación.
+**Entrega de Fase 2:** locución completa que se pueda leer de corrido; storyboard con tiempos aproximados, imagen/acción y enlace visual junto a cada momento decisivo; fuentes, activos y permisos en anexo separado. Como rutas de trabajo se pueden usar `storytelling/video_script.md`, `storytelling/storyboard.md` y `storytelling/evidence.md`; son nombres sugeridos, no archivos ya existentes ni un nuevo estándar de validación.
 
 **Control de calidad antes de pedir aprobación:**
 
 - [ ] Una lectura en voz alta funciona para la audiencia: gancho al inicio, frases hablables, palabras comunes y ejemplos concretos; no hace falta leer un informe para seguirla.
 - [ ] Se identifican los siete actos, la apuesta precede a la respuesta y las incógnitas se pagan o quedan explícitamente abiertas. El caso central no se rellena con hallazgos laterales.
 - [ ] Un segundo revisor puede rastrear cada afirmación relevante, comprobar el giro y distinguir hecho, interpretación y duda. No se usa una crítica favorable para compensar una afirmación falsa.
-- [ ] Cada imagen tiene una función, estado de derechos y alternativa legítima. Ningún clip queda autorizado por aparecer en el guion.
+- [ ] Cada imagen o gráfica tiene enlace probado, una función y estado de derechos. Si el recurso no se puede usar, hay una referencia rotulada o una alternativa legítima. Todavía no se buscan clips.
 - [ ] Queda registrada la aprobación del script/storyboard específico. Sin ella no se graba, renderiza ni publica. No confundir este visto bueno con el de la guía científica.
+
+### Quién hace qué y qué habilidad aplica
+
+| Paso | Habilidad que usaría | Quién la aplica |
+| --- | --- | --- |
+| Elegir tema y verificar fuente | Integrar fuentes públicas: procedencia, muestra y licencia. | **Jake** propone y comprueba; el presentador decide el enfoque si hay alternativas. |
+| Paquete y preguntas | [Question Forge](shared/skills/question-forge/SKILL.md): preguntas contrastables, banco único y prioridades. | **Jake** al preparar el episodio, o el agente que haga ese paso; Jake verifica el traspaso. |
+| Investigación, gráficas e informe | [Scientific Visual Storytelling](shared/skills/scientific-visual-storytelling/SKILL.md) para comparaciones que se puedan inspeccionar; investigación documental para cronología, versiones y fuentes contradictorias. | **Jake** audita evidencia y enlaces; quien implementa el análisis deja código y resultados reproducibles. |
+| Aprendizaje del presentador | Explicación guiada a partir de evidencia, edición PDF y síntesis de voz cuando haya un lector adecuado. | **Jake** prepara y comprueba el material; el **presentador** hace preguntas y explica el hallazgo con sus palabras. |
+| Guion y storyboard | Receta editorial de siete actos, lectura en voz alta y selección de imágenes de referencia. | **Jake** arma y revisa el texto; un **revisor** distinto contrasta afirmaciones y comprensión; el **presentador** da el visto bueno de la versión. |
+| Selección tardía de clips | Búsqueda multimedia específica, prueba técnica y verificación de derechos. | **Jake o el agente multimedia**, solo con lista de tomas concreta y aprobación aplicable. |
+
+Las skills se leen y aplican en el paso indicado; no se cargan automáticamente por mencionarlas. Los agentes no sustituyen una decisión humana ni aprueban su propio guion.
+
+### Traspaso al final: cuándo se obtienen los videos de apoyo
+
+Solo cuando existan **guion concreto, storyboard revisado y lista cerrada de tomas**, y se cumpla la aprobación aplicable, buscar, verificar y descargar los clips necesarios. Por toma: propósito, escena exacta, fuente, duración útil, resolución, titular, condiciones de uso y alternativa. Si falta un clip o su uso no está claro, registrar el hueco, no llenarlo con un video sin relación. Obtener clips no implica autorización para renderizar o publicar.
 
 ## 4. Comprobaciones que ya existen
 
