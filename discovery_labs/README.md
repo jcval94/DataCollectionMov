@@ -2,7 +2,7 @@
 
 **Empieza aquí si todavía no hay dataset, análisis ni guion.** Esta es la receta actual para convertir una pregunta en una **guía científica reproducible** y, después de aprobarla, en un **guion hablado para video con storyboard**. El video renderizado es una fase posterior y no forma parte de este recorrido.
 
-> **Ruta:** tema → contexto y aprendizaje del presentador → preguntas fijadas → investigación y figuras → guía científica aprobada → puntajes sin trama → propuesta y selección de trama → guion de video → retención y ojos frescos → storyboard aprobado → clips, solo al final.
+> **Ruta:** tema → aprendizaje del presentador → E1: puntuar preguntas → investigación y guía científica → E2: puntuar hallazgos y contexto → elegir trama y escribir → E3: retención y ojos frescos → guion/storyboard aprobado → clips al final. [Qué se evalúa y cuándo repetirlo](shared/EVALUATION_GATES.md).
 
 | Entregable | Para quién y qué resuelve | Señal de que está listo |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ Cada script de video tiene un bloque identificado como **Datos**, dentro del act
 
 **Entrega de Fase 2:** locución completa que se pueda leer de corrido; storyboard con tiempos aproximados, imagen/acción y enlace visual junto a cada momento decisivo; fuentes, activos y permisos en anexo separado. Como rutas de trabajo se pueden usar `storytelling/video_script.md`, `storytelling/storyboard.md` y `storytelling/evidence.md`; son nombres sugeridos, no archivos ya existentes ni un nuevo estándar de validación.
 
-**Doble pase obligatorio antes de entregar un script al presentador (solo video):**
+**E3. Doble pase obligatorio antes de entregar un script al presentador (solo video):** registra por pieza «entra», «ajustar» o «fuera» con motivo y enlace a su tarjeta. Cambiar la trama no cambia las notas de pregunta o hallazgo. Si cambió la evidencia o la pregunta, aplica la [reevaluación acotada](shared/EVALUATION_GATES.md#cambió-algo-revisa-solo-lo-afectado).
 
 1. Jake aplica [Revisión de retención](shared/skills/video-retention-review/SKILL.md) a la versión completa: gancho, ritmo, fricciones, momentos memorables reales, visuales y CTA comprobable.
 2. Un revisor ajeno a la escritura aplica [Ojos frescos de audiencia](shared/skills/fresh-eyes-audience/SKILL.md) sin ver el informe ni la crítica anterior. Debe devolver de memoria qué se prometió, qué se demostró y qué acción se pidió. Un agente independiente es una lectura simulada, no un test de públicos.
