@@ -2,7 +2,7 @@
 
 **Empieza aquí si todavía no hay dataset, análisis ni guion.** Esta es la receta actual para convertir una pregunta en una **guía científica reproducible** y, después de aprobarla, en un **guion hablado para video con storyboard**. El video renderizado es una fase posterior y no forma parte de este recorrido.
 
-> **Ruta:** tema → contexto y aprendizaje del presentador → preguntas fijadas → investigación y figuras → guía científica aprobada → selección editorial de hallazgos → guion de video → retención y ojos frescos → storyboard aprobado → clips, solo al final.
+> **Ruta:** tema → contexto y aprendizaje del presentador → preguntas fijadas → investigación y figuras → guía científica aprobada → puntajes sin trama → propuesta y selección de trama → guion de video → retención y ojos frescos → storyboard aprobado → clips, solo al final.
 
 | Entregable | Para quién y qué resuelve | Señal de que está listo |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Poner los enlaces **junto a la afirmación o escena** donde hacen falta, no solo
 | **6. Giro crítico** | Pon el propio descubrimiento a prueba con otra definición, comparación o excepción. | Muestra qué se sostiene y qué cambia; un giro puede confirmar el hallazgo, no tiene que desmentirlo. |
 | **7. Conclusión humana** | Vuelve al arranque, responde qué sabemos y reconoce el límite. | Deja al público con una decisión, una pregunta nueva o una forma distinta de mirar lo que vio al empezar. |
 
-**Antes de redactar o hacer storyboard:** construye el inventario y aplica el [score editorial reproducible](shared/EDITORIAL_CANDIDATE_SCORE.md). Jake fija la pregunta, audiencia y transiciones, compara todos los candidatos con el mismo criterio y guarda manifiesto y ranking. Otra lectura revisa empates/fronteras o desacuerdos; deja fuera lo que solo merece ficha. Cada escena y el bloque Datos deben referir a la tarjeta seleccionada. La selección de un borrador antes de la aprobación científica no abre la Fase 2 ni habilita producción.
+**Primero puntajes; después trama.** Jake aplica la [rúbrica de puntaje intrínseco](shared/RESEARCH_FINDING_SCORE.md) a todos los hallazgos y materiales de contexto/aprendizaje, antes de elegir tesis, gancho, escenas o desenlace. Con esa cartera se proponen tramas y se elige cuál contar; no se recalibran notas para favorecerla. Guarda el manifiesto y el razonamiento de selección por separado. La priorización privada no abre la Fase 2 ni habilita producción sin aprobación científica.
 
 **Apertura y desenlace:** aplica [Apertura de video](shared/skills/video-opening/SKILL.md) al diseñar el primer minuto, y [Desenlace de video](shared/skills/video-ending/SKILL.md) al escribir el último acto. Jake hace ambos pases, revisa que se paguen las promesas y luego se aplican retención y ojos frescos. El gancho va antes de la presentación de JC.
 
