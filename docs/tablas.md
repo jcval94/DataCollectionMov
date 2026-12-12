@@ -787,10 +787,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `google_routes` |
 | `_source_table` | `str` | Pendiente de documentar | `routes_api_comparacion_modos` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-11T06:45:02Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-11` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261211T064457Z` |
-| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-11T06:44:58.128135` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T06:41:45Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T064141Z` |
+| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-12T06:41:41.712259` |
 | `origin` | `str` | Pendiente de documentar | `Metro Universidad` |
 | `destination` | `str` | Pendiente de documentar | `Rectoria UNAM` |
 | `travel_mode` | `str` | Pendiente de documentar | `DRIVE` |
@@ -819,10 +819,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `google_routes` |
 | `_source_table` | `str` | Pendiente de documentar | `routes_api_drive_pairs` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-11T06:45:02Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-11` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261211T064457Z` |
-| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-11T06:44:59.519558` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T06:41:45Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T064141Z` |
+| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-12T06:41:42.945330` |
 | `origin` | `str` | Pendiente de documentar | `Metro Universidad` |
 | `destination` | `str` | Pendiente de documentar | `Rectoria UNAM` |
 | `travel_mode` | `str` | Pendiente de documentar | `DRIVE` |
@@ -851,10 +851,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `google_routes` |
 | `_source_table` | `str` | Pendiente de documentar | `routes_api_ejemplo_ruta` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-11T06:45:02Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-11` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261211T064457Z` |
-| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-11T06:44:58.084619` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T06:41:45Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T064141Z` |
+| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-12T06:41:41.632756` |
 | `origin` | `str` | Pendiente de documentar | `Metro Universidad` |
 | `destination` | `str` | Pendiente de documentar | `Rectoria UNAM` |
 | `travel_mode` | `str` | Pendiente de documentar | `DRIVE` |
@@ -883,25 +883,25 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `google_routes` |
 | `_source_table` | `str` | Pendiente de documentar | `routes_api_matriz` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-11T06:45:02Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-11` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261211T064457Z` |
-| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-11T06:45:01.975655` |
-| `origin_index` | `int64` | Pendiente de documentar | `1` |
-| `destination_index` | `int64` | Pendiente de documentar | `0` |
-| `origin` | `str` | Pendiente de documentar | `Metro Copilco` |
-| `destination` | `str` | Pendiente de documentar | `Rectoria UNAM` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T06:41:45Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T064141Z` |
+| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-12T06:41:45.258538` |
+| `origin_index` | `int64` | Pendiente de documentar | `5` |
+| `destination_index` | `int64` | Pendiente de documentar | `2` |
+| `origin` | `str` | Pendiente de documentar | `Metro Indios Verdes` |
+| `destination` | `str` | Pendiente de documentar | `IPN Zacatenco` |
 | `travel_mode` | `str` | Pendiente de documentar | `DRIVE` |
 | `status` | `str` | Pendiente de documentar | `{}` |
 | `condition` | `str` | Pendiente de documentar | `ROUTE_EXISTS` |
-| `distance_meters` | `int64` | Pendiente de documentar | `1714` |
-| `duration_seconds` | `float64` | Pendiente de documentar | `231.0` |
-| `static_duration_seconds` | `float64` | Pendiente de documentar | `326.0` |
-| `duration_minutes` | `float64` | Pendiente de documentar | `3.85` |
-| `static_duration_minutes` | `float64` | Pendiente de documentar | `5.433333333333334` |
-| `delay_seconds` | `float64` | Pendiente de documentar | `-95.0` |
-| `delay_minutes` | `float64` | Pendiente de documentar | `-1.5833333333333333` |
-| `traffic_delay_pct` | `float64` | Pendiente de documentar | `-29.141104294478527` |
+| `distance_meters` | `int64` | Pendiente de documentar | `4178` |
+| `duration_seconds` | `float64` | Pendiente de documentar | `625.0` |
+| `static_duration_seconds` | `float64` | Pendiente de documentar | `737.0` |
+| `duration_minutes` | `float64` | Pendiente de documentar | `10.416666666666666` |
+| `static_duration_minutes` | `float64` | Pendiente de documentar | `12.283333333333333` |
+| `delay_seconds` | `float64` | Pendiente de documentar | `-112.0` |
+| `delay_minutes` | `float64` | Pendiente de documentar | `-1.8666666666666667` |
+| `traffic_delay_pct` | `float64` | Pendiente de documentar | `-15.196743554952509` |
 
 ## `routes_api_score`
 
@@ -915,29 +915,29 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `google_routes` |
 | `_source_table` | `str` | Pendiente de documentar | `routes_api_score` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-11T06:45:02Z` |
-| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-11` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261211T064457Z` |
-| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-11T06:45:01.975655` |
-| `origin_index` | `int64` | Pendiente de documentar | `1` |
-| `destination_index` | `int64` | Pendiente de documentar | `0` |
-| `origin` | `str` | Pendiente de documentar | `Metro Copilco` |
-| `destination` | `str` | Pendiente de documentar | `Rectoria UNAM` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T06:41:45Z` |
+| `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T064141Z` |
+| `query_timestamp` | `str` | Pendiente de documentar | `2026-12-12T06:41:45.258538` |
+| `origin_index` | `int64` | Pendiente de documentar | `5` |
+| `destination_index` | `int64` | Pendiente de documentar | `2` |
+| `origin` | `str` | Pendiente de documentar | `Metro Indios Verdes` |
+| `destination` | `str` | Pendiente de documentar | `IPN Zacatenco` |
 | `travel_mode` | `str` | Pendiente de documentar | `DRIVE` |
 | `status` | `str` | Pendiente de documentar | `{}` |
 | `condition` | `str` | Pendiente de documentar | `ROUTE_EXISTS` |
-| `distance_meters` | `int64` | Pendiente de documentar | `1714` |
-| `duration_seconds` | `float64` | Pendiente de documentar | `231.0` |
-| `static_duration_seconds` | `float64` | Pendiente de documentar | `326.0` |
-| `duration_minutes` | `float64` | Pendiente de documentar | `3.85` |
-| `static_duration_minutes` | `float64` | Pendiente de documentar | `5.433333333333334` |
-| `delay_seconds` | `float64` | Pendiente de documentar | `-95.0` |
-| `delay_minutes` | `float64` | Pendiente de documentar | `-1.5833333333333333` |
-| `traffic_delay_pct` | `float64` | Pendiente de documentar | `-29.141104294478527` |
-| `duration_score` | `float64` | Pendiente de documentar | `0.0` |
-| `delay_score` | `float64` | Pendiente de documentar | `0.9963280293757649` |
-| `traffic_pct_score` | `float64` | Pendiente de documentar | `0.3595413862534376` |
-| `criticality_score_0_100` | `float64` | Pendiente de documentar | `42.06230875322052` |
+| `distance_meters` | `int64` | Pendiente de documentar | `4178` |
+| `duration_seconds` | `float64` | Pendiente de documentar | `625.0` |
+| `static_duration_seconds` | `float64` | Pendiente de documentar | `737.0` |
+| `duration_minutes` | `float64` | Pendiente de documentar | `10.416666666666666` |
+| `static_duration_minutes` | `float64` | Pendiente de documentar | `12.283333333333333` |
+| `delay_seconds` | `float64` | Pendiente de documentar | `-112.0` |
+| `delay_minutes` | `float64` | Pendiente de documentar | `-1.8666666666666667` |
+| `traffic_delay_pct` | `float64` | Pendiente de documentar | `-15.196743554952509` |
+| `duration_score` | `float64` | Pendiente de documentar | `0.15227447956823437` |
+| `delay_score` | `float64` | Pendiente de documentar | `0.853395061728395` |
+| `traffic_pct_score` | `float64` | Pendiente de documentar | `0.5052822665831692` |
+| `criticality_score_0_100` | `float64` | Pendiente de documentar | `46.82682407272776` |
 | `criticality_level` | `str` | Pendiente de documentar | `Media` |
 
 ## `tomtom_cdmx_flow`
