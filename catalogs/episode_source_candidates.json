@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-10",
+  "scope": "Propuestas editoriales y verificación acotada de fuentes públicas. No son ingestas, datasets completos ni hallazgos.",
+  "catalog_overlap_check": {
+    "catalog_path": "catalogs/datasets_reales_mexico.json",
+    "catalog_blob": "def22385002acd9b268f544a1a62a18e710f7747",
+    "known_distinctions": [
+      "Afluencia del Metro STC no es el feed Metrobús.",
+      "DGSIAP es producción agrícola, no cotizaciones; SNIIM es cotización mayorista.",
+      "Censos Económicos son agregados del levantamiento, no el padrón DENUE; IMSS no es ENOE.",
+      "CompraNet documenta contratos/expedientes, no el presupuesto PEF ni pagos observados.",
+      "Los dos benchmarks UCI no son el archivo de facturas Online Retail."
+    ]
+  },
+  "candidates": [
+    {
+      "id": "dgsiap-produccion-agricola-municipal",
+      "nombre": "DGSIAP: cierre agrícola municipal",
+      "clasificacion": "ambos",
+      "pregunta": "¿Qué cultivo deja al agricultor con pocas alternativas si cae el rendimiento?",
+      "decision": "Un comité rural prioriza diagnóstico; una cooperativa compara compras alternativas a su principal origen.",
+      "indicador": "Volumen y rendimiento por cultivo/modalidad; hectáreas siniestradas respecto a sembradas.",
+      "limite": "No confundir precio medio rural con precio al consumidor. Sequía ≠ causa demostrada; comparar mismo cultivo/unidad, ciclo y riego, y auditar filas agregadas.",
+      "estado_acceso": "CSV_MUESTRA_VERIFICADA",
+      "licencia": "Portal DGSIAP permite reutilización, con crédito y conservar condiciones al redistribuir; no identificado un código CC específico.",
+      "grano": "Municipio × año × cultivo × ciclo × modalidad × unidad, con DDR/CADER; unicidad por probar.",
+      "cobertura": "Municipal México: catálogo 2003–2025; prefijo CSV del cierre 2025 validado.",
+      "llave": "Idestado + Idmunicipio a CVEGEO mediante homologación; Idcultivo, Idciclo, Idmodalidad, Idunidadmedida. No cruzar nombres sin diccionario.",
+      "evidencia": "GET 200; Cierre_agricola_mun_2025.csv, prefijo decodificado como Latin-1. Campos Anio, Idestado, Idmunicipio, sembrada, cosechada, siniestrada, volumen, rendimiento; primera fila Aguascalientes, Avena forrajera en verde, riego.",
+      "urls": [
+        "https://nube.agricultura.gob.mx/datosAbiertos/Agricola.php",
+        "https://nube.agricultura.gob.mx/index.php?view=10AE434F-A2158368-A120BC5A-EDF4AFAA&ANIO=2025",
+        "https://nube.agricultura.gob.mx/datosAbiertos/"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "conagua-pronacose-municipal",
+      "nombre": "CONAGUA: sequía y vulnerabilidad municipal",
+      "clasificacion": "mexico",
+      "pregunta": "¿Dónde coinciden sequía y vulnerabilidad sin que el mapa de intensidad por sí solo lo muestre?",
+      "decision": "Protección civil y municipios eligen dónde validar medidas preventivas y necesidades hídricas.",
+      "indicador": "Municipios o habitantes por categoría D1–D4 y vulnerabilidad, si el denominador es compatible.",
+      "limite": "Hay ruptura metodológica en el Monitor histórico a partir de 2016; sequía meteorológica no mide escasez doméstica; no extrapolar un mes.",
+      "estado_acceso": "METADATOS_API_VERIFICADOS_RECURSO_403",
+      "licencia": "CC BY 4.0 declarada por CKAN.",
+      "grano": "Municipio por corte para el recurso de sequía; vulnerabilidad ambiental, económica y social se publican por separado.",
+      "cobertura": "México: recurso mensual de enero 2026; rangos de tablas de vulnerabilidad pendientes de confirmar.",
+      "llave": "Entidad + municipio / CVEGEO previa validación; fecha de corte; relacionar con Censo/Marco Geoestadístico y DGSIAP sin forzar sus frecuencias.",
+      "evidencia": "CKAN package_show devolvió estructura, derechos y cuatro URL CSV; GET al CSV de enero respondió 403, sin filas verificadas.",
+      "urls": [
+        "https://www.datos.gob.mx/dataset/programa_nacional_contra_sequia_pronacose",
+        "https://www.datos.gob.mx/api/3/action/package_show?id=programa_nacional_contra_sequia_pronacose",
+        "https://repodatos.atdt.gob.mx/api_update/conagua/programa_nacional_contra_sequia_pronacose/sequia_municipal_enero.csv",
+        "https://wwwsmn.conagua.mx/es/climatologia/monitor-de-sequia/monitor-de-sequia-en-mexico"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "sniim-precios-mayoreo-agro",
+      "nombre": "SNIIM: precios al mayoreo en centrales de abasto",
+      "clasificacion": "ambos",
+      "pregunta": "¿Cuándo conviene cambiar de central para abastecer un ingrediente, incluso pagando el traslado?",
+      "decision": "Comprador compara mercados bajo costos de transporte; un observatorio ubica brechas para investigar.",
+      "indicador": "Diferencia de precio frecuente en MXN/kg, recurrencia y ahorro neto estimado de flete.",
+      "limite": "No es precio minorista ni volumen vendido. Homologar calidad, origen, presentación y unidad; cobertura selectiva de mercados.",
+      "estado_acceso": "TABLA_HTML_MUESTRA_VERIFICADA",
+      "licencia": "Términos de redistribución del resultado no verificados; no republicar bruto.",
+      "grano": "Consulta de cotizaciones por fecha × producto/calidad × origen × central × presentación; sin prevalencia ni unicidad comprobadas.",
+      "cobertura": "México; HTML para el 4 dic 2026 y producto 217 comprobado, no histórico completo.",
+      "llave": "Fecha, id producto, origen, destino, calidad y presentación; tabla de equivalencia con Idcultivo DGSIAP no es directa.",
+      "evidencia": "GET 200; tabla HTML decodificada, Chile de Árbol seco de primera, kilogramo, origen Hidalgo, Central de Abasto de Ecatepec: 180/196/190 MXN mínimo/máximo/frecuente.",
+      "urls": [
+        "https://www.economia-sniim.gob.mx/nuevo/e_inf_disp.asp",
+        "https://www.economia-sniim.gob.mx/Nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?Destino=Todos&DestinoId=-1&Origen=Todos&OrigenId=-1&PreciosPorId=1&ProductoId=217&RegistrosPorPagina=1000&fechaFinal=04%2F12%2F2026&fechaInicio=04%2F12%2F2026"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "inegi-censos-economicos-2024",
+      "nombre": "INEGI: Censos Económicos 2024",
+      "clasificacion": "ambos",
+      "pregunta": "¿Hay municipios con muchos comercios pero poco valor agregado por persona ocupada?",
+      "decision": "PyME hace una primera comparación territorial; desarrollo económico prioriza preguntas sobre productividad sectorial.",
+      "indicador": "Valor agregado censal bruto por persona ocupada y unidades por 1,000 residentes.",
+      "limite": "Economía observada en 2023, levantamiento 2024; no incluye agricultura, ganadería ni actividad forestal como sectores del programa; distinguir confidencialidad, ceros, estratos y deflactar para comparar ediciones.",
+      "estado_acceso": "DOCUMENTACION_PDF_VERIFICADA_TABULADOS_SIN_MUESTRA",
+      "licencia": "Términos de Libre Uso INEGI con crédito; consultar edición exacta.",
+      "grano": "Agregados publicados por ámbito geográfico × actividad SCIAN × estrato cuando esté disponible.",
+      "cobertura": "México; edición 2024 refiere actividad 2023; el paquete armonizado documenta cinco censos.",
+      "llave": "Clave geográfica + SCIAN + año de referencia y estrato; no unir a DENUE por establecimiento como si fueran microdatos.",
+      "evidencia": "PDF oficial 200 y firma PDF verificada; el acceso de descargas usiapro4 dio 503 desde nube; SAIC fue localizado, sin filas verificadas.",
+      "urls": [
+        "https://www.inegi.org.mx/programas/ce/2024/default.html",
+        "https://www.inegi.org.mx/app/saic/default.html",
+        "https://www.inegi.org.mx/contenidos/programas/ce/2024/datosabiertos/datos_abiertosce2024.pdf",
+        "https://www.inegi.org.mx/inegi/terminos.html"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "imss-asg-puestos-formales",
+      "nombre": "IMSS: puestos registrados y asegurados sin empleo asociado",
+      "clasificacion": "ambos",
+      "pregunta": "¿El crecimiento de puestos formales de un municipio se reparte entre sectores o depende de uno?",
+      "decision": "Desarrollo regional busca diversificación y una empresa dimensiona oferta formal de talento antes de abrir.",
+      "indicador": "Variación interanual de puestos registrados y masa salarial, agregada por sector válido.",
+      "limite": "Puestos ≠ personas; no mide informalidad. No sumar asegurados sin empleo a puestos. Códigos municipales IMSS requieren catálogo propio, no concatenar con entidad para imputar CVEGEO.",
+      "estado_acceso": "CSV_MUESTRA_VERIFICADA",
+      "licencia": "CKAN indica «Otra (Abierta)»; texto específico de reutilización no verificado.",
+      "grano": "Mes × celda agregada de adscripción/geografía, sector, tamaño de patrón, sexo y rangos; separar columnas por empleo.",
+      "cobertura": "México; ficha 2026 lista enero–noviembre; prefijo de enero verificado.",
+      "llave": "Códigos de delegación, subdelegación, entidad, municipio y sectores propios + mes; catálogo oficial para cruzar geografía/actividad.",
+      "evidencia": "GET 200 text/csv; prefijo con delimitador | y campos cve_municipio, sector_economico_1, ta, masa_sal_ta; muestra de clave IMSS A01, no CVEGEO.",
+      "urls": [
+        "https://datos.imss.gob.mx/dataset/asg-2026",
+        "https://datos.imss.gob.mx/group/asg",
+        "https://datos.imss.gob.mx/dataset/846e36a0-a7b1-4b3c-99f3-a7bdf95f39fc/resource/59a773dc-26c9-4c25-8245-3a4e7d91b86b/download/asg-2026-01-31.csv"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "cdmx-stc-metro-afluencia",
+      "nombre": "SEMOVI/STC: afluencia diaria del Metro CDMX",
+      "clasificacion": "mexico",
+      "pregunta": "¿Qué estaciones cambiaron de patrón tras un cierre y mantuvieron el cambio al reabrir?",
+      "decision": "STC/SEMOVI seleccionan estaciones para validar cambios de servicio y comunicación.",
+      "indicador": "Entradas por estación-día contra día de semana equivalente y estaciones de comparación.",
+      "limite": "Entradas no son origen-destino, carga por tramo ni hacinamiento. Auditar integración de estaciones, cambios de línea/nombres, cierres, feriados y datos ausentes.",
+      "estado_acceso": "CSV_MUESTRA_VERIFICADA",
+      "licencia": "Portal CKAN declara CC-BY-4.0-ESP.",
+      "grano": "Fecha × línea × estación para el CSV simple; el desglosado es otro recurso.",
+      "cobertura": "CDMX. CSV publicado por el portal con nombre 10_2026, comienza 2021-01-01; no se verificó la última fecha de sus filas.",
+      "llave": "Fecha + línea + estación normalizadas; catálogo de estaciones para geografía; no unir por nombre de estación sin línea.",
+      "evidencia": "GET 200 text/csv. Encabezado fecha,anio,mes,linea,estacion,afluencia; 2021-01-01, Línea 1, Balbuena, 2963 entradas.",
+      "urls": [
+        "https://datos.cdmx.gob.mx/dataset/afluencia-diaria-del-metro-cdmx",
+        "https://datos.cdmx.gob.mx/api/3/action/package_show?id=afluencia-diaria-del-metro-cdmx",
+        "https://datos.cdmx.gob.mx/dataset/f2046fd5-51b5-4876-b008-bd65d95f9a02/resource/0e8ffe58-28bb-4dde-afcd-e5f5b4de4ccb/download/afluenciastc_simple_10_2026.csv"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "sabg-compranet-historico",
+      "nombre": "SABG: contratos y expedientes históricos de CompraNet",
+      "clasificacion": "ambos",
+      "pregunta": "¿Dónde se concentra la compra de una categoría entre pocas empresas?",
+      "decision": "Ciudadanía prioriza revisión documental y una PyME compara su posibilidad de competir por categoría.",
+      "indicador": "Participación del top 3 o concentración por unidad compradora × categoría × año, sobre importe comparable.",
+      "limite": "No inferir corrupción; distinguir contratos, procedimientos y pagos, monedas/importes máximos y cambios de cobertura. No confundir con Compras MX vigente o gasto efectivamente pagado.",
+      "estado_acceso": "METADATOS_API_VERIFICADOS_RECURSO_403",
+      "licencia": "CC BY 4.0 declarada en CKAN.",
+      "grano": "Contratos y expedientes reportados; relación entre filas e identificadores aún no inspeccionada.",
+      "cobertura": "México; sistema histórico 2010–2022, según ficha.",
+      "llave": "Identificador de contrato/expediente y unidad compradora si el CSV los confirma; catálogo de proveedor o categoría requiere homologación.",
+      "evidencia": "CKAN package_show confirmó licencia y enlace del recurso; GET directo 403, no se verificaron registros.",
+      "urls": [
+        "https://www.datos.gob.mx/dataset/contratos_expedientes_sistema_historico_compranet",
+        "https://www.datos.gob.mx/api/3/action/package_show?id=contratos_expedientes_sistema_historico_compranet",
+        "https://repodatos.atdt.gob.mx/api_update/sabg/contratos_expedientes_sistema_historico_compranet/compranet_historico.csv"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "condusef-indice-reclamaciones",
+      "nombre": "CONDUSEF: índice de reclamaciones bancarias",
+      "clasificacion": "ambos",
+      "pregunta": "¿Cambian las prioridades de atención cuando comparamos índices y no solo números de quejas?",
+      "decision": "Usuarios interpretan indicadores publicados; equipos de atención detectan qué producto investigar.",
+      "indicador": "Índice oficial de reclamaciones por institución/producto si se documenta denominador y población comparable.",
+      "limite": "No confundir queja con fraude confirmado ni con recomendación financiera; volumen, tasas, cobertura de productos y bases de comparación difieren.",
+      "estado_acceso": "METADATOS_API_VERIFICADOS_RECURSO_403",
+      "licencia": "CC BY 4.0 declarada en CKAN.",
+      "grano": "Agregados del anuario; granularidad por producto/institución requiere comprobar el archivo.",
+      "cobertura": "México, recursos 2024 y 2025 listados por la ficha.",
+      "llave": "Institución y periodo oficiales, más producto si se confirma. No unir solo por marca comercial.",
+      "evidencia": "CKAN package_show confirmó dos recursos y licencia; GET del enlace de 2025 respondió 403. No se calcularon rankings.",
+      "urls": [
+        "https://www.datos.gob.mx/dataset/anuario_actividades_condusef_indice_reclamaciones",
+        "https://www.datos.gob.mx/api/3/action/package_show?id=anuario_actividades_condusef_indice_reclamaciones",
+        "https://repodatos.atdt.gob.mx/api_update/condusef/anuario_actividades_condusef_indice_reclamaciones/indice_reclamacion_buro_entidades_financieras.csv"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "uci-online-shoppers-intention",
+      "nombre": "UCI: intención de compra en sesiones de e-commerce",
+      "clasificacion": "business",
+      "pregunta": "¿A quién le mostrarías ayuda relevante sin llenar la tienda de ventanas emergentes?",
+      "decision": "Un equipo de producto prioriza una hipótesis de intervención que después probaría con experimento controlado.",
+      "indicador": "Conversión por segmento y precisión/cobertura a presupuesto fijo; comparar con regla simple.",
+      "limite": "Datos históricos observacionales de una tienda no identificada. PageValues y métricas de sesión completa podrían filtrar información posterior si se decide temprano; fijar qué es observable y no afirmar uplift.",
+      "estado_acceso": "CSV_MUESTRA_VERIFICADA",
+      "licencia": "CC BY 4.0; atribuir Sakar y Kastro, UCI, DOI 10.24432/C5F88Q.",
+      "grano": "Sesión de navegación; no factura ni cliente reutilizable.",
+      "cobertura": "12,330 sesiones según UCI; periodo de un año sin fechas calendario completas y sin país confirmado.",
+      "llave": "Sin ID público de sesión/cliente; Month y VisitorType solo sirven para segmentar, no para vincular personas.",
+      "evidencia": "GET 200, encabezado y filas CSV observados. Columnas ProductRelated, PageValues, Month, VisitorType, Weekend y Revenue.",
+      "urls": [
+        "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+        "https://archive.ics.uci.edu/static/public/468/data.csv"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    },
+    {
+      "id": "uci-bank-marketing",
+      "nombre": "UCI: campañas telefónicas para depósito a plazo",
+      "clasificacion": "business",
+      "pregunta": "¿Qué cambia si el modelo solo ve lo que sabes antes de hacer la llamada?",
+      "decision": "Un equipo de CRM compara listas de contacto con cupo limitado sin usar duración de la llamada.",
+      "indicador": "Suscripciones por 100 contactos priorizados en bloque temporal, versus selección simple.",
+      "limite": "`duration` ocurre después de la decisión; no usar para escoger a quién llamar. Una campaña observada no identifica el efecto de llamar. No extrapolar de Portugal a México ni tratar atributos personales como decisión directa.",
+      "estado_acceso": "ZIP_CSV_MUESTRA_VERIFICADA",
+      "licencia": "CC BY 4.0; crédito a autores y UCI.",
+      "grano": "Ejemplo de campaña/contacto con resultado de suscripción; no PK de cliente.",
+      "cobertura": "Banco portugués; variante bank-additional-full documentada mayo 2008–noviembre 2010, 41,188 ejemplos según UCI.",
+      "llave": "Sin ID público; usar orden cronológico documentado de la variante completa, no el submuestreo para validación temporal.",
+      "evidencia": "GET 200 y ZIP anidado decodificado; encabezado real de bank-additional-full.csv, con age, contact, duration, campaign, poutcome y y.",
+      "urls": [
+        "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+        "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip"
+      ],
+      "revisado": "2026-12-10",
+      "ingesta": "no_ingresado"
+    }
+  ]
+}
