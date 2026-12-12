@@ -1,6 +1,6 @@
 # Puntaje v2 · primero los hallazgos, después la trama
 
-Esta norma reemplaza la [selección por transiciones v1](EDITORIAL_CANDIDATE_SCORE.md) para primeras evaluaciones. Empieza por toda la investigación y los materiales de contexto (anécdotas verificadas, controversias, aprendizaje). **No pide pregunta de video, tesis, trama, apertura, decisión de audiencia, desenlace ni preferencia narrativa.** Después del ranking, agrupa hallazgos, propone varias tramas y recién entonces elige escenas. No alteres la nota intrínseca para hacerla coincidir con la trama elegida.
+Esta es la norma vigente para primeras evaluaciones; sustituye el borrador anterior que puntuaba por transiciones de una trama ya elegida. Empieza por toda la investigación y los materiales de contexto (anécdotas verificadas, controversias, aprendizaje). **No pide pregunta de video, tesis, trama, apertura, decisión de audiencia, desenlace ni preferencia narrativa.** Después del ranking, agrupa hallazgos, propone varias tramas y recién entonces elige escenas. No alteres la nota intrínseca para hacerla coincidir con la trama elegida.
 
 ## Cinco criterios con los mismos anclajes para cada tarjeta
 

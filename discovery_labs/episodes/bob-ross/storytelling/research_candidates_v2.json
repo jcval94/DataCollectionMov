@@ -116,7 +116,7 @@
         "A": 2,
         "B": 1
       },
-      "rationale": "Asociación descriptiva con dos referencias posibles. Se puede graficar, pero no prueba un lenguaje pictórico; el motivo cabaña queda fuera de la selección por instrucción de JC."
+      "rationale": "Asociación descriptiva con dos referencias posibles. Se puede graficar, pero no prueba un lenguaje pictórico; el motivo cabaña queda fuera de la selección por decisión editorial."
     },
     {
       "id": "WAT",
@@ -544,8 +544,8 @@
     {
       "id": "TAO",
       "title": "El valor humano del camino y de crear",
-      "source": "https://chatgpt.com/space/page_395205d00a408191ba03e1f41ecdedc3",
-      "limit": "Idea interpretativa aportada por JC. No se presenta como cita del Tao ni como efecto medido.",
+      "source": "#procedencia-de-tao",
+      "limit": "Reflexión editorial del presentador. No es una cita del Tao ni un efecto medido.",
       "rationale": "Pregunta humana clara y transferible, pero una reflexión no recibe puntos de evidencia empírica; falta un visual propio que la sostenga como escena.",
       "criteria": {
         "E": 0,
@@ -562,6 +562,10 @@
   "notes": [
     "- El chismecito se separó en subasta, destino anunciado de los ingresos, estilos compartibles y consentimiento, porque cada afirmación tiene una fuente y un límite propios. No sumar sus notas ni usarlas para declarar que la IA deprecia el arte.",
     "- El PCA se puntuó por lo que el archivo permite mostrar, pero permanece provisional. Se dejó una tarjeta aparte, sin nota, para la afirmación no sustentada de estilos universales.",
-    "- La escena con dos bocetos de una cabaña no entra en la cartera por indicación de JC. El contraste cabaña/invierno se conserva en el inventario con su puntaje histórico intrínseco, explícitamente fuera de selección. Las actividades del cuaderno están puntuadas para aprender, no como pruebas. No se puntuó una trama, no se reabrió investigación."
+    "- La escena con dos bocetos de una cabaña no entra en la cartera por decisión editorial. El contraste cabaña/invierno se conserva en el inventario con su puntaje histórico intrínseco, explícitamente fuera de selección. Las actividades del cuaderno están puntuadas para aprender, no como pruebas. No se puntuó una trama, no se reabrió investigación.",
+    "",
+    "### Procedencia de TAO",
+    "",
+    "Reflexión editorial aportada por el presentador durante la preparación del episodio. Se conserva como pregunta de aprendizaje; no es una cita ni una fuente pública de evidencia."
   ]
 }
