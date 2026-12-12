@@ -953,10 +953,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `tomtom` |
 | `_source_table` | `str` | Pendiente de documentar | `tomtom_cdmx_flow` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T05:59:45Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T14:55:58Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T055941Z` |
-| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-12T05:59:42.312518` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T145555Z` |
+| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-12T14:55:55.430101` |
 | `point_name` | `str` | Punto estrategico consultado. | `Universidad - CU` |
 | `input_lat` | `float64` | Pendiente de documentar | `19.432608` |
 | `input_lon` | `float64` | Pendiente de documentar | `-99.133209` |
@@ -991,10 +991,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `tomtom` |
 | `_source_table` | `str` | Pendiente de documentar | `tomtom_cdmx_incidents` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T05:59:45Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-12T14:55:58Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-12` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T055941Z` |
-| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-12T05:59:42.246814` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261212T145555Z` |
+| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-12T14:55:55.375478` |
 | `incident_id` | `str` | Identificador de incidente reportado por TomTom. | `123456` |
 | `incident_type` | `str` | Pendiente de documentar | `Feature` |
 | `geometry_type` | `str` | Pendiente de documentar | `LineString` |
@@ -1007,12 +1007,12 @@ No existe snapshot actual para esta tabla.
 | `length_meters` | `float64` | Longitud vial afectada. | `850` |
 | `from` | `str` | Inicio textual del tramo afectado. | `Av. Insurgentes` |
 | `to` | `str` | Fin textual del tramo afectado. | `Eje 5 Sur` |
-| `road_numbers` | `str` | Pendiente de documentar | `MEX-134D` |
+| `road_numbers` | `float64` | Pendiente de documentar | `` |
 | `time_validity` | `str` | Pendiente de documentar | `present` |
 | `probability` | `str` | Pendiente de documentar | `probable` |
 | `number_of_reports` | `float64` | Pendiente de documentar | `` |
 | `start_time` | `str` | Pendiente de documentar | `2026-10-11T03:50:30Z` |
-| `end_time` | `str` | Pendiente de documentar | `2026-12-12T06:18:45Z` |
+| `end_time` | `str` | Pendiente de documentar | `2026-12-12T15:14:45Z` |
 | `last_report_time` | `float64` | Ultimo reporte del incidente segun TomTom. | `2026-06-04T13:30:00Z` |
 | `event_descriptions` | `str` | Pendiente de documentar | `Cerrado` |
 | `event_codes` | `str` | Pendiente de documentar | `401` |
