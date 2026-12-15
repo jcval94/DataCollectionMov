@@ -1,0 +1,42 @@
+'use strict'
+const assert=require('node:assert/strict')
+const {demo,plan,draw,catalog,mobile}=require('./index.cjs')
+const {validate}=require('../validate.cjs')
+const registry=require('../contracts.json')
+const d=demo()
+const {profile,design}=d
+assert.deepEqual(d,demo())
+assert.deepEqual(validate([profile,...d.bank],registry),[])
+assert.equal(d.bank.length,12)
+assert.equal(d.questions.length,5)
+assert.equal(new Set(d.questions.map(q=>q.payload.route)).size,3)
+assert.equal(d.metro.length,5)
+assert.equal(d.draw.pool.length,4)
+assert.deepEqual(d.draw,draw(profile.artifact_id,1,d.draw.pool.slice().reverse()))
+assert.equal(catalog.length,112)
+assert.equal(new Set(catalog.map(a=>a.tag)).size,4)
+catalog.forEach((a,i)=>{
+  assert.equal(a.id,'ALG-'+String(i+1).padStart(2,'0'))
+  assert(a.models.every(x=>/^M(0[1-9]|1\d|2[0-4])$/.test(x)))
+})
+const hidden=d.bank.find(q=>q.payload.key==='hidden').payload.target
+assert(!hidden.inputs.includes(hidden.label))
+assert(d.bank.every(q=>q.payload.status==='PLAN_ONLY'&&q.payload.statistical_test!==q.payload.method))
+assert(mobile(d).includes('Sin resultados'))
+assert.equal(plan(profile,{...design,n:2}).questions.length,0)
+assert.equal(plan(profile,{...design,binary:[]}).draw.first,null)
+assert.equal(plan(profile,{...design,prior:['rare']}).excluded.length,1)
+assert.throws(()=>plan(profile,{...design,clock:'unknown'}))
+assert.throws(()=>plan(profile,{...design,binary:['casa','casa']}))
+assert.equal(plan({...profile,status:'blocked',blocked_reason:'rights',payload:{...profile.payload,rights:'unknown'}},design).questions.length,0)
+const sensor={...profile,artifact_id:'sensor:data',episode_id:'sensor',
+  payload:{...profile.payload,unit:'lectura irregular',fields:['tiempo','nivel'],
+    sample:[{tiempo:1,nivel:2},{tiempo:4,nivel:3},{tiempo:9,nivel:7}],limitations:['intervalos irregulares']}}
+const series=plan(sensor,{version:'v2',n:100,clock:'tiempo',value:'nivel'})
+assert.equal(series.draw.first,null)
+assert.equal(series.questions.length,1)
+assert.equal(series.questions[0].payload.algorithm,'ALG-99')
+console.log('P02 OK · 112 methods, 12 designs, 5 options, irregular time, negative controls')
+assert.throws(()=>plan(profile,{...design,exclude:['bosque']}),/prohibited/)
+assert.throws(()=>plan(profile,{version:'1',n:400,binary:['serie']}),/non-binary/)
+assert.throws(()=>plan(require('../fixtures.json')[2],{binary:['income','outcome','post_outcome_flag'],n:240,version:'1'}))
