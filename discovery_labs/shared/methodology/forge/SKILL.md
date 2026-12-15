@@ -33,3 +33,24 @@ Sin archivo se usa una población **hipotética** de postales. El archivo es un 
 catalog.json normaliza las cinco columnas de CATALOGO_ALGORITMOS_DISCOVERY_LABS_v03.md (SHA256 ccdb50cf07c4029c8098a221c35c83c91b6b23349314aa539382eec0dc7527c2), 104 herramientas y 8 resultados. direct indica familia aplicable (24 filas), related afinidad parcial sin equivalencia (31), none sin equivalente (57). M19 permanece independiente, beta-binomial jerárquico ya tiene familia M04. PCA no es MCA. El diseño axes usa PCA como disparador y compara con M09, sin renumerar nada. Extender solo con nuevo puente revisado y tests. Para dominios fuera del motor binario y temporal consultar needs y prompt por etiqueta, diseñar un puente manual y bloquear si falta modelo pertinente.
 
 QA de desarrollo: 12 diseños hipotéticos, votación, repetición, serie irregular, metadatos insuficientes y permisos. Baseline propuesto: pedir las mismas cinco opciones sin catálogo, misma configuración, tres repeticiones y evaluación ciega externa en dominios retenidos. Rechazar cualquier conclusión, fuga, uso sin derechos o ejercicio ausente. Exigir ≥85% en pertinencia, originalidad, precisión y fuerza narrativa (0–2 cada una) y mejora frente al control. Pendientes comparación generativa, evaluación ciega y validación de dominio. No declarar generalización.
+
+## Extensión de dominio · revisión 2
+
+```sh
+node index.cjs --network --md
+node index.cjs --geo --md
+```
+
+Ver [dos entradas completas](contexts.json) y [catálogo de puentes](domains.cjs). Cada rama usa el mismo catálogo ALG y modelos M sin alterar familias. Por ejemplo, ALG-16 dispara una caminata finita representada por M14, y ALG-37 propone kriging con propagación Monte Carlo M17. No son equivalencias generales. Cada dominio admite ocho opciones, cuatro de ellas para el sorteo. Las preguntas permanecen condicionadas a verificar los supuestos de cada ficha. Consultar JSON sin --md para procedimientos y denominadores.
+
+- network requiere una red dirigida de recorridos transitables con minutos positivos y contexto humano. Los tramos se interpretan como conexiones, comprobar que los tiempos sean aditivos antes de usar detour. No asimilar nodos a pasajeros. No usar para flujos comerciales o seguidores sociales.
+- geo requiere sensores sincronizados de una magnitud continua, CRS proyectado local en metros y contexto. Verificar CRS, escala, calibración y bloques en origen. No usar coordenadas sensibles, longitud/latitud ni lecturas de distintas campañas como corte transversal.
+- Elegir un solo dominio. El CLI comprueba tipos sobre la muestra y confía en la semántica declarada. No certifica coberturas, conectividad, independencia, potencia, estabilidad de algoritmos o realizabilidad del escenario. Que n supere 40 no demuestra soporte. Un dato no verificable obliga a bloquear la propuesta antes de pasarla al banco. El único anticipo es la pregunta.
+
+### Comparación determinista
+
+El motor previo (SHA256 de index.cjs 9392f412b91a2972ffcb512232dff0b7979897bc5d0f0d4aa06e839a19e57e78) devolvió 0 diseños para routes:data y 0 para heat:data, con exactamente las entradas de contexts.json. Ahora entrega 8 y 8 con cinco opciones cada uno. test.cjs verifica que demo() conserva el hash de salida original. Este ensayo mide cobertura de dos casos de desarrollo con Node local. No constituye comparación de calidad con prompts, ni demuestra generalización. Registrar costo desconocido.
+
+### Revisión de unidad antes de mostrar las tarjetas
+
+Subrayar cada sujeto de la pregunta y localizarlo en la unidad y el denominador. Una red de tramos permite modelar minutos entre puntos. Para hablar de pasajeros perjudicados se necesitarían datos adicionales sobre usuarios, aforo y uso. Un sensor no equivale a una familia. Si la pregunta cambia de población, cambiar el sujeto o detenerla y declarar la ampliación necesaria. Revisar también si el público entiende qué representa la referencia sin leer el modelo.
