@@ -3,13 +3,18 @@
 const assert=require('node:assert/strict')
 function compare(rows){
   assert(Array.isArray(rows)&&rows.length)
-  const pairs=new Map(), arms=['A','B','C'],summary={}
+  const versions=new Map(), pairs=new Map(), arms=['A','B','C'],summary={}
   const dims=['quality','originality','validity','utility','narrative']
   for(const x of rows){
     assert(arms.includes(x.arm)&&Number.isSafeInteger(x.trial)&&x.trial>0)
     for(const key of ['case','model','config','context','tools','judge','author','version','outputHash'])
       assert(typeof x[key]==='string'&&x[key].trim())
-    assert(x.blind===true&&x.judge!==x.author&&typeof x.critical==='boolean')
+    const identity=s=>s.normalize('NFKC').trim().toLowerCase()
+    assert(/^[a-f0-9]{64}$/.test(x.outputHash))
+    if(!versions.has(x.arm))versions.set(x.arm,x.version)
+    assert.equal(versions.get(x.arm),x.version)
+    for(const key of ['model','config','judge'])assert.equal(x[key],rows[0][key])
+    assert(x.blind===true&&identity(x.judge)!==identity(x.author)&&typeof x.critical==='boolean')
     assert(dims.every(k=>[0,1,2].includes(x[k])))
     for(const v of [x.seconds,x.cost])assert(v===null||Number.isFinite(v)&&v>=0)
     const key=JSON.stringify([x.case,x.trial])
@@ -41,11 +46,13 @@ if(require.main===module){
  if(process.argv[2])console.log(JSON.stringify(compare(JSON.parse(require('node:fs').readFileSync(process.argv[2],'utf8')))))
  else{
   const rows=[1,2,3].flatMap(trial=>['A','B','C'].map(arm=>({case:'demo',trial,arm,author:'generator',judge:'other',blind:true,
-    config:'fixed',model:'fixture',context:'one',tools:'none',cost:null,seconds:1,version:'test',outputHash:'fixture',
+    config:'fixed',model:'fixture',context:'one',tools:'none',cost:null,seconds:1,version:'test',outputHash:require('node:crypto').createHash('sha256').update(arm+trial).digest('hex'),
     critical:arm==='C',quality:arm==='A'?1:2,originality:2,validity:2,utility:2,narrative:2})))
   assert.deepEqual(compare(rows).eligibleForReview,['B'])
   assert.throws(()=>compare(rows.slice(1)))
-  rows[1].judge='generator';assert.throws(()=>compare(rows))
+  for(const patch of [{outputHash:'fake'},{version:'changed'},{author:' OTHER '},{judge:'generator'}]){
+    const invalid=structuredClone(rows);Object.assign(invalid[1],patch);assert.throws(()=>compare(invalid))
+  }
   console.log('Scoring controls only. No real A/B/C trials.')
  }
 }

@@ -45,6 +45,6 @@ Todas las órdenes siguen abiertas. Inicio 14 dic para P00 y 15 dic para P01–1
 |P10|1 Review|production / scout|#49 · tres pruebas, sin escucha ni E3|
 |P11|2 Review|scout / audit|#47 y #48 · 8 decisiones, sin calibración real|
 |P12|2 Review|integrador / audit|#49 · 9 rechazos externos, simulación únicamente|
-|P13|1 In progress|integrador / revisión integral pendiente|PR de integración · 41 artefactos, falta evaluación reservada|
+|P13|1 In progress|integrador / audit (pines), revisión integral pendiente|PR de integración · 41 artefactos, falta evaluación reservada|
 
 No se abrió otro tablero. Consolidar #45 si se identifica el privado. La secuencia de PRs apilados evita reescribir ramas ajenas. Al integrar cada base, verificar la base del PR siguiente, comparar solo su delta y repetir CI. No cerrar por la mera existencia del PR.
