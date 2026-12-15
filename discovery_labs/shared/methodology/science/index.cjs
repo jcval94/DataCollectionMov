@@ -62,7 +62,7 @@ function claimFor({n,a,b,both}){
  return 'En la simulación hay bicis en '+a+' de '+n+' estaciones a las 8 y '+b+' de '+n+
    ' a las 9, pero solo '+both+' tienen bicis a ambas horas.';
 }
-function demo(){
+function fixture(){
  const sample=Array.from({length:10},(_,i)=>({station:i+1,h8:Number(i<6),h9:Number(i>=4)}));
  const stats=summarize(sample), statement=claimFor(stats);
  const source='synthetic-original',limitations=['Dos cortes ficticios. No conocemos viajes ni demanda.'];
@@ -82,13 +82,23 @@ function demo(){
    make('claim','c1','P03',{evidence_id:dossier.evidence_id,statement,epistemic_status:'hypothesis',allowed_use:'internal'}),
    make('visual','pair-v','P04',{claim_id:'bikes:c1',kind:'simulation',purpose:'Contrastar totales con pares',source})
  ];
- const ledger={...dossier,claim_id:'bikes:c1',dataset_hash:hash(sample),evidence_hash:hash(bundle[2]),scenes:[]};
+ const ledger={...dossier,claim_id:'bikes:c1',question_hash:hash(bundle[1]),dataset_hash:hash(sample),evidence_hash:hash(bundle[2]),scenes:[]};
+ return {bundle,ledger};
+}
+function demo(){
+ const {bundle,ledger}=fixture();
  return {bundle,ledger,review:check(bundle,ledger),concepts:require('./visual.cjs').concepts(ledger)};
 }
 function check(bundle,l){
  const errors=validate(bundle,registry);
  if(errors.length) return {decision:'restrict',errors,publish:false};
  const get=id=>bundle.find(x=>x.artifact_id===id);
+ // Regenerate trusted synthetic inputs. Never trust a caller-supplied hash alone.
+ const expected=fixture();
+ if(!l||expected.bundle.some(a=>!get(a.artifact_id)||hash(a)!==hash(get(a.artifact_id)))||
+    Object.keys(expected.ledger).some(k=>k!=='scenes'&&
+      (!Object.hasOwn(l,k)||JSON.stringify(l[k])!==JSON.stringify(expected.ledger[k]))))
+   return {decision:'restrict',errors:['fixture pin mismatch'],publish:false};
  const c=get(l.claim_id),e=get(l.evidence_id),q=get(l.question_id),p=get(q?.payload.dataset_id);
  if(!c||!e||!q||!p||c.payload.evidence_id!==l.evidence_id||e.payload.question_id!==l.question_id||
    e.revision!==l.revision||hash(e)!==l.evidence_hash||e.payload.source!==l.source||

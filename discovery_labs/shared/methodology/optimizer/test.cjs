@@ -23,3 +23,4 @@ for(const change of [x=>x.phases.pop(),x=>x.cap.usd=-1,x=>x.phases[0].after=['vi
 }
 assert.deepEqual(demo().map(x=>x.payload.totals.agent_h.initial),[6,12,18]);
 console.log({cases:Object.keys(scenarios).length,baseline});
+assert.equal(plan({...sample(),rights:'unknown'}).payload.decision,'BLOCK_SOURCE')

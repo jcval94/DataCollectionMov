@@ -10,8 +10,9 @@ function concepts(l) {
     input:'pares completos',effort:['bajo','medio','medio'][i],cost:null,fallback:'tabla de pares'}));
 }
 function render({bundle,ledger,review}){
- if(review.decision!=='review'||!ledger.synthetic) throw Error('restricted');
- const rows=bundle[0].payload.sample,{a,b,both,n}=JSON.parse(bundle[2].payload.result);
+ if(review?.decision!=='review'||require('./index.cjs').check(bundle,ledger).decision!=='review') throw Error('restricted');
+ const rows=bundle.find(a=>a.artifact_id==='bikes:paired').payload.sample;
+ const {a,b,both,n}=require('./index.cjs').summarize(rows);
  const context={population:'Estaciones simuladas',n,denominator:n+' estaciones',unit:'Estaciones',
    baseline:'08 h',uncertainty:'Ejemplo construido, sin inferencia.'};
  const config={chart:{...context,chart_id:'bikes:pair-v',question_id:ledger.question_id,type:'bar',title:'¿Cuántas tienen bici?',
@@ -41,6 +42,7 @@ module.exports={concepts,render};
 
 // Same matrix as the browser preview, also usable for static review.
 function matrix(rows,width){
+ require('./index.cjs').summarize(rows);
  if(rows.length!==10||![360,1280].includes(width)) throw Error('expected fixture and review width');
  const scale=width/360;
  const marks=[];

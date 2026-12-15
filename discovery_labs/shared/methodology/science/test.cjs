@@ -40,3 +40,18 @@ assert.throws(()=>summarize([{station:1,h8:0,h9:null}]));
 const html=require('./visual.cjs').render(demo());
 assert(html.includes('5 y 6.')&&html.includes('ADLVisual.mount('));
 console.log(JSON.stringify({baseline,tested}));
+for(const mutate of [
+ d=>d.bundle[1].payload.question='Otra pregunta',
+ d=>d.ledger.units[1]='999',
+ d=>d.bundle[0].payload.unit='viaje',
+ d=>d.bundle[0].payload.sample[0].station='<script>',
+ d=>d.bundle[2].payload.result='{}',
+ d=>d.ledger.revoked=true,
+ d=>d.bundle[4].payload.kind='evidence'
+]){
+ const d=demo();
+ mutate(d);
+ assert.equal(check(d.bundle,d.ledger).decision,'restrict');
+ assert.throws(()=>require('./visual.cjs').render(d));
+}
+assert.throws(()=>require('./visual.cjs').matrix([{station:'<script>'}],360));
