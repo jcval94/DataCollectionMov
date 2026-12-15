@@ -16,3 +16,6 @@ Estados: draft, validated, blocked, not_applicable, approved. Validated signific
 - Al menos tres familias distintas más caso adversarial/insuficiente; fixtures sintéticos etiquetados; no forzar algoritmos. Revisor independiente guarda decisión y evidencia. Una prueba estructural no demuestra calidad creativa, rigor de un estudio ni retención real.
 - Registro de ejecución por intento: run_id, skill_id/version, input IDs/hash, modelo/runtime/config, output IDs/hash, inicio/fin reales, costo medido o null, errores, baseline, puntuación por criterio, revisor, estado y evidencia. No exponer información privada. Registrar y versionar cambios materiales.
 - Checklist de cierre: inventario/reuso; ejecución real; contrato y pruebas negativas; comparación; evaluación independiente; costo/limitaciones; PR revisado; checks reales; tablero actualizado. No marcar aprobada una skill sin autoridad.
+
+## Adaptación experimental
+Durante evaluación las capacidades se agrupan en methodology/<módulo>/SKILL.md para aislar prototipos del catálogo activo. Lectura explícita. Promover a shared/skills solo después de evaluación, evitando duplicar habilidades activas. El perfil de entrada untrusted-1.1 acepta únicamente draft y blocked. Ver QA.md para pines y límites de autoridad.

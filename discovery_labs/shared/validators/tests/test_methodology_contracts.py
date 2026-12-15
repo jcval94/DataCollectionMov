@@ -20,6 +20,9 @@ class MethodologyContractTests(unittest.TestCase):
         self.assertGreaterEqual(len(result), 22)
         self.assertTrue(all(item["pass"] for item in result))
 
+    def test_adversarial(self):
+        subprocess.run([NODE, str(METHOD / "redtest.cjs")], check=True, timeout=30)
+
     def test_fixture_bundle_cli(self):
         proc = subprocess.run(
             [NODE, str(METHOD / "validate.cjs"), "--validate",

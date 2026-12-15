@@ -175,5 +175,11 @@
     "metric": {
       "beat_id": "beat"
     }
-  }
+  },
+  "input_statuses": [
+    "draft",
+    "blocked"
+  ],
+  "validation_profile": "untrusted-1.1",
+  "reference_policy": "ref_revisions maps target IDs to exact revisions, default 1"
 }
