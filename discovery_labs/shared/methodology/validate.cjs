@@ -15,7 +15,7 @@ function validate(bundle, registry) {
   if(!registry.statuses.includes(x.status))err("invalid status");
   if(x.status==="blocked"&&(!x.blocked_reason||typeof x.blocked_reason!=="string"))err("missing blocked reason");
   if(x.status==="approved"&&(x.synthetic||typeof x.approval_ref!=="string"||!x.approval_ref.trim()))err("approval authority missing or synthetic");
-  const def=registry.types[x.artifact_type];if(!def){err("unknown artifact type");continue;}
+  const def=Object.hasOwn(registry.types,x.artifact_type)?registry.types[x.artifact_type]:null;if(!def){err("unknown artifact type");continue;}
   if(!def.owner.split("/").includes(x.owner))err("invalid owner");
   if(!typeOK(p,"object"))continue;
   for(const [k,t] of Object.entries(def.required))if(!typeOK(p[k],t))err("invalid payload."+k);
@@ -34,7 +34,7 @@ function validate(bundle, registry) {
  }
  for(const x of bundle){
   if(!x||!x.payload||typeof x.payload!=="object")continue;
-  for(const [key,targetType] of Object.entries(registry.references[x.artifact_type]||{})){
+  for(const [key,targetType] of Object.entries(Object.hasOwn(registry.references,x.artifact_type)?registry.references[x.artifact_type]:{})){
    const ids=Array.isArray(x.payload[key])?x.payload[key]:[x.payload[key]];
    for(const id of ids){const y=byId.get(id);if(!y||y.episode_id!==x.episode_id||(targetType!=="*"&&y.artifact_type!==targetType))errors.push(x.artifact_id+": bad reference "+key+"="+id);}
   }
@@ -53,6 +53,9 @@ function selfTest(registry,fixtures) {
  mutate("wrong owner",b=>b[0].owner="P09","invalid owner");
  mutate("wrong scoped ID",b=>b[0].artifact_id="other:dataset","invalid scoped id");
  mutate("bad rights",b=>b[0].payload.rights="maybe","invalid rights");
+ mutate("prototype-name artifact type rejected",b=>b[0].artifact_type="__proto__","unknown artifact type");
+ mutate("null artifact rejected",b=>b.push(null),"invalid artifact");
+ check("non-array bundle rejected",validate({},registry).includes("bundle: expected array"));
  const item=(type,id,owner,payload)=>({schema_version:"1.0.0",artifact_type:type,artifact_id:"paint:"+id,episode_id:"paint",revision:1,owner,status:"draft",synthetic:true,payload});
  const q=item("question","q1","P02",{dataset_id:"paint:dataset",question:"synthetic test",model_id:"M01",statistical_test:"permutation",baseline:"frequency",stage:"O1",e1:{}});
  const ev=item("evidence","e1","P03",{question_id:"paint:q1",source:"synthetic-original",result:"fixture only",limitations:["no science"],evidence_state:"provisional"});
