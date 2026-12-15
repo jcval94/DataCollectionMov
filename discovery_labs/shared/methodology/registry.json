@@ -1,0 +1,13 @@
+{
+ "version":"0.1.0",
+ "status":"experimental",
+ "modules":[
+  ["scout","P01","perfil con fuente y promesa",["P00"]],
+  ["forge","P02","diseño previo a resultados",["P01"]],
+  ["optimizer","P11","presupuesto y decisión de parada",["P00"]],
+  ["science","P03 P04","refutación y diseño de evidencia",["P02"]],
+  ["story","P05 P06 P07","ensayo sintético o cartera E2 autorizada",["P03","P04"]],
+  ["production","P08 P09 P10","previsualización sintética",["P05","P06","P07"]],
+  ["learning","P12","corte identificado y eventos de prueba",["P10"]]
+ ]
+}
