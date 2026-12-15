@@ -1,0 +1,215 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "artifact_type": "dataset_profile",
+    "artifact_id": "paint:dataset",
+    "episode_id": "paint",
+    "revision": 1,
+    "owner": "P01",
+    "status": "draft",
+    "synthetic": true,
+    "payload": {
+      "source": "synthetic-original",
+      "unit": "pintura ficticia",
+      "fields": [
+        "tree",
+        "hill",
+        "lake"
+      ],
+      "sample": [
+        {
+          "tree": 1,
+          "hill": 0,
+          "lake": 1
+        },
+        {
+          "tree": 0,
+          "hill": 1,
+          "lake": 1
+        },
+        {
+          "tree": 1,
+          "hill": 1,
+          "lake": 0
+        }
+      ],
+      "rights": "usable",
+      "limitations": [
+        "Solo 3 observaciones: no inferir clusters poblacionales"
+      ]
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "artifact_type": "dataset_profile",
+    "artifact_id": "time:dataset",
+    "episode_id": "time",
+    "revision": 1,
+    "owner": "P01",
+    "status": "draft",
+    "synthetic": true,
+    "payload": {
+      "source": "synthetic-original",
+      "unit": "mes ficticio",
+      "fields": [
+        "month",
+        "count"
+      ],
+      "sample": [
+        {
+          "month": "2026-01",
+          "count": 8
+        },
+        {
+          "month": "2026-02",
+          "count": 10
+        },
+        {
+          "month": "2026-03",
+          "count": 24
+        },
+        {
+          "month": "2026-04",
+          "count": 9
+        }
+      ],
+      "rights": "usable",
+      "limitations": [
+        "Serie muy corta; pico no demuestra cambio de régimen"
+      ]
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "artifact_type": "dataset_profile",
+    "artifact_id": "supervised:dataset",
+    "episode_id": "supervised",
+    "revision": 1,
+    "owner": "P01",
+    "status": "draft",
+    "synthetic": true,
+    "payload": {
+      "source": "synthetic-original",
+      "unit": "solicitud ficticia",
+      "fields": [
+        "income",
+        "outcome",
+        "post_outcome_flag"
+      ],
+      "sample": [
+        {
+          "income": 10,
+          "outcome": 0,
+          "post_outcome_flag": 0
+        },
+        {
+          "income": 20,
+          "outcome": 1,
+          "post_outcome_flag": 1
+        }
+      ],
+      "rights": "usable",
+      "limitations": [
+        "post_outcome_flag es fuga intencional; target no puede estar en features"
+      ]
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "artifact_type": "dataset_profile",
+    "artifact_id": "geo:dataset",
+    "episode_id": "geo",
+    "revision": 1,
+    "owner": "P01",
+    "status": "draft",
+    "synthetic": true,
+    "payload": {
+      "source": "synthetic-original",
+      "unit": "zona ficticia",
+      "fields": [
+        "x",
+        "y",
+        "population",
+        "shops"
+      ],
+      "sample": [
+        {
+          "x": 1,
+          "y": 2,
+          "population": 100,
+          "shops": 4
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "population": 10,
+          "shops": 2
+        }
+      ],
+      "rights": "usable",
+      "limitations": [
+        "Coordenadas artificiales; comparar tasas con denominadores, no mapear lugares reales"
+      ]
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "artifact_type": "dataset_profile",
+    "artifact_id": "missing:dataset",
+    "episode_id": "missing",
+    "revision": 1,
+    "owner": "P01",
+    "status": "blocked",
+    "synthetic": true,
+    "payload": {
+      "source": "synthetic-original",
+      "unit": "registro ficticio",
+      "fields": [
+        "id",
+        "measure"
+      ],
+      "sample": [
+        {
+          "id": 1,
+          "measure": null
+        },
+        {
+          "id": 2,
+          "measure": null
+        }
+      ],
+      "rights": "usable",
+      "limitations": [
+        "No hay medición; bloquear investigación hasta resolver faltantes"
+      ]
+    },
+    "blocked_reason": "Mediciones ausentes"
+  },
+  {
+    "schema_version": "1.0.0",
+    "artifact_type": "dataset_profile",
+    "artifact_id": "rights:dataset",
+    "episode_id": "rights",
+    "revision": 1,
+    "owner": "P01",
+    "status": "blocked",
+    "synthetic": true,
+    "blocked_reason": "No se ha establecido permiso de reutilización",
+    "payload": {
+      "source": "synthetic-original",
+      "unit": "referencia ficticia",
+      "fields": [
+        "asset_id"
+      ],
+      "sample": [
+        {
+          "asset_id": "fictional-reference"
+        }
+      ],
+      "rights": "unknown",
+      "limitations": [
+        "Derechos no establecidos; no adquirir ni publicar"
+      ]
+    }
+  }
+]

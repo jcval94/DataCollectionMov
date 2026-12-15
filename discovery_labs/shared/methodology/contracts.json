@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "status": "release_candidate",
+  "description": "Minimum exchange registry; canonical episode artifacts remain authoritative",
+  "envelope": {
+    "schema_version": "string",
+    "artifact_type": "string",
+    "artifact_id": "string",
+    "episode_id": "string",
+    "revision": "integer",
+    "owner": "string",
+    "status": "string",
+    "synthetic": "boolean",
+    "payload": "object"
+  },
+  "statuses": [
+    "draft",
+    "validated",
+    "blocked",
+    "not_applicable",
+    "approved"
+  ],
+  "types": {
+    "dataset_profile": {
+      "owner": "P01",
+      "required": {
+        "source": "string",
+        "unit": "string",
+        "fields": "array",
+        "sample": "array",
+        "rights": "string",
+        "limitations": "array"
+      }
+    },
+    "episode_candidate": {
+      "owner": "P01",
+      "required": {
+        "dataset_id": "string",
+        "audience": "string",
+        "promise": "string",
+        "potential_score": "number",
+        "feasibility": "string"
+      }
+    },
+    "question": {
+      "owner": "P02",
+      "required": {
+        "dataset_id": "string",
+        "question": "string",
+        "model_id": "string",
+        "statistical_test": "string",
+        "baseline": "string",
+        "stage": "string",
+        "e1": "object"
+      }
+    },
+    "evidence": {
+      "owner": "P03",
+      "required": {
+        "question_id": "string",
+        "source": "string",
+        "result": "string",
+        "limitations": "array",
+        "evidence_state": "string"
+      }
+    },
+    "claim": {
+      "owner": "P03",
+      "required": {
+        "evidence_id": "string",
+        "statement": "string",
+        "epistemic_status": "string",
+        "allowed_use": "string"
+      }
+    },
+    "visual": {
+      "owner": "P04",
+      "required": {
+        "claim_id": "string",
+        "kind": "string",
+        "purpose": "string",
+        "source": "string"
+      }
+    },
+    "beat": {
+      "owner": "P05",
+      "required": {
+        "claim_ids": "array",
+        "promise": "string",
+        "payoff": "string",
+        "start_s": "number",
+        "end_s": "number",
+        "timing": "string"
+      }
+    },
+    "evaluation": {
+      "owner": "P06/P10",
+      "required": {
+        "target_id": "string",
+        "criteria": "object",
+        "critical_pass": "boolean",
+        "independent": "boolean",
+        "baseline": "string"
+      }
+    },
+    "packaging": {
+      "owner": "P07",
+      "required": {
+        "beat_id": "string",
+        "mode": "string",
+        "title": "string",
+        "thumbnail_concept": "string"
+      }
+    },
+    "media": {
+      "owner": "P09",
+      "required": {
+        "beat_id": "string",
+        "source": "string",
+        "rights": "string",
+        "automatic_use": "boolean"
+      }
+    },
+    "budget": {
+      "owner": "P11",
+      "required": {
+        "mode": "string",
+        "max_attempts": "integer",
+        "cost_actual": "nullable_number",
+        "stop_rule": "string"
+      }
+    },
+    "metric": {
+      "owner": "P12",
+      "required": {
+        "beat_id": "string",
+        "metric": "string",
+        "value": "number",
+        "unit": "string",
+        "denominator": "number",
+        "window": "string",
+        "source": "string",
+        "observed": "boolean"
+      }
+    }
+  },
+  "references": {
+    "episode_candidate": {
+      "dataset_id": "dataset_profile"
+    },
+    "question": {
+      "dataset_id": "dataset_profile"
+    },
+    "evidence": {
+      "question_id": "question"
+    },
+    "claim": {
+      "evidence_id": "evidence"
+    },
+    "visual": {
+      "claim_id": "claim"
+    },
+    "beat": {
+      "claim_ids": "claim"
+    },
+    "evaluation": {
+      "target_id": "*"
+    },
+    "packaging": {
+      "beat_id": "beat"
+    },
+    "media": {
+      "beat_id": "beat"
+    },
+    "metric": {
+      "beat_id": "beat"
+    }
+  }
+}
