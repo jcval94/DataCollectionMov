@@ -1,6 +1,6 @@
 # Bob Ross · qué podemos contar con los datos
 
-**Corte del 16 de diciembre de 2026.** El Smithsonian conserva tres versiones físicas de *On a Clear Day*. En cambio, el catálogo registra una fila por episodio. Esa diferencia abre la pregunta del episodio. **Si dos cuadros comparten casi todas sus etiquetas, ¿se parecen a simple vista?** [Historia y fuentes](../CONTEXT_BRIEF.md) · [Banco de 18 preguntas](../entry_pack/QUESTIONS_MASTER.md) · [Registro de ejecución](execution_registry.json).
+**Corte del 16 de diciembre de 2026.** El Smithsonian conserva tres versiones físicas de *On a Clear Day*. En cambio, el catálogo registra una fila por episodio. Esa diferencia abre la pregunta del episodio. **Si dos cuadros comparten casi todas sus etiquetas, ¿se parecen a simple vista?** [Historia y fuentes](CONTEXT_BRIEF.md) · [Banco de 18 preguntas](../entry_pack/QUESTIONS_MASTER.md) · [Registro de ejecución](execution_registry.json).
 
 ## Dos pistas para la revisión interna
 
