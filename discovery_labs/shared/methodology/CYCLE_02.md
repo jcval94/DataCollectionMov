@@ -51,3 +51,22 @@ python -m unittest discover -s ../validators/tests
 ```
 
 Para comparar con la versión original, extraer discovery_labs/shared/methodology del commit 9b8d5a7efec4b1e2df739fad3e91bb6e7177cced en otro directorio y pasar la ruta absoluta de esa carpeta como argumento de holdout.cjs. Verifica hashes antes de cargar el código. Usar solo un checkout de confianza. Los resultados históricos del primer pase se conservan como instantánea. Las pruebas actuales no reconstruyen versiones intermedias descartadas.
+
+## Tercera ronda · ¿cuándo aporta valor otro lector?
+
+**Decisión experimental.** Conservar la lectura independiente y replicar con temas y revisores diferentes. No exigir dos agentes en cada episodio a partir de este resultado. En este conjunto el segundo agente no encontró errores adicionales.
+
+«La fama de la pintora nació de aquella exposición en Bogotá» atribuye un efecto sin decir “causó”. Es una frase ficticia. El detector no la señaló y ambos lectores sí. Las etiquetas indican lo que afirma el narrador, nunca la verdad de la relación.
+
+|Método|Aciertos causales / 20|Falsas alarmas / 20|F1|
+|---|---:|---:|---:|
+|Reglas congeladas|6|0|46.2%|
+|Agente forge|20|0|100%|
+|Agente story|20|0|100%|
+|Cualquier alerta o duda|20|0|100%|
+
+El agente production redactó 40 frases sintéticas equilibradas con etiquetas antes del diagnóstico. El integrador barajó con semilla 79203 y ocultó las etiquetas y el filtro. Dos agentes distintos recibieron la misma consigna de lectura en una pasada. El coordinador vinculó sus respuestas al hash del lote y ejecutó la comparación. Las 14 discrepancias son entre reglas y agentes. Ambos lectores son modelos de la misma familia, ya conocían el proyecto y no constituyen un panel humano. No se descartan sesgos compartidos con el generador, huellas de estilo ni efectos de una muestra pequeña. Se excluyeron preguntas dirigidas y negaciones categóricas. Costos desconocidos. Ninguna extrapolación a guiones completos.
+
+[Protocolo previo](evaluation/round3/blind_protocol.md) · [Frases](evaluation/round3/blind.json) · [Respuestas justificadas](evaluation/round3/reviews.json) · [Resultados](evaluation/round3/results.json) · [Uso](science/SKILL.md).
+
+Ejecutar `node evaluation/round3/test.cjs` desde metodología para recalcular sobre las respuestas guardadas y probar entradas inválidas. No se relanzan agentes. Una réplica deberá reservar otras frases y medir un solo lector frente a dos, incluyendo costo, incertidumbre y desacuerdos. El criterio de réplica se superó. La aprobación científica sigue separada.

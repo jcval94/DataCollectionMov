@@ -63,3 +63,12 @@ La detección usa reglas locales y puede fallar con elipsis, frases compuestas, 
 ### Cuando el detector guarda silencio
 
 El silencio del detector no respalda el enunciado. Antes de mostrar una frase a audiencia, un revisor independiente debe leer el enunciado completo sin etiquetas del motor. Reformular cualquier consejo o promesa como un contraste entre actuar y no actuar. Preguntar si la diferencia se observó bajo asignación identificable o si se trata de una predicción o simulación. Registrar alternativas rivales, población, ventana y cómo podría fallar la recomendación. En caso de discrepancia conservar la objeción y suspender la afirmación. Una atribución de terceros marcada con attribution exige cotejar cita y contexto, incluso cuando causal sea falso.
+
+### Segunda lectura independiente de P03
+
+Cuando una frase pueda cambiar una decisión o atribuir un efecto, enviar la frase completa a una lectura independiente de las reglas. El piloto de dos lectores sirve para contrastar decisiones y estudiar el costo de la redundancia. El ejecutor no invoca un LLM ni transmite datos. Trabajar localmente con enunciados autorizados y sin datos privados. Si faltan lectores conservar la revisión pendiente.
+
+1. Preparar un array JSON de objetos con id y text. Desde methodology ejecutar `node science/second-read.cjs evaluation/round3/blind.json` como ejemplo. Conservar digest por versión. Para una nueva evaluación reservar etiquetas fuera del contexto de los revisores.
+2. Entregar a cada agente solo las filas de su paquete y la [consigna](../evaluation/round3/blind_instructions.md). Evitar mostrar el expediente completo, respuestas ajenas, verdad esperada o diagnóstico previo. Exigir independencia del autor. Un revisor humano debe evaluar después el estudio y su identificación.
+3. El coordinador registra por separado nombre de sesión, hash del paquete entregado y respuestas en el orden original. Consultar [formato](../evaluation/round3/reviews.json) después de responder. Ejecutar `node science/second-read.cjs evaluation/round3/blind.json evaluation/round3/reviews.json`. Los IDs de lectores y hashes comprueban consistencia interna, no autentican identidad ni prueban cegamiento.
+4. Ante una sola duda o alerta, revisar manualmente la intervención, el contrafactual y el resultado. Verificar atribuciones ajenas aunque no haya afirmación propia. Toda salida queda pendiente, incluso si hay unanimidad. Rechazar respuestas incompletas, textos alterados y citas sin anclaje. Ninguna corrección se propaga automáticamente a una investigación.

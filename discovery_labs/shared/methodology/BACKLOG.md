@@ -58,3 +58,5 @@ No se abrió otro tablero. Consolidar #45 si se identifica el privado. La secuen
 |P00/P13|1 Review|integrador, casos de scout y story|Enrutamiento consultivo. Mantener revisión de rutas ambiguas.|
 |P02|1 In progress|forge e integrador, audit, scout y story|Redes y geografía. Repetir ensayo ciego con nuevos temas tras corregir unidad de análisis.|
 |P03|1 In progress|science e integrador, audit y production|Baja detección de promesas indirectas. No promover.|
+
+P03, tercera ronda del mismo ciclo. El integrador añadió second-read.cjs, production preparó 40 frases y forge y story realizaron lecturas ciegas separadas. [Resultados y límites](CYCLE_02.md#tercera-ronda--cuándo-aporta-valor-otro-lector). Mantener In progress hasta réplica independiente.
