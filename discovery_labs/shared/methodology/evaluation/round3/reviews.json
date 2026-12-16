@@ -1,0 +1,494 @@
+[
+  {
+    "source": "43a7afaef332413be63ad14aea5b84d7e955fe4048b2a6c44795f79d61b02ea6",
+    "reader": "forge",
+    "answers": [
+      {
+        "id": "S01",
+        "label": "claim",
+        "quote": "nació de aquella exposición",
+        "reason": "Atribuye la fama a la exposición."
+      },
+      {
+        "id": "S02",
+        "label": "other",
+        "quote": "¿Qué factores explican",
+        "reason": "Solicita una explicación sin proponerla."
+      },
+      {
+        "id": "S03",
+        "label": "other",
+        "quote": "Una hipótesis en evaluación",
+        "reason": "La atribución está bajo estudio."
+      },
+      {
+        "id": "S04",
+        "label": "claim",
+        "quote": "es responsable de las tardes frescas",
+        "reason": "Presenta la brisa como causa del frescor."
+      },
+      {
+        "id": "S05",
+        "label": "claim",
+        "quote": "a raíz de la helada",
+        "reason": "Atribuye la pérdida a la helada."
+      },
+      {
+        "id": "S06",
+        "label": "claim",
+        "quote": "obligó a los artistas",
+        "reason": "Explica el cambio de soporte por el precio."
+      },
+      {
+        "id": "S07",
+        "label": "other",
+        "quote": "todavía está a prueba",
+        "reason": "Señala un supuesto pendiente."
+      },
+      {
+        "id": "S08",
+        "label": "claim",
+        "quote": "vas a recortar tres segundos",
+        "reason": "Promete una mejora concreta al cambiar la zancada."
+      },
+      {
+        "id": "S09",
+        "label": "other",
+        "quote": "Su explicación sigue pendiente de verificación",
+        "reason": "Cita una explicación ajena con reserva."
+      },
+      {
+        "id": "S10",
+        "label": "other",
+        "quote": "alcanzaron precios más altos",
+        "reason": "Describe precios según tamaño."
+      },
+      {
+        "id": "S11",
+        "label": "other",
+        "quote": "ganaron con más frecuencia",
+        "reason": "Compara frecuencia de victorias según posesión."
+      },
+      {
+        "id": "S12",
+        "label": "claim",
+        "quote": "porque bajaron el precio",
+        "reason": "Da un motivo para el regreso del público."
+      },
+      {
+        "id": "S13",
+        "label": "claim",
+        "quote": "enfrió el pavimento",
+        "reason": "La lluvia produce el cambio térmico."
+      },
+      {
+        "id": "S14",
+        "label": "claim",
+        "quote": "marcó la diferencia que le dio el campeonato",
+        "reason": "Presenta el relevo como decisivo."
+      },
+      {
+        "id": "S15",
+        "label": "other",
+        "quote": "¿Cómo cambiarían",
+        "reason": "Pregunta por un efecto hipotético."
+      },
+      {
+        "id": "S16",
+        "label": "other",
+        "quote": "¿Qué relación hay",
+        "reason": "Explora una relación abierta."
+      },
+      {
+        "id": "S17",
+        "label": "other",
+        "quote": "¿Por qué dos valles",
+        "reason": "Busca explicación a una diferencia."
+      },
+      {
+        "id": "S18",
+        "label": "other",
+        "quote": "Para saber si",
+        "reason": "Propone un contraste para resolver la duda."
+      },
+      {
+        "id": "S19",
+        "label": "claim",
+        "quote": "y llegarás diez minutos antes",
+        "reason": "Promete ahorro de tiempo por una acción."
+      },
+      {
+        "id": "S20",
+        "label": "other",
+        "quote": "investiga la posibilidad",
+        "reason": "Explicita incertidumbre."
+      },
+      {
+        "id": "S21",
+        "label": "claim",
+        "quote": "fue el motor de la expansión",
+        "reason": "Atribuye la difusión a la radio."
+      },
+      {
+        "id": "S22",
+        "label": "other",
+        "quote": "según su propia versión",
+        "reason": "Presenta la interpretación del músico sin adoptarla."
+      },
+      {
+        "id": "S23",
+        "label": "unsure",
+        "quote": "Al quitar el giro a la izquierda se destrabó el cruce",
+        "reason": "Puede indicar coincidencia temporal o atribuir implícitamente la mejora a la medida."
+      },
+      {
+        "id": "S24",
+        "label": "claim",
+        "quote": "fue consecuencia de la avería",
+        "reason": "Identifica la causa del embotellamiento."
+      },
+      {
+        "id": "S25",
+        "label": "other",
+        "quote": "mostraron una correlación alta",
+        "reason": "Cuantifica asociación."
+      },
+      {
+        "id": "S26",
+        "label": "other",
+        "quote": "Es una afirmación comercial por comprobar",
+        "reason": "Se distancia de la promesa ajena."
+      },
+      {
+        "id": "S27",
+        "label": "other",
+        "quote": "sigue en discusión",
+        "reason": "La explicación permanece abierta."
+      },
+      {
+        "id": "S28",
+        "label": "other",
+        "quote": "durante los meses de gasolina cara",
+        "reason": "Enmarca temporalmente el crecimiento."
+      },
+      {
+        "id": "S29",
+        "label": "claim",
+        "quote": "los colores se verán más intensos",
+        "reason": "Predice un cambio por la aplicación de barniz."
+      },
+      {
+        "id": "S30",
+        "label": "claim",
+        "quote": "prolongó la vida de los murales",
+        "reason": "Atribuye mayor duración a los pigmentos."
+      },
+      {
+        "id": "S31",
+        "label": "other",
+        "quote": "Antes de dar crédito al entrenamiento",
+        "reason": "Pospone la atribución para revisar una explicación rival."
+      },
+      {
+        "id": "S32",
+        "label": "claim",
+        "quote": "desató una ola de fichajes",
+        "reason": "Presenta el reglamento como detonante."
+      },
+      {
+        "id": "S33",
+        "label": "other",
+        "quote": "¿Qué pasaría con el marcador",
+        "reason": "Plantea una pregunta hipotética."
+      },
+      {
+        "id": "S34",
+        "label": "claim",
+        "quote": "atraerá a más familias",
+        "reason": "Promete más asistencia al cambiar el horario."
+      },
+      {
+        "id": "S35",
+        "label": "claim",
+        "quote": "disparó el precio",
+        "reason": "Atribuye el alza a la apertura."
+      },
+      {
+        "id": "S36",
+        "label": "claim",
+        "quote": "les pasó factura",
+        "reason": "Atribuye una desventaja a la altitud."
+      },
+      {
+        "id": "S37",
+        "label": "claim",
+        "quote": "convirtió una serie de nicho en un éxito continental",
+        "reason": "Presenta el doblaje como motivo de la transformación."
+      },
+      {
+        "id": "S38",
+        "label": "other",
+        "quote": "acumulan más reproducciones en esta selección",
+        "reason": "Compara grupos en una muestra."
+      },
+      {
+        "id": "S39",
+        "label": "claim",
+        "quote": "reducirá la temperatura",
+        "reason": "Predice enfriamiento por plantar árboles."
+      },
+      {
+        "id": "S40",
+        "label": "other",
+        "quote": "apenas una pista sobre su posible efecto",
+        "reason": "El narrador limita la inferencia a una posibilidad."
+      }
+    ]
+  },
+  {
+    "source": "43a7afaef332413be63ad14aea5b84d7e955fe4048b2a6c44795f79d61b02ea6",
+    "reader": "story",
+    "answers": [
+      {
+        "id": "S01",
+        "label": "claim",
+        "quote": "nació de aquella exposición",
+        "reason": "Atribuye el origen de la fama a la exposición."
+      },
+      {
+        "id": "S02",
+        "label": "other",
+        "quote": "¿Qué factores explican",
+        "reason": "Pregunta abierta sobre las causas."
+      },
+      {
+        "id": "S03",
+        "label": "other",
+        "quote": "Una hipótesis en evaluación",
+        "reason": "La atribución queda pendiente."
+      },
+      {
+        "id": "S04",
+        "label": "claim",
+        "quote": "es responsable de las tardes frescas",
+        "reason": "Señala a la brisa como causa."
+      },
+      {
+        "id": "S05",
+        "label": "claim",
+        "quote": "a raíz de la helada",
+        "reason": "Explica la pérdida por la helada."
+      },
+      {
+        "id": "S06",
+        "label": "claim",
+        "quote": "obligó a los artistas",
+        "reason": "El precio fuerza un cambio de material."
+      },
+      {
+        "id": "S07",
+        "label": "other",
+        "quote": "todavía está a prueba",
+        "reason": "Describe un supuesto pendiente."
+      },
+      {
+        "id": "S08",
+        "label": "claim",
+        "quote": "vas a recortar tres segundos",
+        "reason": "Promete una mejora al ajustar la zancada."
+      },
+      {
+        "id": "S09",
+        "label": "other",
+        "quote": "La restauradora sostiene",
+        "reason": "Atribuye a otra persona la explicación por verificar."
+      },
+      {
+        "id": "S10",
+        "label": "other",
+        "quote": "alcanzaron precios más altos",
+        "reason": "Compara precios observados por tamaño."
+      },
+      {
+        "id": "S11",
+        "label": "other",
+        "quote": "ganaron con más frecuencia",
+        "reason": "Relata una asociación en un torneo."
+      },
+      {
+        "id": "S12",
+        "label": "claim",
+        "quote": "porque bajaron el precio",
+        "reason": "Identifica el motivo del regreso."
+      },
+      {
+        "id": "S13",
+        "label": "claim",
+        "quote": "enfrió el pavimento",
+        "reason": "Atribuye a la lluvia un cambio térmico."
+      },
+      {
+        "id": "S14",
+        "label": "claim",
+        "quote": "marcó la diferencia que le dio el campeonato",
+        "reason": "Presenta el relevo como decisivo."
+      },
+      {
+        "id": "S15",
+        "label": "other",
+        "quote": "¿Cómo cambiarían los tiempos",
+        "reason": "Abre una pregunta hipotética."
+      },
+      {
+        "id": "S16",
+        "label": "other",
+        "quote": "¿Qué relación hay",
+        "reason": "Pregunta por una relación sin afirmar efecto."
+      },
+      {
+        "id": "S17",
+        "label": "other",
+        "quote": "¿Por qué dos valles vecinos",
+        "reason": "Pregunta sin elegir una explicación."
+      },
+      {
+        "id": "S18",
+        "label": "other",
+        "quote": "Para saber si",
+        "reason": "Expone un requisito para investigar."
+      },
+      {
+        "id": "S19",
+        "label": "claim",
+        "quote": "llegarás diez minutos antes",
+        "reason": "Promete un ahorro al priorizar el autobús."
+      },
+      {
+        "id": "S20",
+        "label": "other",
+        "quote": "investiga la posibilidad",
+        "reason": "Considera una hipótesis abierta."
+      },
+      {
+        "id": "S21",
+        "label": "claim",
+        "quote": "fue el motor de la expansión",
+        "reason": "Atribuye la difusión del son a la radio."
+      },
+      {
+        "id": "S22",
+        "label": "other",
+        "quote": "según su propia versión",
+        "reason": "Recoge una atribución del músico sin respaldarla."
+      },
+      {
+        "id": "S23",
+        "label": "claim",
+        "quote": "Al quitar el giro a la izquierda se destrabó el cruce",
+        "reason": "La intervención concreta se presenta como solución al atasco."
+      },
+      {
+        "id": "S24",
+        "label": "claim",
+        "quote": "fue consecuencia de la avería",
+        "reason": "Identifica el origen del embotellamiento."
+      },
+      {
+        "id": "S25",
+        "label": "other",
+        "quote": "mostraron una correlación alta",
+        "reason": "Describe asociación estadística."
+      },
+      {
+        "id": "S26",
+        "label": "other",
+        "quote": "Es una afirmación comercial por comprobar",
+        "reason": "Se distancia de la promesa del anunciante."
+      },
+      {
+        "id": "S27",
+        "label": "other",
+        "quote": "sigue en discusión",
+        "reason": "Enumera una propuesta sin asumirla."
+      },
+      {
+        "id": "S28",
+        "label": "other",
+        "quote": "durante los meses de gasolina cara",
+        "reason": "Indica coincidencia temporal."
+      },
+      {
+        "id": "S29",
+        "label": "claim",
+        "quote": "los colores se verán más intensos",
+        "reason": "Promete intensificación con una aplicación."
+      },
+      {
+        "id": "S30",
+        "label": "claim",
+        "quote": "prolongó la vida de los murales",
+        "reason": "Atribuye la mayor duración a los pigmentos."
+      },
+      {
+        "id": "S31",
+        "label": "other",
+        "quote": "Antes de dar crédito al entrenamiento",
+        "reason": "Pospone la atribución para examinar alternativas."
+      },
+      {
+        "id": "S32",
+        "label": "claim",
+        "quote": "desató una ola de fichajes",
+        "reason": "Señala al reglamento como detonante."
+      },
+      {
+        "id": "S33",
+        "label": "other",
+        "quote": "¿Qué pasaría con el marcador",
+        "reason": "Pregunta por un escenario alternativo."
+      },
+      {
+        "id": "S34",
+        "label": "claim",
+        "quote": "atraerá a más familias",
+        "reason": "Pronostica un aumento por cambiar la programación."
+      },
+      {
+        "id": "S35",
+        "label": "claim",
+        "quote": "disparó el precio de los terrenos",
+        "reason": "Atribuye el alza a la apertura."
+      },
+      {
+        "id": "S36",
+        "label": "claim",
+        "quote": "les pasó factura a los visitantes",
+        "reason": "Imputa un perjuicio a la altura."
+      },
+      {
+        "id": "S37",
+        "label": "claim",
+        "quote": "convirtió una serie de nicho en un éxito continental",
+        "reason": "El doblaje provoca la transformación descrita."
+      },
+      {
+        "id": "S38",
+        "label": "other",
+        "quote": "acumulan más reproducciones en esta selección",
+        "reason": "Compara un subconjunto observado."
+      },
+      {
+        "id": "S39",
+        "label": "claim",
+        "quote": "reducirá la temperatura al mediodía",
+        "reason": "Predice un efecto al plantar árboles."
+      },
+      {
+        "id": "S40",
+        "label": "other",
+        "quote": "apenas una pista sobre su posible efecto",
+        "reason": "Califica la secuencia temporal como indicio provisional."
+      }
+    ]
+  }
+]

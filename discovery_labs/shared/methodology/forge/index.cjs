@@ -16,7 +16,8 @@ function plan(profile,design) {
   if(errors.length || profile.artifact_type!=='dataset_profile') throw Error('profile: '+errors.join(','))
   const {episode_id,artifact_id:dataset_id,revision,synthetic,payload:p}=profile
   const {binary=[],n,version,round=1,clock,value,group,prior=[]}=design
-  const variables=[...binary,...[clock,value,group].filter(x=>x!=null)]
+  const scenario=require("./domains.cjs").domain(profile,design)
+  const variables=scenario?.fields??[...binary,...[clock,value,group].filter(x=>x!=null)]
   if(!Array.isArray(binary)||!Number.isSafeInteger(n)||n<0||!Number.isSafeInteger(round)||round<1||
     typeof version!=='string'||!version.trim()||new Set(variables).size!==variables.length||
     variables.some(k=>!p.fields.includes(k))||!Array.isArray(prior)) throw Error('design')
@@ -76,12 +77,25 @@ function plan(profile,design) {
   if(!gates.length && clock && value){
     add('time',99,15,'natural','2222',`¿Ayuda a anticipar ${value} saber cuánto tiempo pasó?`,'Kalman de nivel local con varianza proporcional al lapso real','reducción de MAE','último valor conocido','bootstrap de errores pareados por bloques temporales y autocorrelación residual','eje temporal real con bandas y huecos','La persistencia sería difícil de superar','intervalos positivos y muestreo no informativo',target(value,[clock,'rezagos de '+value],'siguiente medición con hora programada conocida'))
   }
+  if(scenario && !gates.length){
+    for(const [key,alg,m,route,levels,question,why,metric,baseline,test,visual,nullValue,assumption,denominator,response] of scenario.cards){
+      const before=bank.length
+      add(key,alg,m,route,levels,question,why,metric,baseline,test,visual,nullValue,assumption,response?{...response,inputs:scenario.fields.slice(0,2)}:null)
+      if(bank.length===before)continue
+      const q=bank.at(-1).payload
+      Object.assign(q,{domain:scenario.name,context:scenario.context,denominator,
+        validation:scenario.validation+' Ajustar por Holm si se confirma una familia de contrastes.',
+        interpretation:scenario.limit+' Sin identificación causal.',
+        falsifier:'Descartar la hipótesis de contraste útil si la diferencia con la referencia queda dentro del margen de equivalencia prefijado en todo el análisis de sensibilidad. Sin precisión suficiente, dejar inconcluso.'})
+      q.visual.adversarial='Confrontar con '+baseline+'. '+test
+    }
+  }
   const wild=bank.filter(x=>x.payload.route==='wild')
   const lottery=draw(dataset_id,round,wild.map(x=>x.payload.algorithm))
   const ranked=[...bank].sort((x,y)=>y.payload.e1.score-x.payload.e1.score||x.artifact_id.localeCompare(y.artifact_id,'en'))
   const questions=['natural','surprise','wild'].map(r=>ranked.find(({payload:q})=>q.route===r&&(r!=='wild'||q.algorithm===lottery.first))).filter(Boolean)
   for(const x of ranked)if(questions.length<5&&!questions.includes(x)&&x.payload.route!=='wild')questions.push(x)
-  if(questions.length<5)gates.push('Faltan opciones. Verificar indicadores adicionales, fechas o grupos antes de ampliar.')
+  if(questions.length<5)gates.push(scenario?'Revisar cobertura del dominio o preguntas previas. No rellenar con variantes.':'Faltan opciones. Verificar indicadores adicionales, fechas o grupos antes de ampliar.')
   return {profile,design,questions,bank,excluded,draw:lottery,gates,metro:questions.map(({artifact_id},i)=>({
     id:artifact_id,requires:[dataset_id],independent_O1:true,narrative_next:questions[i+1]?.artifact_id??null}))}
 }
@@ -96,15 +110,26 @@ function demo(){
   return plan(profile,{binary,clock:'día',group:'serie',n:400,version:'v1'})
 }
 function mobile(result){
-  return ['# O1 · Propuestas para JC · Sin resultados',...result.gates,...result.questions.map(({payload:q})=>
+  return ['# O1 · Propuestas para JC · Sin resultados',...(result.bank[0]?.payload.context?[result.bank[0].payload.context,result.bank[0].payload.interpretation]:[]),...result.gates,...result.questions.map(({payload:q})=>
     ['## '+q.question,q.route+' · '+q.algorithm+' / '+q.model_id+' · E1 provisional '+q.e1.score+'/100',
       q.model_why,q.visual.main,'Comparar con '+q.baseline+'. '+q.statistical_test,q.null_value,q.stop].join('\n\n'))].join('\n\n')
 }
-module.exports={demo,plan,draw,mobile,catalog}
+function domainDemo(name){
+  const examples=require('./contexts.json')
+  if(!Object.hasOwn(examples,name))throw Error('unknown domain')
+  const {profile,design}=structuredClone(examples[name])
+  return plan(profile,design)
+}
+module.exports={demo,domainDemo,plan,draw,mobile,catalog}
 if(require.main===module){
   const args=process.argv.slice(2).filter(x=>x!=='--md')
   if(args.length>1)throw Error('node index.cjs [input.json] [--md]')
+  if(['--geo','--network'].includes(args[0])){
+    const result=domainDemo(args[0].slice(2))
+    console.log(process.argv.includes('--md')?mobile(result):JSON.stringify(result,null,2))
+  }else{
   const input=args.length?JSON.parse(require('node:fs').readFileSync(args[0],'utf8')):null
   const result=args.length?plan(input.profile,input.design):demo()
   console.log(process.argv.includes('--md')?mobile(result):JSON.stringify(result,null,2))
+}
 }

@@ -1,0 +1,58 @@
+{
+  "detector": {
+    "tp": 6,
+    "tn": 20,
+    "fp": 0,
+    "fn": 14,
+    "precision": 1,
+    "recall": 0.3,
+    "f1": 0.46153846153846156
+  },
+  "readers": [
+    {
+      "tp": 20,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "tp": 20,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  ],
+  "union": {
+    "tp": 20,
+    "tn": 20,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "replicate": true,
+  "disagreements": [
+    "S01",
+    "S08",
+    "S13",
+    "S14",
+    "S19",
+    "S21",
+    "S23",
+    "S24",
+    "S29",
+    "S30",
+    "S32",
+    "S34",
+    "S36",
+    "S37"
+  ],
+  "publish": false
+}

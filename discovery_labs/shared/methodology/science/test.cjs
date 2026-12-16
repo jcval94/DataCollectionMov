@@ -55,3 +55,5 @@ for(const mutate of [
  assert.throws(()=>require('./visual.cjs').render(d));
 }
 assert.throws(()=>require('./visual.cjs').matrix([{station:'<script>'}],360));
+
+require('./language.test.cjs');

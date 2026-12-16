@@ -1,4 +1,5 @@
 'use strict';
+const {diagnose}=require('./causality.cjs');
 const {createHash}=require('node:crypto');
 const {validate}=require('../validate.cjs');
 const registry=require('../contracts.json');
@@ -21,8 +22,9 @@ function audit(d){
      flag('denominator','Rebuild the fraction after exclusions.');
  }
  if(d?.generalizes!==false) flag('scope','Restrict to observed frame pending coverage review.');
- if(d?.causal!==false||/\b(causa|provoca|causes|caused|causó|provocó)/iu.test(d?.statement))
-   flag('causality','Withhold causal language until identification is reviewed.');
+ const language=diagnose(d);
+ if(language.verify_attribution) flag('attribution','Verify the original quotation, speaker and context. A citation alone cannot establish an effect.');
+ if(language.requires_identification) flag('causality',language.repair);
  if(d?.synthetic!==false&&d?.status!=='simulation') flag('promotion','Label simulation explicitly.');
  if(d?.barOrigin!==undefined&&d.barOrigin!==0) flag('axis','Start lengths at zero.');
  if(!['description','prediction','confirmation'].includes(d?.mode)) flag('mode','Specify scope.');
@@ -40,7 +42,7 @@ function audit(d){
    else if(d.reject!==false&&d.p>d.alpha/d.tests) flag('multiplicity','Withdraw rejection under Bonferroni.');
    else if(typeof d.reject!=='boolean') flag('decision','Declare rejection explicitly.');
  }
- return {decision:issues.length?'restrict':'review',issues,publish:false};
+ return {decision:issues.length?'restrict':'review',issues,language,publish:false};
 }
 function affected(bundle,id){
  const ids=new Set([id]);
@@ -112,7 +114,7 @@ function check(bundle,l){
  } catch {return {decision:'restrict',errors:['unsupported or inconsistent paired fixture'],publish:false};}
  return audit(l);
 }
-module.exports={audit,demo,check,affected,summarize};
+module.exports={diagnose,audit,demo,check,affected,summarize};
 if(require.main===module){
  const arg=process.argv[2];
  if(arg==='--html') console.log(require('./visual.cjs').render(demo()));

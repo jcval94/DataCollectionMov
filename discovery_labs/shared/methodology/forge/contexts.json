@@ -1,0 +1,10 @@
+{
+ "network":{
+  "profile":{"schema_version":"1.0.0","artifact_type":"dataset_profile","artifact_id":"routes:data","episode_id":"routes","revision":1,"owner":"P01","status":"draft","synthetic":true,"payload":{"source":"synthetic-original","unit":"tramo dirigido de transporte","fields":["sale","llega","min"],"sample":[{"sale":"parque","llega":"plaza","min":7},{"sale":"plaza","llega":"cine","min":4}],"rights":"usable","limitations":["Red hipotética de 90 tramos. Dos ejemplos de esquema, sin aforos ni horarios."]}},
+  "design":{"version":"demo1","n":90,"network":{"from":"sale","to":"llega","minutes":"min","directed":true,"accessible":true,"context":"Quien sale tarde necesita saber si podrá volver por la misma red."}}
+ },
+ "geo":{
+  "profile":{"schema_version":"1.0.0","artifact_type":"dataset_profile","artifact_id":"heat:data","episode_id":"heat","revision":1,"owner":"P01","status":"draft","synthetic":true,"payload":{"source":"synthetic-original","unit":"sensor de temperatura sincronizado","fields":["este","norte","temperatura"],"sample":[{"este":220,"norte":650,"temperatura":25},{"este":150,"norte":810,"temperatura":24}],"rights":"usable","limitations":["Red hipotética de 100 sensores. Solo dos ejemplos ficticios. No medir exposición individual."]}},
+  "design":{"version":"demo1","n":100,"geo":{"x":"este","y":"norte","reading":"temperatura","unit":"°C","crs":"plano local ficticio","distanceUnit":"m","synchronized":true,"context":"Una familia quiere entender qué tan bien representa el mapa a su calle."}}
+ }
+}

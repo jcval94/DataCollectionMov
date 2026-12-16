@@ -1,0 +1,135 @@
+{
+  "sha": {
+    "science": "3a036c48c413ec3e01f04d7b8f180556999d93c02a7a6e6ef08ba8238ef8c4a1",
+    "forge": "9392f412b91a2972ffcb512232dff0b7979897bc5d0f0d4aa06e839a19e57e78"
+  },
+  "thresholds": {
+    "precision": 0.8,
+    "recall": 0.8,
+    "minF1Gain": 0.1
+  },
+  "P03": {
+    "old": {
+      "tp": 3,
+      "tn": 9,
+      "fp": [
+        "Las causas posibles figuran en el anexo.",
+        "¿La tarifa provocó la caída de los viajes?",
+        "No sabemos si el cierre causó la caída.",
+        "La consulta preguntó por la causa de las ausencias.",
+        "La frase «el impuesto causó desempleo» es una cita sin verificar.",
+        "El jurado apoyó una causa benéfica.",
+        "La tormenta no provocó el retraso."
+      ],
+      "fn": [
+        "La huelga dejó sin servicio a seis colonias.",
+        "El alza del boleto redujo el número de viajes.",
+        "Gracias a la nueva ruta llegaron más visitantes.",
+        "La subida de precios se debió al cierre del puerto.",
+        "Los retrasos fueron consecuencia del apagón.",
+        "El cambio de reglas hizo que cerraran tres talleres.",
+        "El ruido genera cansancio en los vecinos.",
+        "El calor aumenta la demanda de agua.",
+        "Cerrar la calle evitará los accidentes.",
+        "Las ventas cayeron porque cambió el horario.",
+        "La campaña dio lugar a más inscripciones.",
+        "La sustitución de lámparas explica el ahorro.",
+        "El tráfico empeoró por culpa de las obras."
+      ],
+      "precision": 0.3,
+      "recall": 0.1875,
+      "f1": 0.23076923076923078
+    },
+    "now": {
+      "tp": 16,
+      "tn": 15,
+      "fp": [
+        "La tormenta no provocó el retraso."
+      ],
+      "fn": [],
+      "precision": 0.9411764705882353,
+      "recall": 1,
+      "f1": 0.9696969696969697
+    },
+    "met": true
+  },
+  "P02": {
+    "old": [
+      {
+        "key": "network",
+        "mode": "eligible",
+        "count": 0,
+        "pass": false
+      },
+      {
+        "key": "network",
+        "mode": "blocked",
+        "count": 0,
+        "pass": true
+      },
+      {
+        "key": "network",
+        "mode": "incompatible",
+        "count": 0,
+        "pass": true
+      },
+      {
+        "key": "geo",
+        "mode": "eligible",
+        "count": 0,
+        "pass": false
+      },
+      {
+        "key": "geo",
+        "mode": "blocked",
+        "count": 0,
+        "pass": true
+      },
+      {
+        "key": "geo",
+        "mode": "incompatible",
+        "count": 0,
+        "pass": true
+      }
+    ],
+    "now": [
+      {
+        "key": "network",
+        "mode": "eligible",
+        "count": 5,
+        "pass": true
+      },
+      {
+        "key": "network",
+        "mode": "blocked",
+        "count": 0,
+        "pass": true
+      },
+      {
+        "key": "network",
+        "mode": "incompatible",
+        "rejection": "network: directed traversable edges with positive minutes",
+        "pass": true
+      },
+      {
+        "key": "geo",
+        "mode": "eligible",
+        "count": 5,
+        "pass": true
+      },
+      {
+        "key": "geo",
+        "mode": "blocked",
+        "count": 0,
+        "pass": true
+      },
+      {
+        "key": "geo",
+        "mode": "incompatible",
+        "rejection": "geo: projected metric coordinates and simultaneous finite readings",
+        "pass": true
+      }
+    ]
+  },
+  "promotion": false
+}
