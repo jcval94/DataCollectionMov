@@ -1,0 +1,522 @@
+[
+ {
+  "id": "D001",
+  "text": "Nuestra réplica examinó si la pausa mejoró el recuerdo de las listas."
+ },
+ {
+  "id": "D002",
+  "text": "La sombra del toldo sí enfrió el patio, como prometía el folleto."
+ },
+ {
+  "id": "D003",
+  "text": "Nuestra réplica corroboró que la pausa mejoró el recuerdo de las listas."
+ },
+ {
+  "id": "D004",
+  "text": "No hay tal efecto calmante de la música en este rebaño."
+ },
+ {
+  "id": "D005",
+  "text": "La explicación del panadero resulta cierta. El frío retrasó la fermentación."
+ },
+ {
+  "id": "D006",
+  "text": "Fue Ana quien dijo que el sol «se comió» el rojo del cartel."
+ },
+ {
+  "id": "D007",
+  "text": "La sequía elevó el precio del heno. Mi desacuerdo con Raúl es sobre cuánto."
+ },
+ {
+  "id": "D008",
+  "text": "Queda por demostrar lo que sospechaba el editor. ¿Cambió la errata el sentido?"
+ },
+ {
+  "id": "D009",
+  "text": "La rebaja vació el almacén. Así lo cuento porque así ocurrió."
+ },
+ {
+  "id": "D010",
+  "text": "Para el guía está claro que el silbato espantó a las garzas."
+ },
+ {
+  "id": "D011",
+  "text": "El barro atascó la rueda. Hasta ahí sigo la explicación del ciclista."
+ },
+ {
+  "id": "D012",
+  "text": "La explicación del panadero queda por probar. «El frío retrasó la fermentación»."
+ },
+ {
+  "id": "D013",
+  "text": "Hago mía la conclusión de la bióloga de que el canal impidió el paso de los ciervos."
+ },
+ {
+  "id": "D014",
+  "text": "La cocinera repetía siempre lo mismo. «El vapor ablanda la corteza»."
+ },
+ {
+  "id": "D015",
+  "text": "Lo comentaron en el taller. «La pintura tapó los poros»."
+ },
+ {
+  "id": "D016",
+  "text": "De tantas explicaciones recuerdo la de Sol. «La humedad deformó la tapa»."
+ },
+ {
+  "id": "D017",
+  "text": "Yo también atribuyo el eco a la bóveda."
+ },
+ {
+  "id": "D018",
+  "text": "El calor dilató el marco. Llamarlo «capricho de la puerta» era cosa de mamá."
+ },
+ {
+  "id": "D019",
+  "text": "Tú decías que la rutina nos robaba ideas. Ahora veo que sí."
+ },
+ {
+  "id": "D020",
+  "text": "El juez atribuyó la pelea al insulto, y en eso hubo discrepancias."
+ },
+ {
+  "id": "D021",
+  "text": "Pablo niega que su broma rompiera el hielo."
+ },
+ {
+  "id": "D022",
+  "text": "Nunca supe si la carta precipitó su renuncia."
+ },
+ {
+  "id": "D023",
+  "text": "No sabemos si existe tal efecto calmante de la música en este rebaño."
+ },
+ {
+  "id": "D024",
+  "text": "En las memorias se lee que el premio no motivó la mudanza."
+ },
+ {
+  "id": "D025",
+  "text": "Hoy puedo asegurar que la prensa atribuyó el aislamiento al cierre del puente."
+ },
+ {
+  "id": "D026",
+  "text": "Al revisar la cinta oí al técnico decir que el destello cegó a la cámara."
+ },
+ {
+  "id": "D027",
+  "text": "Ni una venta más nos trajo aquel anuncio, por mucho que diga el gerente."
+ },
+ {
+  "id": "D028",
+  "text": "Mi padre culpaba al hielo del derrumbe y mi tía lo dudaba."
+ },
+ {
+  "id": "D029",
+  "text": "En mi diario puse que la gira nos distanció. Hoy lo sostengo."
+ },
+ {
+  "id": "D030",
+  "text": "A sus vecinos les constaba que el tren hacía vibrar los vasos. A mí también."
+ },
+ {
+  "id": "D031",
+  "text": "Las cartas me convencieron de que el exilio inspiró el poema."
+ },
+ {
+  "id": "D032",
+  "text": "Por mucho que lo niegue Pablo, su broma rompió el hielo."
+ },
+ {
+  "id": "D033",
+  "text": "Lo que el alcalde llama «efecto del festival» es una coincidencia de fechas entre el festival y la ocupación plena."
+ },
+ {
+  "id": "D034",
+  "text": "El perito lo llamó «fatiga». Esa fatiga quebró el eje."
+ },
+ {
+  "id": "D035",
+  "text": "Yo también oí al arquitecto atribuir el eco a la bóveda."
+ },
+ {
+  "id": "D036",
+  "text": "El cuento le quitó el sueño a Pilar, en la versión que ofrece su hermana."
+ },
+ {
+  "id": "D037",
+  "text": "El cronista dice que el peaje no frenó el comercio. ¿Lo frenó?"
+ },
+ {
+  "id": "D038",
+  "text": "Doy por buena la tesis de que el sorteo multiplicó las altas."
+ },
+ {
+  "id": "D039",
+  "text": "La traductora culpa a la rima de la omisión, sin explicar por qué."
+ },
+ {
+  "id": "D040",
+  "text": "Con el tiempo entendí que mi silencio alimentó el rumor."
+ },
+ {
+  "id": "D041",
+  "text": "La cláusula encareció el contrato, pese a las negativas del agente."
+ },
+ {
+  "id": "D042",
+  "text": "Las cartas mencionan la posibilidad de que el exilio inspirara el poema."
+ },
+ {
+  "id": "D043",
+  "text": "La poda estimuló los brotes, justo lo que anticipaba el jardinero."
+ },
+ {
+  "id": "D044",
+  "text": "En esto avalo al sindicato. La rotación redujo las horas extra."
+ },
+ {
+  "id": "D045",
+  "text": "Me consta que la sirena no provocó la estampida."
+ },
+ {
+  "id": "D046",
+  "text": "La espera nos agotó a todos, a decir del chófer."
+ },
+ {
+  "id": "D047",
+  "text": "Coincido con Julia en que el doblaje arruinó el chiste."
+ },
+ {
+  "id": "D048",
+  "text": "Aquel grito me hizo volver, se lo confesé a Clara."
+ },
+ {
+  "id": "D049",
+  "text": "Tomo nota de la tesis de que el sorteo multiplicó las altas."
+ },
+ {
+  "id": "D050",
+  "text": "Para mí está claro que el silbato espantó a las garzas."
+ },
+ {
+  "id": "D051",
+  "text": "Nunca dudé de que la carta precipitó su renuncia."
+ },
+ {
+  "id": "D052",
+  "text": "«Aquel grito me hizo volver», le confesó alguien a Clara."
+ },
+ {
+  "id": "D053",
+  "text": "Un testigo conjetura que la presión rompió el sello."
+ },
+ {
+  "id": "D054",
+  "text": "La derrota no alteró el ánimo del equipo, según declaró el capitán."
+ },
+ {
+  "id": "D055",
+  "text": "Al revisar la cinta confirmé que el destello cegó a la cámara."
+ },
+ {
+  "id": "D056",
+  "text": "«El ruido hizo huir al gato». Transcribo las palabras de mi hijo sin evaluarlas."
+ },
+ {
+  "id": "D057",
+  "text": "Que la campana despertó al barrio lo sé de primera mano."
+ },
+ {
+  "id": "D058",
+  "text": "El juez atribuyó la pelea al insulto, y en eso no erró."
+ },
+ {
+  "id": "D059",
+  "text": "Que la campana despertó al barrio es algo que solo repiten los turistas."
+ },
+ {
+  "id": "D060",
+  "text": "De la versión de Leo acepto que el miedo le hizo mentir."
+ },
+ {
+  "id": "D061",
+  "text": "Vi que la niña siguió tras el aplauso. ¿La animó a seguir?"
+ },
+ {
+  "id": "D062",
+  "text": "Hablé con Julia de su teoría de que el doblaje arruinó el chiste."
+ },
+ {
+  "id": "D063",
+  "text": "«Ni una venta más nos trajo aquel anuncio», insiste el gerente."
+ },
+ {
+  "id": "D064",
+  "text": "El informe achaca la demora al cambio de turno. Comparto esa conclusión."
+ },
+ {
+  "id": "D065",
+  "text": "Mi padre culpaba al hielo del derrumbe y acertó."
+ },
+ {
+  "id": "D066",
+  "text": "«La luz atrae a las polillas». En esta casa todos lo dicen."
+ },
+ {
+  "id": "D067",
+  "text": "En mi diario puse que la gira nos distanció. Hoy lo pongo en duda."
+ },
+ {
+  "id": "D068",
+  "text": "«La sal picó el metal», dijo Inés sin dar detalles."
+ },
+ {
+  "id": "D069",
+  "text": "Dejo abierta la cuestión que planteó la bióloga. ¿Impidió el canal el paso de los ciervos?"
+ },
+ {
+  "id": "D070",
+  "text": "Raúl cree que la sequía elevó el precio del heno. Yo aún tengo dudas."
+ },
+ {
+  "id": "D071",
+  "text": "La frase «el polvo frenó el reloj» describe fielmente lo que pasó."
+ },
+ {
+  "id": "D072",
+  "text": "El cronista se equivoca al decir que el peaje no frenó el comercio. Sí lo frenó."
+ },
+ {
+  "id": "D073",
+  "text": "El aplauso animó a la niña a seguir. Lo vi con mis propios ojos."
+ },
+ {
+  "id": "D074",
+  "text": "Del apagón solo puedo citar a Eva. «No dañó el archivo»."
+ },
+ {
+  "id": "D075",
+  "text": "La reforma, dicen, «dio vida» al mercado. ¿Atrajo más clientes?"
+ },
+ {
+  "id": "D076",
+  "text": "«La sal picó el metal», dijo Inés con razón."
+ },
+ {
+  "id": "D077",
+  "text": "Lo que el alcalde llama «efecto del festival» es real. El festival llenó los hoteles."
+ },
+ {
+  "id": "D078",
+  "text": "Hoy puedo asegurar que el cierre del puente aisló al pueblo."
+ },
+ {
+  "id": "D079",
+  "text": "De tantas explicaciones me quedo con la de Sol. La humedad deformó la tapa."
+ },
+ {
+  "id": "D080",
+  "text": "Del apagón puedo afirmar que no dañó el archivo."
+ },
+ {
+  "id": "D081",
+  "text": "«La feria disparó los alquileres» es el titular de ayer."
+ },
+ {
+  "id": "D082",
+  "text": "Mamá hablaba de un «capricho de la puerta». ¿Habría dilatado el calor el marco?"
+ },
+ {
+  "id": "D083",
+  "text": "Queda demostrado lo que sospechaba el editor. La errata cambió el sentido."
+ },
+ {
+  "id": "D084",
+  "text": "El cartel desvió a los visitantes. En eso mi relato concuerda con el de Sara."
+ },
+ {
+  "id": "D085",
+  "text": "En esto cito al sindicato. «La rotación redujo las horas extra»."
+ },
+ {
+  "id": "D086",
+  "text": "«Nos salvó el empate», gritaban. Yo desconocía las reglas del descenso."
+ },
+ {
+  "id": "D087",
+  "text": "Sus vecinos juraban que el tren hacía vibrar los vasos. Yo acababa de llegar."
+ },
+ {
+  "id": "D088",
+  "text": "«La rebaja vació el almacén». Así lo cuenta la dueña."
+ },
+ {
+  "id": "D089",
+  "text": "El ruido hizo huir al gato. Mi hijo lo contó tal cual."
+ },
+ {
+  "id": "D090",
+  "text": "La presión rompió el sello. Es mi conclusión, aunque el acta calle."
+ },
+ {
+  "id": "D091",
+  "text": "El abuelo decía «el río nos quitó la huerta». Y sí, la crecida la destruyó."
+ },
+ {
+  "id": "D092",
+  "text": "«Nos salvó el empate», gritaban. En efecto, ese punto evitó el descenso."
+ },
+ {
+  "id": "D093",
+  "text": "De la versión de Leo me intriga que atribuya su mentira al miedo."
+ },
+ {
+  "id": "D094",
+  "text": "Evito pronunciarme sobre si el cambio de logo redujo la demanda."
+ },
+ {
+  "id": "D095",
+  "text": "La reforma, dicen, «dio vida» al mercado. Desde luego atrajo más clientes."
+ },
+ {
+  "id": "D096",
+  "text": "Con el tiempo me pregunté si mi silencio alimentó el rumor."
+ },
+ {
+  "id": "D097",
+  "text": "La traductora culpa a la rima de la omisión, con toda justicia."
+ },
+ {
+  "id": "D098",
+  "text": "A juicio del director, los cortes hicieron confuso el final."
+ },
+ {
+  "id": "D099",
+  "text": "El agente niega que la cláusula encareciera el contrato."
+ },
+ {
+  "id": "D100",
+  "text": "No fue el viento lo que tumbó la cerca."
+ },
+ {
+  "id": "D101",
+  "text": "Sara relata que el cartel desvió a los visitantes. Falta verificarlo."
+ },
+ {
+  "id": "D102",
+  "text": "La espera nos agotó a todos, como bien apuntó el chófer."
+ },
+ {
+  "id": "D103",
+  "text": "Contra lo que se lee en las memorias, el premio no motivó la mudanza."
+ },
+ {
+  "id": "D104",
+  "text": "Nuestra auditoría confirma la denuncia de que el redondeo infló las cuotas."
+ },
+ {
+  "id": "D105",
+  "text": "«La feria disparó los alquileres» es una descripción acertada."
+ },
+ {
+  "id": "D106",
+  "text": "Tú decías que la rutina nos robaba ideas. Ahora me pregunto si era así."
+ },
+ {
+  "id": "D107",
+  "text": "La frase «el polvo frenó el reloj» aparece dos veces en el inventario."
+ },
+ {
+  "id": "D108",
+  "text": "Firmaría la conclusión del estudio. El filtro no alteró el color."
+ },
+ {
+  "id": "D109",
+  "text": "La derrota no alteró el ánimo del equipo. El capitán fue sincero al respecto."
+ },
+ {
+  "id": "D110",
+  "text": "El perito lo resumió así. «La fatiga quebró el eje»."
+ },
+ {
+  "id": "D111",
+  "text": "Lo comprobamos en el taller. La pintura tapó los poros."
+ },
+ {
+  "id": "D112",
+  "text": "Leí la conclusión del estudio. «El filtro no alteró el color»."
+ },
+ {
+  "id": "D113",
+  "text": "El informe achaca la demora al cambio de turno. Me reservo el juicio."
+ },
+ {
+  "id": "D114",
+  "text": "Dicen que la beca le abrió las puertas del teatro y doy fe de ello."
+ },
+ {
+  "id": "D115",
+  "text": "El jardinero anticipaba que la poda estimularía los brotes."
+ },
+ {
+  "id": "D116",
+  "text": "«La luz atrae a las polillas». En esta casa puedo darlo por cierto."
+ },
+ {
+  "id": "D117",
+  "text": "Mal que le pese al director, los cortes hicieron confuso el final."
+ },
+ {
+  "id": "D118",
+  "text": "La cocinera tenía razón en algo. El vapor ablandaba la corteza."
+ },
+ {
+  "id": "D119",
+  "text": "Dicen que la beca le abrió las puertas del teatro y no sé qué pensar."
+ },
+ {
+  "id": "D120",
+  "text": "Al igual que Nora, tengo mis dudas sobre si el viaje cambió a Luis."
+ },
+ {
+  "id": "D121",
+  "text": "El cuento le quitó el sueño a Pilar. Su hermana exagera solo al hablar de semanas."
+ },
+ {
+  "id": "D122",
+  "text": "Fue el sol, en palabras de Ana, el que «se comió» el rojo del cartel."
+ },
+ {
+  "id": "D123",
+  "text": "¿No fue el viento lo que tumbó la cerca?"
+ },
+ {
+  "id": "D124",
+  "text": "A diferencia de Nora, tengo por seguro que el viaje cambió a Luis."
+ },
+ {
+  "id": "D125",
+  "text": "El abuelo decía «el río nos quitó la huerta». Nadie le pidió que se explicara."
+ },
+ {
+  "id": "D126",
+  "text": "Me consta que el portavoz negó que la sirena provocara la estampida."
+ },
+ {
+  "id": "D127",
+  "text": "¿Enfrió la sombra del toldo el patio como prometía el folleto?"
+ },
+ {
+  "id": "D128",
+  "text": "Rechazo de plano que el cambio de logo haya reducido la demanda."
+ },
+ {
+  "id": "D129",
+  "text": "Según el relato del ciclista, aún sin verificar, el barro atascó la rueda."
+ },
+ {
+  "id": "D130",
+  "text": "Nuestra auditoría recoge la denuncia de que el redondeo infló las cuotas."
+ }
+]

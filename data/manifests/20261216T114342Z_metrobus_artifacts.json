@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-16T11:43:46Z",
+  "source": "metrobus",
+  "snapshot_id": "20261216T114342Z",
+  "snapshot_date": "2026-12-16",
+  "artifacts": [
+    {
+      "artifact": "metrobus_vehicle_map",
+      "source": "metrobus",
+      "snapshot_id": "20261216T114342Z",
+      "snapshot_date": "2026-12-16",
+      "current_path": "data/artifacts/current/metrobus_vehicle_map.html",
+      "snapshot_path": "data/artifacts/history/metrobus_vehicle_map/20261216T114342Z.html"
+    }
+  ]
+}

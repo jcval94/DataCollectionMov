@@ -1,0 +1,19 @@
+{
+  "episode_id": "bob-ross",
+  "module_id": "pca",
+  "question_id": "BR-09",
+  "related_question_id": "BR-07",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "status": "PLAN_ONLY",
+  "charts": [],
+  "planned_charts": [
+    {"chart_id":"BR09-PCA-01","title":"Varianza individual y acumulada, nulo paralelo"},
+    {"chart_id":"BR09-PCA-02","title":"Pesos positivos y negativos"},
+    {"chart_id":"BR09-PCA-03","title":"Plano de scores e inspector"},
+    {"chart_id":"BR09-PCA-04","title":"Episodios extremos y centrales"},
+    {"chart_id":"BR09-PCA-05","title":"Sensibilidad a escala, representación y población"},
+    {"chart_id":"BR09-PCA-06","title":"Cantidad de etiquetas, ceros registrados y estabilidad"}
+  ],
+  "approval": {"hf02":"PENDING","pca":"PLAN_ONLY","evidence_ref":"../../execution_registry.json"},
+  "limitations": ["Sin resultados PCA ni figuras cuantitativas reales; el visor consume evidencia futura revisada.", "No hay ejecución científica, cambio de gate ni imágenes.", "Fixtures sintéticos exclusivamente en tests."]
+}

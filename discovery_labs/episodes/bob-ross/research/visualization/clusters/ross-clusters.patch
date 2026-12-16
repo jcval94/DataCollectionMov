@@ -1,0 +1,1306 @@
+diff --git a/discovery_labs/episodes/bob-ross/research/guide_build.json b/discovery_labs/episodes/bob-ross/research/guide_build.json
+index 322a067..ad2f671 100644
+--- a/discovery_labs/episodes/bob-ross/research/guide_build.json
++++ b/discovery_labs/episodes/bob-ross/research/guide_build.json
+@@ -1,6 +1,6 @@
+ {
+   "version": "V5-integration-draft",
+-  "renderer_sha256": "8c26bd7719bd5278c2a865f9ef9fcb55470753df8c6649ab9ead9790ad555bd3",
++  "renderer_sha256": "608a18f95552021f8d4a248aca14bd44ab4a1d12cff53021817e0e3beb6d916b",
+   "inputs": {
+     "research_guide.v4.html": "c8d24f24b4e8baadc1baaa6f3a0a7eec2368d730a879aed7efb30cea682b41ce",
+     "entry_pack/questions_master.json": "f9e986e34c1c1cb86e3f65b2eefc309387747a508d0a9c526a424c18ed2a28ab",
+@@ -13,7 +13,7 @@
+     "research/visualization/hf-audit/evidence/numerical_checks.json": "13ccbc98a7e949b0a5ffb7d00f7b0eca7e4e95734eed7fd16012f7021f047133",
+     "data/elements-by-episode.csv": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+     "research/visualization/atlas/data/atlas.json": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466",
+-    "research/visualization/integration/build.py": "8c26bd7719bd5278c2a865f9ef9fcb55470753df8c6649ab9ead9790ad555bd3",
++    "research/visualization/integration/build.py": "608a18f95552021f8d4a248aca14bd44ab4a1d12cff53021817e0e3beb6d916b",
+     "human_feedback/HF-01/v01/checkpoint.json": "96f508124c32a74f77730542e70621b6a4cfbbd63186905ddc8531fba4a896c4",
+     "human_feedback/HF-02/v01/checkpoint.json": "c19584ab1c052961009e72cdbb945b978837eff10dbfd6aa0f08452b62db1747",
+     "human_feedback/HF-00/v01/checkpoint.json": "9f2d6438af76e9ef7449c36c6c7a991d0d4e53018aba9b40e6f96f89acd56392"
+@@ -27,8 +27,8 @@
+     "research_guide.html": "822d33e57650b176a0d92a42ccd69998173cba935241ce94029d758c84fc83c0",
+     "research/figures/cluster_sensitivity.svg": "9288831101518dea46c973f1b48a2d7a302cddda67211a2b774a3bc7c7126533",
+     "research/figures/sequence_null.svg": "eb73d85a41f025f49b3831be22940c2a7f07fc5a0d52cc286c1b10676da19bc1",
+-    "research/visualization/integration/cluster_review.html": "1052c5ef32a01934d945be6a625f1afc06ff1da509ea48c5ac816d25ca93ae6f",
+-    "research/visualization/integration/cluster_review_manifest.json": "49c44f504a8b20876d76081ac44774268affaa98631696f47b57ccb4addc2381",
++    "research/visualization/integration/cluster_review.html": "47895e1ecf5f7b0e57b2a2d33db66ccaa86833bbf0d80cb6a5475ff3cf5f4c03",
++    "research/visualization/integration/cluster_review_manifest.json": "d4e54bfe604f6cc8548fbcf573f77440f278f07c2842f91dc8130bf534c449c9",
+     "human_feedback/HF-01/v02/feedback.md": "21c30bd41b20466417c3a05f43a7c384c115856f6a268e4cc734a5ebb76104f2",
+     "human_feedback/HF-01/v02/checkpoint.json": "04f48c9af2e8535385a22589194c7335cf66d19ee274203fe9056823f033b0e4",
+     "human_feedback/HF-01/v02/report.html": "fed10fba90f7f77a46521eff32b6dfb50cb12986fac3195b3b2ea496b2fc7cb7",
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/README.md b/discovery_labs/episodes/bob-ross/research/visualization/clusters/README.md
+new file mode 100644
+index 0000000..83db08c
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/README.md
+@@ -0,0 +1,80 @@
++# Laboratorio de agrupamientos · BR-09
++
++**DRAFT / O1 parcial · HF-02 PENDING · O2 WITHHELD · audiovisual BLOCKED.**
++
++Complemento independiente reconstruido sobre `main` posterior al PR #28,
++commit `14e5be757bc7002c3b1490370df9d0e3e705f93c`. Se solicitó recuperar el
++laboratorio local de la rama `viz/ross-clusters` y su `ross-clusters.patch`;
++no se localizaron sus bytes en GitHub ni en los artefactos accesibles.
++**El parche de este directorio es reconstruido**, no una copia verificada del
++original. Las nueve pruebas reportadas originalmente no se contabilizan aquí.
++
++## Alcance y ruta de lectura
++
++- [HTML](index.html): comparación del silhouette Jaccard O1 y tamaños de todos
++  los grupos para k=2…6. Escalas fijas −1…1 y 0…381, tablas exactas,
++  inspector y CSV/JSON mediante el núcleo compartido ADL. El mayor silhouette
++  archivado corresponde a k=2 (~0.333); no demuestra una tipología artística.
++- [Vista integrada](../integration/cluster_review.html): se conservan aquí
++  perfiles de las doce familias, advertencia de tamaño mínimo, matrices de
++  coasignación y representantes k=4. No se recalculan ni duplican en el complemento.
++- Representantes archivados para las cinco k; únicamente k=4 cuenta con
++  asignaciones por episodio. Las etiquetas numéricas son locales.
++- Tres episodios con 67 ceros; 51 episodios GUEST=0 de perfil exacto único según
++  el soporte calculado previamente por el [atlas](../atlas/index.html) sobre
++  los 403 episodios. No son necesariamente outliers métricos ni cuadros vacíos.
++  El atlas conserva sus filtros, selección e inspector; los enlaces identifican
++  episodios sin copiar el universo completo.
++- [Catálogo](methods.json): k-medoids archivado y tres métodos PLAN_ONLY.
++  Se puede añadir una descripción de método PLAN_ONLY sin modificar el
++  renderizador. No se permiten artefactos/estados medidos adicionales; las
++  comparaciones cuantitativas futuras exigen autorización explícita, protocolo
++  y un adaptador revisado con evidencia y universo común.
++- [HF-02 v02](../../../human_feedback/HF-02/v02/report.html): único destino
++  para los controles O2 históricos de sensibilidad/ARI/LOSO. No se leen,
++  reproducen ni exportan tales valores en el complemento. No se importan
++  resultados del PR #20, no hay nuevos modelos y no se altera el checkpoint.
++
++## Reproducción y pruebas
++
++Desde la raíz del episodio (Python 3.10+; Node.js para las pruebas JS):
++
++```sh
++python research/visualization/clusters/build.py
++python research/visualization/clusters/build.py --check
++python research/visualization/clusters/tests/test_clusters.py
++node --test research/visualization/clusters/tests/configs.test.cjs
++python ../../shared/visualization/validate_manifest.py \
++  --manifest research/visualization/clusters/manifest.json --repo-root ../../..
++python research/render_guide.py
++python research/visualization/integration/test_integration.py
++```
++
++El manifiesto registra SHA-256 de fuentes, código, catálogo y núcleo.
++El generador verifica los hashes previamente archivados en los manifiestos
++de ejecución y de atlas, población, asignaciones k=4 y restricciones de gates;
++falla ante un cambio de autorización en lugar de promover resultados.
++Las pruebas no ejecutan modelos. El HTML es autosuficiente (sin CDN),
++con tablas de respaldo graduables, navegación local e IDs estables.
++
++QA real opcional (Playwright + un Chromium funcional):
++
++```sh
++python research/visualization/clusters/tests/browser_qa.py --chromium /ruta/a/chromium
++```
++
++Validación local: 11 pruebas Python, 2 pruebas Node del complemento; 43 del episodio,
++5 de integración, 2 de configs integradas, QA estático de guía y entry pack.
++La representación estática en PDF permitió inspeccionar texto y tablas de respaldo,
++pero Playwright no pudo arrancar porque falta el ejecutable real de Chromium.
++No activar flags de escritorio/móvil hasta verificar visualmente el navegador.
++La aprobación científica y la actualización del lector son decisiones separadas.
++
++## Archivo de recuperación
++
++`ross-clusters.patch` es el diff reproducible de este complemento y sus enlaces
++de integración respecto de la base citada, incluidas fuentes, HTML generado y
++pruebas. El propio archivo se excluye de su contenido para evitar autorreferencia.
++Puede verificarse mediante `git apply --check` en un checkout limpio de la base;
++no aplicarlo sobre una rama donde ya exista el complemento. No sustituir la
++historia del artefacto original ni los checkpoints previamente archivados.
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/build.py b/discovery_labs/episodes/bob-ross/research/visualization/clusters/build.py
+new file mode 100644
+index 0000000..017af1d
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/build.py
+@@ -0,0 +1,235 @@
++#!/usr/bin/env python3
++"""Build the missing cluster review companion from frozen O1 only.
++
++No fitting, distance calculation, new silhouette, ARI, or O2 ingestion.
++Existing profiles/matrices/atlas/HF are linked, not regenerated here.
++"""
++from __future__ import annotations
++
++import argparse
++import csv
++import hashlib
++import json
++import math
++from collections import Counter
++from pathlib import Path
++import sys
++
++HERE = Path(__file__).resolve().parent
++EPISODE = HERE.parents[2]
++REPO = EPISODE.parents[2]
++RESEARCH = EPISODE / "research"
++CORE = REPO / "discovery_labs/shared/visualization"
++sys.path.insert(0, str(CORE))
++from report_views import assets, escape, figure, scripts
++from validate_manifest import read_json
++
++BASE = "14e5be757bc7002c3b1490370df9d0e3e705f93c"
++RAW_SHA = "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf"
++O1 = RESEARCH / "results/o1_results.json"
++ASSIGNMENTS = RESEARCH / "results/cluster_assignments.csv"
++ATLAS = RESEARCH / "visualization/atlas/data/atlas.json"
++REGISTRY = RESEARCH / "execution_registry.json"
++RUN = RESEARCH / "results/run_manifest.json"
++ATLAS_MANIFEST = RESEARCH / "visualization/atlas/manifest.json"
++CATALOG = HERE / "methods.json"
++ZERO_IDS = {"S09E10", "S15E04", "S26E10"}
++
++
++def require(ok, message):
++    if not ok:
++        raise ValueError(message)
++
++
++def sha(path):
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def repo_ref(path):
++    return "repo:" + path.relative_to(REPO).as_posix()
++
++
++def validate_gate(reg):
++    br = reg["executions"]["BR-09"]
++    require(reg["HF02"] == "PENDING" and reg["approval"] == "PENDING"
++            and reg["audiovisual"] == "BLOCKED"
++            and br["o1_status"] == "EXECUTED_PARTIAL"
++            and br["o2_publication_status"] == "WITHHELD_PENDING_HF02",
++            "Gate changed: review explicit authorization and update design; fail closed.")
++
++
++def validate_catalog(doc):
++    require(set(doc) == {"schema", "methods"} and doc["schema"] == "adl-cluster-method-catalog-1.0",
++            "Invalid methods catalog")
++    fields = {"id", "name", "status", "representation", "metric", "parameters", "comparison", "artifact"}
++    seen = set()
++    for method in doc["methods"]:
++        require(set(method) == fields, "Unknown/missing method field; measured metrics forbidden")
++        require(all(isinstance(method[key], str) and method[key].strip() for key in fields - {"artifact"}),
++                "Method text fields required")
++        require(method["id"] not in seen, "Duplicate method ID")
++        seen.add(method["id"])
++        if method["id"] == "kmedoids":
++            require(method["status"] == "O1_ARCHIVED" and method["artifact"] == "research/results/o1_results.json#/BR-09",
++                    "Only known O1 artifact can be referenced")
++        else:
++            require(method["status"] == "PLAN_ONLY" and method["artifact"] is None,
++                    "New method results blocked until human approval and reviewed adapter")
++    require({"kmedoids", "hierarchical", "bernoulli", "density"} <= seen, "Required methods absent")
++    return doc["methods"]
++
++
++def validate_evidence(o1, atlas, assignments):
++    """Validate a projection of archived data; no statistical estimation."""
++    require(o1["source_sha256"] == RAW_SHA == atlas["datasetHash"], "Raw source mismatch")
++    episodes = atlas["episodes"]
++    require(len(episodes) == 403 and len({r["id"] for r in episodes}) == 403, "Invalid atlas roster")
++    host = {r["id"]: r for r in episodes if r["author"] == "host"}
++    require(len(host) == 381 and not any(r["clusters"] is not None for r in episodes if r["author"] != "host"),
++            "Invalid population or guest assignment")
++    require({r["id"] for r in host.values() if r["zero"]} == ZERO_IDS, "Zero audit mismatch")
++    br = o1["BR-09"]
++    require(br["n"] == 381 and set(br["feature_names"]) == set(atlas["familyDefinitions"]), "Feature/population mismatch")
++    grid = br["k_grid"]
++    require([r["k"] for r in grid] == list(range(2, 7)), "Unexpected archived k grid")
++    for row in grid:
++        k = row["k"]
++        require(type(k) is int and len(row["sizes"]) == len(row["medoids"]) == k
++                and all(type(x) is int and x > 0 for x in row["sizes"]) and sum(row["sizes"]) == 381,
++                "Bad group sizes")
++        require(len(set(row["medoids"])) == k and set(row["medoids"]) <= set(host), "Invalid representatives")
++        sil = row["silhouette_same_jaccard_space"]
++        require(type(sil) in (float, int) and math.isfinite(sil) and -1 <= sil <= 1, "Invalid archived silhouette")
++    by_id = {r["episode"]: r for r in assignments}
++    require(len(assignments) == len(by_id) == 381 and set(by_id) == set(host), "Assignment roster mismatch")
++    k4 = grid[2]
++    require(atlas["cluster"]["medoids"] == k4["medoids"], "k4 representative mismatch")
++    count = Counter()
++    for ident, ep in host.items():
++        a = by_id[ident]
++        g = int(a["jaccard_k4"])
++        require(g in range(4) and int(a["season"]) == ep["season"] and ep["clusters"]["jaccard"] == g,
++                "k4 assignment mismatch")
++        require((a["is_jaccard_medoid"] == "True") == (ident in k4["medoids"]) == ep["clusters"]["medoid"],
++                "k4 representative flag mismatch")
++        require(type(ep["profileSupport"]) is int and 1 <= ep["profileSupport"] <= 403, "Invalid archived support")
++        for key in ("euclidean", "without_tree"):
++            require(ep["clusters"][key] == int(a[key+"_k4"]), "Alternative assignment mismatch")
++        count[g] += 1
++    require([count[i] for i in range(4)] == k4["sizes"], "k4 group sizes mismatch")
++    for g, ident in enumerate(k4["medoids"]):
++        require(host[ident]["clusters"]["jaccard"] == g, "Representative not in archived group")
++    return grid, host
++
++
++def load():
++    validate_gate(read_json(REGISTRY))
++    run = read_json(RUN)
++    require(sha(EPISODE / "data/elements-by-episode.csv") == RAW_SHA == run["source_sha256"], "Dataset hash mismatch")
++    for p in (O1, ASSIGNMENTS):
++        require(sha(p) == run["output_sha256"][p.name], "Frozen result hash mismatch: "+p.name)
++    atlas_manifest = read_json(ATLAS_MANIFEST)
++    require(all(c["dataset_hash"] == sha(ATLAS) for c in atlas_manifest["charts"]), "Atlas hash mismatch")
++    with ASSIGNMENTS.open(encoding="utf-8", newline="") as f:
++        assignments = list(csv.DictReader(f))
++    grid, host = validate_evidence(read_json(O1), read_json(ATLAS), assignments)
++    methods = validate_catalog(read_json(CATALOG))
++    return grid, host, methods
++
++
++def make_configs(grid):
++    # Use the canonical renderer for charts, exact fallback tables, inspector
++    # and export. This module merely selects known fields from archived O1.
++    def chart(ident, title, spec, columns, views, alt):
++        ctx = views[0]["context"]
++        meta = {"chart_id": ident, "title": title, "question_id": "BR-09", "type": spec["type"],
++                "chart_path": "index.html", "data_source": repo_ref(O1), "dataset_hash": sha(O1),
++                "evidence_ref": repo_ref(O1)+"#/BR-09/k_grid", "code_ref": "build.py",
++                **{k:v for k,v in ctx.items() if k != "reference_value"}, "alt_text": alt,
++                "rights_status": "DATA_ONLY", "desktop_checked": False, "mobile_checked": False,
++                "adversarial": True}
++        return {"chart": meta, "spec": spec, "fields": [{"key": k, "label": name} for k, name in columns],
++                "views": views, "inspectorFields": [k for k, _ in columns if k != "id"]}
++    def ctx(den, unit, baseline, uncertainty):
++        return {"population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
++                "n": 381, "denominator": den, "unit": unit, "baseline": baseline,
++                "uncertainty": uncertainty, "reference_value": 0}
++    sil_rows = [{"id": f"k{g['k']}", "label": f"k={g['k']}", "value": g["silhouette_same_jaccard_space"],
++                 "minimum": min(g["sizes"]), "n": sum(g["sizes"])} for g in grid]
++    sil = chart("ross-clusters-o1-silhouette", "¿Qué dice realmente el silhouette archivado?",
++                {"type": "bar", "label": "label", "value": "value", "valueLabel": "Silhouette", "valueDomain": [-1, 1]},
++                [("id", "ID"), ("label", "k"), ("value", "Silhouette"), ("minimum", "Grupo menor"), ("n", "N")],
++                [{"id": "all", "label": "k=2…6 · Jaccard", "context": ctx("381 episodios por configuración", "silhouette (−1 a 1)",
++                 "Cero; solo comparaciones dentro del espacio Jaccard", "Valores O1 exactos archivados, sin IC de reajuste. No criterio de estilo."),
++                  "rows": sil_rows}],
++                "Silhouette compara cohesión y separación en la misma métrica; las cinco configuraciones conservan un grupo de tamaño tres cuyo representante tiene 67 ceros; pertenencia por ID archivada solo para k=4. No elegir un k verdadero por el máximo.")
++    views = []
++    for g in grid:
++        k = g["k"]
++        views.append({"id": f"k{k}", "label": f"k={k}", "context": ctx(f"381 episodios; {k} grupos", "episodios",
++                     "Tamaño 0; suma de grupos 381", "Tamaños y representantes archivados; asignación por ID únicamente k=4."),
++                      "rows": [{"id": f"k{k}-g{i}", "label": f"Grupo local {i}", "value": size, "medoid": m}
++                               for i, (size, m) in enumerate(zip(g["sizes"], g["medoids"]), 1)]})
++    sizes = chart("ross-clusters-o1-group-sizes", "¿Cómo cambia el tamaño de todos los grupos al variar k?",
++                  {"type": "bar", "label": "label", "value": "value", "valueLabel": "Episodios", "valueDomain": [0, 381]},
++                  [("id", "ID"), ("label", "Grupo local"), ("value", "Episodios"), ("medoid", "Representante")],
++                  views, "Misma escala de 0 a 381 al cambiar k. Etiquetas de grupo locales, no una correspondencia entre k; no se inventan pertenencias de k diferentes de 4.")
++    return [sil, sizes]
++
++
++def episode_link(ident, title=None):
++    return f'<a href="../atlas/index.html#observation={escape(ident)}">{escape(ident if title is None else title)}</a>'
++
++
++def build():
++    grid, host, methods = load()
++    configs = make_configs(grid)
++    representatives = []
++    for g in grid:
++        for i, (size, ident) in enumerate(zip(g["sizes"], g["medoids"]), 1):
++            ep = host[ident]
++            representatives.append(f'<tr><td>{g["k"]}</td><td>{i}</td><td>{size}</td><td>{episode_link(ident)}</td><td>{escape(ep["title"])}</td></tr>')
++    # Existing atlas already computes profileSupport across all 403 episodes.
++    # Filter its exact stored values; do not invent an anomaly model or distance.
++    unique = sorted((ep for ep in host.values() if ep["profileSupport"] == 1), key=lambda x: x["id"])
++    rare = "".join(f'<tr><td>{episode_link(ep["id"])}</td><td>{escape(ep["title"])}</td><td>{ep["clusters"]["jaccard"]+1}</td><td>1/403</td></tr>' for ep in unique)
++    zero = "".join(f'<li>{episode_link(ident)} · {escape(host[ident]["title"])}</li>' for ident in sorted(ZERO_IDS))
++    method_table = "".join("<tr>"+ "".join(f"<td>{escape(m[key])}</td>" for key in ("name", "status", "representation", "metric", "parameters", "comparison"))+"</tr>" for m in methods)
++    styles = '''<style>:root{color-scheme:light}body{margin:0;background:#f8f5ee;color:#15323a;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(12px,3vw,32px)}header{margin-bottom:24px}h1,h2,h3{line-height:1.18}a{color:#16586b}nav ul{display:flex;gap:12px;flex-wrap:wrap;list-style:none;padding:0}.notice{padding:12px;background:#f9ebce;border-left:5px solid #9a502f}.panel{background:#fff;border:1px solid #bfcac5;padding:16px;border-radius:8px;margin:20px 0;min-width:0}table{width:100%;border-collapse:collapse}th,td{text-align:left;border-bottom:1px solid #bfcac5;padding:8px;vertical-align:top}.scroll{overflow:auto;max-width:100%}.scroll table{min-width:0;overflow-wrap:anywhere}details{margin:12px 0}summary{cursor:pointer;font-weight:bold}:focus-visible{outline:3px solid #a34b2d;outline-offset:3px}code{overflow-wrap:anywhere}.skip{position:absolute;left:-999px}.skip:focus{position:static}.scroll .method-table{min-width:760px}</style>'''
++    page = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Laboratorio de agrupamientos · Bob Ross</title>{styles}{assets()}</head><body><a class="skip" href="#main">Saltar al contenido</a><main id="main">
++<header><p>AI Discovery Labs · BR-09 · laboratorio complementario</p><h1>¿Cuatro estilos o cuatro decisiones de medición?</h1><p>Ross transformó paisajes en un formato televisivo; el catálogo describe motivos anotados, no las pinturas físicas.</p><p class="notice"><strong>DRAFT · O1 parcial.</strong> Reconstrucción del complemento faltante; no es el parche original recuperado. No se reajusta ningún modelo. HF-02 PENDING, O2 retenida y nuevos métodos PLAN_ONLY.</p><p>El grupo de tres registros con todas las etiquetas en cero exige revisión de datos. Un grupo estadístico no valida un estilo artístico.</p></header>
++<nav aria-label="Explorar laboratorio"><ul><li><a href="#perfiles">Perfiles y cambios</a></li><li><a href="#grid">Tamaños y silhouette</a></li><li><a href="#episodios">Representantes y episodios</a></li><li><a href="#estabilidad">Estabilidad</a></li><li><a href="#metodos">Métodos</a></li></ul></nav>
++<section class="panel" id="perfiles"><h2>Perfiles y matrices existentes</h2><p>Reutiliza el módulo de integración: perfiles con denominador, tamaños k=4 y matrices de coasignación sin alinear nombres. No se duplican cálculos ni visualizaciones.</p><ul><li><a href="../integration/cluster_review.html#cluster-profile">Perfiles de doce familias</a></li><li><a href="../integration/cluster_review.html#cluster-transition-euclidean">Jaccard frente a Euclídea</a></li><li><a href="../integration/cluster_review.html#cluster-transition-without_tree">Jaccard frente a Jaccard sin árbol</a></li><li><a href="../integration/cluster_review.html#ross-o1-k4">Tamaños k=4 y advertencia</a></li></ul><p>La diagonal de las matrices no corresponde a acuerdo alineado; los IDs de grupo son locales.</p></section>
++<section id="grid"><h2>Comparar las cinco configuraciones archivadas</h2><p>El silhouette tiene rango −1 a 1; resume cohesión/separación según la métrica. Un valor superior no prueba que los grupos representen estilos reales. El control del grupo de tres es necesario antes de interpretar cualquier máximo.</p>{figure(configs[0])}{figure(configs[1])}</section>
++<section class="panel" id="episodios"><h2>Representantes y episodios a revisar</h2><p>No hay imágenes; sigue cada ID al inspector compartido del atlas. Los medoids de todas las k son los valores archivados. Los grupos solo conservan asignación por episodio para k=4.</p><details open><summary>Representantes por k</summary><div class="scroll" tabindex="0" aria-label="Tabla representantes"><table><thead><tr><th scope="col">k</th><th scope="col">Grupo local</th><th scope="col">Tamaño</th><th scope="col">EPISODE</th><th scope="col">Título</th></tr></thead><tbody>{''.join(representatives)}</tbody></table></div></details>
++<h3>Ceros registrados (3)</h3><ul>{zero}</ul><p>No equivalen a pinturas vacías ni a valores imputados.</p>
++<details><summary>Perfiles únicos archivados · {len(unique)} episodios GUEST=0</summary><p>Soporte de perfil exacto de 12 familias = 1 entre los 403 episodios, según atlas. Un perfil único no es necesariamente un outlier de distancia ni una pintura visualmente rara.</p><div class="scroll" tabindex="0" aria-label="Perfiles únicos"><table><thead><tr><th scope="col">EPISODE</th><th scope="col">Título</th><th scope="col">Grupo Jaccard k=4</th><th scope="col">Soporte</th></tr></thead><tbody>{rare}</tbody></table></div></details><p><a href="../atlas/index.html">Explorar los 381 anfitriones en el atlas</a> (filtro autoría GUEST=0; soporte de perfil exacto, métrica, grupo y selección persistente). El atlas incluye además los 22 invitados sin asignación.</p></section>
++<section class="panel" id="estabilidad"><h2>Estabilidad y perturbaciones: revisión humana pendiente</h2><p>Silhouette, acuerdo entre particiones (ARI) y estabilidad al omitir temporadas responden preguntas diferentes. Las cifras históricas de matching, remuestreo, representación, omisión de temporada y comparación excluyendo ceros están <strong>retenidas</strong>. No se copian en este HTML, su JSON ni sus exportaciones.</p><p><a href="../../../human_feedback/HF-02/v02/report.html">Consultar HF-02 v02 · DRAFT/PENDING</a> para los controles históricos; no es aprobación. La repetición de modelos con otras semillas/algoritmos permanece sin ejecutar.</p></section>
++<section class="panel" id="metodos"><h2>Comparación extensible de mecanismos</h2><p>Catálogo de métodos, no selector de métricas simuladas. No se admite una salida cuantitativa de métodos no aprobados.</p><div class="scroll" tabindex="0" aria-label="Comparación de métodos"><table class="method-table"><thead><tr><th scope="col">Método</th><th scope="col">Estado</th><th scope="col">Representación</th><th scope="col">Métrica</th><th scope="col">Parámetros</th><th scope="col">Comparabilidad</th></tr></thead><tbody>{method_table}</tbody></table></div><p>Para avanzar: aprobación explícita, bundle revisado con IDs exactos, n/ruido, representación, métrica, semillas, asignaciones y código; comparación sobre universo compatible. Este build rechaza estados distintos de PLAN_ONLY para métodos adicionales.</p></section>
++<section class="panel" id="evidencia"><h2>Procedencia y límites</h2><p><a href="../../results/o1_results.json">O1 archivada</a> · <a href="../../results/cluster_assignments.csv">Asignaciones k=4</a> · <a href="../atlas/data/atlas.json">Datos de atlas</a> · <a href="manifest.json">Manifiesto</a> · <a href="methods.json">Catálogo</a> · <a href="../../../research_guide.html">Guía científica</a> · <a href="README.md">Reproducción</a>.</p><p>Snapshot original CC BY 4.0 (Walt Hickey/FiveThirtyEight), solo datos. SHA-256 <code>{RAW_SHA}</code>. QA real de navegador pendiente; no se afirma aprobación científica ni visualización de arte protegido.</p></section></main>{scripts(configs)}</body></html>\n'''
++    manifest = {"episode_id": "bob-ross", "module_id": "clusters", "source_commit": BASE, "status": "DRAFT",
++                "charts": [c["chart"] for c in configs],
++                "limitations": ["Reconstrucción: no se recuperó el parche original.",
++                                "No nuevos ajustes, O2 retenida; solo vínculo a HF-02 v02.",
++                                "Asignaciones por episodio solo k=4; perfiles exactos provienen del atlas.",
++                                "QA de navegador pendiente; sin imágenes."],
++                "inputs": {repo_ref(p): sha(p) for p in (O1, ASSIGNMENTS, ATLAS, REGISTRY, RUN, ATLAS_MANIFEST,
++                                                         CATALOG, HERE/"build.py", CORE/"report_views.py", CORE/"adl-visual.js", CORE/"adl-visual.css")}}
++    return {"index.html": page, "manifest.json": json.dumps(manifest, ensure_ascii=False, indent=2, allow_nan=False)+"\n"}
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--check", action="store_true", help="compare generated results without writing")
++    args = parser.parse_args()
++    for name, content in build().items():
++        p = HERE / name
++        if args.check:
++            require(p.read_text(encoding="utf-8") == content, "Stale output: "+name)
++        else:
++            p.write_text(content, encoding="utf-8")
++    print("PASS clusters companion: archived O1, no O2 quantities or new fits")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html b/discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html
+new file mode 100644
+index 0000000..34cc001
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html
+@@ -0,0 +1,489 @@
++<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Laboratorio de agrupamientos · Bob Ross</title><style>:root{color-scheme:light}body{margin:0;background:#f8f5ee;color:#15323a;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(12px,3vw,32px)}header{margin-bottom:24px}h1,h2,h3{line-height:1.18}a{color:#16586b}nav ul{display:flex;gap:12px;flex-wrap:wrap;list-style:none;padding:0}.notice{padding:12px;background:#f9ebce;border-left:5px solid #9a502f}.panel{background:#fff;border:1px solid #bfcac5;padding:16px;border-radius:8px;margin:20px 0;min-width:0}table{width:100%;border-collapse:collapse}th,td{text-align:left;border-bottom:1px solid #bfcac5;padding:8px;vertical-align:top}.scroll{overflow:auto;max-width:100%}.scroll table{min-width:0;overflow-wrap:anywhere}details{margin:12px 0}summary{cursor:pointer;font-weight:bold}:focus-visible{outline:3px solid #a34b2d;outline-offset:3px}code{overflow-wrap:anywhere}.skip{position:absolute;left:-999px}.skip:focus{position:static}.scroll .method-table{min-width:760px}</style><style>/* Scoped styles, no global selectors or external fonts. */
++.adl-visual { --adl-ink: #18343a; --adl-muted: #43575c; --adl-line: #cad5d7; --adl-teal: #155f68; --adl-red:#a63f27; font: 15px/1.5 system-ui, sans-serif; color:var(--adl-ink); max-width:100%; min-width:0; box-sizing:border-box; border:1px solid var(--adl-line); padding:clamp(10px,2vw,22px); border-radius:12px; background:#fff; }
++.adl-visual *, .adl-visual *::before, .adl-visual *::after {box-sizing:border-box}
++.adl-visual h2 {font-size:clamp(18px,2.3vw,24px); line-height:1.25; margin:0 0 .25rem}
++.adl-visual h3 {font-size:16px; margin:0 0 .5rem}
++.adl-visual .adl-qid,.adl-visual .adl-status {color:var(--adl-muted); margin:.3rem 0 .8rem}
++.adl-visual .adl-toolbar {display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:1rem 0}
++.adl-visual button,.adl-visual select {font:inherit; background:#fff; border:1px solid #597379; padding:8px 12px; min-height:44px; max-width:100%; color:var(--adl-ink); border-radius:6px; cursor:pointer}
++.adl-visual button:disabled {opacity:.55;cursor:default}
++.adl-visual button:focus-visible,.adl-visual select:focus-visible,.adl-visual summary:focus-visible,.adl-visual [tabindex]:focus-visible {outline:3px solid #925819;outline-offset:3px}
++.adl-visual dl {display:grid; grid-template-columns:minmax(80px,auto) minmax(0,1fr); gap:4px 12px; margin:.5rem 0}
++.adl-visual dt {font-weight:650;color:var(--adl-muted)}
++.adl-visual dd {margin:0; overflow-wrap:anywhere}
++.adl-visual .adl-context {border-top:1px solid var(--adl-line); border-bottom:1px solid var(--adl-line); padding:12px 0; font-size:14px}
++.adl-visual .adl-chartbox,.adl-visual .adl-tablebox {overflow:auto; max-width:100%; min-width:0; padding:2px}
++.adl-visual .adl-svg {display:block; max-width:none; font:12px system-ui,sans-serif; fill:var(--adl-ink)}
++.adl-visual .adl-axis {stroke:#597379;stroke-width:1}
++.adl-visual .adl-grid {stroke:#e3e9ea;stroke-width:1}
++.adl-visual .adl-reference {stroke:#8b5d19;stroke-dasharray:6 4;stroke-width:2}
++.adl-visual .adl-tick {font-size:11px}
++.adl-visual .adl-label,.adl-visual .adl-axis-label {font-size:12px;fill:#18343a}
++.adl-visual .adl-axis-label {font-weight:650}
++.adl-visual .adl-point,.adl-visual .adl-bar {fill:var(--adl-teal)}
++.adl-visual .adl-negative {fill:var(--adl-red)}
++.adl-visual .adl-interval,.adl-visual .adl-series {stroke:var(--adl-teal);stroke-width:2}
++.adl-visual .adl-mark {cursor:pointer}
++.adl-visual .adl-mark[aria-pressed="true"] .adl-hit,.adl-visual .adl-mark:focus .adl-hit {stroke:#925819;stroke-width:2}
++.adl-visual .adl-missing {fill:#43575c;font-style:italic}
++.adl-visual .adl-empty {background:#f2f5f5;padding:12px;border-radius:6px}
++.adl-visual .adl-inspector {border:1px solid var(--adl-line);border-left:4px solid var(--adl-teal);padding:12px;margin:12px 0; background:#f5f8f7;border-radius:6px}
++.adl-visual details {margin-top:8px;border-top:1px solid var(--adl-line);padding-top:10px}
++.adl-visual summary {font-weight:650;cursor:pointer;min-height:40px;padding:8px 0}
++.adl-visual table {border-collapse:collapse;min-width:100%;font-size:13px}
++.adl-visual th,.adl-visual td {text-align:left;padding:8px 12px;border-bottom:1px solid var(--adl-line);vertical-align:top}
++.adl-visual th {background:#edf3f3;white-space:nowrap}
++.adl-visual td button {min-height:40px;padding:4px 8px}
++@media(max-width:550px){.adl-visual dl{grid-template-columns:minmax(70px,100px) minmax(0,1fr)}.adl-visual .adl-toolbar{align-items:flex-start}.adl-visual .adl-toolbar label{flex-basis:100%}}
++
++.report-figure {margin:24px 0;padding:12px;border:1px solid #bccbc6;border-radius:10px;background:#fff;min-width:0}
++.report-figure figcaption h3 {margin-top:0}.report-figure .adl-visual button,.report-figure .adl-visual select {width:auto}
++.report-figure table {min-width:0}.report-figure [hidden] {display:none!important}.report-figure .scroll {overflow:auto}
++.report-figure [data-adl-fallback] td {overflow-wrap:anywhere}
++</style></head><body><a class="skip" href="#main">Saltar al contenido</a><main id="main">
++<header><p>AI Discovery Labs · BR-09 · laboratorio complementario</p><h1>¿Cuatro estilos o cuatro decisiones de medición?</h1><p>Ross transformó paisajes en un formato televisivo; el catálogo describe motivos anotados, no las pinturas físicas.</p><p class="notice"><strong>DRAFT · O1 parcial.</strong> Reconstrucción del complemento faltante; no es el parche original recuperado. No se reajusta ningún modelo. HF-02 PENDING, O2 retenida y nuevos métodos PLAN_ONLY.</p><p>El grupo de tres registros con todas las etiquetas en cero exige revisión de datos. Un grupo estadístico no valida un estilo artístico.</p></header>
++<nav aria-label="Explorar laboratorio"><ul><li><a href="#perfiles">Perfiles y cambios</a></li><li><a href="#grid">Tamaños y silhouette</a></li><li><a href="#episodios">Representantes y episodios</a></li><li><a href="#estabilidad">Estabilidad</a></li><li><a href="#metodos">Métodos</a></li></ul></nav>
++<section class="panel" id="perfiles"><h2>Perfiles y matrices existentes</h2><p>Reutiliza el módulo de integración: perfiles con denominador, tamaños k=4 y matrices de coasignación sin alinear nombres. No se duplican cálculos ni visualizaciones.</p><ul><li><a href="../integration/cluster_review.html#cluster-profile">Perfiles de doce familias</a></li><li><a href="../integration/cluster_review.html#cluster-transition-euclidean">Jaccard frente a Euclídea</a></li><li><a href="../integration/cluster_review.html#cluster-transition-without_tree">Jaccard frente a Jaccard sin árbol</a></li><li><a href="../integration/cluster_review.html#ross-o1-k4">Tamaños k=4 y advertencia</a></li></ul><p>La diagonal de las matrices no corresponde a acuerdo alineado; los IDs de grupo son locales.</p></section>
++<section id="grid"><h2>Comparar las cinco configuraciones archivadas</h2><p>El silhouette tiene rango −1 a 1; resume cohesión/separación según la métrica. Un valor superior no prueba que los grupos representen estilos reales. El control del grupo de tres es necesario antes de interpretar cualquier máximo.</p><figure class="report-figure" id="ross-clusters-o1-silhouette"><figcaption><h3>¿Qué dice realmente el silhouette archivado?</h3><p>Silhouette compara cohesión y separación en la misma métrica; las cinco configuraciones conservan un grupo de tamaño tres cuyo representante tiene 67 ceros; pertenencia por ID archivada solo para k=4. No elegir un k verdadero por el máximo. </p></figcaption><div data-adl-mount="ross-clusters-o1-silhouette"></div><div data-adl-fallback="ross-clusters-o1-silhouette"><p><strong>k=2…6 · Jaccard</strong> · n=381 · 381 episodios por configuración · silhouette (−1 a 1) · Cero; solo comparaciones dentro del espacio Jaccard · Valores O1 exactos archivados, sin IC de reajuste. No criterio de estilo.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">k</th><th scope="col">Silhouette</th><th scope="col">Grupo menor</th><th scope="col">N</th></tr></thead><tbody><tr><td>k2</td><td>k=2</td><td>0.3334267842956412</td><td>3</td><td>381</td></tr><tr><td>k3</td><td>k=3</td><td>0.2220209265297543</td><td>3</td><td>381</td></tr><tr><td>k4</td><td>k=4</td><td>0.2768834778390344</td><td>3</td><td>381</td></tr><tr><td>k5</td><td>k=5</td><td>0.26386267149499687</td><td>3</td><td>381</td></tr><tr><td>k6</td><td>k=6</td><td>0.2472748936570713</td><td>3</td><td>381</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-clusters-o1-group-sizes"><figcaption><h3>¿Cómo cambia el tamaño de todos los grupos al variar k?</h3><p>Misma escala de 0 a 381 al cambiar k. Etiquetas de grupo locales, no una correspondencia entre k; no se inventan pertenencias de k diferentes de 4. </p></figcaption><div data-adl-mount="ross-clusters-o1-group-sizes"></div><div data-adl-fallback="ross-clusters-o1-group-sizes"><p><strong>k=2</strong> · n=381 · 381 episodios; 2 grupos · episodios · Tamaño 0; suma de grupos 381 · Tamaños y representantes archivados; asignación por ID únicamente k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo local</th><th scope="col">Episodios</th><th scope="col">Representante</th></tr></thead><tbody><tr><td>k2-g1</td><td>Grupo local 1</td><td>378</td><td>S01E04</td></tr><tr><td>k2-g2</td><td>Grupo local 2</td><td>3</td><td>S09E10</td></tr></tbody></table></div><p><strong>k=3</strong> · n=381 · 381 episodios; 3 grupos · episodios · Tamaño 0; suma de grupos 381 · Tamaños y representantes archivados; asignación por ID únicamente k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo local</th><th scope="col">Episodios</th><th scope="col">Representante</th></tr></thead><tbody><tr><td>k3-g1</td><td>Grupo local 1</td><td>204</td><td>S01E04</td></tr><tr><td>k3-g2</td><td>Grupo local 2</td><td>174</td><td>S25E09</td></tr><tr><td>k3-g3</td><td>Grupo local 3</td><td>3</td><td>S09E10</td></tr></tbody></table></div><p><strong>k=4</strong> · n=381 · 381 episodios; 4 grupos · episodios · Tamaño 0; suma de grupos 381 · Tamaños y representantes archivados; asignación por ID únicamente k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo local</th><th scope="col">Episodios</th><th scope="col">Representante</th></tr></thead><tbody><tr><td>k4-g1</td><td>Grupo local 1</td><td>236</td><td>S01E04</td></tr><tr><td>k4-g2</td><td>Grupo local 2</td><td>106</td><td>S01E01</td></tr><tr><td>k4-g3</td><td>Grupo local 3</td><td>36</td><td>S09E02</td></tr><tr><td>k4-g4</td><td>Grupo local 4</td><td>3</td><td>S09E10</td></tr></tbody></table></div><p><strong>k=5</strong> · n=381 · 381 episodios; 5 grupos · episodios · Tamaño 0; suma de grupos 381 · Tamaños y representantes archivados; asignación por ID únicamente k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo local</th><th scope="col">Episodios</th><th scope="col">Representante</th></tr></thead><tbody><tr><td>k5-g1</td><td>Grupo local 1</td><td>236</td><td>S01E04</td></tr><tr><td>k5-g2</td><td>Grupo local 2</td><td>106</td><td>S01E01</td></tr><tr><td>k5-g3</td><td>Grupo local 3</td><td>22</td><td>S09E02</td></tr><tr><td>k5-g4</td><td>Grupo local 4</td><td>14</td><td>S01E09</td></tr><tr><td>k5-g5</td><td>Grupo local 5</td><td>3</td><td>S09E10</td></tr></tbody></table></div><p><strong>k=6</strong> · n=381 · 381 episodios; 6 grupos · episodios · Tamaño 0; suma de grupos 381 · Tamaños y representantes archivados; asignación por ID únicamente k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo local</th><th scope="col">Episodios</th><th scope="col">Representante</th></tr></thead><tbody><tr><td>k6-g1</td><td>Grupo local 1</td><td>209</td><td>S01E04</td></tr><tr><td>k6-g2</td><td>Grupo local 2</td><td>79</td><td>S01E01</td></tr><tr><td>k6-g3</td><td>Grupo local 3</td><td>54</td><td>S15E10</td></tr><tr><td>k6-g4</td><td>Grupo local 4</td><td>22</td><td>S09E02</td></tr><tr><td>k6-g5</td><td>Grupo local 5</td><td>14</td><td>S01E09</td></tr><tr><td>k6-g6</td><td>Grupo local 6</td><td>3</td><td>S09E10</td></tr></tbody></table></div></div></figure></section>
++<section class="panel" id="episodios"><h2>Representantes y episodios a revisar</h2><p>No hay imágenes; sigue cada ID al inspector compartido del atlas. Los medoids de todas las k son los valores archivados. Los grupos solo conservan asignación por episodio para k=4.</p><details open><summary>Representantes por k</summary><div class="scroll" tabindex="0" aria-label="Tabla representantes"><table><thead><tr><th scope="col">k</th><th scope="col">Grupo local</th><th scope="col">Tamaño</th><th scope="col">EPISODE</th><th scope="col">Título</th></tr></thead><tbody><tr><td>2</td><td>1</td><td>378</td><td><a href="../atlas/index.html#observation=S01E04">S01E04</a></td><td>WINTER MIST</td></tr><tr><td>2</td><td>2</td><td>3</td><td><a href="../atlas/index.html#observation=S09E10">S09E10</a></td><td>COUNTRY CHARM</td></tr><tr><td>3</td><td>1</td><td>204</td><td><a href="../atlas/index.html#observation=S01E04">S01E04</a></td><td>WINTER MIST</td></tr><tr><td>3</td><td>2</td><td>174</td><td><a href="../atlas/index.html#observation=S25E09">S25E09</a></td><td>DOWNSTREAM VIEW</td></tr><tr><td>3</td><td>3</td><td>3</td><td><a href="../atlas/index.html#observation=S09E10">S09E10</a></td><td>COUNTRY CHARM</td></tr><tr><td>4</td><td>1</td><td>236</td><td><a href="../atlas/index.html#observation=S01E04">S01E04</a></td><td>WINTER MIST</td></tr><tr><td>4</td><td>2</td><td>106</td><td><a href="../atlas/index.html#observation=S01E01">S01E01</a></td><td>A WALK IN THE WOODS</td></tr><tr><td>4</td><td>3</td><td>36</td><td><a href="../atlas/index.html#observation=S09E02">S09E02</a></td><td>SURF&#x27;S UP</td></tr><tr><td>4</td><td>4</td><td>3</td><td><a href="../atlas/index.html#observation=S09E10">S09E10</a></td><td>COUNTRY CHARM</td></tr><tr><td>5</td><td>1</td><td>236</td><td><a href="../atlas/index.html#observation=S01E04">S01E04</a></td><td>WINTER MIST</td></tr><tr><td>5</td><td>2</td><td>106</td><td><a href="../atlas/index.html#observation=S01E01">S01E01</a></td><td>A WALK IN THE WOODS</td></tr><tr><td>5</td><td>3</td><td>22</td><td><a href="../atlas/index.html#observation=S09E02">S09E02</a></td><td>SURF&#x27;S UP</td></tr><tr><td>5</td><td>4</td><td>14</td><td><a href="../atlas/index.html#observation=S01E09">S01E09</a></td><td>SEASCAPE</td></tr><tr><td>5</td><td>5</td><td>3</td><td><a href="../atlas/index.html#observation=S09E10">S09E10</a></td><td>COUNTRY CHARM</td></tr><tr><td>6</td><td>1</td><td>209</td><td><a href="../atlas/index.html#observation=S01E04">S01E04</a></td><td>WINTER MIST</td></tr><tr><td>6</td><td>2</td><td>79</td><td><a href="../atlas/index.html#observation=S01E01">S01E01</a></td><td>A WALK IN THE WOODS</td></tr><tr><td>6</td><td>3</td><td>54</td><td><a href="../atlas/index.html#observation=S15E10">S15E10</a></td><td>FOREST DAWN OVAL</td></tr><tr><td>6</td><td>4</td><td>22</td><td><a href="../atlas/index.html#observation=S09E02">S09E02</a></td><td>SURF&#x27;S UP</td></tr><tr><td>6</td><td>5</td><td>14</td><td><a href="../atlas/index.html#observation=S01E09">S01E09</a></td><td>SEASCAPE</td></tr><tr><td>6</td><td>6</td><td>3</td><td><a href="../atlas/index.html#observation=S09E10">S09E10</a></td><td>COUNTRY CHARM</td></tr></tbody></table></div></details>
++<h3>Ceros registrados (3)</h3><ul><li><a href="../atlas/index.html#observation=S09E10">S09E10</a> · COUNTRY CHARM</li><li><a href="../atlas/index.html#observation=S15E04">S15E04</a> · PEACEFUL REFLECTIONS</li><li><a href="../atlas/index.html#observation=S26E10">S26E10</a> · PURPLE MOUNTAIN RANGE</li></ul><p>No equivalen a pinturas vacías ni a valores imputados.</p>
++<details><summary>Perfiles únicos archivados · 51 episodios GUEST=0</summary><p>Soporte de perfil exacto de 12 familias = 1 entre los 403 episodios, según atlas. Un perfil único no es necesariamente un outlier de distancia ni una pintura visualmente rara.</p><div class="scroll" tabindex="0" aria-label="Perfiles únicos"><table><thead><tr><th scope="col">EPISODE</th><th scope="col">Título</th><th scope="col">Grupo Jaccard k=4</th><th scope="col">Soporte</th></tr></thead><tbody><tr><td><a href="../atlas/index.html#observation=S01E03">S01E03</a></td><td>EBONY SUNSET</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S02E03">S02E03</a></td><td>EBONY SEA</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S02E09">S02E09</a></td><td>BLACK &amp; WHITE SEASCAPE</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S02E12">S02E12</a></td><td>MOUNTAIN WATERFALL</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S03E02">S03E02</a></td><td>BLUE MOON</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S03E08">S03E08</a></td><td>NIGHT LIGHT</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S06E09">S06E09</a></td><td>HIGH CHATEAU</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S06E10">S06E10</a></td><td>COUNTRY LIFE</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S07E03">S07E03</a></td><td>EVERGREENS AT SUNSET</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S07E06">S07E06</a></td><td>MISTY WATERFALL</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S08E10">S08E10</a></td><td>CACTUS AT SUNSET</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S09E05">S09E05</a></td><td>WINTER OVAL</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S09E07">S09E07</a></td><td>FOREST HILLS</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S09E08">S09E08</a></td><td>LITTLE HOUSE BY-THE-ROAD</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S09E12">S09E12</a></td><td>MOUNTAIN-BY-THE-SEA</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S10E13">S10E13</a></td><td>LAKESIDE CABIN</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S11E03">S11E03</a></td><td>DAISY DELIGHT</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S11E04">S11E04</a></td><td>HIDDEN STREAM</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S11E11">S11E11</a></td><td>GOLDEN GLOW</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S12E06">S12E06</a></td><td>STEEP MOUNTAINS</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S12E12">S12E12</a></td><td>MOUNTAIN IN AN OVAL</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S14E08">S14E08</a></td><td>ON A CLEAR DAY</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S15E01">S15E01</a></td><td>SPLENDOR OF WINTER</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S16E12">S16E12</a></td><td>MIGHTY MOUNTAIN LAKE</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S17E06">S17E06</a></td><td>A MILD WINTER&#x27;S DAY</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S17E10">S17E10</a></td><td>OLD COUNTRY MILL</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S18E13">S18E13</a></td><td>RIPPLING WATERS</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S19E07">S19E07</a></td><td>COVERED BRIDGE OVAL</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S19E11">S19E11</a></td><td>WINTER&#x27;S ELEGANCE</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S21E04">S21E04</a></td><td>SERENITY</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S21E07">S21E07</a></td><td>WILDERNESS CABIN</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S21E08">S21E08</a></td><td>BY THE SEA</td><td>3</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S22E01">S22E01</a></td><td>AUTUMN IMAGES</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S22E02">S22E02</a></td><td>HINT OF SPRINGTIME</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S22E03">S22E03</a></td><td>AROUND THE BEND</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S23E04">S23E04</a></td><td>REFLECTIONS OF GOLD</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S23E08">S23E08</a></td><td>VALLEY WATERFALL</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S23E09">S23E09</a></td><td>TOWARD DAY&#x27;S END</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S25E04">S25E04</a></td><td>SPLASHES OF AUTUMN</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S25E06">S25E06</a></td><td>ORIENTAL FALLS</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S25E11">S25E11</a></td><td>FISHERMAN&#x27;S PARADISE</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S26E04">S26E04</a></td><td>LAKE IN THE VALLEY</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S26E05">S26E05</a></td><td>TRACE OF SPRING</td><td>2</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S27E03">S27E03</a></td><td>RUSTIC WINTER WOODS</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S27E04">S27E04</a></td><td>WILDERNESS FALLS</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S27E07">S27E07</a></td><td>SPECTACULAR VIEW</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S27E13">S27E13</a></td><td>GOLDEN GLOW OF MORNING</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S29E04">S29E04</a></td><td>LIGHT AT THE SUMMIT</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S29E06">S29E06</a></td><td>MOUNTAIN LAKE FALLS</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S31E09">S31E09</a></td><td>EVERGREEN VALLEY</td><td>1</td><td>1/403</td></tr><tr><td><a href="../atlas/index.html#observation=S31E10">S31E10</a></td><td>BALMY BEACH</td><td>3</td><td>1/403</td></tr></tbody></table></div></details><p><a href="../atlas/index.html">Explorar los 381 anfitriones en el atlas</a> (filtro autoría GUEST=0; soporte de perfil exacto, métrica, grupo y selección persistente). El atlas incluye además los 22 invitados sin asignación.</p></section>
++<section class="panel" id="estabilidad"><h2>Estabilidad y perturbaciones: revisión humana pendiente</h2><p>Silhouette, acuerdo entre particiones (ARI) y estabilidad al omitir temporadas responden preguntas diferentes. Las cifras históricas de matching, remuestreo, representación, omisión de temporada y comparación excluyendo ceros están <strong>retenidas</strong>. No se copian en este HTML, su JSON ni sus exportaciones.</p><p><a href="../../../human_feedback/HF-02/v02/report.html">Consultar HF-02 v02 · DRAFT/PENDING</a> para los controles históricos; no es aprobación. La repetición de modelos con otras semillas/algoritmos permanece sin ejecutar.</p></section>
++<section class="panel" id="metodos"><h2>Comparación extensible de mecanismos</h2><p>Catálogo de métodos, no selector de métricas simuladas. No se admite una salida cuantitativa de métodos no aprobados.</p><div class="scroll" tabindex="0" aria-label="Comparación de métodos"><table class="method-table"><thead><tr><th scope="col">Método</th><th scope="col">Estado</th><th scope="col">Representación</th><th scope="col">Métrica</th><th scope="col">Parámetros</th><th scope="col">Comparabilidad</th></tr></thead><tbody><tr><td>K-medoids</td><td>O1_ARCHIVED</td><td>12 familias binarias; GUEST=0; incluye tres filas de ceros</td><td>Jaccard</td><td>k=2…6 archivadas; pertenencia por ID disponible solo para k=4</td><td>Silhouette dentro del mismo espacio Jaccard; tamaños, representación y estabilidad son preguntas distintas.</td></tr><tr><td>Agrupamiento jerárquico</td><td>PLAN_ONLY</td><td>12 familias y sensibilidad de representación, universo y ceros acordados previamente</td><td>Distancia Jaccard, enlaces promedio/completo propuestos</td><td>Definir cortes de dendrograma y reglas de empate antes de ejecutar</td><td>Comparar sobre mismos IDs; silhouette en espacio común y matriz de coasignación; no comparar geometrías distintas.</td></tr><tr><td>Clases latentes Bernoulli</td><td>PLAN_ONLY</td><td>Indicadores binarios no redundantes; declarar dependencias de la ontología</td><td>Verosimilitud Bernoulli y asignación/probabilidad posterior</td><td>Número de clases, inicializaciones, regularización y criterio OOS pendientes de aprobación</td><td>Evaluar log-verosimilitud fuera de muestra y estabilidad; explicitar incertidumbre de pertenencia; no equiparar log-score a silhouette.</td></tr><tr><td>Agrupamiento por densidad</td><td>PLAN_ONLY</td><td>Misma población y matriz de distancias preespecificadas</td><td>DBSCAN sobre Jaccard propuesto</td><td>eps y min_samples pendientes; reportar ruido, cobertura y n efectivo</td><td>ARI/coasignación sobre IDs comunes con política explícita de ruido; no ocultar no asignados ni seleccionar por una métrica favorable.</td></tr></tbody></table></div><p>Para avanzar: aprobación explícita, bundle revisado con IDs exactos, n/ruido, representación, métrica, semillas, asignaciones y código; comparación sobre universo compatible. Este build rechaza estados distintos de PLAN_ONLY para métodos adicionales.</p></section>
++<section class="panel" id="evidencia"><h2>Procedencia y límites</h2><p><a href="../../results/o1_results.json">O1 archivada</a> · <a href="../../results/cluster_assignments.csv">Asignaciones k=4</a> · <a href="../atlas/data/atlas.json">Datos de atlas</a> · <a href="manifest.json">Manifiesto</a> · <a href="methods.json">Catálogo</a> · <a href="../../../research_guide.html">Guía científica</a> · <a href="README.md">Reproducción</a>.</p><p>Snapshot original CC BY 4.0 (Walt Hickey/FiveThirtyEight), solo datos. SHA-256 <code>42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf</code>. QA real de navegador pendiente; no se afirma aprobación científica ni visualización de arte protegido.</p></section></main><script type="application/json" id="adl-report-charts">[{"chart":{"chart_id":"ross-clusters-o1-silhouette","title":"¿Qué dice realmente el silhouette archivado?","question_id":"BR-09","type":"bar","chart_path":"index.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid","code_ref":"build.py","population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios por configuración","unit":"silhouette (−1 a 1)","baseline":"Cero; solo comparaciones dentro del espacio Jaccard","uncertainty":"Valores O1 exactos archivados, sin IC de reajuste. No criterio de estilo.","alt_text":"Silhouette compara cohesión y separación en la misma métrica; las cinco configuraciones conservan un grupo de tamaño tres cuyo representante tiene 67 ceros; pertenencia por ID archivada solo para k=4. No elegir un k verdadero por el máximo.","rights_status":"DATA_ONLY","desktop_checked":false,"mobile_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Silhouette","valueDomain":[-1,1]},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"k"},{"key":"value","label":"Silhouette"},{"key":"minimum","label":"Grupo menor"},{"key":"n","label":"N"}],"views":[{"id":"all","label":"k=2…6 · Jaccard","context":{"population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios por configuración","unit":"silhouette (−1 a 1)","baseline":"Cero; solo comparaciones dentro del espacio Jaccard","uncertainty":"Valores O1 exactos archivados, sin IC de reajuste. No criterio de estilo.","reference_value":0},"rows":[{"id":"k2","label":"k=2","value":0.3334267842956412,"minimum":3,"n":381},{"id":"k3","label":"k=3","value":0.2220209265297543,"minimum":3,"n":381},{"id":"k4","label":"k=4","value":0.2768834778390344,"minimum":3,"n":381},{"id":"k5","label":"k=5","value":0.26386267149499687,"minimum":3,"n":381},{"id":"k6","label":"k=6","value":0.2472748936570713,"minimum":3,"n":381}]}],"inspectorFields":["label","value","minimum","n"]},{"chart":{"chart_id":"ross-clusters-o1-group-sizes","title":"¿Cómo cambia el tamaño de todos los grupos al variar k?","question_id":"BR-09","type":"bar","chart_path":"index.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid","code_ref":"build.py","population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios; 2 grupos","unit":"episodios","baseline":"Tamaño 0; suma de grupos 381","uncertainty":"Tamaños y representantes archivados; asignación por ID únicamente k=4.","alt_text":"Misma escala de 0 a 381 al cambiar k. Etiquetas de grupo locales, no una correspondencia entre k; no se inventan pertenencias de k diferentes de 4.","rights_status":"DATA_ONLY","desktop_checked":false,"mobile_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Episodios","valueDomain":[0,381]},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Grupo local"},{"key":"value","label":"Episodios"},{"key":"medoid","label":"Representante"}],"views":[{"id":"k2","label":"k=2","context":{"population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios; 2 grupos","unit":"episodios","baseline":"Tamaño 0; suma de grupos 381","uncertainty":"Tamaños y representantes archivados; asignación por ID únicamente k=4.","reference_value":0},"rows":[{"id":"k2-g1","label":"Grupo local 1","value":378,"medoid":"S01E04"},{"id":"k2-g2","label":"Grupo local 2","value":3,"medoid":"S09E10"}]},{"id":"k3","label":"k=3","context":{"population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios; 3 grupos","unit":"episodios","baseline":"Tamaño 0; suma de grupos 381","uncertainty":"Tamaños y representantes archivados; asignación por ID únicamente k=4.","reference_value":0},"rows":[{"id":"k3-g1","label":"Grupo local 1","value":204,"medoid":"S01E04"},{"id":"k3-g2","label":"Grupo local 2","value":174,"medoid":"S25E09"},{"id":"k3-g3","label":"Grupo local 3","value":3,"medoid":"S09E10"}]},{"id":"k4","label":"k=4","context":{"population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios; 4 grupos","unit":"episodios","baseline":"Tamaño 0; suma de grupos 381","uncertainty":"Tamaños y representantes archivados; asignación por ID únicamente k=4.","reference_value":0},"rows":[{"id":"k4-g1","label":"Grupo local 1","value":236,"medoid":"S01E04"},{"id":"k4-g2","label":"Grupo local 2","value":106,"medoid":"S01E01"},{"id":"k4-g3","label":"Grupo local 3","value":36,"medoid":"S09E02"},{"id":"k4-g4","label":"Grupo local 4","value":3,"medoid":"S09E10"}]},{"id":"k5","label":"k=5","context":{"population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios; 5 grupos","unit":"episodios","baseline":"Tamaño 0; suma de grupos 381","uncertainty":"Tamaños y representantes archivados; asignación por ID únicamente k=4.","reference_value":0},"rows":[{"id":"k5-g1","label":"Grupo local 1","value":236,"medoid":"S01E04"},{"id":"k5-g2","label":"Grupo local 2","value":106,"medoid":"S01E01"},{"id":"k5-g3","label":"Grupo local 3","value":22,"medoid":"S09E02"},{"id":"k5-g4","label":"Grupo local 4","value":14,"medoid":"S01E09"},{"id":"k5-g5","label":"Grupo local 5","value":3,"medoid":"S09E10"}]},{"id":"k6","label":"k=6","context":{"population":"381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado","n":381,"denominator":"381 episodios; 6 grupos","unit":"episodios","baseline":"Tamaño 0; suma de grupos 381","uncertainty":"Tamaños y representantes archivados; asignación por ID únicamente k=4.","reference_value":0},"rows":[{"id":"k6-g1","label":"Grupo local 1","value":209,"medoid":"S01E04"},{"id":"k6-g2","label":"Grupo local 2","value":79,"medoid":"S01E01"},{"id":"k6-g3","label":"Grupo local 3","value":54,"medoid":"S15E10"},{"id":"k6-g4","label":"Grupo local 4","value":22,"medoid":"S09E02"},{"id":"k6-g5","label":"Grupo local 5","value":14,"medoid":"S01E09"},{"id":"k6-g6","label":"Grupo local 6","value":3,"medoid":"S09E10"}]}],"inspectorFields":["label","value","medoid"]}]</script><script>/* AI Discovery Labs: local, dependency-free rendering of precomputed evidence.
++ * No network, calculations of
++ * scientific metrics, or implicit disclosure of observation fields.
++ */
++(function (root, factory) {
++  "use strict";
++  const api = factory();
++  if (typeof module !== "undefined" && module.exports) module.exports = api;
++  else root.ADLVisual = api;
++})(globalThis, function () {
++  "use strict";
++  const NS = "http://www.w3.org/2000/svg";
++  const TYPES = new Set(["bar", "line", "scatter", "interval", "heatmap"]);
++  const isNum = v => typeof v === "number" && Number.isFinite(v);
++  const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
++  const check = (ok, msg) => { if (!ok) throw new Error(msg); };
++  const missing = v => v === null || v === undefined;
++  const display = v => missing(v) ? "Sin dato" : String(v);
++  const fmt = v => isNum(v) ? new Intl.NumberFormat("es-MX", {maximumSignificantDigits: 6}).format(v) : display(v);
++  const esc = s => String(s);
++  const uniq = a => [...new Set(a)];
++  const nonempty = x => typeof x === "string" && x.trim().length > 0;
++
++  // Project BEFORE serialization/publication; never send raw private rows to the browser.
++  function projectRows(rows, fields, idKey = "id") {
++    check(Array.isArray(rows), "rows debe ser array");
++    check(Array.isArray(fields) && fields.length > 0, "fields debe declarar columnas permitidas");
++    const keys = fields.map(f => f.key);
++    check(keys.every(nonempty) && new Set(keys).size === keys.length, "fields: claves únicas");
++    check(keys.includes(idKey), "El identificador debe estar permitido");
++    const ids = new Set();
++    return rows.map((row, i) => {
++      check(row && typeof row === "object" && !Array.isArray(row), "Fila inválida: " + i);
++      const projected = Object.create(null);
++      for (const k of keys) {
++        const v = own(row, k) ? row[k] : null;
++        check(v === null || typeof v === "string" || typeof v === "boolean" || isNum(v),
++          "Valor no escalar/finito en " + k);
++        projected[k] = v;
++      }
++      const id = projected[idKey];
++      check(nonempty(id) && !ids.has(id), "ID vacío o duplicado: " + id);
++      ids.add(id);
++      return projected;
++    });
++  }
++
++  // Strings with a spreadsheet formula prefix are escaped; numbers retain sign.
++  function csvCell(v) {
++    if (missing(v)) return "";
++    let str = String(v);
++    if (typeof v === "string" && /^[\s\u0000-\u001f]*[=+\-@]/u.test(str)) str = "'" + str;
++    return /[",\r\n]/.test(str) ? '"' + str.replace(/"/g, '""') + '"' : str;
++  }
++  function toCSV(rows, fields) {
++    // Unique headers, use stable keys, null is an empty cell rather than zero.
++    return [fields.map(f => csvCell(f.key)).join(","),
++      ...rows.map(r => fields.map(f => csvCell(r[f.key])).join(","))].join("\r\n") + "\r\n";
++  }
++
++  function domain(values, {zero = false, reference = null} = {}) {
++    const a = values.filter(isNum);
++    if (zero) a.push(0);
++    if (isNum(reference)) a.push(reference);
++    if (!a.length) return [0, 1];
++    let lo = Infinity, hi = -Infinity;
++    for (const v of a) {lo=Math.min(lo,v); hi=Math.max(hi,v);}
++    if (lo === hi) {
++      const pad = lo===0?1:Math.max(Math.abs(lo) * 0.1, 1e-9);
++      lo -= pad; hi += pad;
++    }
++    check(isNum(lo)&&isNum(hi)&&isNum(hi-lo)&&hi>lo,"Dominio numérico fuera de rango");
++    return [lo, hi];
++  }
++  const scale = (d, r) => x => r[0] + (x - d[0]) * (r[1] - r[0]) / (d[1] - d[0]);
++  function ticks(d, n=5) { return Array.from({length:n}, (_,i)=> d[0]+(d[1]-d[0])*i/(n-1)); }
++  function lineSegments(rows, xKey, yKey) {
++    const segments = []; let part = [];
++    for (const row of rows) {
++      if (isNum(row[xKey]) && isNum(row[yKey])) part.push(row);
++      else if (part.length) { segments.push(part); part = []; }
++    }
++    if (part.length) segments.push(part);
++    return segments;
++  }
++  const CONTEXT = ["population", "n", "denominator", "unit", "baseline", "uncertainty"];
++  const CHART_FIELDS=["chart_id","title","question_id","type","chart_path","data_source","dataset_hash","evidence_ref","code_ref",...CONTEXT,"alt_text","rights_status","mobile_checked","desktop_checked","adversarial"];
++  const pick=(obj,keys)=>Object.fromEntries(keys.filter(k=>own(obj,k)).map(k=>[k,obj[k]]));
++  function normalize(config) {
++    check(config && typeof config === "object", "Configuración requerida");
++    const {chart, spec, fields, views} = config;
++    check(chart && ["chart_id","title","question_id","chart_path","data_source","evidence_ref","code_ref","alt_text"].every(k=>nonempty(chart[k])), "Metadatos incompletos");
++    check(typeof chart.mobile_checked==="boolean" && typeof chart.desktop_checked==="boolean", "Indicadores QA requeridos");
++    check(["DATA_ONLY","AUTHORIZED_IMAGE"].includes(chart.rights_status), "Derechos bloqueados/no declarados");
++    check(spec && TYPES.has(spec.type), "Tipo visual no soportado");
++    check(chart.type === spec.type, "Tipo de gráfica no coincide con el manifiesto");
++    check(Array.isArray(fields) && fields.length>0 && fields.every(f => f && nonempty(f.key) && nonempty(f.label)), "fields requiere key y label");
++    const idKey = config.idKey || "id";
++    const keys = new Set(fields.map(f => f.key));
++    const required = ({bar:["label","value"],interval:["label","value","lower","upper"],
++      line:["x","y"],scatter:["x","y"],heatmap:["x","y","value"]})[spec.type];
++    const configured = ["label","value","lower","upper","x","y"].filter(k=>own(spec,k));
++    for (const k of required) check(keys.has(spec[k]), "Campo requerido: " + k);
++    for (const k of configured) check(keys.has(spec[k]), "Campo no permitido: " + k);
++    check(!spec.lower || ["interval","line","scatter"].includes(spec.type), "Límites no soportados para esta gráfica");
++    check((spec.lower === undefined) === (spec.upper === undefined), "Declarar ambos límites");
++    if (spec.type === "scatter" || spec.type === "line") {
++      check(nonempty(spec.xLabel) && nonempty(spec.yLabel), "Etiquetas de ejes requeridas");
++    } else if (spec.type === "heatmap") {
++      check(nonempty(spec.xLabel) && nonempty(spec.yLabel), "Etiquetas de ejes requeridas");
++    } else check(nonempty(spec.valueLabel), "Etiqueta de eje requerida");
++    check(Array.isArray(views) && views.length>0, "Se necesitan vistas precalculadas");
++    const viewIds = new Set();
++    const normalized = views.map(v => {
++      check(v && nonempty(v.id) && nonempty(v.label) && !viewIds.has(v.id), "Vista inválida/duplicada");
++      viewIds.add(v.id);
++      const c = v.context;
++      check(c && CONTEXT.every(k=>k === "n" ? Number.isInteger(c.n) && c.n >= 0 : nonempty(c[k])),
++        "Cada filtro requiere contexto completo (n, denominador, referencia, incertidumbre...)");
++      check(c.reference_value === undefined || c.reference_value === null || isNum(c.reference_value), "Referencia numérica no finita");
++      const rows = projectRows(v.rows,fields,idKey);
++      check(!(c.n===0 && rows.length), "n=0 no admite marcas de evidencia");
++      if(v === views[0]) for (const key of CONTEXT) check(c[key] === chart[key], "Contexto inicial no coincide: " + key);
++      const seen = new Set(); let prev = -Infinity;
++      for (const r of rows) {
++        const numeric = spec.type === "heatmap" ? ["value"] : spec.type === "bar" ? ["value"] :
++          spec.type === "interval" ? ["value","lower","upper"] : ["x","y",...(["lower","upper"].filter(k=>own(spec,k)))];
++        for (const k of numeric) check(r[spec[k]] === null || isNum(r[spec[k]]), "Valor numérico inválido: " + spec[k]);
++        if (spec.type === "line") {
++          check(isNum(r[spec.x]) && r[spec.x] > prev, "Línea requiere x numérico, único y ascendente");
++          prev = r[spec.x];
++        }
++        if (spec.type === "bar" || spec.type === "interval") {
++          check(nonempty(r[spec.label]), "Etiqueta categórica requerida");
++          check(!seen.has(r[spec.label]), "Categoría duplicada"); seen.add(r[spec.label]);
++        }
++        if (spec.type === "heatmap") {
++          check(nonempty(r[spec.x]) && nonempty(r[spec.y]), "Categorías de heatmap requeridas");
++          const cell=JSON.stringify([r[spec.x],r[spec.y]]);
++          check(!seen.has(cell), "Celda duplicada"); seen.add(cell);
++        }
++        if (spec.lower && spec.upper) {
++          const value=r[spec.value || spec.y], lo=r[spec.lower], hi=r[spec.upper];
++          check((lo === null && hi === null) || (isNum(value)&&isNum(lo)&&isNum(hi)&&lo<=value&&value<=hi), "Intervalo inválido/no contiene estimación");
++        }
++      }
++      return {id:v.id,label:v.label,context:pick(c,[...CONTEXT,"reference_value"]),rows};
++    });
++    if (spec.valueDomain !== undefined) {
++      check(["bar","interval","heatmap"].includes(spec.type) && Array.isArray(spec.valueDomain) &&
++        spec.valueDomain.length===2 && spec.valueDomain.every(isNum) &&
++        spec.valueDomain[0]<spec.valueDomain[1] && isNum(spec.valueDomain[1]-spec.valueDomain[0]),"Dominio fijo inválido");
++      const [lo,hi]=spec.valueDomain;
++      check(spec.type!=="bar"||(lo<=0&&hi>=0),"Una barra debe incluir cero");
++      for(const view of normalized){
++        const values=view.rows.flatMap(r=>[r[spec.value],r[spec.lower],r[spec.upper]]);
++        values.push(view.context.reference_value);
++        check(values.filter(isNum).every(v=>lo<=v&&v<=hi),"Dominio fijo excluye datos o referencia");
++      }
++    }
++    const inspectorFields=config.inspectorFields || fields.map(f=>f.key);
++    check(Array.isArray(inspectorFields)&&inspectorFields.every(k=>keys.has(k)), "Inspector contiene campos no autorizados");
++    return {chart:pick(chart,CHART_FIELDS), spec:{...spec,...(spec.valueDomain?{valueDomain:[...spec.valueDomain]}:{})}, fields:fields.map(f=>pick(f,["key","label"])), idKey, views:normalized, inspectorFields:[...inspectorFields]};
++  }
++
++  // All precomputed views share the same axis extent; changing the filter
++  // cannot silently rescale a comparison. Each view still declares its own reference.
++  function sharedDomain(conf, keys, zero=false, includeReferences=false) {
++    if(conf.spec.valueDomain && keys.includes(conf.spec.value))return [...conf.spec.valueDomain];
++    const values=[];
++    for (const view of conf.views) {
++      for (const row of view.rows) for (const k of keys) values.push(row[k]);
++      if (includeReferences) values.push(view.context.reference_value);
++    }
++    return domain(values,{zero});
++  }
++
++  function exportView(conf, view) {
++    const {chart,fields,idKey}=conf;
++    return JSON.stringify({chart:{...chart},view_id:view.id,view_label:view.label,
++      context:{...view.context},fields,id_key:idKey,rows:projectRows(view.rows,fields,idKey)},null,2)+"\n";
++  }
++
++  // Uses textContent/createElement, never innerHTML or string-interpolated markup.
++  function element(tag, text, attrs={}) {
++    const el=document.createElement(tag);
++    if (text !== undefined && text !== null) el.textContent=esc(text);
++    for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
++    return el;
++  }
++  function svgEl(tag,attrs={},txt) {
++    const el=document.createElementNS(NS,tag);
++    for (const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
++    if(txt!==undefined)el.textContent=String(txt);
++    return el;
++  }
++  const add=(parent,tag,attrs,txt)=>{const el=svgEl(tag,attrs,txt);parent.append(el);return el;};
++  const text=(svg,x,y,t,extra={})=>add(svg,"text",{x,y,...extra},t);
++  const line=(svg,x1,y1,x2,y2,extra={})=>add(svg,"line",{x1,y1,x2,y2,...extra});
++  function makeSVG(w,h,chart) {
++    const svg=svgEl("svg",{width:w,height:h,viewBox:"0 0 "+w+" "+h,role:"group","aria-label":chart.title,"class":"adl-svg"});
++    add(svg,"title",{},chart.title);
++    add(svg,"desc",{},chart.alt_text);
++    return svg;
++  }
++  function mark(svg,row,choose,idKey,label) {
++    const g=add(svg,"g",{role:"button",tabindex:0,"aria-label":label,"aria-pressed":"false","data-mark-id":row[idKey],"class":"adl-mark"});
++    add(g,"title",{},label);
++    const chooseIt=()=>choose(row[idKey]);
++    g.addEventListener("click",chooseIt);
++    g.addEventListener("focus",chooseIt);
++    g.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"||e.pointerType==="pen")chooseIt();});
++    g.addEventListener("keydown",e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();chooseIt();}});
++    return g;
++  }
++  const abbreviate = (s,n) => s.length>n?s.slice(0,n-1)+"…":s;
++  function xAxis(svg,d,s,x0,x1,y,label) {
++    line(svg,x0,y,x1,y,{class:"adl-axis"});
++    for(const x of ticks(d,x1-x0<260?3:5)) {line(svg,s(x),y,s(x),y+4,{class:"adl-axis"});text(svg,s(x),y+17,fmt(x),{"text-anchor":"middle",class:"adl-tick"});}
++    text(svg,(x0+x1)/2,y+36,label,{"text-anchor":"middle",class:"adl-axis-label"});
++  }
++  function refLine(svg,s,ref,y1,y2){if(isNum(ref))line(svg,s(ref),y1,s(ref),y2,{class:"adl-reference"});}
++  function renderBars(conf,view,w,choose) {
++    const {spec,chart,idKey}=conf, rows=view.rows;
++    const interval = spec.type==="interval";
++    const h = Math.max(148, rows.length*35+74), top=16, bottom=h-48;
++    const labelWidth=Math.min(190,Math.max(92,w*0.34)), x0=labelWidth, x1=w-30;
++    const ref=view.context.reference_value;
++    const d=sharedDomain(conf,interval?[spec.value,spec.lower,spec.upper]:[spec.value],!interval,true);
++    const sx=scale(d,[x0,x1]), svg=makeSVG(w,h,chart);
++    xAxis(svg,d,sx,x0,x1,bottom,spec.valueLabel);
++    if(!interval)line(svg,sx(0),top,sx(0),bottom,{class:"adl-axis"});
++    refLine(svg,sx,ref,top,bottom);
++    rows.forEach((r,i)=>{
++      const y=top+16+i*35, v=r[spec.value], l=r[spec.label];
++      text(svg,x0-8,y+4,abbreviate(l,Math.max(9,Math.floor((labelWidth-10)/7))),{"text-anchor":"end",class:"adl-label"});
++      const a=l+": "+display(v)+(interval&&isNum(r[spec.lower])?" ["+r[spec.lower]+", "+r[spec.upper]+"]":"");
++      const g=mark(svg,r,choose,idKey,a);
++      add(g,"rect",{x:x0-4,y:y-15,width:x1-x0+10,height:30,fill:"transparent",class:"adl-hit"});
++      if (v===null) {text(g,x0+4,y+4,"Sin dato",{class:"adl-missing"});return;}
++      if(interval) {
++        if(isNum(r[spec.lower])) {
++          line(g,sx(r[spec.lower]),y,sx(r[spec.upper]),y,{class:"adl-interval"});
++          for (const v of [r[spec.lower],r[spec.upper]])line(g,sx(v),y-5,sx(v),y+5,{class:"adl-interval"});
++        }
++        add(g,"circle",{cx:sx(v),cy:y,r:5,class:"adl-point"});
++      } else if(v===0) add(g,"circle",{cx:sx(0),cy:y,r:4,class:"adl-point"});
++      else add(g,"rect",{x:Math.min(sx(0),sx(v)),y:y-9,width:Math.abs(sx(v)-sx(0)),height:18,
++        class:v<0?"adl-negative":"adl-bar"});
++    });
++    return svg;
++  }
++  function renderXY(conf,view,w,choose) {
++    const {spec,chart,idKey}=conf,rows=view.rows,h=300,x0=60,x1=w-28,y0=20,y1=h-59;
++    const dX=sharedDomain(conf,[spec.x]),dY=sharedDomain(conf,[spec.y,spec.lower,spec.upper],false,true);
++    const sx=scale(dX,[x0,x1]),sy=scale(dY,[y1,y0]),svg=makeSVG(w,h,chart);
++    xAxis(svg,dX,sx,x0,x1,y1,spec.xLabel);
++    line(svg,x0,y0,x0,y1,{class:"adl-axis"});
++    for(const v of ticks(dY)){line(svg,x0,sy(v),x1,sy(v),{class:"adl-grid"});text(svg,x0-6,sy(v)+4,fmt(v),{"text-anchor":"end",class:"adl-tick"});}
++    text(svg,14,(y0+y1)/2,spec.yLabel,{transform:"rotate(-90 14 "+(y0+y1)/2+")","text-anchor":"middle",class:"adl-axis-label"});
++    if(isNum(view.context.reference_value))line(svg,x0,sy(view.context.reference_value),x1,sy(view.context.reference_value),{class:"adl-reference"});
++    if(spec.type==="line")for(const seg of lineSegments(rows,spec.x,spec.y)){
++      if(seg.length>1)add(svg,"polyline",{points:seg.map(r=>sx(r[spec.x])+","+sy(r[spec.y])).join(" "),class:"adl-series",fill:"none"});
++    }
++    for(const r of rows)if(isNum(r[spec.x])&&isNum(r[spec.y])){
++      const x=sx(r[spec.x]),y=sy(r[spec.y]);
++      const g=mark(svg,r,choose,idKey,r[idKey]+": "+r[spec.x]+", "+r[spec.y]);
++      if(spec.lower&&isNum(r[spec.lower])){
++        line(g,x,sy(r[spec.lower]),x,sy(r[spec.upper]),{class:"adl-interval"});
++        for(const v of [r[spec.lower],r[spec.upper]])line(g,x-5,sy(v),x+5,sy(v),{class:"adl-interval"});
++      }
++      add(g,"circle",{cx:x,cy:y,r:12,fill:"transparent",class:"adl-hit"});
++      add(g,"circle",{cx:x,cy:y,r:5,class:"adl-point"});
++    }
++    return svg;
++  }
++  function cellColor(v,ref,lo,hi) {
++    if(v===null)return "#e5e7eb";
++    // A shared range keeps equal deviations equally saturated; exact values stay visible.
++    if(isNum(ref)){
++      const t=Math.abs(v-ref)/Math.max(Math.abs(ref-lo),Math.abs(hi-ref),1e-12);
++      const target=v<ref?[166,63,39]:[21,99,108];
++      return "rgb("+target.map(c=>Math.round(250+(c-250)*Math.min(1,t))).join(",")+")";
++    }
++    const t=(v-lo)/Math.max(hi-lo,1e-12);
++    return "rgb("+[21,99,108].map(c=>Math.round(235+(c-235)*t)).join(",")+")";
++  }
++  function renderHeatmap(conf,view,w,choose) {
++    const {spec,chart,idKey}=conf,rows=view.rows;
++    const xs=uniq(rows.map(r=>r[spec.x])),ys=uniq(rows.map(r=>r[spec.y]));
++    const left=112,top=52,cell=Math.max(54,Math.min(100,(w-left-16)/Math.max(xs.length,1)));
++    w=Math.max(w,left+xs.length*cell+20);
++    const h=Math.max(168,top+ys.length*38+45),svg=makeSVG(w,h,chart);
++    const ref=view.context.reference_value;
++    const [lo,hi]=sharedDomain(conf,[spec.value],false,true);
++    const map=new Map(rows.map(r=>[JSON.stringify([r[spec.x],r[spec.y]]),r]));
++    text(svg,left+(xs.length*cell)/2,13,spec.xLabel,{"text-anchor":"middle",class:"adl-axis-label"});
++    xs.forEach((x,i)=>text(svg,left+i*cell+cell/2,39,abbreviate(x,Math.max(6,Math.floor(cell/7))),{"text-anchor":"middle",class:"adl-label"}));
++    ys.forEach((y,j)=>{
++      text(svg,left-8,top+j*38+23,abbreviate(y,14),{"text-anchor":"end",class:"adl-label"});
++      xs.forEach((x,i)=>{
++        const r=map.get(JSON.stringify([x,y])),v=r?r[spec.value]:null, xx=left+i*cell,yy=top+j*38;
++        const g=r?mark(svg,r,choose,idKey,y+" / "+x+": "+display(v)):svg;
++        add(g,"rect",{x:xx,y:yy,width:cell-2,height:36,fill:cellColor(v,ref,lo,hi),stroke:"#bac2c4",class:"adl-hit"});
++        // A light, opaque backing keeps text readable even on the darkest cell.
++        add(g,"rect",{x:xx+3,y:yy+8,width:cell-8,height:20,rx:3,fill:"#fff",opacity:.92});
++        text(g,xx+cell/2,yy+22,v===null?"—":fmt(v),{"text-anchor":"middle",class:"adl-label"});
++      });
++    });
++    text(svg,12,top+ys.length*38+18,"— sin dato · cero es un valor",{class:"adl-label"});
++    text(svg,12,30,spec.yLabel,{class:"adl-axis-label"});
++    text(svg,12,top+ys.length*38+34,(isNum(ref)?"Centro: "+fmt(ref)+" · ":"")+"Escala: "+fmt(lo)+" a "+fmt(hi),{class:"adl-label"});
++    return svg;
++  }
++
++  function mount(root,rawConfig) {
++    check(root&&root.nodeType===1,"Elemento raíz requerido");
++    const conf=normalize(rawConfig);
++    const {spec,chart,fields,idKey,views,inspectorFields}=conf;
++    root.replaceChildren();root.classList.add("adl-visual");
++    const heading=element("h2",chart.title),qid=element("p","Pregunta: "+chart.question_id,{class:"adl-qid"});
++    root.append(heading,qid,element("p",chart.alt_text,{class:"adl-description"}));
++    const toolbar=element("div",null,{class:"adl-toolbar"}),viewLabel=element("label","Vista ");
++    const select=element("select",null,{"aria-label":"Vista de datos"});
++    views.forEach(v=>select.append(element("option",v.label,{value:v.id})));
++    viewLabel.append(select);
++    const reset=element("button","Restablecer",{type:"button"});
++    const exportBtn=element("button","Exportar CSV",{type:"button"});
++    const jsonBtn=element("button","Exportar JSON",{type:"button"});
++    toolbar.append(viewLabel,reset,exportBtn,jsonBtn);root.append(toolbar);
++    const context=element("dl",null,{class:"adl-context","aria-label":"Contexto científico"});
++    const status=element("p","",{class:"adl-status",role:"status","aria-live":"polite"});
++    const chartBox=element("div",null,{class:"adl-chartbox",role:"region","aria-label":"Gráfica desplazable",tabindex:0});
++    const inspector=element("section",null,{class:"adl-inspector","aria-label":"Inspector de observación","aria-live":"polite"});
++    const tableDetails=element("details",null,{class:"adl-table-details"});
++    tableDetails.append(element("summary","Datos exactos de la vista"));
++    const tableBox=element("div",null,{class:"adl-tablebox",role:"region","aria-label":"Tabla desplazable",tabindex:0});
++    tableDetails.append(tableBox);
++    const provenance=element("details",null,{class:"adl-provenance"});
++    provenance.append(element("summary","Evidencia y procedencia"));
++    const pd=element("dl");
++    const pfields=[["Gráfica",chart.chart_id],["Fuente",chart.data_source],["Evidencia",chart.evidence_ref],["Código",chart.code_ref],["Hash",chart.dataset_hash||"No registrado"],["Derechos",chart.rights_status]];
++    pfields.forEach(([k,v])=>pd.append(element("dt",k),element("dd",v)));provenance.append(pd);
++    root.append(context,status,chartBox,inspector,tableDetails,provenance);
++    let active=views[0],selected=null,disposed=false,lastWidth=0;
++    function inspect(id,emit=true) {
++      const row=active.rows.find(r=>r[idKey]===id);
++      if(!row)return false;
++      const changed=selected!==id;
++      selected=id;
++      inspector.replaceChildren(element("h3","Observación · "+id));
++      const dl=element("dl");
++      inspectorFields.forEach(k=>dl.append(element("dt",fields.find(f=>f.key===k).label),element("dd",display(row[k]))));
++      inspector.append(dl);
++      for(const g of chartBox.querySelectorAll("[data-mark-id]"))g.setAttribute("aria-pressed",String(g.getAttribute("data-mark-id")===id));
++      if(emit&&changed)root.dispatchEvent(new CustomEvent("adl:selection",{detail:{id,chartId:chart.chart_id,viewId:active.id},bubbles:true}));
++      return true;
++    }
++    function clearSelection() {
++      selected=null;inspector.replaceChildren(element("h3","Inspector de observación"),element("p","Selecciona una marca o el identificador en la tabla."));
++    }
++    function draw() {
++      const width=Math.max(310,Math.floor(chartBox.clientWidth||root.clientWidth||640)-4);
++      lastWidth=width;chartBox.replaceChildren();
++      if(!active.rows.length) {chartBox.append(element("p","Sin datos en esta vista.",{class:"adl-empty"}));return;}
++      const drawable=active.rows.some(r=> spec.type==="line"||spec.type==="scatter"?isNum(r[spec.x])&&isNum(r[spec.y]):isNum(r[spec.value]));
++      if(!drawable)chartBox.append(element("p","No hay valores numéricos medidos en esta vista; consulta los registros disponibles.",{class:"adl-empty"}));
++      const svg=(spec.type==="heatmap"?renderHeatmap:spec.type==="bar"||spec.type==="interval"?renderBars:renderXY)(conf,active,width,inspect);
++      chartBox.append(svg);
++      if(selected!==null)inspect(selected,false);
++    }
++    function render() {
++      context.replaceChildren();
++      const c=active.context;
++      [["Población",c.population],["n",c.n],["Denominador",c.denominator],["Unidad",c.unit],["Referencia",c.baseline],["Incertidumbre",c.uncertainty],...(isNum(c.reference_value)?[["Valor de referencia",c.reference_value]]:[])].forEach(([k,v])=>context.append(element("dt",k),element("dd",display(v))));
++      status.textContent=active.label+" · "+active.rows.length+" registros de presentación · n = "+c.n;
++      clearSelection();draw();
++      const tbl=element("table"),head=element("thead"),hr=element("tr");
++      fields.forEach(f=>hr.append(element("th",f.label,{scope:"col"})));head.append(hr);tbl.append(head);
++      const body=element("tbody");
++      active.rows.forEach(r=>{
++        const tr=element("tr");
++        fields.forEach(f=>{
++          const td=element("td");
++          if(f.key===idKey){const b=element("button",r[idKey],{type:"button","aria-label":"Inspeccionar "+r[idKey]});b.addEventListener("click",()=>inspect(r[idKey]));td.append(b);}
++          else td.textContent=display(r[f.key]);
++          tr.append(td);
++        });body.append(tr);
++      });tbl.append(body);tableBox.replaceChildren(tbl);exportBtn.disabled=!active.rows.length;jsonBtn.disabled=!active.rows.length;
++    }
++    function setView(id) {
++      const v=views.find(v=>v.id===id);
++      if(!v)return false;
++      active=v;select.value=v.id;render();return true;
++    }
++    function getCSV(){return toCSV(active.rows,fields);}
++    select.addEventListener("change",()=>setView(select.value));
++    reset.addEventListener("click",()=>setView(views[0].id));
++    function download(content,extension,mime) {
++      const blob=new Blob([content],{type:mime});
++      const url=URL.createObjectURL(blob),a=element("a",null,{href:url,download:chart.chart_id.replace(/[^a-zA-Z0-9_-]/g,"_")+"-"+active.id.replace(/[^a-zA-Z0-9_-]/g,"_")+"."+extension});
++      root.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
++    }
++    const getJSON=()=>exportView(conf,active);
++    exportBtn.addEventListener("click",()=>download(getCSV(),"csv","text/csv;charset=utf-8"));
++    jsonBtn.addEventListener("click",()=>download(getJSON(),"json","application/json;charset=utf-8"));
++    render();
++    const observer=typeof ResizeObserver==="function"?new ResizeObserver(()=>{
++      if(!disposed&&Math.max(310,Math.floor(chartBox.clientWidth||root.clientWidth||640)-4)!==lastWidth)draw();
++    }):null;
++    if(observer)observer.observe(chartBox);
++    return Object.freeze({setView,select:id=>inspect(id),getCSV,getJSON,getView:()=>active.id,destroy:()=>{disposed=true;if(observer)observer.disconnect();root.replaceChildren();}});
++  }
++
++  // For host pages that need a visible fail-closed error instead of an exception.
++  function mountSafe(root,config) {
++    try { return {ok:true,controller:mount(root,config)}; }
++    catch (error) {
++      root.replaceChildren(element("p","No se puede mostrar la visualización: configuración o evidencia inválida.",{role:"alert",class:"adl-empty"}));
++      root.classList.add("adl-visual");
++      return {ok:false,error};
++    }
++  }
++  return Object.freeze({mount,mountSafe,projectRows,toCSV,normalize,domain,lineSegments,cellColor,sharedDomain,exportView});
++});
++</script>
++<script>
++(function () {
++  const configs=JSON.parse(document.getElementById("adl-report-charts").textContent);
++  for(const conf of configs){
++    const fig=document.getElementById(conf.chart.chart_id);
++    if(!fig)continue;
++    const mounted=ADLVisual.mountSafe(fig.querySelector("[data-adl-mount]"),conf);
++    if(mounted.ok)fig.querySelector("[data-adl-fallback]").hidden=true;
++  }
++})();
++</script></body></html>
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/manifest.json b/discovery_labs/episodes/bob-ross/research/visualization/clusters/manifest.json
+new file mode 100644
+index 0000000..381bf19
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/manifest.json
+@@ -0,0 +1,71 @@
++{
++  "episode_id": "bob-ross",
++  "module_id": "clusters",
++  "source_commit": "14e5be757bc7002c3b1490370df9d0e3e705f93c",
++  "status": "DRAFT",
++  "charts": [
++    {
++      "chart_id": "ross-clusters-o1-silhouette",
++      "title": "¿Qué dice realmente el silhouette archivado?",
++      "question_id": "BR-09",
++      "type": "bar",
++      "chart_path": "index.html",
++      "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
++      "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
++      "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid",
++      "code_ref": "build.py",
++      "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
++      "n": 381,
++      "denominator": "381 episodios por configuración",
++      "unit": "silhouette (−1 a 1)",
++      "baseline": "Cero; solo comparaciones dentro del espacio Jaccard",
++      "uncertainty": "Valores O1 exactos archivados, sin IC de reajuste. No criterio de estilo.",
++      "alt_text": "Silhouette compara cohesión y separación en la misma métrica; las cinco configuraciones conservan un grupo de tamaño tres cuyo representante tiene 67 ceros; pertenencia por ID archivada solo para k=4. No elegir un k verdadero por el máximo.",
++      "rights_status": "DATA_ONLY",
++      "desktop_checked": false,
++      "mobile_checked": false,
++      "adversarial": true
++    },
++    {
++      "chart_id": "ross-clusters-o1-group-sizes",
++      "title": "¿Cómo cambia el tamaño de todos los grupos al variar k?",
++      "question_id": "BR-09",
++      "type": "bar",
++      "chart_path": "index.html",
++      "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
++      "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
++      "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json#/BR-09/k_grid",
++      "code_ref": "build.py",
++      "population": "381 episodios GUEST=0; 12 familias, k-medoids Jaccard archivado",
++      "n": 381,
++      "denominator": "381 episodios; 2 grupos",
++      "unit": "episodios",
++      "baseline": "Tamaño 0; suma de grupos 381",
++      "uncertainty": "Tamaños y representantes archivados; asignación por ID únicamente k=4.",
++      "alt_text": "Misma escala de 0 a 381 al cambiar k. Etiquetas de grupo locales, no una correspondencia entre k; no se inventan pertenencias de k diferentes de 4.",
++      "rights_status": "DATA_ONLY",
++      "desktop_checked": false,
++      "mobile_checked": false,
++      "adversarial": true
++    }
++  ],
++  "limitations": [
++    "Reconstrucción: no se recuperó el parche original.",
++    "No nuevos ajustes, O2 retenida; solo vínculo a HF-02 v02.",
++    "Asignaciones por episodio solo k=4; perfiles exactos provienen del atlas.",
++    "QA de navegador pendiente; sin imágenes."
++  ],
++  "inputs": {
++    "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
++    "repo:discovery_labs/episodes/bob-ross/research/results/cluster_assignments.csv": "68342e628b3748ef015a963b429077fc495e802eb5c0b3982d48828e78c5b180",
++    "repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466",
++    "repo:discovery_labs/episodes/bob-ross/research/execution_registry.json": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615",
++    "repo:discovery_labs/episodes/bob-ross/research/results/run_manifest.json": "5980f481d367a45105afd7b7978be7a7745e2ac5eb1214f13b2468dac1c37b92",
++    "repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/manifest.json": "def1ad36ac715625cd0ab9a7a01534e5e430f40027315766dd243e9e2a975e43",
++    "repo:discovery_labs/episodes/bob-ross/research/visualization/clusters/methods.json": "c40f3d8250c8299b71f89b2e3f95642ffc83e07339f349851cd566e7ea0f0eb2",
++    "repo:discovery_labs/episodes/bob-ross/research/visualization/clusters/build.py": "c3ddebad7869fbdf2df0c87dd1fe327cbea1a5be00b6f306a658f15a10702ce7",
++    "repo:discovery_labs/shared/visualization/report_views.py": "d3f0d851407775a211950a91f7ed4a3a3fe6308dfeff13039dba52640252d9ff",
++    "repo:discovery_labs/shared/visualization/adl-visual.js": "a527c616e04738e6c042c65636a541e85b5adc93eccc1918791f7a589a60eb5e",
++    "repo:discovery_labs/shared/visualization/adl-visual.css": "ba1e62314dde4343972940e50ff69e92e525f19710b3895c4883f0fda065d3d8"
++  }
++}
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/methods.json b/discovery_labs/episodes/bob-ross/research/visualization/clusters/methods.json
+new file mode 100644
+index 0000000..f397f21
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/methods.json
+@@ -0,0 +1,45 @@
++{
++  "schema": "adl-cluster-method-catalog-1.0",
++  "methods": [
++    {
++      "id": "kmedoids",
++      "name": "K-medoids",
++      "status": "O1_ARCHIVED",
++      "representation": "12 familias binarias; GUEST=0; incluye tres filas de ceros",
++      "metric": "Jaccard",
++      "parameters": "k=2…6 archivadas; pertenencia por ID disponible solo para k=4",
++      "comparison": "Silhouette dentro del mismo espacio Jaccard; tamaños, representación y estabilidad son preguntas distintas.",
++      "artifact": "research/results/o1_results.json#/BR-09"
++    },
++    {
++      "id": "hierarchical",
++      "name": "Agrupamiento jerárquico",
++      "status": "PLAN_ONLY",
++      "representation": "12 familias y sensibilidad de representación, universo y ceros acordados previamente",
++      "metric": "Distancia Jaccard, enlaces promedio/completo propuestos",
++      "parameters": "Definir cortes de dendrograma y reglas de empate antes de ejecutar",
++      "comparison": "Comparar sobre mismos IDs; silhouette en espacio común y matriz de coasignación; no comparar geometrías distintas.",
++      "artifact": null
++    },
++    {
++      "id": "bernoulli",
++      "name": "Clases latentes Bernoulli",
++      "status": "PLAN_ONLY",
++      "representation": "Indicadores binarios no redundantes; declarar dependencias de la ontología",
++      "metric": "Verosimilitud Bernoulli y asignación/probabilidad posterior",
++      "parameters": "Número de clases, inicializaciones, regularización y criterio OOS pendientes de aprobación",
++      "comparison": "Evaluar log-verosimilitud fuera de muestra y estabilidad; explicitar incertidumbre de pertenencia; no equiparar log-score a silhouette.",
++      "artifact": null
++    },
++    {
++      "id": "density",
++      "name": "Agrupamiento por densidad",
++      "status": "PLAN_ONLY",
++      "representation": "Misma población y matriz de distancias preespecificadas",
++      "metric": "DBSCAN sobre Jaccard propuesto",
++      "parameters": "eps y min_samples pendientes; reportar ruido, cobertura y n efectivo",
++      "comparison": "ARI/coasignación sobre IDs comunes con política explícita de ruido; no ocultar no asignados ni seleccionar por una métrica favorable.",
++      "artifact": null
++    }
++  ]
++}
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/browser_qa.py b/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/browser_qa.py
+new file mode 100644
+index 0000000..b5012aa
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/browser_qa.py
+@@ -0,0 +1,51 @@
++"""Optional actual-browser acceptance; local Chromium required."""
++import argparse
++import json
++from pathlib import Path
++from playwright.sync_api import sync_playwright, expect
++
++HERE = Path(__file__).resolve().parents[1]
++
++def main():
++    p = argparse.ArgumentParser()
++    p.add_argument("--chromium", required=True)
++    p.add_argument("--screenshots", type=Path)
++    args = p.parse_args()
++    with sync_playwright() as pw:
++        browser=pw.chromium.launch(executable_path=args.chromium,headless=True,args=["--no-sandbox"])
++        for width in (360,1280):
++            page=browser.new_page(viewport={"width":width,"height":900},accept_downloads=True)
++            errors=[]; net=[]
++            page.on("pageerror",lambda e: errors.append(str(e)))
++            page.on("request",lambda r: net.append(r.url) if r.url.startswith(("http:","https:")) else None)
++            page.goto((HERE/"index.html").as_uri())
++            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),width
++            expect(page.locator("svg[role=group]")).to_have_count(2)
++            sizes=page.locator("#ross-clusters-o1-group-sizes")
++            for k in (2,3,4,5,6):
++                sizes.get_by_role("combobox").select_option(f"k{k}")
++                expect(sizes.locator("[data-mark-id]")).to_have_count(k)
++                sizes.locator("[data-mark-id]").first.focus()
++                sizes.locator("[data-mark-id]").first.press("Enter")
++                expect(sizes.locator("[data-mark-id]").first).to_have_attribute("aria-pressed","true")
++                with page.expect_download() as dl:
++                    sizes.get_by_role("button",name="Exportar JSON").click()
++                data=json.loads(Path(dl.value.path()).read_text())
++                assert data["context"]["n"]==381 and sum(r["value"] for r in data["rows"])==381
++            with page.expect_download() as dl:
++                sizes.get_by_role("button",name="Exportar CSV").click()
++            assert dl.value.suggested_filename.endswith(".csv")
++            expect(page.get_by_role("link",name="S09E10",exact=True).first).to_have_attribute("href","../atlas/index.html#observation=S09E10")
++            assert not errors and not net,(errors,net)
++            if args.screenshots:
++                args.screenshots.mkdir(parents=True,exist_ok=True)
++                page.screenshot(path=str(args.screenshots/f"clusters-{width}.png"),full_page=True)
++            page.close()
++            fallback=browser.new_page(viewport={"width":width,"height":900},java_script_enabled=False)
++            fallback.goto((HERE/"index.html").as_uri())
++            expect(fallback.locator("[data-adl-fallback]").first).to_be_visible()
++            fallback.close()
++        browser.close()
++    print("PASS actual browser 360/1280, filters, keyboard, downloads, fallback")
++if __name__=="__main__":
++    main()
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/configs.test.cjs b/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/configs.test.cjs
+new file mode 100644
+index 0000000..795c15e
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/configs.test.cjs
+@@ -0,0 +1,22 @@
++const assert=require("node:assert/strict"),test=require("node:test"),fs=require("node:fs"),path=require("node:path");
++const root=path.resolve(__dirname,"..");
++const visual=require("../../../../../../shared/visualization/adl-visual.js");
++const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
++const cfg=JSON.parse(html.match(/<script type="application\/json" id="adl-report-charts">([\s\S]*?)<\/script>/)[1]);
++test("real frozen O1 charts normalize; fixed scale across all k",()=>{
++  const s=visual.normalize(cfg[0]), g=visual.normalize(cfg[1]);
++  assert.deepEqual(visual.sharedDomain(s,["value"],true),[-1,1]);
++  assert.deepEqual(visual.sharedDomain(g,["value"],true),[0,381]);
++  assert.deepEqual(g.views.map(x=>x.rows.length),[2,3,4,5,6]);
++});
++test("CSV and JSON export reflect exactly one k, no held O2",()=>{
++  const g=visual.normalize(cfg[1]);
++  for(const v of g.views){
++    const exported=JSON.parse(visual.exportView(g,v)); const csv=visual.toCSV(v.rows,g.fields);
++    assert.equal(exported.context.n,381);assert.equal(exported.view_id,v.id);
++    assert.equal(exported.rows.reduce((n,r)=>n+r.value,0),381);
++    assert.equal(csv.trim().split("\r\n").length,v.rows.length+1);
++    assert.equal(exported.chart.rights_status,"DATA_ONLY");
++    assert.doesNotMatch(JSON.stringify(exported),/leave_one_season_out|complete_case_grid|aligned_changes/);
++  }
++});
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/test_clusters.py b/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/test_clusters.py
+new file mode 100644
+index 0000000..b54f412
+--- /dev/null
++++ b/discovery_labs/episodes/bob-ross/research/visualization/clusters/tests/test_clusters.py
+@@ -0,0 +1,133 @@
++"""Offline acceptance for the reconstructed companion, against frozen main."""
++import copy
++import csv
++import json
++import re
++import subprocess
++import sys
++import unittest
++from html.parser import HTMLParser
++from urllib.parse import urlsplit
++from pathlib import Path
++
++HERE = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(HERE))
++import build as b
++from validate_manifest import validate_manifest
++
++class Links(HTMLParser):
++    def __init__(self):
++        super().__init__()
++        self.links, self.ids = [], []
++    def handle_starttag(self, tag, attrs):
++        attrs = dict(attrs)
++        if "id" in attrs:
++            self.ids.append(attrs["id"])
++        if tag == "a" and "href" in attrs:
++            self.links.append(attrs["href"])
++
++class ClusterTests(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.grid, cls.host, cls.methods = b.load()
++        cls.outputs = b.build()
++        cls.html = cls.outputs["index.html"]
++        cls.configs = json.loads(re.search(r'<script type="application/json" id="adl-report-charts">(.*?)</script>', cls.html, re.S)[1])
++        cls.reg = b.read_json(b.REGISTRY)
++
++    def test_frozen_sources_and_coverage(self):
++        self.assertEqual(len(self.host), 381)
++        self.assertEqual({e["id"] for e in self.host.values() if e["zero"]}, b.ZERO_IDS)
++        self.assertEqual(b.sha(b.O1), b.read_json(b.RUN)["output_sha256"]["o1_results.json"])
++        self.assertEqual(b.sha(b.ASSIGNMENTS), b.read_json(b.RUN)["output_sha256"]["cluster_assignments.csv"])
++
++    def test_size_grid_matches_archived(self):
++        self.assertEqual([g["k"] for g in self.grid], list(range(2,7)))
++        for g, v in zip(self.grid, self.configs[1]["views"]):
++            self.assertEqual(g["sizes"], [r["value"] for r in v["rows"]])
++            self.assertEqual(sum(r["value"] for r in v["rows"]), 381)
++            self.assertEqual(v["context"]["n"], 381)
++            self.assertEqual(g["medoids"], [r["medoid"] for r in v["rows"]])
++        self.assertEqual(self.configs[1]["spec"]["valueDomain"], [0,381])
++
++    def test_silhouette_is_archived_only(self):
++        c = self.configs[0]
++        self.assertEqual([r["value"] for r in c["views"][0]["rows"]],
++                         [g["silhouette_same_jaccard_space"] for g in self.grid])
++        self.assertEqual(c["spec"]["valueDomain"], [-1,1])
++        self.assertEqual(c["chart"]["dataset_hash"], b.sha(b.O1))
++
++    def test_rare_and_representatives_link_to_atlas(self):
++        parser = Links(); parser.feed(self.html)
++        links = {x.split("observation=")[1] for x in parser.links if "observation=" in x}
++        observed = {ep["id"] for ep in self.host.values() if ep["profileSupport"] == 1}
++        self.assertEqual(links, observed | b.ZERO_IDS | {m for g in self.grid for m in g["medoids"]})
++        self.assertIn(f"Perfiles únicos archivados · {len(observed)} episodios", self.html)
++        self.assertIn("1/403", self.html)
++
++    def test_existing_views_reused(self):
++        parser = Links(); parser.feed(self.html)
++        for ident in ("cluster-profile","cluster-transition-euclidean","cluster-transition-without_tree","ross-o1-k4"):
++            self.assertIn("../integration/cluster_review.html#"+ident, parser.links)
++            self.assertNotIn('data-adl-mount="'+ident+'"',self.html)
++        self.assertIn("../atlas/index.html",parser.links)
++
++    def test_held_o2_not_serialized(self):
++        self.assertEqual(self.reg["HF02"], "PENDING")
++        self.assertEqual(self.reg["executions"]["BR-09"]["o2_publication_status"], "WITHHELD_PENDING_HF02")
++        manifest = json.loads(self.outputs["manifest.json"])
++        self.assertNotIn("progressive_results/",json.dumps(manifest))
++        self.assertEqual({c["chart"]["data_source"] for c in self.configs}, {b.repo_ref(b.O1)})
++        for token in ("leave_one_season_out", "aligned_changes_k4", "ari_jaccard_euclidean_k4", "complete_case_grid",
++                      "0.10912138346241812", "0.5752363034826563"):
++            self.assertNotIn(token,self.html)
++        self.assertIn("../../../human_feedback/HF-02/v02/report.html",self.html)
++
++    def test_fail_closed_if_gate_changes(self):
++        for key, value in (("approval","APPROVED"),("HF02","APPROVED"),("audiovisual","ACTIVE")):
++            reg = copy.deepcopy(self.reg); reg[key] = value
++            with self.assertRaises(ValueError): b.validate_gate(reg)
++        reg = copy.deepcopy(self.reg); reg["executions"]["BR-09"]["o2_publication_status"] = "APPROVED"
++        with self.assertRaises(ValueError): b.validate_gate(reg)
++
++    def test_catalog_rejects_new_results_and_unknown_fields(self):
++        cat = b.read_json(b.CATALOG)
++        for changes in ({"status":"MEASURED"},{"artifact":"fake.json"},{"silhouette":0.92}):
++            altered = copy.deepcopy(cat); altered["methods"][1].update(changes)
++            with self.assertRaises(ValueError): b.validate_catalog(altered)
++        extra = copy.deepcopy(cat); desc = copy.deepcopy(extra["methods"][-1]); desc.update(id="new-method",name="New plan")
++        extra["methods"].append(desc)
++        self.assertEqual(len(b.validate_catalog(extra)),5)
++
++    def test_rep_validation_rejects_corrupt_k_grid(self):
++        o1 = b.read_json(b.O1); atlas = b.read_json(b.ATLAS)
++        with b.ASSIGNMENTS.open(encoding="utf-8", newline="") as fh: assignments = list(csv.DictReader(fh))
++        for changes in ({"sizes":[999,3]},{"medoids":["S01E04","S99E99"]},{"silhouette_same_jaccard_space":2.0}):
++            bad = copy.deepcopy(o1); bad["BR-09"]["k_grid"][0].update(changes)
++            with self.assertRaises(ValueError): b.validate_evidence(bad,atlas,assignments)
++
++    def test_html_ids_links_and_no_cdn(self):
++        parser=Links(); parser.feed(self.html)
++        self.assertEqual(len(parser.ids),len(set(parser.ids)))
++        for link in parser.links:
++            u=urlsplit(link)
++            self.assertFalse(u.scheme or u.netloc)
++            destination=HERE/u.path if u.path else HERE/"index.html"
++            self.assertTrue(destination.is_file(),link)
++            if u.fragment and not u.fragment.startswith("observation="):
++                self.assertIn('id="'+u.fragment+'"',destination.read_text(encoding="utf-8"),link)
++        self.assertNotRegex(self.html,r'<(?:script|img)[^>]+src=["\']https?:')
++        self.assertNotIn("<img",self.html)
++
++    def test_manifest_and_repeatability(self):
++        errors,warnings=validate_manifest(HERE/"manifest.json", b.REPO)
++        self.assertFalse(errors, errors)
++        self.assertTrue(validate_manifest(HERE/"manifest.json", b.REPO, ready=True)[0])
++        subprocess.run([sys.executable,str(HERE/"build.py"),"--check"],check=True)
++        for file,content in self.outputs.items():
++            self.assertEqual(content,(HERE/file).read_text(encoding="utf-8"))
++        for ref,digest in json.loads(self.outputs["manifest.json"])["inputs"].items():
++            self.assertEqual(b.sha(b.REPO/ref.removeprefix("repo:")),digest)
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/integration/HANDOFF_VISUALIZATION.md b/discovery_labs/episodes/bob-ross/research/visualization/integration/HANDOFF_VISUALIZATION.md
+index 0a5868c..e2fbbb6 100644
+--- a/discovery_labs/episodes/bob-ross/research/visualization/integration/HANDOFF_VISUALIZATION.md
++++ b/discovery_labs/episodes/bob-ross/research/visualization/integration/HANDOFF_VISUALIZATION.md
+@@ -2,6 +2,16 @@
+ 
+ Solicitud de JC: consolidar lo necesario y poder cerrar las conversaciones de trabajo sin perder avances. Esta bitácora de **integración técnica** no aprueba la investigación ni autoriza actualización del lector.
+ 
++## Actualización posterior a #28 · complemento reconstruido
++
++La búsqueda del parche original y de la rama local no produjo un artefacto
++verificable. Se reconstruyeron solo funciones faltantes en
++[clusters/](../clusters/README.md), con nuevo HTML, generador, manifiesto,
++pruebas y diff archivado `ross-clusters.patch` respecto de main. La vista inicial
++de #28 sigue siendo canónica para perfiles y coasignaciones. Esta recuperación
++funcional no equivale a recuperar los bytes originales; no hay resultados nuevos
++ni promoción científica. El registro histórico que sigue queda intacto.
++
+ ## Fuente de cada línea
+ 
+ | Trabajo | PR y commit fuente | Archivos cotejados | Estado de recuperación |
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/integration/README.md b/discovery_labs/episodes/bob-ross/research/visualization/integration/README.md
+index e375a48..681ecbb 100644
+--- a/discovery_labs/episodes/bob-ross/research/visualization/integration/README.md
++++ b/discovery_labs/episodes/bob-ross/research/visualization/integration/README.md
+@@ -4,6 +4,14 @@
+ No se reajustan modelos, se conservan BR-01…BR-14 y, por petición posterior de JC, se añaden BR-15…BR-17 como diseños PLAN_ONLY;
+ no se autoriza otra ejecución ni se publica contenido audiovisual.
+ 
++## Seguimiento del agrupamiento
++
++Tras la fusión de #28, el [complemento reconstruido](../clusters/index.html) añade
++silhouette O1, tamaños y representantes para k=2–6, acceso a perfiles únicos y
++catálogo de métodos PLAN_ONLY. Reutiliza esta vista y el atlas; no se recuperó
++el parche original y no se modifica ninguna decisión científica. Véase la
++[reproducción y procedencia](../clusters/README.md).
++
+ ## Seis líneas de trabajo
+ 
+ | Línea | Procedencia | Integración |
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/integration/build.py b/discovery_labs/episodes/bob-ross/research/visualization/integration/build.py
+index 7c06be6..b4f2057 100644
+--- a/discovery_labs/episodes/bob-ross/research/visualization/integration/build.py
++++ b/discovery_labs/episodes/bob-ross/research/visualization/integration/build.py
+@@ -277,17 +277,18 @@ def cluster_review(configs):
+     representatives="".join(f'<li>Grupo {i+1}: <a href="../atlas/index.html#observation={escape(mid)}">{escape(mid)}</a> · {escape(next(r["title"] for r in host if r["id"]==mid))}</li>' for i,mid in enumerate(medoids))
+     page=f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisión de agrupamientos · Bob Ross</title>
+ <style>body{{margin:0;background:#f8f5ee;color:#152e34;font:16px/1.6 system-ui}}main{{max-width:1050px;padding:16px;margin:auto}}a{{color:#17576a}}table{{border-collapse:collapse;width:100%}}td,th{{padding:7px;text-align:left;border-bottom:1px solid #bccbc6}}.scroll{{overflow:auto}}.notice{{background:#f8e7c7;padding:12px;border-left:4px solid #9a502f}}</style>{assets()}</head><body><main>
+-<h1>Revisión del agrupamiento existente</h1><p class="notice">DRAFT · asignaciones O1 archivadas, sin nuevo modelo. Este adaptador provisional no sustituye una revisión científica independiente ni afirma que un PR de agrupamientos inexistente se haya integrado.</p>
++<h1>Revisión del agrupamiento existente</h1><p class="notice">DRAFT · asignaciones O1 archivadas, sin nuevo modelo. Vista inicial de #28; no sustituye una revisión científica independiente. El complemento reconstruido se enlaza abajo; no se recuperó el original.</p>
+ <p>381 registros sin invitado; tres de 67 ceros (S09E10, S15E04, S26E10). El resultado relevante es la sensibilidad a codificación, no una clasificación de estilos. El valor k es el número de grupos; medoid = observación representativa de un grupo.</p>
+ {''.join(figure(c) for c in cs)}
+ <h2>Representantes observados</h2><ul>{representatives}</ul>
+ <p>Los tres registros de ceros requieren inspección independiente; no etiquetarlos como cuadros vacíos. <a href="../atlas/index.html">Atlas de los 403 episodios</a>. No se dispone de validación visual de estilos.</p>
+ <h2>Comparación de mecanismos: plan pendiente</h2><ul><li>K-medoids: O1 parcial; otras inicializaciones pendientes.</li><li>Jerárquico: enlaces promedio/completo, plan.</li><li>Clases latentes Bernoulli: plan.</li><li>DBSCAN sobre Jaccard: plan.</li></ul>
+-<p>Los cálculos de sensibilidad históricos (silhouette, matching, ARI y omisión de temporada) se revisan únicamente en <a href="../../../human_feedback/HF-02/v02/report.html">HF-02 v02, DRAFT</a>. No se importan configuraciones de PR #20 ni se ejecutan otras O2/O3. <a href="../pca/index.html">PCA PLAN_ONLY</a>.</p>
++<p><a href="../clusters/index.html">Abrir el complemento de agrupamientos</a>: silhouette O1, todos los tamaños y representantes para k=2–6, perfiles únicos y comparación de métodos PLAN_ONLY.</p>
++<p>Los cálculos de sensibilidad históricos O2 (silhouette al excluir ceros, matching, ARI y omisión de temporada) se revisan únicamente en <a href="../../../human_feedback/HF-02/v02/report.html">HF-02 v02, DRAFT</a>. No se importan configuraciones de PR #20 ni se ejecutan otras O2/O3. <a href="../pca/index.html">PCA PLAN_ONLY</a>.</p>
+ <p><a href="cluster_review_manifest.json">Manifiesto</a> · <a href="../../results/cluster_assignments.csv">Asignaciones archivadas</a> · <a href="../atlas/data/atlas.json">Perfiles derivados</a> · <a href="../../../research_guide.html">Guía científica</a>.</p></main>{scripts(cs)}</body></html>'''
+     (HERE/"cluster_review.html").write_text(page,encoding="utf-8")
+     write(HERE/"cluster_review_manifest.json",{"episode_id":"bob-ross","module_id":"cluster_review","source_commit":BASE,"status":"DRAFT",
+-      "charts":[c["chart"] for c in cs],"limitations":["Adaptador provisional; ningún PR independiente de agrupamientos disponible al corte.","No nuevos ajustes ni promoción O2; HF-02 sigue PENDING.","QA navegador pendiente; datos de etiquetas, no imágenes."]})
++      "charts":[c["chart"] for c in cs],"limitations":["Vista inicial de #28; el complemento reconstruido está en ../clusters/index.html. Parche original no recuperado.","No nuevos ajustes ni promoción O2; HF-02 sigue PENDING.","QA navegador pendiente; datos de etiquetas, no imágenes."]})
+ 
+ 
+ def main():
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html b/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html
+index 7d1f1ea..7dba032 100644
+--- a/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html
++++ b/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html
+@@ -42,13 +42,14 @@
+ .report-figure table {min-width:0}.report-figure [hidden] {display:none!important}.report-figure .scroll {overflow:auto}
+ .report-figure [data-adl-fallback] td {overflow-wrap:anywhere}
+ </style></head><body><main>
+-<h1>Revisión del agrupamiento existente</h1><p class="notice">DRAFT · asignaciones O1 archivadas, sin nuevo modelo. Este adaptador provisional no sustituye una revisión científica independiente ni afirma que un PR de agrupamientos inexistente se haya integrado.</p>
++<h1>Revisión del agrupamiento existente</h1><p class="notice">DRAFT · asignaciones O1 archivadas, sin nuevo modelo. Vista inicial de #28; no sustituye una revisión científica independiente. El complemento reconstruido se enlaza abajo; no se recuperó el original.</p>
+ <p>381 registros sin invitado; tres de 67 ceros (S09E10, S15E04, S26E10). El resultado relevante es la sensibilidad a codificación, no una clasificación de estilos. El valor k es el número de grupos; medoid = observación representativa de un grupo.</p>
+ <figure class="report-figure" id="ross-o1-k4"><figcaption><h3>¿Un grupo minúsculo es un estilo?</h3><p>Tres registros con 67 ceros forman un grupo; no son cuadros vacíos comprobados. </p></figcaption><div data-adl-mount="ross-o1-k4"></div><div data-adl-fallback="ross-o1-k4"><p><strong>k=4 · Jaccard</strong> · n=381 · 381 observaciones en k-medoids Jaccard; k=4 · episodios · Tamaño 0; suma de grupos=381 · Tamaños exactos del cálculo archivado; no categorías artísticas.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo</th><th scope="col">Episodios</th><th scope="col">Representante / medoid</th></tr></thead><tbody><tr><td>g1</td><td>Grupo 1</td><td>236</td><td>S01E04</td></tr><tr><td>g2</td><td>Grupo 2</td><td>106</td><td>S01E01</td></tr><tr><td>g3</td><td>Grupo 3</td><td>36</td><td>S09E02</td></tr><tr><td>g4</td><td>Grupo 4 · ceros</td><td>3</td><td>S09E10</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-o1-grid"><figcaption><h3>El grupo de tres persiste en todas las k archivadas</h3><p>El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4. </p></figcaption><div data-adl-mount="ross-o1-grid"></div><div data-adl-fallback="ross-o1-grid"><p><strong>k=2…6</strong> · n=381 · 381 observaciones por configuración · episodios · Mínimo tamaño de grupo; no es silhouette · Grid archivado; pertenencia completa solo guardada para k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">k</th><th scope="col">Tamaño menor</th><th scope="col">Medoid de grupo menor</th></tr></thead><tbody><tr><td>k2</td><td>k=2</td><td>3</td><td>S09E10</td></tr><tr><td>k3</td><td>k=3</td><td>3</td><td>S09E10</td></tr><tr><td>k4</td><td>k=4</td><td>3</td><td>S09E10</td></tr><tr><td>k5</td><td>k=5</td><td>3</td><td>S09E10</td></tr><tr><td>k6</td><td>k=6</td><td>3</td><td>S09E10</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="cluster-profile"><figcaption><h3>¿Qué atributos predominan en cada grupo?</h3><p>Perfiles de 12 familias por grupo de Jaccard k=4; el filtro cambia denominador. No estilos validados. </p></figcaption><div data-adl-mount="cluster-profile"></div><div data-adl-fallback="cluster-profile"><p><strong>Todos</strong> · n=381 · 381 registros de la vista · prevalencia (%) · Prevalencia global por familia en tabla; no contraste inferencial · Agregado de presentación; etiquetas no independientes.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Familia</th><th scope="col">% en vista</th><th scope="col">n</th><th scope="col">N</th><th scope="col">% global</th></tr></thead><tbody><tr><td>arboles</td><td>Árboles</td><td>90.55118110236221</td><td>345</td><td>381</td><td>90.55118110236221</td></tr><tr><td>montanas</td><td>Montañas</td><td>39.37007874015748</td><td>150</td><td>381</td><td>39.37007874015748</td></tr><tr><td>lagos</td><td>Lagos</td><td>34.38320209973753</td><td>131</td><td>381</td><td>34.38320209973753</td></tr><tr><td>rios</td><td>Ríos</td><td>32.54593175853018</td><td>124</td><td>381</td><td>32.54593175853018</td></tr><tr><td>mar</td><td>Mar</td><td>8.923884514435695</td><td>34</td><td>381</td><td>8.923884514435695</td></tr><tr><td>nieve</td><td>Nieve</td><td>38.32020997375328</td><td>146</td><td>381</td><td>38.32020997375328</td></tr><tr><td>cascadas</td><td>Cascadas</td><td>9.973753280839896</td><td>38</td><td>381</td><td>9.973753280839896</td></tr><tr><td>estructuras</td><td>Estructuras</td><td>22.04724409448819</td><td>84</td><td>381</td><td>22.04724409448819</td></tr><tr><td>nubes</td><td>Nubes</td><td>43.83202099737533</td><td>167</td><td>381</td><td>43.83202099737533</td></tr><tr><td>rocas</td><td>Rocas</td><td>20.20997375328084</td><td>77</td><td>381</td><td>20.20997375328084</td></tr><tr><td>sol</td><td>Sol</td><td>9.973753280839896</td><td>38</td><td>381</td><td>9.973753280839896</td></tr><tr><td>flores</td><td>Flores</td><td>2.099737532808399</td><td>8</td><td>381</td><td>2.099737532808399</td></tr></tbody></table></div><p><strong>Grupo 1</strong> · n=236 · 236 registros de la vista · prevalencia (%) · Prevalencia global por familia en tabla; no contraste inferencial · Agregado de presentación; etiquetas no independientes.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Familia</th><th scope="col">% en vista</th><th scope="col">n</th><th scope="col">N</th><th scope="col">% global</th></tr></thead><tbody><tr><td>arboles</td><td>Árboles</td><td>98.30508474576271</td><td>232</td><td>236</td><td>90.55118110236221</td></tr><tr><td>montanas</td><td>Montañas</td><td>61.016949152542374</td><td>144</td><td>236</td><td>39.37007874015748</td></tr><tr><td>lagos</td><td>Lagos</td><td>55.08474576271186</td><td>130</td><td>236</td><td>34.38320209973753</td></tr><tr><td>rios</td><td>Ríos</td><td>19.06779661016949</td><td>45</td><td>236</td><td>32.54593175853018</td></tr><tr><td>mar</td><td>Mar</td><td>0.423728813559322</td><td>1</td><td>236</td><td>8.923884514435695</td></tr><tr><td>nieve</td><td>Nieve</td><td>60.59322033898305</td><td>143</td><td>236</td><td>38.32020997375328</td></tr><tr><td>cascadas</td><td>Cascadas</td><td>5.084745762711864</td><td>12</td><td>236</td><td>9.973753280839896</td></tr><tr><td>estructuras</td><td>Estructuras</td><td>25.423728813559322</td><td>60</td><td>236</td><td>22.04724409448819</td></tr><tr><td>nubes</td><td>Nubes</td><td>48.728813559322035</td><td>115</td><td>236</td><td>43.83202099737533</td></tr><tr><td>rocas</td><td>Rocas</td><td>11.440677966101696</td><td>27</td><td>236</td><td>20.20997375328084</td></tr><tr><td>sol</td><td>Sol</td><td>7.627118644067797</td><td>18</td><td>236</td><td>9.973753280839896</td></tr><tr><td>flores</td><td>Flores</td><td>1.271186440677966</td><td>3</td><td>236</td><td>2.099737532808399</td></tr></tbody></table></div><p><strong>Grupo 2</strong> · n=106 · 106 registros de la vista · prevalencia (%) · Prevalencia global por familia en tabla; no contraste inferencial · Agregado de presentación; etiquetas no independientes.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Familia</th><th scope="col">% en vista</th><th scope="col">n</th><th scope="col">N</th><th scope="col">% global</th></tr></thead><tbody><tr><td>arboles</td><td>Árboles</td><td>100.0</td><td>106</td><td>106</td><td>90.55118110236221</td></tr><tr><td>montanas</td><td>Montañas</td><td>5.660377358490566</td><td>6</td><td>106</td><td>39.37007874015748</td></tr><tr><td>lagos</td><td>Lagos</td><td>0.9433962264150944</td><td>1</td><td>106</td><td>34.38320209973753</td></tr><tr><td>rios</td><td>Ríos</td><td>74.52830188679245</td><td>79</td><td>106</td><td>32.54593175853018</td></tr><tr><td>mar</td><td>Mar</td><td>0.0</td><td>0</td><td>106</td><td>8.923884514435695</td></tr><tr><td>nieve</td><td>Nieve</td><td>2.830188679245283</td><td>3</td><td>106</td><td>38.32020997375328</td></tr><tr><td>cascadas</td><td>Cascadas</td><td>24.528301886792452</td><td>26</td><td>106</td><td>9.973753280839896</td></tr><tr><td>estructuras</td><td>Estructuras</td><td>21.69811320754717</td><td>23</td><td>106</td><td>22.04724409448819</td></tr><tr><td>nubes</td><td>Nubes</td><td>17.92452830188679</td><td>19</td><td>106</td><td>43.83202099737533</td></tr><tr><td>rocas</td><td>Rocas</td><td>26.41509433962264</td><td>28</td><td>106</td><td>20.20997375328084</td></tr><tr><td>sol</td><td>Sol</td><td>9.433962264150944</td><td>10</td><td>106</td><td>9.973753280839896</td></tr><tr><td>flores</td><td>Flores</td><td>4.716981132075472</td><td>5</td><td>106</td><td>2.099737532808399</td></tr></tbody></table></div><p><strong>Grupo 3</strong> · n=36 · 36 registros de la vista · prevalencia (%) · Prevalencia global por familia en tabla; no contraste inferencial · Agregado de presentación; etiquetas no independientes.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Familia</th><th scope="col">% en vista</th><th scope="col">n</th><th scope="col">N</th><th scope="col">% global</th></tr></thead><tbody><tr><td>arboles</td><td>Árboles</td><td>19.444444444444443</td><td>7</td><td>36</td><td>90.55118110236221</td></tr><tr><td>montanas</td><td>Montañas</td><td>0.0</td><td>0</td><td>36</td><td>39.37007874015748</td></tr><tr><td>lagos</td><td>Lagos</td><td>0.0</td><td>0</td><td>36</td><td>34.38320209973753</td></tr><tr><td>rios</td><td>Ríos</td><td>0.0</td><td>0</td><td>36</td><td>32.54593175853018</td></tr><tr><td>mar</td><td>Mar</td><td>91.66666666666667</td><td>33</td><td>36</td><td>8.923884514435695</td></tr><tr><td>nieve</td><td>Nieve</td><td>0.0</td><td>0</td><td>36</td><td>38.32020997375328</td></tr><tr><td>cascadas</td><td>Cascadas</td><td>0.0</td><td>0</td><td>36</td><td>9.973753280839896</td></tr><tr><td>estructuras</td><td>Estructuras</td><td>2.7777777777777777</td><td>1</td><td>36</td><td>22.04724409448819</td></tr><tr><td>nubes</td><td>Nubes</td><td>91.66666666666667</td><td>33</td><td>36</td><td>43.83202099737533</td></tr><tr><td>rocas</td><td>Rocas</td><td>61.111111111111114</td><td>22</td><td>36</td><td>20.20997375328084</td></tr><tr><td>sol</td><td>Sol</td><td>27.77777777777778</td><td>10</td><td>36</td><td>9.973753280839896</td></tr><tr><td>flores</td><td>Flores</td><td>0.0</td><td>0</td><td>36</td><td>2.099737532808399</td></tr></tbody></table></div><p><strong>Grupo 4</strong> · n=3 · 3 registros de la vista · prevalencia (%) · Prevalencia global por familia en tabla; no contraste inferencial · Agregado de presentación; etiquetas no independientes.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Familia</th><th scope="col">% en vista</th><th scope="col">n</th><th scope="col">N</th><th scope="col">% global</th></tr></thead><tbody><tr><td>arboles</td><td>Árboles</td><td>0.0</td><td>0</td><td>3</td><td>90.55118110236221</td></tr><tr><td>montanas</td><td>Montañas</td><td>0.0</td><td>0</td><td>3</td><td>39.37007874015748</td></tr><tr><td>lagos</td><td>Lagos</td><td>0.0</td><td>0</td><td>3</td><td>34.38320209973753</td></tr><tr><td>rios</td><td>Ríos</td><td>0.0</td><td>0</td><td>3</td><td>32.54593175853018</td></tr><tr><td>mar</td><td>Mar</td><td>0.0</td><td>0</td><td>3</td><td>8.923884514435695</td></tr><tr><td>nieve</td><td>Nieve</td><td>0.0</td><td>0</td><td>3</td><td>38.32020997375328</td></tr><tr><td>cascadas</td><td>Cascadas</td><td>0.0</td><td>0</td><td>3</td><td>9.973753280839896</td></tr><tr><td>estructuras</td><td>Estructuras</td><td>0.0</td><td>0</td><td>3</td><td>22.04724409448819</td></tr><tr><td>nubes</td><td>Nubes</td><td>0.0</td><td>0</td><td>3</td><td>43.83202099737533</td></tr><tr><td>rocas</td><td>Rocas</td><td>0.0</td><td>0</td><td>3</td><td>20.20997375328084</td></tr><tr><td>sol</td><td>Sol</td><td>0.0</td><td>0</td><td>3</td><td>9.973753280839896</td></tr><tr><td>flores</td><td>Flores</td><td>0.0</td><td>0</td><td>3</td><td>2.099737532808399</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="cluster-transition-euclidean"><figcaption><h3>Coasignación Jaccard / Euclídea</h3><p>Los grupos tienen nombres locales: no interpretar diagonal como acuerdo alineado. La comparación con matching permanece retenida en HF-02. </p></figcaption><div data-adl-mount="cluster-transition-euclidean"></div><div data-adl-fallback="cluster-transition-euclidean"><p><strong>381 episodios</strong> · n=381 · 381 episodios con ambas asignaciones · episodios · Conteo de coasignación; números locales no alineados · Descriptivo, no tasa de cambio ni evidencia de estilos.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo alternativo</th><th scope="col">Grupo Jaccard</th><th scope="col">Episodios</th></tr></thead><tbody><tr><td>0-0</td><td>G1</td><td>G1</td><td>115</td></tr><tr><td>0-1</td><td>G2</td><td>G1</td><td>66</td></tr><tr><td>0-2</td><td>G3</td><td>G1</td><td>55</td></tr><tr><td>0-3</td><td>G4</td><td>G1</td><td>0</td></tr><tr><td>1-0</td><td>G1</td><td>G2</td><td>106</td></tr><tr><td>1-1</td><td>G2</td><td>G2</td><td>0</td></tr><tr><td>1-2</td><td>G3</td><td>G2</td><td>0</td></tr><tr><td>1-3</td><td>G4</td><td>G2</td><td>0</td></tr><tr><td>2-0</td><td>G1</td><td>G3</td><td>6</td></tr><tr><td>2-1</td><td>G2</td><td>G3</td><td>0</td></tr><tr><td>2-2</td><td>G3</td><td>G3</td><td>0</td></tr><tr><td>2-3</td><td>G4</td><td>G3</td><td>30</td></tr><tr><td>3-0</td><td>G1</td><td>G4</td><td>3</td></tr><tr><td>3-1</td><td>G2</td><td>G4</td><td>0</td></tr><tr><td>3-2</td><td>G3</td><td>G4</td><td>0</td></tr><tr><td>3-3</td><td>G4</td><td>G4</td><td>0</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="cluster-transition-without_tree"><figcaption><h3>Coasignación Jaccard / Sin árbol</h3><p>Los grupos tienen nombres locales: no interpretar diagonal como acuerdo alineado. La comparación con matching permanece retenida en HF-02. </p></figcaption><div data-adl-mount="cluster-transition-without_tree"></div><div data-adl-fallback="cluster-transition-without_tree"><p><strong>381 episodios</strong> · n=381 · 381 episodios con ambas asignaciones · episodios · Conteo de coasignación; números locales no alineados · Descriptivo, no tasa de cambio ni evidencia de estilos.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo alternativo</th><th scope="col">Grupo Jaccard</th><th scope="col">Episodios</th></tr></thead><tbody><tr><td>0-0</td><td>G1</td><td>G1</td><td>198</td></tr><tr><td>0-1</td><td>G2</td><td>G1</td><td>0</td></tr><tr><td>0-2</td><td>G3</td><td>G1</td><td>15</td></tr><tr><td>0-3</td><td>G4</td><td>G1</td><td>23</td></tr><tr><td>1-0</td><td>G1</td><td>G2</td><td>13</td></tr><tr><td>1-1</td><td>G2</td><td>G2</td><td>72</td></tr><tr><td>1-2</td><td>G3</td><td>G2</td><td>8</td></tr><tr><td>1-3</td><td>G4</td><td>G2</td><td>13</td></tr><tr><td>2-0</td><td>G1</td><td>G3</td><td>0</td></tr><tr><td>2-1</td><td>G2</td><td>G3</td><td>0</td></tr><tr><td>2-2</td><td>G3</td><td>G3</td><td>36</td></tr><tr><td>2-3</td><td>G4</td><td>G3</td><td>0</td></tr><tr><td>3-0</td><td>G1</td><td>G4</td><td>3</td></tr><tr><td>3-1</td><td>G2</td><td>G4</td><td>0</td></tr><tr><td>3-2</td><td>G3</td><td>G4</td><td>0</td></tr><tr><td>3-3</td><td>G4</td><td>G4</td><td>0</td></tr></tbody></table></div></div></figure>
+ <h2>Representantes observados</h2><ul><li>Grupo 1: <a href="../atlas/index.html#observation=S01E04">S01E04</a> · WINTER MIST</li><li>Grupo 2: <a href="../atlas/index.html#observation=S01E01">S01E01</a> · A WALK IN THE WOODS</li><li>Grupo 3: <a href="../atlas/index.html#observation=S09E02">S09E02</a> · SURF&#x27;S UP</li><li>Grupo 4: <a href="../atlas/index.html#observation=S09E10">S09E10</a> · COUNTRY CHARM</li></ul>
+ <p>Los tres registros de ceros requieren inspección independiente; no etiquetarlos como cuadros vacíos. <a href="../atlas/index.html">Atlas de los 403 episodios</a>. No se dispone de validación visual de estilos.</p>
+ <h2>Comparación de mecanismos: plan pendiente</h2><ul><li>K-medoids: O1 parcial; otras inicializaciones pendientes.</li><li>Jerárquico: enlaces promedio/completo, plan.</li><li>Clases latentes Bernoulli: plan.</li><li>DBSCAN sobre Jaccard: plan.</li></ul>
+-<p>Los cálculos de sensibilidad históricos (silhouette, matching, ARI y omisión de temporada) se revisan únicamente en <a href="../../../human_feedback/HF-02/v02/report.html">HF-02 v02, DRAFT</a>. No se importan configuraciones de PR #20 ni se ejecutan otras O2/O3. <a href="../pca/index.html">PCA PLAN_ONLY</a>.</p>
++<p><a href="../clusters/index.html">Abrir el complemento de agrupamientos</a>: silhouette O1, todos los tamaños y representantes para k=2–6, perfiles únicos y comparación de métodos PLAN_ONLY.</p>
++<p>Los cálculos de sensibilidad históricos O2 (silhouette al excluir ceros, matching, ARI y omisión de temporada) se revisan únicamente en <a href="../../../human_feedback/HF-02/v02/report.html">HF-02 v02, DRAFT</a>. No se importan configuraciones de PR #20 ni se ejecutan otras O2/O3. <a href="../pca/index.html">PCA PLAN_ONLY</a>.</p>
+ <p><a href="cluster_review_manifest.json">Manifiesto</a> · <a href="../../results/cluster_assignments.csv">Asignaciones archivadas</a> · <a href="../atlas/data/atlas.json">Perfiles derivados</a> · <a href="../../../research_guide.html">Guía científica</a>.</p></main><script type="application/json" id="adl-report-charts">[{"chart":{"chart_id":"ross-o1-k4","title":"¿Un grupo minúsculo es un estilo?","question_id":"BR-09","type":"bar","chart_path":"cluster_review.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones en k-medoids Jaccard; k=4","unit":"episodios","baseline":"Tamaño 0; suma de grupos=381","uncertainty":"Tamaños exactos del cálculo archivado; no categorías artísticas.","alt_text":"Tres registros con 67 ceros forman un grupo; no son cuadros vacíos comprobados.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Grupo"},{"key":"value","label":"Episodios"},{"key":"medoid","label":"Representante / medoid"}],"views":[{"id":"all","label":"k=4 · Jaccard","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones en k-medoids Jaccard; k=4","unit":"episodios","baseline":"Tamaño 0; suma de grupos=381","uncertainty":"Tamaños exactos del cálculo archivado; no categorías artísticas.","reference_value":null},"rows":[{"id":"g1","label":"Grupo 1","value":236,"medoid":"S01E04"},{"id":"g2","label":"Grupo 2","value":106,"medoid":"S01E01"},{"id":"g3","label":"Grupo 3","value":36,"medoid":"S09E02"},{"id":"g4","label":"Grupo 4 · ceros","value":3,"medoid":"S09E10"}]}],"inspectorFields":["label","value","medoid"]},{"chart":{"chart_id":"ross-o1-grid","title":"El grupo de tres persiste en todas las k archivadas","question_id":"BR-09","type":"bar","chart_path":"cluster_review.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones por configuración","unit":"episodios","baseline":"Mínimo tamaño de grupo; no es silhouette","uncertainty":"Grid archivado; pertenencia completa solo guardada para k=4.","alt_text":"El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"k"},{"key":"value","label":"Tamaño menor"},{"key":"medoid","label":"Medoid de grupo menor"}],"views":[{"id":"all","label":"k=2…6","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones por configuración","unit":"episodios","baseline":"Mínimo tamaño de grupo; no es silhouette","uncertainty":"Grid archivado; pertenencia completa solo guardada para k=4.","reference_value":null},"rows":[{"id":"k2","label":"k=2","value":3,"medoid":"S09E10"},{"id":"k3","label":"k=3","value":3,"medoid":"S09E10"},{"id":"k4","label":"k=4","value":3,"medoid":"S09E10"},{"id":"k5","label":"k=5","value":3,"medoid":"S09E10"},{"id":"k6","label":"k=6","value":3,"medoid":"S09E10"}]}],"inspectorFields":["label","value","medoid"]},{"chart":{"chart_id":"cluster-profile","title":"¿Qué atributos predominan en cada grupo?","question_id":"BR-09","type":"bar","chart_path":"cluster_review.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json","dataset_hash":"7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"381 GUEST=0; subconjunto por asignación archivada","n":381,"denominator":"381 registros de la vista","unit":"prevalencia (%)","baseline":"Prevalencia global por familia en tabla; no contraste inferencial","uncertainty":"Agregado de presentación; etiquetas no independientes.","alt_text":"Perfiles de 12 familias por grupo de Jaccard k=4; el filtro cambia denominador. No estilos validados.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":false},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Prevalencia (%)","valueDomain":[0,100]},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Familia"},{"key":"value","label":"% en vista"},{"key":"count","label":"n"},{"key":"denom","label":"N"},{"key":"overall","label":"% global"}],"views":[{"id":"all","label":"Todos","context":{"population":"381 GUEST=0; subconjunto por asignación archivada","n":381,"denominator":"381 registros de la vista","unit":"prevalencia (%)","baseline":"Prevalencia global por familia en tabla; no contraste inferencial","uncertainty":"Agregado de presentación; etiquetas no independientes.","reference_value":null},"rows":[{"id":"arboles","label":"Árboles","value":90.55118110236221,"count":345,"denom":381,"overall":90.55118110236221},{"id":"montanas","label":"Montañas","value":39.37007874015748,"count":150,"denom":381,"overall":39.37007874015748},{"id":"lagos","label":"Lagos","value":34.38320209973753,"count":131,"denom":381,"overall":34.38320209973753},{"id":"rios","label":"Ríos","value":32.54593175853018,"count":124,"denom":381,"overall":32.54593175853018},{"id":"mar","label":"Mar","value":8.923884514435695,"count":34,"denom":381,"overall":8.923884514435695},{"id":"nieve","label":"Nieve","value":38.32020997375328,"count":146,"denom":381,"overall":38.32020997375328},{"id":"cascadas","label":"Cascadas","value":9.973753280839896,"count":38,"denom":381,"overall":9.973753280839896},{"id":"estructuras","label":"Estructuras","value":22.04724409448819,"count":84,"denom":381,"overall":22.04724409448819},{"id":"nubes","label":"Nubes","value":43.83202099737533,"count":167,"denom":381,"overall":43.83202099737533},{"id":"rocas","label":"Rocas","value":20.20997375328084,"count":77,"denom":381,"overall":20.20997375328084},{"id":"sol","label":"Sol","value":9.973753280839896,"count":38,"denom":381,"overall":9.973753280839896},{"id":"flores","label":"Flores","value":2.099737532808399,"count":8,"denom":381,"overall":2.099737532808399}]},{"id":"0","label":"Grupo 1","context":{"population":"381 GUEST=0; subconjunto por asignación archivada","n":236,"denominator":"236 registros de la vista","unit":"prevalencia (%)","baseline":"Prevalencia global por familia en tabla; no contraste inferencial","uncertainty":"Agregado de presentación; etiquetas no independientes.","reference_value":null},"rows":[{"id":"arboles","label":"Árboles","value":98.30508474576271,"count":232,"denom":236,"overall":90.55118110236221},{"id":"montanas","label":"Montañas","value":61.016949152542374,"count":144,"denom":236,"overall":39.37007874015748},{"id":"lagos","label":"Lagos","value":55.08474576271186,"count":130,"denom":236,"overall":34.38320209973753},{"id":"rios","label":"Ríos","value":19.06779661016949,"count":45,"denom":236,"overall":32.54593175853018},{"id":"mar","label":"Mar","value":0.423728813559322,"count":1,"denom":236,"overall":8.923884514435695},{"id":"nieve","label":"Nieve","value":60.59322033898305,"count":143,"denom":236,"overall":38.32020997375328},{"id":"cascadas","label":"Cascadas","value":5.084745762711864,"count":12,"denom":236,"overall":9.973753280839896},{"id":"estructuras","label":"Estructuras","value":25.423728813559322,"count":60,"denom":236,"overall":22.04724409448819},{"id":"nubes","label":"Nubes","value":48.728813559322035,"count":115,"denom":236,"overall":43.83202099737533},{"id":"rocas","label":"Rocas","value":11.440677966101696,"count":27,"denom":236,"overall":20.20997375328084},{"id":"sol","label":"Sol","value":7.627118644067797,"count":18,"denom":236,"overall":9.973753280839896},{"id":"flores","label":"Flores","value":1.271186440677966,"count":3,"denom":236,"overall":2.099737532808399}]},{"id":"1","label":"Grupo 2","context":{"population":"381 GUEST=0; subconjunto por asignación archivada","n":106,"denominator":"106 registros de la vista","unit":"prevalencia (%)","baseline":"Prevalencia global por familia en tabla; no contraste inferencial","uncertainty":"Agregado de presentación; etiquetas no independientes.","reference_value":null},"rows":[{"id":"arboles","label":"Árboles","value":100.0,"count":106,"denom":106,"overall":90.55118110236221},{"id":"montanas","label":"Montañas","value":5.660377358490566,"count":6,"denom":106,"overall":39.37007874015748},{"id":"lagos","label":"Lagos","value":0.9433962264150944,"count":1,"denom":106,"overall":34.38320209973753},{"id":"rios","label":"Ríos","value":74.52830188679245,"count":79,"denom":106,"overall":32.54593175853018},{"id":"mar","label":"Mar","value":0.0,"count":0,"denom":106,"overall":8.923884514435695},{"id":"nieve","label":"Nieve","value":2.830188679245283,"count":3,"denom":106,"overall":38.32020997375328},{"id":"cascadas","label":"Cascadas","value":24.528301886792452,"count":26,"denom":106,"overall":9.973753280839896},{"id":"estructuras","label":"Estructuras","value":21.69811320754717,"count":23,"denom":106,"overall":22.04724409448819},{"id":"nubes","label":"Nubes","value":17.92452830188679,"count":19,"denom":106,"overall":43.83202099737533},{"id":"rocas","label":"Rocas","value":26.41509433962264,"count":28,"denom":106,"overall":20.20997375328084},{"id":"sol","label":"Sol","value":9.433962264150944,"count":10,"denom":106,"overall":9.973753280839896},{"id":"flores","label":"Flores","value":4.716981132075472,"count":5,"denom":106,"overall":2.099737532808399}]},{"id":"2","label":"Grupo 3","context":{"population":"381 GUEST=0; subconjunto por asignación archivada","n":36,"denominator":"36 registros de la vista","unit":"prevalencia (%)","baseline":"Prevalencia global por familia en tabla; no contraste inferencial","uncertainty":"Agregado de presentación; etiquetas no independientes.","reference_value":null},"rows":[{"id":"arboles","label":"Árboles","value":19.444444444444443,"count":7,"denom":36,"overall":90.55118110236221},{"id":"montanas","label":"Montañas","value":0.0,"count":0,"denom":36,"overall":39.37007874015748},{"id":"lagos","label":"Lagos","value":0.0,"count":0,"denom":36,"overall":34.38320209973753},{"id":"rios","label":"Ríos","value":0.0,"count":0,"denom":36,"overall":32.54593175853018},{"id":"mar","label":"Mar","value":91.66666666666667,"count":33,"denom":36,"overall":8.923884514435695},{"id":"nieve","label":"Nieve","value":0.0,"count":0,"denom":36,"overall":38.32020997375328},{"id":"cascadas","label":"Cascadas","value":0.0,"count":0,"denom":36,"overall":9.973753280839896},{"id":"estructuras","label":"Estructuras","value":2.7777777777777777,"count":1,"denom":36,"overall":22.04724409448819},{"id":"nubes","label":"Nubes","value":91.66666666666667,"count":33,"denom":36,"overall":43.83202099737533},{"id":"rocas","label":"Rocas","value":61.111111111111114,"count":22,"denom":36,"overall":20.20997375328084},{"id":"sol","label":"Sol","value":27.77777777777778,"count":10,"denom":36,"overall":9.973753280839896},{"id":"flores","label":"Flores","value":0.0,"count":0,"denom":36,"overall":2.099737532808399}]},{"id":"3","label":"Grupo 4","context":{"population":"381 GUEST=0; subconjunto por asignación archivada","n":3,"denominator":"3 registros de la vista","unit":"prevalencia (%)","baseline":"Prevalencia global por familia en tabla; no contraste inferencial","uncertainty":"Agregado de presentación; etiquetas no independientes.","reference_value":null},"rows":[{"id":"arboles","label":"Árboles","value":0.0,"count":0,"denom":3,"overall":90.55118110236221},{"id":"montanas","label":"Montañas","value":0.0,"count":0,"denom":3,"overall":39.37007874015748},{"id":"lagos","label":"Lagos","value":0.0,"count":0,"denom":3,"overall":34.38320209973753},{"id":"rios","label":"Ríos","value":0.0,"count":0,"denom":3,"overall":32.54593175853018},{"id":"mar","label":"Mar","value":0.0,"count":0,"denom":3,"overall":8.923884514435695},{"id":"nieve","label":"Nieve","value":0.0,"count":0,"denom":3,"overall":38.32020997375328},{"id":"cascadas","label":"Cascadas","value":0.0,"count":0,"denom":3,"overall":9.973753280839896},{"id":"estructuras","label":"Estructuras","value":0.0,"count":0,"denom":3,"overall":22.04724409448819},{"id":"nubes","label":"Nubes","value":0.0,"count":0,"denom":3,"overall":43.83202099737533},{"id":"rocas","label":"Rocas","value":0.0,"count":0,"denom":3,"overall":20.20997375328084},{"id":"sol","label":"Sol","value":0.0,"count":0,"denom":3,"overall":9.973753280839896},{"id":"flores","label":"Flores","value":0.0,"count":0,"denom":3,"overall":2.099737532808399}]}],"inspectorFields":["label","value","count","denom","overall"]},{"chart":{"chart_id":"cluster-transition-euclidean","title":"Coasignación Jaccard / Euclídea","question_id":"BR-09","type":"heatmap","chart_path":"cluster_review.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json","dataset_hash":"7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"GUEST=0, asignaciones O1 archivadas","n":381,"denominator":"381 episodios con ambas asignaciones","unit":"episodios","baseline":"Conteo de coasignación; números locales no alineados","uncertainty":"Descriptivo, no tasa de cambio ni evidencia de estilos.","alt_text":"Los grupos tienen nombres locales: no interpretar diagonal como acuerdo alineado. La comparación con matching permanece retenida en HF-02.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"heatmap","x":"x","y":"y","value":"value","xLabel":"Euclídea · grupo","yLabel":"Jaccard · grupo"},"fields":[{"key":"id","label":"ID"},{"key":"x","label":"Grupo alternativo"},{"key":"y","label":"Grupo Jaccard"},{"key":"value","label":"Episodios"}],"views":[{"id":"all","label":"381 episodios","context":{"population":"GUEST=0, asignaciones O1 archivadas","n":381,"denominator":"381 episodios con ambas asignaciones","unit":"episodios","baseline":"Conteo de coasignación; números locales no alineados","uncertainty":"Descriptivo, no tasa de cambio ni evidencia de estilos.","reference_value":null},"rows":[{"id":"0-0","x":"G1","y":"G1","value":115},{"id":"0-1","x":"G2","y":"G1","value":66},{"id":"0-2","x":"G3","y":"G1","value":55},{"id":"0-3","x":"G4","y":"G1","value":0},{"id":"1-0","x":"G1","y":"G2","value":106},{"id":"1-1","x":"G2","y":"G2","value":0},{"id":"1-2","x":"G3","y":"G2","value":0},{"id":"1-3","x":"G4","y":"G2","value":0},{"id":"2-0","x":"G1","y":"G3","value":6},{"id":"2-1","x":"G2","y":"G3","value":0},{"id":"2-2","x":"G3","y":"G3","value":0},{"id":"2-3","x":"G4","y":"G3","value":30},{"id":"3-0","x":"G1","y":"G4","value":3},{"id":"3-1","x":"G2","y":"G4","value":0},{"id":"3-2","x":"G3","y":"G4","value":0},{"id":"3-3","x":"G4","y":"G4","value":0}]}],"inspectorFields":["x","y","value"]},{"chart":{"chart_id":"cluster-transition-without_tree","title":"Coasignación Jaccard / Sin árbol","question_id":"BR-09","type":"heatmap","chart_path":"cluster_review.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json","dataset_hash":"7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/atlas/data/atlas.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"GUEST=0, asignaciones O1 archivadas","n":381,"denominator":"381 episodios con ambas asignaciones","unit":"episodios","baseline":"Conteo de coasignación; números locales no alineados","uncertainty":"Descriptivo, no tasa de cambio ni evidencia de estilos.","alt_text":"Los grupos tienen nombres locales: no interpretar diagonal como acuerdo alineado. La comparación con matching permanece retenida en HF-02.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"heatmap","x":"x","y":"y","value":"value","xLabel":"Sin árbol · grupo","yLabel":"Jaccard · grupo"},"fields":[{"key":"id","label":"ID"},{"key":"x","label":"Grupo alternativo"},{"key":"y","label":"Grupo Jaccard"},{"key":"value","label":"Episodios"}],"views":[{"id":"all","label":"381 episodios","context":{"population":"GUEST=0, asignaciones O1 archivadas","n":381,"denominator":"381 episodios con ambas asignaciones","unit":"episodios","baseline":"Conteo de coasignación; números locales no alineados","uncertainty":"Descriptivo, no tasa de cambio ni evidencia de estilos.","reference_value":null},"rows":[{"id":"0-0","x":"G1","y":"G1","value":198},{"id":"0-1","x":"G2","y":"G1","value":0},{"id":"0-2","x":"G3","y":"G1","value":15},{"id":"0-3","x":"G4","y":"G1","value":23},{"id":"1-0","x":"G1","y":"G2","value":13},{"id":"1-1","x":"G2","y":"G2","value":72},{"id":"1-2","x":"G3","y":"G2","value":8},{"id":"1-3","x":"G4","y":"G2","value":13},{"id":"2-0","x":"G1","y":"G3","value":0},{"id":"2-1","x":"G2","y":"G3","value":0},{"id":"2-2","x":"G3","y":"G3","value":36},{"id":"2-3","x":"G4","y":"G3","value":0},{"id":"3-0","x":"G1","y":"G4","value":3},{"id":"3-1","x":"G2","y":"G4","value":0},{"id":"3-2","x":"G3","y":"G4","value":0},{"id":"3-3","x":"G4","y":"G4","value":0}]}],"inspectorFields":["x","y","value"]}]</script><script>/* AI Discovery Labs: local, dependency-free rendering of precomputed evidence.
+  * No network, calculations of
+  * scientific metrics, or implicit disclosure of observation fields.
+diff --git a/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review_manifest.json b/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review_manifest.json
+index 7ed20c0..668907c 100644
+--- a/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review_manifest.json
++++ b/discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review_manifest.json
+@@ -116,7 +116,7 @@
+     }
+   ],
+   "limitations": [
+-    "Adaptador provisional; ningún PR independiente de agrupamientos disponible al corte.",
++    "Vista inicial de #28; el complemento reconstruido está en ../clusters/index.html. Parche original no recuperado.",
+     "No nuevos ajustes ni promoción O2; HF-02 sigue PENDING.",
+     "QA navegador pendiente; datos de etiquetas, no imágenes."
+   ]

@@ -1,0 +1,349 @@
+{
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "raw_dataset_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "source_charts": [
+    {
+      "chart": {
+        "chart_id": "hf00-prevalence",
+        "title": "Prevalencias, no conteos brutos",
+        "question_id": "BR-05",
+        "type": "bar",
+        "chart_path": "research_guide.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json",
+        "dataset_hash": "13ccbc98a7e949b0a5ffb7d00f7b0eca7e4e95734eed7fd16012f7021f047133",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json",
+        "code_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py",
+        "population": "GUEST=0",
+        "n": 381,
+        "denominator": "381 episodios del grupo",
+        "unit": "porcentaje",
+        "baseline": "Cero; mismo dominio en ambas vistas",
+        "uncertainty": "Conteos exactos del catálogo; no inferencia poblacional.",
+        "alt_text": "Doce etiquetas por conteo global; se comparan n/N entre grupos desiguales. Etiquetas no aditivas; invitado no certifica identidad.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": false
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "value",
+        "valueLabel": "Prevalencia (%)",
+        "valueDomain": [
+          0,
+          100
+        ]
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Etiqueta"
+        },
+        {
+          "key": "value",
+          "label": "Prevalencia (%)"
+        },
+        {
+          "key": "numerator",
+          "label": "Numerador"
+        },
+        {
+          "key": "denominator",
+          "label": "Denominador"
+        }
+      ],
+      "views": [
+        {
+          "id": "host",
+          "label": "GUEST=0",
+          "context": {
+            "population": "GUEST=0",
+            "n": 381,
+            "denominator": "381 episodios del grupo",
+            "unit": "porcentaje",
+            "baseline": "Cero; mismo dominio en ambas vistas",
+            "uncertainty": "Conteos exactos del catálogo; no inferencia poblacional.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "TREE",
+              "label": "TREE",
+              "value": 90.55118110236221,
+              "numerator": 345,
+              "denominator": 381
+            },
+            {
+              "id": "TREES",
+              "label": "TREES",
+              "value": 84.51443569553805,
+              "numerator": 322,
+              "denominator": 381
+            },
+            {
+              "id": "DECIDUOUS",
+              "label": "DECIDUOUS",
+              "value": 56.43044619422572,
+              "numerator": 215,
+              "denominator": 381
+            },
+            {
+              "id": "CONIFER",
+              "label": "CONIFER",
+              "value": 52.75590551181102,
+              "numerator": 201,
+              "denominator": 381
+            },
+            {
+              "id": "CLOUDS",
+              "label": "CLOUDS",
+              "value": 43.83202099737533,
+              "numerator": 167,
+              "denominator": 381
+            },
+            {
+              "id": "MOUNTAIN",
+              "label": "MOUNTAIN",
+              "value": 39.10761154855643,
+              "numerator": 149,
+              "denominator": 381
+            },
+            {
+              "id": "LAKE",
+              "label": "LAKE",
+              "value": 34.38320209973753,
+              "numerator": 131,
+              "denominator": 381
+            },
+            {
+              "id": "GRASS",
+              "label": "GRASS",
+              "value": 35.958005249343834,
+              "numerator": 137,
+              "denominator": 381
+            },
+            {
+              "id": "RIVER",
+              "label": "RIVER",
+              "value": 32.54593175853018,
+              "numerator": 124,
+              "denominator": 381
+            },
+            {
+              "id": "BUSHES",
+              "label": "BUSHES",
+              "value": 30.446194225721786,
+              "numerator": 116,
+              "denominator": 381
+            },
+            {
+              "id": "SNOWY_MOUNTAIN",
+              "label": "SNOWY_MOUNTAIN",
+              "value": 25.721784776902886,
+              "numerator": 98,
+              "denominator": 381
+            },
+            {
+              "id": "MOUNTAINS",
+              "label": "MOUNTAINS",
+              "value": 23.88451443569554,
+              "numerator": 91,
+              "denominator": 381
+            }
+          ]
+        },
+        {
+          "id": "guest",
+          "label": "GUEST=1",
+          "context": {
+            "population": "GUEST=1",
+            "n": 22,
+            "denominator": "22 episodios del grupo",
+            "unit": "porcentaje",
+            "baseline": "Cero; mismo dominio en ambas vistas",
+            "uncertainty": "Conteos exactos del catálogo; no inferencia poblacional.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "TREE",
+              "label": "TREE",
+              "value": 72.72727272727273,
+              "numerator": 16,
+              "denominator": 22
+            },
+            {
+              "id": "TREES",
+              "label": "TREES",
+              "value": 68.18181818181819,
+              "numerator": 15,
+              "denominator": 22
+            },
+            {
+              "id": "DECIDUOUS",
+              "label": "DECIDUOUS",
+              "value": 54.54545454545455,
+              "numerator": 12,
+              "denominator": 22
+            },
+            {
+              "id": "CONIFER",
+              "label": "CONIFER",
+              "value": 50.0,
+              "numerator": 11,
+              "denominator": 22
+            },
+            {
+              "id": "CLOUDS",
+              "label": "CLOUDS",
+              "value": 54.54545454545455,
+              "numerator": 12,
+              "denominator": 22
+            },
+            {
+              "id": "MOUNTAIN",
+              "label": "MOUNTAIN",
+              "value": 50.0,
+              "numerator": 11,
+              "denominator": 22
+            },
+            {
+              "id": "LAKE",
+              "label": "LAKE",
+              "value": 54.54545454545455,
+              "numerator": 12,
+              "denominator": 22
+            },
+            {
+              "id": "GRASS",
+              "label": "GRASS",
+              "value": 22.727272727272727,
+              "numerator": 5,
+              "denominator": 22
+            },
+            {
+              "id": "RIVER",
+              "label": "RIVER",
+              "value": 9.090909090909092,
+              "numerator": 2,
+              "denominator": 22
+            },
+            {
+              "id": "BUSHES",
+              "label": "BUSHES",
+              "value": 18.181818181818183,
+              "numerator": 4,
+              "denominator": 22
+            },
+            {
+              "id": "SNOWY_MOUNTAIN",
+              "label": "SNOWY_MOUNTAIN",
+              "value": 50.0,
+              "numerator": 11,
+              "denominator": 22
+            },
+            {
+              "id": "MOUNTAINS",
+              "label": "MOUNTAINS",
+              "value": 36.36363636363637,
+              "numerator": 8,
+              "denominator": 22
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "numerator",
+        "denominator"
+      ]
+    },
+    {
+      "chart": {
+        "chart_id": "hf00-coverage",
+        "title": "¿Qué parte del registro se revisó?",
+        "question_id": "BR-11",
+        "type": "bar",
+        "chart_path": "research_guide.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json",
+        "dataset_hash": "13ccbc98a7e949b0a5ffb7d00f7b0eca7e4e95734eed7fd16012f7021f047133",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json",
+        "code_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py",
+        "population": "Matriz de afirmaciones",
+        "n": 54,
+        "denominator": "54 registros de evidencia; no fuentes independientes",
+        "unit": "registros",
+        "baseline": "Cero; estados del proceso",
+        "uncertainty": "Revisado no significa confirmado.",
+        "alt_text": "17 revisados, 1 parcial y 36 pendientes. No son 54 fuentes independientes.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": true
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "value",
+        "valueLabel": "Valor · unidad en contexto"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Estado"
+        },
+        {
+          "key": "value",
+          "label": "Registros"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "54 registros",
+          "context": {
+            "population": "Matriz de afirmaciones",
+            "n": 54,
+            "denominator": "54 registros de evidencia; no fuentes independientes",
+            "unit": "registros",
+            "baseline": "Cero; estados del proceso",
+            "uncertainty": "Revisado no significa confirmado.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "reviewed",
+              "label": "Revisados",
+              "value": 17
+            },
+            {
+              "id": "partial",
+              "label": "Parciales",
+              "value": 1
+            },
+            {
+              "id": "pending",
+              "label": "Pendientes",
+              "value": 36
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value"
+      ]
+    }
+  ],
+  "scope": "Datos derivados de resultados archivados; no nuevos ajustes ni aprobación"
+}

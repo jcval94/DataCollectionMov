@@ -1,0 +1,22 @@
+[
+[1,2,2,2,2,false,"Falta precisar si cada origen elige su punto más cercano y si todos pueden llegar."],
+[2,1,1,2,1,false,"El superlativo doble hace difícil entender si se compara con la media o con el vecino más frío."],
+[3,2,2,2,2,false,"Podría no existir otro sensor tres grados más fresco. Aclarar distancia recta."],
+[4,2,1,2,2,false,"Falta fijar el mismo origen y destino y decir frente a qué ruta se gana tiempo."],
+[5,2,2,1,2,false,"Sin límite de saltos ni regla de vecindad, la alerta podría alcanzar toda la red sin depender de la temperatura."],
+[6,1,2,2,2,false,"No se sabe si extremo significa calor, frío o desviación local."],
+[7,2,2,2,2,false,"Normal y rarísimo necesitan referencias de comparación distintas y explícitas."],
+[8,1,2,0,2,true,"Se plantea acelerar tramos, pero no se puede identificar a personas rezagadas sin datos de usuarios. Reformular en términos de pares de paradas."],
+[9,2,1,2,1,false,"El interés depende de concretar una ruta y distinguir trayectos sin regreso."],
+[10,2,2,2,2,false,"Presupone que alguna alternativa mejora el enlace directo y no incorpora espera."],
+[11,2,1,2,2,false,"El número de destinos perdidos puede cambiar según el origen. Definir desde qué paradas."],
+[12,2,1,2,2,false,"El umbral puede dejar cero casos. Separar regresos imposibles de los lentos."],
+[13,1,1,2,1,false,"La doble escala exige esfuerzo y una zona con más sensores podría ganar por pura densidad."],
+[14,2,1,2,2,false,"Los quince minutos solo cubren tiempos de tramos. No incluyen esperas reales."],
+[15,2,1,1,1,false,"Verificar orientación de los ejes XY antes de asignar puntos cardinales y comparar distancias similares."],
+[16,2,1,2,2,false,"Recuperar sugiere exactitud. Mejor preguntar cuánto erramos al estimar lo oculto."],
+[17,2,1,2,1,false,"Falta aclarar si se admiten paradas intermedias adicionales o repetidas."],
+[18,1,2,1,2,false,"Duele y centro carecen de definición. Medir pérdida de conectividad y distancia en saltos, sin inferir impacto personal."],
+[19,2,2,2,2,false,"Puede no haber pares a esa distancia. Una lectura extrema aislada podría ser error instrumental."],
+[20,2,1,2,1,false,"No hay garantía de un corte único. Definir semejanza frente a una referencia."]
+]

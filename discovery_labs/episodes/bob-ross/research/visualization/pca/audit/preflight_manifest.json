@@ -1,0 +1,32 @@
+{
+  "kind": "SCHEMA_ONLY_NO_MODEL",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "historical_head": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+  "check": {
+    "status": "SCHEMA_ONLY_NOT_EXECUTED",
+    "dataset_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+    "plan_sha256": "521d5c1a0249655d534b724269dd0fa90c9c8c84468c6fdf450941307aca520e",
+    "tags_classified": 64,
+    "historical_exclusions_verified": [
+      "BUILDING",
+      "PERSON",
+      "LAKES",
+      "PORTRAIT"
+    ],
+    "planned_columns_before_constant_duplicate_filter": {
+      "reduced_with_frame": 27,
+      "reduced_without_frame": 26
+    },
+    "population_contract_verified": true,
+    "pca_models_fitted": 0,
+    "outputs_released": false
+  },
+  "files_sha256": {
+    "redundancy_plan.json": "521d5c1a0249655d534b724269dd0fa90c9c8c84468c6fdf450941307aca520e",
+    "preflight.py": "c85f9723e8335546ddfcb8cb289a78bdbca703bd10fb09c2c44b9ed2dc4fe682",
+    "test_preflight.py": "d10bd656bba13bf0947b8e441324d19c3301b2a1704f937be7725d433ef9d7b4",
+    "HANDOFF.md": "a9f0c8184ebb8ffa86b0baa153ce6a5b8caa7cb922113f7766b688f20829cb0d"
+  },
+  "execution_registry_changed": false,
+  "research_approval": false
+}

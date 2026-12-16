@@ -1,0 +1,102 @@
+[
+ [
+  1,
+  "network",
+  "¿Dónde pondrías dos puntos de encuentro si te preocupa quien tarda más?"
+ ],
+ [
+  2,
+  "geo",
+  "¿Qué sensor marca más frío que todos sus vecinos por el mayor margen?"
+ ],
+ [
+  3,
+  "geo",
+  "¿Cuánto hay que alejarse del sensor más caliente para encontrar uno tres grados más fresco?"
+ ],
+ [
+  4,
+  "network",
+  "¿Puedes llegar antes aunque recorras un tramo más?"
+ ],
+ [
+  5,
+  "geo",
+  "¿Hasta dónde llegaría una alerta si cada sensor hablara solo con sus vecinos?"
+ ],
+ [
+  6,
+  "geo",
+  "¿Cambia el lugar que parece más extremo con solo mover la cuadrícula?"
+ ],
+ [
+  7,
+  "geo",
+  "¿Qué sensor parece normal en el mapa completo y rarísimo entre sus vecinos?"
+ ],
+ [
+  8,
+  "network",
+  "Si solo puedes acelerar tres tramos, ¿a quién deja atrás el promedio?"
+ ],
+ [
+  9,
+  "network",
+  "¿Se tarda lo mismo de ida que de vuelta?"
+ ],
+ [
+  10,
+  "network",
+  "¿Qué viaje te ahorra más minutos si renuncias al trayecto directo?"
+ ],
+ [
+  11,
+  "network",
+  "¿Qué tramo, si cerrara mañana, dejaría más destinos fuera de alcance?"
+ ],
+ [
+  12,
+  "network",
+  "¿Entre qué dos paradas tardas más del doble en volver que en ir?"
+ ],
+ [
+  13,
+  "geo",
+  "¿En qué kilómetro cuadrado se juntan más sensores del 10 % más caliente?"
+ ],
+ [
+  14,
+  "network",
+  "¿Desde qué parada puedes llegar a más lugares en solo quince minutos?"
+ ],
+ [
+  15,
+  "geo",
+  "¿De norte a sur cambia más la temperatura que de este a oeste a la misma distancia?"
+ ],
+ [
+  16,
+  "geo",
+  "Si borramos una zona del mapa, ¿podemos recuperar sus mediciones?"
+ ],
+ [
+  17,
+  "network",
+  "¿Cuál es la vuelta más rápida que pasa por cinco paradas distintas y regresa al inicio?"
+ ],
+ [
+  18,
+  "network",
+  "¿El enlace que más duele perder está lejos del centro de la red?"
+ ],
+ [
+  19,
+  "geo",
+  "¿Qué dos sensores a menos de 500 metros están más lejos en temperatura?"
+ ],
+ [
+  20,
+  "geo",
+  "¿A qué distancia deja de parecerse la lectura de dos sensores?"
+ ]
+]

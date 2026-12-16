@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIXTURE SINTÉTICO · Comercio ficticio</title>
+<link rel="stylesheet" href="../../adl-visual.css">
+<style>
+body {margin:0;background:#eef3f2;color:#18343a;font:16px/1.5 system-ui,sans-serif}
+main {max-width:1100px;margin:auto;padding:12px}
+h1 {line-height:1.2;font-size:clamp(22px,4vw,34px)}
+main > section {margin:20px 0}
+.notice {font-weight:650;background:#fff5d9;padding:12px;border:1px solid #925819;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Comercio ficticio</h1>
+<p class="notice">FIXTURE SINTÉTICO · Valores inventados exclusivamente para probar infraestructura. No son hallazgos científicos.</p>
+<p>AI Discovery Labs · núcleo compartido · <a href="manifest.json">Manifiesto</a> · <a href="data.json">Datos de prueba</a></p>
+<noscript><p>JavaScript desactivado. Tabla de la vista inicial; los datos de las demás vistas y metadatos permanecen en los enlaces anteriores.</p><h2>Variación por periodo (fixture)</h2><p>Todas las transacciones · n = 24 · 24 transacciones en 5 periodos ficticios · puntos porcentuales · Cambio nulo: 0 pp · Sin inferencia; datos sintéticos.</p><div style="overflow:auto"><table><thead><tr><th scope="col">ID</th><th scope="col">Periodo</th><th scope="col">Cambio (pp)</th><th scope="col">Nota</th></tr></thead><tbody><tr><td>t1</td><td>1</td><td>-2</td><td>Valor negativo</td></tr><tr><td>t2</td><td>2</td><td>0</td><td>Cero explícito</td></tr><tr><td>t3</td><td>3</td><td>Sin dato</td><td>No medido</td></tr><tr><td>t4</td><td>4</td><td>3</td><td>Dato inventado</td></tr><tr><td>t5</td><td>5</td><td>1</td><td>Dato inventado</td></tr></tbody></table></div>
+<h2>Cambio por categoría (fixture)</h2><p>Todas las categorías · n = 24 · 24 transacciones agrupadas por categoría · puntos porcentuales · Cambio nulo: 0 pp · Sin inferencia; datos sintéticos.</p><div style="overflow:auto"><table><thead><tr><th scope="col">ID</th><th scope="col">Categoría</th><th scope="col">Cambio (pp)</th></tr></thead><tbody><tr><td>b1</td><td>Alimentos</td><td>-4</td></tr><tr><td>b2</td><td>Hogar</td><td>0</td></tr><tr><td>b3</td><td>Libros</td><td>5</td></tr><tr><td>b4</td><td>Sin registro</td><td>Sin dato</td></tr></tbody></table></div>
+<h2>Estimaciones con intervalos (fixture)</h2><p>Tres cohortes · n = 24 · 24 transacciones agrupadas en tres cohortes · puntos porcentuales · Cambio nulo: 0 pp · IC 95 % ilustrativos; límites inventados, no estimados.</p><div style="overflow:auto"><table><thead><tr><th scope="col">ID</th><th scope="col">Cohorte</th><th scope="col">Estimación</th><th scope="col">Límite inferior</th><th scope="col">Límite superior</th></tr></thead><tbody><tr><td>i1</td><td>Cohorte A</td><td>-1</td><td>-3</td><td>1</td></tr><tr><td>i2</td><td>Cohorte B</td><td>2</td><td>1</td><td>3</td></tr><tr><td>i3</td><td>Cohorte C</td><td>0</td><td>Sin dato</td><td>Sin dato</td></tr></tbody></table></div></noscript>
+<section id="commerce-trend"></section>
+<section id="commerce-categories"></section>
+<section id="commerce-interval"></section>
+</main>
+<script type="application/json" id="fixture-config">[
+  {
+    "chart": {
+      "chart_id": "commerce-trend",
+      "title": "Variación por periodo (fixture)",
+      "question_id": "fixture-C1",
+      "type": "line",
+      "chart_path": "index.html#commerce-trend",
+      "data_source": "data.json",
+      "dataset_hash": "7890d730c9414d070f3afda422f802a2011e0e14fcd13a9f0555e750d0e6ef02",
+      "evidence_ref": "data.json#commerce-trend",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "24 transacciones ficticias",
+      "n": 24,
+      "denominator": "24 transacciones en 5 periodos ficticios",
+      "unit": "puntos porcentuales",
+      "baseline": "Cambio nulo: 0 pp",
+      "uncertainty": "Sin inferencia; datos sintéticos.",
+      "alt_text": "Serie ficticia con valores negativos, cero y una observación sin dato; los tramos ausentes no se unen.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    "spec": {
+      "type": "line",
+      "x": "period",
+      "y": "delta",
+      "xLabel": "Periodo ficticio",
+      "yLabel": "Cambio (pp)"
+    },
+    "fields": [
+      {
+        "key": "id",
+        "label": "ID"
+      },
+      {
+        "key": "period",
+        "label": "Periodo"
+      },
+      {
+        "key": "delta",
+        "label": "Cambio (pp)"
+      },
+      {
+        "key": "note",
+        "label": "Nota"
+      }
+    ],
+    "inspectorFields": [
+      "period",
+      "delta",
+      "note"
+    ],
+    "views": [
+      {
+        "id": "all",
+        "label": "Todas las transacciones",
+        "context": {
+          "population": "24 transacciones ficticias",
+          "n": 24,
+          "denominator": "24 transacciones en 5 periodos ficticios",
+          "unit": "puntos porcentuales",
+          "baseline": "Cambio nulo: 0 pp",
+          "uncertainty": "Sin inferencia; datos sintéticos.",
+          "reference_value": 0
+        },
+        "rows": [
+          {
+            "id": "t1",
+            "period": 1,
+            "delta": -2,
+            "note": "Valor negativo"
+          },
+          {
+            "id": "t2",
+            "period": 2,
+            "delta": 0,
+            "note": "Cero explícito"
+          },
+          {
+            "id": "t3",
+            "period": 3,
+            "delta": null,
+            "note": "No medido"
+          },
+          {
+            "id": "t4",
+            "period": 4,
+            "delta": 3,
+            "note": "Dato inventado"
+          },
+          {
+            "id": "t5",
+            "period": 5,
+            "delta": 1,
+            "note": "Dato inventado"
+          }
+        ]
+      },
+      {
+        "id": "channel-a",
+        "label": "Canal A",
+        "context": {
+          "population": "8 transacciones ficticias del canal A",
+          "n": 8,
+          "denominator": "8 transacciones en 5 periodos ficticios",
+          "unit": "puntos porcentuales",
+          "baseline": "Cambio nulo: 0 pp",
+          "uncertainty": "Sin inferencia; datos sintéticos.",
+          "reference_value": 0
+        },
+        "rows": [
+          {
+            "id": "t1",
+            "period": 1,
+            "delta": -1,
+            "note": "Dato inventado"
+          },
+          {
+            "id": "t2",
+            "period": 2,
+            "delta": 0,
+            "note": "Cero explícito"
+          },
+          {
+            "id": "t3",
+            "period": 3,
+            "delta": null,
+            "note": "No medido"
+          },
+          {
+            "id": "t4",
+            "period": 4,
+            "delta": 0.5,
+            "note": "Dato inventado"
+          },
+          {
+            "id": "t5",
+            "period": 5,
+            "delta": 1,
+            "note": "Dato inventado"
+          }
+        ]
+      },
+      {
+        "id": "empty",
+        "label": "Sin transacciones",
+        "context": {
+          "population": "Selección ficticia vacía",
+          "n": 0,
+          "denominator": "0 transacciones",
+          "unit": "puntos porcentuales",
+          "baseline": "Cambio nulo: 0 pp",
+          "uncertainty": "No calculable.",
+          "reference_value": 0
+        },
+        "rows": []
+      }
+    ]
+  },
+  {
+    "chart": {
+      "chart_id": "commerce-categories",
+      "title": "Cambio por categoría (fixture)",
+      "question_id": "fixture-C2",
+      "type": "bar",
+      "chart_path": "index.html#commerce-categories",
+      "data_source": "data.json",
+      "dataset_hash": "7890d730c9414d070f3afda422f802a2011e0e14fcd13a9f0555e750d0e6ef02",
+      "evidence_ref": "data.json#commerce-categories",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "24 transacciones ficticias",
+      "n": 24,
+      "denominator": "24 transacciones agrupadas por categoría",
+      "unit": "puntos porcentuales",
+      "baseline": "Cambio nulo: 0 pp",
+      "uncertainty": "Sin inferencia; datos sintéticos.",
+      "alt_text": "Barras horizontales firmadas, con origen cero y registros de cero y sin dato diferenciados.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    "spec": {
+      "type": "bar",
+      "label": "category",
+      "value": "delta",
+      "valueLabel": "Cambio (pp)"
+    },
+    "fields": [
+      {
+        "key": "id",
+        "label": "ID"
+      },
+      {
+        "key": "category",
+        "label": "Categoría"
+      },
+      {
+        "key": "delta",
+        "label": "Cambio (pp)"
+      }
+    ],
+    "inspectorFields": [
+      "category",
+      "delta"
+    ],
+    "views": [
+      {
+        "id": "all",
+        "label": "Todas las categorías",
+        "context": {
+          "population": "24 transacciones ficticias",
+          "n": 24,
+          "denominator": "24 transacciones agrupadas por categoría",
+          "unit": "puntos porcentuales",
+          "baseline": "Cambio nulo: 0 pp",
+          "uncertainty": "Sin inferencia; datos sintéticos.",
+          "reference_value": 0
+        },
+        "rows": [
+          {
+            "id": "b1",
+            "category": "Alimentos",
+            "delta": -4
+          },
+          {
+            "id": "b2",
+            "category": "Hogar",
+            "delta": 0
+          },
+          {
+            "id": "b3",
+            "category": "Libros",
+            "delta": 5
+          },
+          {
+            "id": "b4",
+            "category": "Sin registro",
+            "delta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chart": {
+      "chart_id": "commerce-interval",
+      "title": "Estimaciones con intervalos (fixture)",
+      "question_id": "fixture-C3",
+      "type": "interval",
+      "chart_path": "index.html#commerce-interval",
+      "data_source": "data.json",
+      "dataset_hash": "7890d730c9414d070f3afda422f802a2011e0e14fcd13a9f0555e750d0e6ef02",
+      "evidence_ref": "data.json#commerce-interval",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "24 transacciones ficticias",
+      "n": 24,
+      "denominator": "24 transacciones agrupadas en tres cohortes",
+      "unit": "puntos porcentuales",
+      "baseline": "Cambio nulo: 0 pp",
+      "uncertainty": "IC 95 % ilustrativos; límites inventados, no estimados.",
+      "alt_text": "Puntos e intervalos ficticios; un intervalo cruza cero y otro carece de límites.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    "spec": {
+      "type": "interval",
+      "label": "category",
+      "value": "estimate",
+      "lower": "lo",
+      "upper": "hi",
+      "valueLabel": "Estimación (pp)"
+    },
+    "fields": [
+      {
+        "key": "id",
+        "label": "ID"
+      },
+      {
+        "key": "category",
+        "label": "Cohorte"
+      },
+      {
+        "key": "estimate",
+        "label": "Estimación"
+      },
+      {
+        "key": "lo",
+        "label": "Límite inferior"
+      },
+      {
+        "key": "hi",
+        "label": "Límite superior"
+      }
+    ],
+    "inspectorFields": [
+      "category",
+      "estimate",
+      "lo",
+      "hi"
+    ],
+    "views": [
+      {
+        "id": "all",
+        "label": "Tres cohortes",
+        "context": {
+          "population": "24 transacciones ficticias",
+          "n": 24,
+          "denominator": "24 transacciones agrupadas en tres cohortes",
+          "unit": "puntos porcentuales",
+          "baseline": "Cambio nulo: 0 pp",
+          "uncertainty": "IC 95 % ilustrativos; límites inventados, no estimados.",
+          "reference_value": 0
+        },
+        "rows": [
+          {
+            "id": "i1",
+            "category": "Cohorte A",
+            "estimate": -1,
+            "lo": -3,
+            "hi": 1
+          },
+          {
+            "id": "i2",
+            "category": "Cohorte B",
+            "estimate": 2,
+            "lo": 1,
+            "hi": 3
+          },
+          {
+            "id": "i3",
+            "category": "Cohorte C",
+            "estimate": 0,
+            "lo": null,
+            "hi": null
+          }
+        ]
+      }
+    ]
+  }
+]
+</script>
+<script src="../../adl-visual.js"></script>
+<script>
+"use strict";
+const configs = JSON.parse(document.getElementById("fixture-config").textContent);
+window.fixtureControllers = Object.create(null);
+for (const conf of configs) {
+  const id = conf.chart.chart_id;
+  window.fixtureControllers[id] = ADLVisual.mount(document.getElementById(id), conf);
+}
+</script>
+</body>
+</html>

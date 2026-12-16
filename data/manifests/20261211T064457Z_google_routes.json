@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-11T06:45:02Z",
+  "source": "google_routes",
+  "snapshot_id": "20261211T064457Z",
+  "snapshot_date": "2026-12-11",
+  "tables": [
+    {
+      "table": "routes_api_comparacion_modos",
+      "source": "google_routes",
+      "snapshot_id": "20261211T064457Z",
+      "snapshot_date": "2026-12-11",
+      "rows": 4,
+      "columns": 21,
+      "hash_sha256": "6958ad8ffc4c6390df7203ca2588382397af6699879c191911f0cb18723b24e6",
+      "cadence": "daily_weekdays",
+      "current_path": "data/current/routes_api_comparacion_modos.csv",
+      "snapshot_path": "data/history/routes_api_comparacion_modos/20261211T064457Z.csv"
+    },
+    {
+      "table": "routes_api_drive_pairs",
+      "source": "google_routes",
+      "snapshot_id": "20261211T064457Z",
+      "snapshot_date": "2026-12-11",
+      "rows": 8,
+      "columns": 21,
+      "hash_sha256": "a8cfabb82f835ac6a85625715c350cd9cdc95782d8643c44a02070802ab34bba",
+      "cadence": "daily_weekdays",
+      "current_path": "data/current/routes_api_drive_pairs.csv",
+      "snapshot_path": "data/history/routes_api_drive_pairs/20261211T064457Z.csv"
+    },
+    {
+      "table": "routes_api_ejemplo_ruta",
+      "source": "google_routes",
+      "snapshot_id": "20261211T064457Z",
+      "snapshot_date": "2026-12-11",
+      "rows": 1,
+      "columns": 21,
+      "hash_sha256": "d5b2fde4bfd5e970fce318ef33a4cea882ec9bf75e06df4c52067f92fee14e4d",
+      "cadence": "daily_weekdays",
+      "current_path": "data/current/routes_api_ejemplo_ruta.csv",
+      "snapshot_path": "data/history/routes_api_ejemplo_ruta/20261211T064457Z.csv"
+    },
+    {
+      "table": "routes_api_matriz",
+      "source": "google_routes",
+      "snapshot_id": "20261211T064457Z",
+      "snapshot_date": "2026-12-11",
+      "rows": 18,
+      "columns": 21,
+      "hash_sha256": "c362d872f65abc9a3f62e5cf27cc463c7ee3e2b4bd1ccdb08ce0397133ca14d9",
+      "cadence": "daily_weekdays",
+      "current_path": "data/current/routes_api_matriz.csv",
+      "snapshot_path": "data/history/routes_api_matriz/20261211T064457Z.csv"
+    },
+    {
+      "table": "routes_api_score",
+      "source": "google_routes",
+      "snapshot_id": "20261211T064457Z",
+      "snapshot_date": "2026-12-11",
+      "rows": 18,
+      "columns": 26,
+      "hash_sha256": "53c7a4b2e07aa622778e8b38fbc0ac3bfc9687a45a5e0f90acce6c10dea1f977",
+      "cadence": "daily_weekdays",
+      "current_path": "data/current/routes_api_score.csv",
+      "snapshot_path": "data/history/routes_api_score/20261211T064457Z.csv"
+    }
+  ]
+}

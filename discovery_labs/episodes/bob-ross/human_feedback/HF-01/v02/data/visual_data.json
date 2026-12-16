@@ -1,0 +1,429 @@
+{
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "raw_dataset_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "source_charts": [
+    {
+      "chart": {
+        "chart_id": "ross-o1-contrasts",
+        "title": "Dos relaciones, direcciones opuestas",
+        "question_id": "BR-07",
+        "type": "bar",
+        "chart_path": "research_guide.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json",
+        "dataset_hash": "13ccbc98a7e949b0a5ffb7d00f7b0eca7e4e95734eed7fd16012f7021f047133",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json",
+        "code_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py",
+        "population": "Episodios GUEST=0",
+        "n": 381,
+        "denominator": "381 episodios; márgenes de cada pareja",
+        "unit": "episodios",
+        "baseline": "Esperado por independencia global; no control estacional general",
+        "uncertainty": "Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.",
+        "alt_text": "Cabaña–invierno supera la expectativa global; lago–río aparece mucho menos. No se infiere exclusión deliberada ni causalidad.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": false
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "value",
+        "valueLabel": "Valor · unidad en contexto"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Categoría"
+        },
+        {
+          "key": "value",
+          "label": "Episodios"
+        },
+        {
+          "key": "pair",
+          "label": "Pareja"
+        },
+        {
+          "key": "note",
+          "label": "Comparación"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Comparación global",
+          "context": {
+            "population": "Episodios GUEST=0",
+            "n": 381,
+            "denominator": "381 episodios; márgenes de cada pareja",
+            "unit": "episodios",
+            "baseline": "Esperado por independencia global; no control estacional general",
+            "uncertainty": "Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "cw-o",
+              "label": "Cabaña/invierno · obs.",
+              "value": 28,
+              "pair": "CABIN/WINTER",
+              "note": "Observado"
+            },
+            {
+              "id": "cw-e",
+              "label": "Cabaña/invierno · esp.",
+              "value": 11.958005249343833,
+              "pair": "CABIN/WINTER",
+              "note": "Independencia"
+            },
+            {
+              "id": "lr-o",
+              "label": "Lago/río · obs.",
+              "value": 3,
+              "pair": "LAKE/RIVER",
+              "note": "Observado"
+            },
+            {
+              "id": "lr-e",
+              "label": "Lago/río · esp.",
+              "value": 42.63517060367454,
+              "pair": "LAKE/RIVER",
+              "note": "Independencia"
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "pair",
+        "note"
+      ]
+    },
+    {
+      "chart": {
+        "chart_id": "ross-o1-cw-lift",
+        "title": "Cabaña–invierno: incertidumbre del lift",
+        "question_id": "BR-07",
+        "type": "interval",
+        "chart_path": "research_guide.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "code_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py",
+        "population": "Episodios GUEST=0",
+        "n": 381,
+        "denominator": "381 episodios; bootstrap de temporadas (2,000 réplicas)",
+        "unit": "lift (razón)",
+        "baseline": "Independencia = 1",
+        "uncertainty": "IC percentil 95% por temporadas; no aplica a todas las parejas.",
+        "alt_text": "Lift 2.34; intervalo de temporadas 1.80–2.90. Excluir los tres registros de ceros da lift 2.32. No es evidencia causal.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": false
+      },
+      "spec": {
+        "type": "interval",
+        "label": "label",
+        "value": "value",
+        "lower": "lo",
+        "upper": "hi",
+        "valueLabel": "Lift"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Pareja"
+        },
+        {
+          "key": "value",
+          "label": "Lift"
+        },
+        {
+          "key": "lo",
+          "label": "P2.5"
+        },
+        {
+          "key": "hi",
+          "label": "P97.5"
+        },
+        {
+          "key": "support",
+          "label": "Coincidencias"
+        },
+        {
+          "key": "expected",
+          "label": "Esperado"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "381 episodios",
+          "context": {
+            "population": "Episodios GUEST=0",
+            "n": 381,
+            "denominator": "381 episodios; bootstrap de temporadas (2,000 réplicas)",
+            "unit": "lift (razón)",
+            "baseline": "Independencia = 1",
+            "uncertainty": "IC percentil 95% por temporadas; no aplica a todas las parejas.",
+            "reference_value": 1
+          },
+          "rows": [
+            {
+              "id": "cw",
+              "label": "Cabaña/invierno",
+              "value": 2.341527655838455,
+              "lo": 1.7951878782641033,
+              "hi": 2.895414320718223,
+              "support": 28,
+              "expected": 11.958005249343833
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "lo",
+        "hi",
+        "support",
+        "expected"
+      ]
+    },
+    {
+      "chart": {
+        "chart_id": "ross-o1-grid",
+        "title": "El grupo de tres persiste en todas las k archivadas",
+        "question_id": "BR-09",
+        "type": "bar",
+        "chart_path": "research_guide.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "code_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py",
+        "population": "Episodios GUEST=0",
+        "n": 381,
+        "denominator": "381 observaciones por configuración",
+        "unit": "episodios",
+        "baseline": "Mínimo tamaño de grupo; no es silhouette",
+        "uncertainty": "Grid archivado; pertenencia completa solo guardada para k=4.",
+        "alt_text": "El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": true
+      },
+      "spec": {
+        "type": "bar",
+        "label": "label",
+        "value": "value",
+        "valueLabel": "Valor · unidad en contexto"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "k"
+        },
+        {
+          "key": "value",
+          "label": "Tamaño menor"
+        },
+        {
+          "key": "medoid",
+          "label": "Medoid de grupo menor"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "k=2…6",
+          "context": {
+            "population": "Episodios GUEST=0",
+            "n": 381,
+            "denominator": "381 observaciones por configuración",
+            "unit": "episodios",
+            "baseline": "Mínimo tamaño de grupo; no es silhouette",
+            "uncertainty": "Grid archivado; pertenencia completa solo guardada para k=4.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "k2",
+              "label": "k=2",
+              "value": 3,
+              "medoid": "S09E10"
+            },
+            {
+              "id": "k3",
+              "label": "k=3",
+              "value": 3,
+              "medoid": "S09E10"
+            },
+            {
+              "id": "k4",
+              "label": "k=4",
+              "value": 3,
+              "medoid": "S09E10"
+            },
+            {
+              "id": "k5",
+              "label": "k=5",
+              "value": 3,
+              "medoid": "S09E10"
+            },
+            {
+              "id": "k6",
+              "label": "k=6",
+              "value": 3,
+              "medoid": "S09E10"
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "medoid"
+      ]
+    },
+    {
+      "chart": {
+        "chart_id": "ross-o1-sequence",
+        "title": "Cero repeticiones no demuestra evitación",
+        "question_id": "BR-14",
+        "type": "interval",
+        "chart_path": "research_guide.html",
+        "data_source": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "dataset_hash": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+        "evidence_ref": "repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json",
+        "code_ref": "repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py",
+        "population": "403 episodios",
+        "n": 403,
+        "denominator": "372 transiciones contiguas dentro de 31 temporadas",
+        "unit": "adyacencias",
+        "baseline": "Esperanza exacta condicionada; observado en tabla/inspector",
+        "uncertainty": "Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.",
+        "alt_text": "Punto=esperanza, banda=percentiles del nulo; la tabla muestra observado y p Holm. Ninguna prueba respalda inhibición.",
+        "rights_status": "DATA_ONLY",
+        "mobile_checked": false,
+        "desktop_checked": false,
+        "adversarial": true
+      },
+      "spec": {
+        "type": "interval",
+        "label": "label",
+        "value": "value",
+        "lower": "lo",
+        "upper": "hi",
+        "valueLabel": "Adyacencias 1→1"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "label",
+          "label": "Motivo"
+        },
+        {
+          "key": "value",
+          "label": "Esperanza nula"
+        },
+        {
+          "key": "lo",
+          "label": "P2.5 nulo"
+        },
+        {
+          "key": "hi",
+          "label": "P97.5 nulo"
+        },
+        {
+          "key": "obs",
+          "label": "Observado"
+        },
+        {
+          "key": "p",
+          "label": "p Holm"
+        }
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Todos",
+          "context": {
+            "population": "403 episodios",
+            "n": 403,
+            "denominator": "372 transiciones contiguas dentro de 31 temporadas",
+            "unit": "adyacencias",
+            "baseline": "Esperanza exacta condicionada; observado en tabla/inspector",
+            "uncertainty": "Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "OCEAN",
+              "label": "OCEAN",
+              "value": 1.3846153846153846,
+              "lo": 0.0,
+              "hi": 4.0,
+              "obs": 0,
+              "p": 0.42195780421957807
+            },
+            {
+              "id": "OVAL_FRAME",
+              "label": "OVAL_FRAME",
+              "value": 3.5384615384615388,
+              "lo": 1.0,
+              "hi": 7.0,
+              "obs": 1,
+              "p": 0.38636136386361364
+            },
+            {
+              "id": "WINTER",
+              "label": "WINTER",
+              "value": 9.692307692307693,
+              "lo": 5.0,
+              "hi": 15.0,
+              "obs": 6,
+              "p": 0.38636136386361364
+            },
+            {
+              "id": "CABIN",
+              "label": "CABIN",
+              "value": 10.000000000000002,
+              "lo": 5.0,
+              "hi": 15.0,
+              "obs": 9,
+              "p": 0.43665633436656337
+            }
+          ]
+        }
+      ],
+      "inspectorFields": [
+        "label",
+        "value",
+        "lo",
+        "hi",
+        "obs",
+        "p"
+      ]
+    }
+  ],
+  "scope": "Datos derivados de resultados archivados; no nuevos ajustes ni aprobación"
+}

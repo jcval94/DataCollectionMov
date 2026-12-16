@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas de episodios | AI Discovery Labs</title>
+<style>/*__ATLAS_CSS__*/</style>
+</head>
+<body>
+<a class="skip" href="#explorer">Ir al explorador</a>
+<header class="masthead"><div class="wrap brand"><span>AI DISCOVERY LABS</span><span>INVESTIGACIÓN VISUAL / 01</span></div></header>
+<main class="wrap">
+  <section class="intro">
+    <div class="eyebrow">THE JOY OF PAINTING · 1983–1994</div>
+    <h1>Atlas de paisajes<br><em>de Bob Ross</em></h1>
+    <p class="lead">Veinte años de servicio militar y una etapa en Alaska precedieron al programa en que Ross enseñó a pintar paisajes al óleo húmedo sobre húmedo. ¿Qué repertorio quedó registrado y qué cambia cuando miramos episodio por episodio?</p>
+    <p>El atlas reúne las 31 temporadas del catálogo, con 13 episodios cada una. Explora etiquetas reales, excepciones y grupos calculados, no reproducciones de cuadros. <strong>Es una vista de investigación para revisión, no una clasificación artística definitiva.</strong></p>
+    <details><summary>Contexto, fuentes y límites históricos</summary>
+      <p>Ross tomó clases de pintura durante su servicio en Alaska y aprendió la técnica de William Alexander. El programa de aproximadamente media hora incluyó invitados como Steve Ross. Los veinte años corresponden al servicio total, no a una residencia verificada de veinte años en Alaska. <a href="https://news.va.gov/29031/air-force-veteran-bob-ross/">VA</a> · <a href="https://www.bobross.com/about-bob-ross/">Biografía empresarial</a>.</p>
+      <p>El Smithsonian identifica tres versiones de <em>On a Clear Day</em> (S14E08): estudio, grabación y libro. Ross murió de linfoma en 1995; la tabla no observa fechas de creación, diagnóstico, emociones ni ubicación real. La resolución judicial de 2019 favoreció a BRI en los derechos discutidos; colección física, exposición y derechos de reproducción no son equivalentes. <a href="https://americanhistory.si.edu/collections/object/nmah_1934709">Smithsonian</a> · <a href="https://law.justia.com/cases/federal/district-courts/virginia/vaedce/1:2017cv01077/373893/74/">Resolución</a>. No se muestran imágenes protegidas.</p>
+    </details>
+    <div class="stats" id="summary"></div>
+  </section>
+  <section id="explorer" aria-labelledby="explorer-title">
+    <div class="section-title"><div><div class="eyebrow">01 / CATÁLOGO</div><h2 id="explorer-title">Explora los 403 episodios</h2></div><button type="button" id="reset" class="secondary">Restablecer filtros</button></div>
+    <div class="filters">
+      <label>Buscar ID o título<input id="search" type="search" placeholder="S14E08, cabin…"></label>
+      <label>Temporada<select id="season"><option value="">Todas (31)</option></select></label>
+      <label>Autoría registrada<select id="author"><option value="">Todas</option><option value="host">Anfitrión (GUEST=0)</option><option value="guest">Invitados (GUEST=1)</option><option value="steve">Steve Ross</option><option value="diane">Diane Andre</option><option value="unknown">Invitado sin nombre</option></select></label>
+      <label>Motivo 1<select id="motif1"><option value="">Cualquiera</option></select></label>
+      <label>Motivo 2 · ambos presentes<select id="motif2"><option value="">Cualquiera</option></select></label>
+      <label>Calidad de anotación<select id="quality"><option value="">Todas</option><option value="zero">Todos los indicadores = 0</option><option value="hierarchy">Excepción jerárquica</option><option value="duplicate">Título repetido</option><option value="any">Alguna alerta auditada</option><option value="nonzero">Excluir filas de ceros</option></select></label>
+      <label>Soporte de perfil exacto<select id="rare"><option value="">Cualquiera</option><option value="1">Único (1/403)</option><option value="3">Hasta 3/403</option><option value="5">Hasta 5/403</option></select></label>
+      <label>Asignación (según métrica)<select id="clusterFilter"><option value="">Cualquiera</option><option value="0">Grupo 1</option><option value="1">Grupo 2</option><option value="2">Grupo 3</option><option value="3">Grupo 4</option><option value="none">Sin asignación</option></select></label>
+      <label>Métrica de agrupamiento<select id="metric"><option value="jaccard">Jaccard · 12 familias</option><option value="euclidean">Euclídea · 12 familias</option><option value="without_tree">Jaccard · sin árboles</option></select></label>
+      <label>Color del mosaico<select id="mode"><option value="author">Autoría</option><option value="motif">Motivo 1</option><option value="rarity">Soporte del perfil</option><option value="quality">Alertas de datos</option><option value="cluster">Grupo calculado</option></select></label>
+      <label id="pcaControl" hidden>Componente<select id="component"></select></label>
+    </div>
+    <div class="workspace">
+      <div class="panel atlas-panel">
+        <div class="panel-heading"><div><h3>Una celda, un episodio</h3><p>Filas = temporadas ordinales · columnas = episodios. Los filtros atenúan las celdas fuera del conjunto; no las eliminan.</p></div><strong id="count" role="status" aria-live="polite"></strong></div>
+        <div id="legend" class="legend"></div>
+        <p class="micro">Selecciona por toque, clic, o tabulador y Enter; usa flechas para recorrer la matriz. El borde oscuro identifica la selección.</p>
+        <div class="scroll-grid" tabindex="0" aria-label="Mosaico de 31 temporadas desplazable horizontalmente"><div id="grid" class="grid" role="group" aria-label="Atlas de episodios por temporada"></div></div>
+        <p id="empty" class="empty" hidden>No hay episodios con esta combinación de filtros. La selección del inspector se conserva.</p>
+      </div>
+      <aside id="inspector" class="panel inspector" aria-labelledby="inspect-title">
+        <div class="eyebrow">INSPECTOR PERSISTENTE</div><h3 id="inspect-title">Ficha del episodio</h3>
+        <div id="inspect"></div>
+        <div class="actions"><button type="button" id="prev" class="secondary">← Anterior</button><button type="button" id="next" class="secondary">Siguiente →</button></div>
+        <div class="actions"><button type="button" id="share" class="secondary">Copiar enlace</button><button type="button" id="sameProfile" class="secondary">Buscar perfil igual</button></div>
+        <p id="shared" class="micro" role="status"></p>
+      </aside>
+    </div>
+    <details class="panel method"><summary>Cómo se formaron las familias y las alertas</summary><p>Doce familias son OR de las etiquetas originales; un 1 significa presencia anotada, no número de objetos. Nieve y montaña comparten SNOWY_MOUNTAIN. Un 0 es un cero registrado, no ausencia visual comprobada. Tres filas tienen todos los 67 indicadores en cero; se mantienen y requieren revisión, no son «pinturas vacías». La frecuencia del perfil exacto de las 12 familias se calcula en todo el archivo (403 registros), no en cada filtro; rareza descriptiva, no resultado de un detector de anomalías.</p><div id="dictionary" class="dictionary"></div></details>
+  </section>
+  <section class="panel lower" aria-labelledby="pair-title"><div class="eyebrow">02 / COMBINACIONES</div><h2 id="pair-title">¿Qué motivos aparecen juntos pocas veces?</h2>
+    <p>Explora las 66 parejas ya calculadas en 381 episodios con GUEST=0. Las estadísticas son fijas para ese universo, incluso si filtras el atlas; el contador visible sí cambia. El valor q corresponde al ajuste exploratorio de Benjamini–Hochberg de las 66 pruebas; no prueba causa ni independencia de los motivos.</p>
+    <label>Par medido (orden por coincidencias observadas)<select id="pair"></select></label><div id="pairResult"></div>
+    <button type="button" id="applyPair">Ver coincidencias en anfitrión</button>
+  </section>
+  <section class="panel lower" aria-labelledby="heat-title">
+    <div class="eyebrow">03 / TIEMPO ORDINAL</div><h2 id="heat-title">Cómo cambia el repertorio por temporada</h2>
+    <p>Cada celda muestra positivos / episodios del conjunto filtrado de esa temporada. Elige separar anfitrión e invitados o compararlos con el total. No hay fecha de creación verificada. Celdas sin observaciones = —, no cero; las filas con ceros se incluyen salvo filtro explícito.</p>
+    <div class="legend"><span><i class="swatch" style="background:#f1f4ef"></i> 0%</span><span><i class="swatch" style="background:#2c6156"></i> 100%</span><span>— Sin observaciones</span></div>
+    <div class="table-scroll" tabindex="0" aria-label="Prevalencias por temporada"><table id="heatmap"><caption class="sr-only">Prevalencia de doce familias en temporadas ordinales, con denominadores por autoría</caption></table></div>
+  </section>
+  <section class="panel lower" aria-labelledby="models-title"><div class="eyebrow">04 / MODELOS Y LÍMITES</div><h2 id="models-title">Agrupamientos y componentes principales</h2><div id="models"></div></section>
+  <section class="panel lower" aria-labelledby="export-title"><div class="eyebrow">05 / DATOS Y TRAZABILIDAD</div><h2 id="export-title">Observaciones del conjunto filtrado</h2>
+    <div class="actions"><button id="export" type="button">Descargar CSV filtrado</button><button id="exportGrid" type="button" class="secondary">Descargar mosaico SVG</button></div>
+    <details><summary id="tableSummary">Consultar tabla accesible</summary><div class="table-scroll" tabindex="0" aria-label="Tabla de episodios"><table id="records"></table></div></details>
+    <p id="source"></p><details><summary>Huellas SHA-256 de entradas</summary><ul id="hashes" class="hashes"></ul></details>
+    <p class="micro">Datos de FiveThirtyEight / Walt Hickey, CC BY 4.0 para las etiquetas. Transformaciones: unión por ID, OR canónico, frecuencia descriptiva de perfil y filtros. Sin descarga de imágenes, paletas ni vídeo. No hay inferencia causal, recodificación ni nuevos modelos.</p>
+  </section>
+</main>
+<footer class="wrap">AI Discovery Labs · módulo autónomo · revisión científica pendiente</footer>
+<script type="application/json" id="atlas-data">__ATLAS_DATA__</script>
+<script>/*__SELECTION_JS__*/</script>
+<script>/*__ATLAS_JS__*/</script>
+</body>
+</html>

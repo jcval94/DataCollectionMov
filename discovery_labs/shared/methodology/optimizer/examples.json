@@ -1,0 +1,455 @@
+[
+  {
+    "version": "0.1.0",
+    "id": "bikes",
+    "synthetic": true,
+    "mode": "Express",
+    "max_attempts": 2,
+    "attempts": 1,
+    "source_ok": true,
+    "material_gain": true,
+    "stage": "O1",
+    "signal": "promising",
+    "cap": {
+      "agent_h": 8,
+      "jc_h": 3,
+      "cpu_h": 3,
+      "tokens": null,
+      "media_count": 3,
+      "usd": 10
+    },
+    "phases": [
+      {
+        "name": "science",
+        "after": [],
+        "tools": "Node",
+        "confidence": "low",
+        "elapsed_est_h": 3,
+        "initial": {
+          "agent_h": 2,
+          "jc_h": 1,
+          "cpu_h": 1,
+          "tokens": 4000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 2,
+          "jc_h": 1,
+          "cpu_h": 1,
+          "tokens": 4000,
+          "media_count": 0,
+          "usd": 0
+        }
+      },
+      {
+        "name": "rights",
+        "after": [],
+        "tools": "Manifest",
+        "confidence": "low",
+        "elapsed_est_h": 1.5,
+        "initial": {
+          "agent_h": 1,
+          "jc_h": 0.5,
+          "cpu_h": 0,
+          "tokens": 1000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 1,
+          "jc_h": 0.5,
+          "cpu_h": 0,
+          "tokens": 1000,
+          "media_count": 0,
+          "usd": 0
+        }
+      },
+      {
+        "name": "visual",
+        "after": [
+          "science",
+          "rights"
+        ],
+        "tools": "SVG",
+        "confidence": "low",
+        "elapsed_est_h": 2,
+        "initial": {
+          "agent_h": 2,
+          "jc_h": 0,
+          "cpu_h": 1,
+          "tokens": 3000,
+          "media_count": 2,
+          "usd": 5
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 2,
+          "jc_h": 0,
+          "cpu_h": 1,
+          "tokens": 3000,
+          "media_count": 2,
+          "usd": 5
+        }
+      },
+      {
+        "name": "qa",
+        "after": [
+          "visual"
+        ],
+        "tools": "Chromium",
+        "confidence": "low",
+        "elapsed_est_h": 1.5,
+        "initial": {
+          "agent_h": 1,
+          "jc_h": 0.5,
+          "cpu_h": 0.5,
+          "tokens": 1000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 1,
+          "jc_h": 0.5,
+          "cpu_h": 0.5,
+          "tokens": 1000,
+          "media_count": 0,
+          "usd": 0
+        }
+      }
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "id": "bikes",
+    "synthetic": true,
+    "mode": "Discovery",
+    "max_attempts": 2,
+    "attempts": 1,
+    "source_ok": true,
+    "material_gain": true,
+    "stage": "O1",
+    "signal": "promising",
+    "cap": {
+      "agent_h": 16,
+      "jc_h": 6,
+      "cpu_h": 6,
+      "tokens": null,
+      "media_count": 6,
+      "usd": 20
+    },
+    "phases": [
+      {
+        "name": "science",
+        "after": [],
+        "tools": "Node",
+        "confidence": "low",
+        "elapsed_est_h": 6,
+        "initial": {
+          "agent_h": 4,
+          "jc_h": 2,
+          "cpu_h": 2,
+          "tokens": 8000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 4,
+          "jc_h": 2,
+          "cpu_h": 2,
+          "tokens": 8000,
+          "media_count": 0,
+          "usd": 0
+        }
+      },
+      {
+        "name": "rights",
+        "after": [],
+        "tools": "Manifest",
+        "confidence": "low",
+        "elapsed_est_h": 3.0,
+        "initial": {
+          "agent_h": 2,
+          "jc_h": 1.0,
+          "cpu_h": 0,
+          "tokens": 2000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 2,
+          "jc_h": 1.0,
+          "cpu_h": 0,
+          "tokens": 2000,
+          "media_count": 0,
+          "usd": 0
+        }
+      },
+      {
+        "name": "visual",
+        "after": [
+          "science",
+          "rights"
+        ],
+        "tools": "SVG",
+        "confidence": "low",
+        "elapsed_est_h": 4,
+        "initial": {
+          "agent_h": 4,
+          "jc_h": 0,
+          "cpu_h": 2,
+          "tokens": 6000,
+          "media_count": 4,
+          "usd": 10
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 4,
+          "jc_h": 0,
+          "cpu_h": 2,
+          "tokens": 6000,
+          "media_count": 4,
+          "usd": 10
+        }
+      },
+      {
+        "name": "qa",
+        "after": [
+          "visual"
+        ],
+        "tools": "Chromium",
+        "confidence": "low",
+        "elapsed_est_h": 3.0,
+        "initial": {
+          "agent_h": 2,
+          "jc_h": 1.0,
+          "cpu_h": 1.0,
+          "tokens": 2000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 2,
+          "jc_h": 1.0,
+          "cpu_h": 1.0,
+          "tokens": 2000,
+          "media_count": 0,
+          "usd": 0
+        }
+      }
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "id": "bikes",
+    "synthetic": true,
+    "mode": "Flagship",
+    "max_attempts": 2,
+    "attempts": 1,
+    "source_ok": true,
+    "material_gain": true,
+    "stage": "O1",
+    "signal": "promising",
+    "cap": {
+      "agent_h": 24,
+      "jc_h": 9,
+      "cpu_h": 9,
+      "tokens": null,
+      "media_count": 9,
+      "usd": 30
+    },
+    "phases": [
+      {
+        "name": "science",
+        "after": [],
+        "tools": "Node",
+        "confidence": "low",
+        "elapsed_est_h": 9,
+        "initial": {
+          "agent_h": 6,
+          "jc_h": 3,
+          "cpu_h": 3,
+          "tokens": 12000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 6,
+          "jc_h": 3,
+          "cpu_h": 3,
+          "tokens": 12000,
+          "media_count": 0,
+          "usd": 0
+        }
+      },
+      {
+        "name": "rights",
+        "after": [],
+        "tools": "Manifest",
+        "confidence": "low",
+        "elapsed_est_h": 4.5,
+        "initial": {
+          "agent_h": 3,
+          "jc_h": 1.5,
+          "cpu_h": 0,
+          "tokens": 3000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 3,
+          "jc_h": 1.5,
+          "cpu_h": 0,
+          "tokens": 3000,
+          "media_count": 0,
+          "usd": 0
+        }
+      },
+      {
+        "name": "visual",
+        "after": [
+          "science",
+          "rights"
+        ],
+        "tools": "SVG",
+        "confidence": "low",
+        "elapsed_est_h": 6,
+        "initial": {
+          "agent_h": 6,
+          "jc_h": 0,
+          "cpu_h": 3,
+          "tokens": 9000,
+          "media_count": 6,
+          "usd": 15
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 6,
+          "jc_h": 0,
+          "cpu_h": 3,
+          "tokens": 9000,
+          "media_count": 6,
+          "usd": 15
+        }
+      },
+      {
+        "name": "qa",
+        "after": [
+          "visual"
+        ],
+        "tools": "Chromium",
+        "confidence": "low",
+        "elapsed_est_h": 4.5,
+        "initial": {
+          "agent_h": 3,
+          "jc_h": 1.5,
+          "cpu_h": 1.5,
+          "tokens": 3000,
+          "media_count": 0,
+          "usd": 0
+        },
+        "actual": {
+          "agent_h": 0,
+          "jc_h": 0,
+          "cpu_h": 0,
+          "tokens": null,
+          "media_count": 0,
+          "usd": 0
+        },
+        "remaining": {
+          "agent_h": 3,
+          "jc_h": 1.5,
+          "cpu_h": 1.5,
+          "tokens": 3000,
+          "media_count": 0,
+          "usd": 0
+        }
+      }
+    ]
+  }
+]

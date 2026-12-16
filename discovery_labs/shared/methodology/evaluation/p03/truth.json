@@ -1,0 +1,1802 @@
+{
+ "R001": [
+  1,
+  "educación",
+  false
+ ],
+ "R002": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R003": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R004": [
+  2,
+  "deportes",
+  true
+ ],
+ "R005": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R006": [
+  1,
+  "arte",
+  false
+ ],
+ "R007": [
+  3,
+  "ecología",
+  false
+ ],
+ "R008": [
+  1,
+  "educación",
+  false
+ ],
+ "R009": [
+  2,
+  "energía",
+  false
+ ],
+ "R010": [
+  3,
+  "ecología",
+  false
+ ],
+ "R011": [
+  2,
+  "turismo",
+  true
+ ],
+ "R012": [
+  3,
+  "cine",
+  false
+ ],
+ "R013": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R014": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R015": [
+  3,
+  "ecología",
+  true
+ ],
+ "R016": [
+  2,
+  "deportes",
+  false
+ ],
+ "R017": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R018": [
+  2,
+  "turismo",
+  true
+ ],
+ "R019": [
+  1,
+  "juegos",
+  false
+ ],
+ "R020": [
+  2,
+  "música",
+  false
+ ],
+ "R021": [
+  2,
+  "deportes",
+  false
+ ],
+ "R022": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R023": [
+  3,
+  "museos",
+  false
+ ],
+ "R024": [
+  2,
+  "música",
+  true
+ ],
+ "R025": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R026": [
+  2,
+  "turismo",
+  true
+ ],
+ "R027": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R028": [
+  1,
+  "educación",
+  true
+ ],
+ "R029": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R030": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R031": [
+  1,
+  "arte",
+  true
+ ],
+ "R032": [
+  2,
+  "turismo",
+  false
+ ],
+ "R033": [
+  3,
+  "ecología",
+  false
+ ],
+ "R034": [
+  3,
+  "cine",
+  true
+ ],
+ "R035": [
+  1,
+  "educación",
+  true
+ ],
+ "R036": [
+  2,
+  "energía",
+  true
+ ],
+ "R037": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R038": [
+  2,
+  "deportes",
+  true
+ ],
+ "R039": [
+  1,
+  "arte",
+  false
+ ],
+ "R040": [
+  3,
+  "cine",
+  true
+ ],
+ "R041": [
+  2,
+  "música",
+  false
+ ],
+ "R042": [
+  2,
+  "energía",
+  true
+ ],
+ "R043": [
+  2,
+  "música",
+  false
+ ],
+ "R044": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R045": [
+  2,
+  "turismo",
+  true
+ ],
+ "R046": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R047": [
+  1,
+  "clima",
+  true
+ ],
+ "R048": [
+  1,
+  "juegos",
+  false
+ ],
+ "R049": [
+  1,
+  "educación",
+  false
+ ],
+ "R050": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R051": [
+  1,
+  "arte",
+  false
+ ],
+ "R052": [
+  3,
+  "cine",
+  false
+ ],
+ "R053": [
+  3,
+  "museos",
+  true
+ ],
+ "R054": [
+  2,
+  "energía",
+  true
+ ],
+ "R055": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R056": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R057": [
+  1,
+  "comercio",
+  false
+ ],
+ "R058": [
+  3,
+  "ecología",
+  false
+ ],
+ "R059": [
+  3,
+  "ecología",
+  false
+ ],
+ "R060": [
+  3,
+  "museos",
+  false
+ ],
+ "R061": [
+  1,
+  "educación",
+  true
+ ],
+ "R062": [
+  3,
+  "museos",
+  true
+ ],
+ "R063": [
+  2,
+  "deportes",
+  false
+ ],
+ "R064": [
+  1,
+  "arte",
+  true
+ ],
+ "R065": [
+  3,
+  "museos",
+  false
+ ],
+ "R066": [
+  3,
+  "museos",
+  true
+ ],
+ "R067": [
+  1,
+  "clima",
+  false
+ ],
+ "R068": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R069": [
+  2,
+  "turismo",
+  false
+ ],
+ "R070": [
+  2,
+  "energía",
+  false
+ ],
+ "R071": [
+  1,
+  "clima",
+  false
+ ],
+ "R072": [
+  1,
+  "juegos",
+  true
+ ],
+ "R073": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R074": [
+  1,
+  "clima",
+  false
+ ],
+ "R075": [
+  2,
+  "energía",
+  true
+ ],
+ "R076": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R077": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R078": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R079": [
+  1,
+  "arte",
+  false
+ ],
+ "R080": [
+  3,
+  "cine",
+  false
+ ],
+ "R081": [
+  1,
+  "educación",
+  false
+ ],
+ "R082": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R083": [
+  1,
+  "juegos",
+  false
+ ],
+ "R084": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R085": [
+  3,
+  "ecología",
+  true
+ ],
+ "R086": [
+  1,
+  "educación",
+  false
+ ],
+ "R087": [
+  1,
+  "educación",
+  false
+ ],
+ "R088": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R089": [
+  1,
+  "juegos",
+  false
+ ],
+ "R090": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R091": [
+  1,
+  "educación",
+  true
+ ],
+ "R092": [
+  1,
+  "clima",
+  false
+ ],
+ "R093": [
+  2,
+  "turismo",
+  false
+ ],
+ "R094": [
+  2,
+  "música",
+  false
+ ],
+ "R095": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R096": [
+  2,
+  "turismo",
+  true
+ ],
+ "R097": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R098": [
+  2,
+  "deportes",
+  true
+ ],
+ "R099": [
+  1,
+  "arte",
+  false
+ ],
+ "R100": [
+  2,
+  "deportes",
+  false
+ ],
+ "R101": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R102": [
+  3,
+  "cine",
+  false
+ ],
+ "R103": [
+  2,
+  "deportes",
+  false
+ ],
+ "R104": [
+  1,
+  "arte",
+  true
+ ],
+ "R105": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R106": [
+  1,
+  "juegos",
+  true
+ ],
+ "R107": [
+  3,
+  "museos",
+  false
+ ],
+ "R108": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R109": [
+  1,
+  "clima",
+  true
+ ],
+ "R110": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R111": [
+  1,
+  "clima",
+  false
+ ],
+ "R112": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R113": [
+  2,
+  "deportes",
+  false
+ ],
+ "R114": [
+  3,
+  "cine",
+  true
+ ],
+ "R115": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R116": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R117": [
+  2,
+  "energía",
+  false
+ ],
+ "R118": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R119": [
+  2,
+  "deportes",
+  true
+ ],
+ "R120": [
+  2,
+  "energía",
+  true
+ ],
+ "R121": [
+  3,
+  "museos",
+  false
+ ],
+ "R122": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R123": [
+  1,
+  "juegos",
+  true
+ ],
+ "R124": [
+  3,
+  "cine",
+  true
+ ],
+ "R125": [
+  1,
+  "comercio",
+  false
+ ],
+ "R126": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R127": [
+  3,
+  "ecología",
+  true
+ ],
+ "R128": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R129": [
+  1,
+  "comercio",
+  true
+ ],
+ "R130": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R131": [
+  2,
+  "deportes",
+  false
+ ],
+ "R132": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R133": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R134": [
+  3,
+  "museos",
+  false
+ ],
+ "R135": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R136": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R137": [
+  1,
+  "arte",
+  true
+ ],
+ "R138": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R139": [
+  2,
+  "turismo",
+  true
+ ],
+ "R140": [
+  1,
+  "juegos",
+  true
+ ],
+ "R141": [
+  2,
+  "deportes",
+  true
+ ],
+ "R142": [
+  2,
+  "energía",
+  false
+ ],
+ "R143": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R144": [
+  2,
+  "energía",
+  false
+ ],
+ "R145": [
+  3,
+  "cine",
+  false
+ ],
+ "R146": [
+  1,
+  "comercio",
+  false
+ ],
+ "R147": [
+  1,
+  "juegos",
+  true
+ ],
+ "R148": [
+  1,
+  "comercio",
+  true
+ ],
+ "R149": [
+  1,
+  "juegos",
+  true
+ ],
+ "R150": [
+  3,
+  "museos",
+  true
+ ],
+ "R151": [
+  1,
+  "arte",
+  true
+ ],
+ "R152": [
+  3,
+  "cine",
+  true
+ ],
+ "R153": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R154": [
+  1,
+  "juegos",
+  false
+ ],
+ "R155": [
+  3,
+  "ecología",
+  true
+ ],
+ "R156": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R157": [
+  1,
+  "educación",
+  true
+ ],
+ "R158": [
+  2,
+  "turismo",
+  true
+ ],
+ "R159": [
+  1,
+  "arte",
+  false
+ ],
+ "R160": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R161": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R162": [
+  2,
+  "deportes",
+  false
+ ],
+ "R163": [
+  3,
+  "museos",
+  true
+ ],
+ "R164": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R165": [
+  1,
+  "clima",
+  true
+ ],
+ "R166": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R167": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R168": [
+  1,
+  "juegos",
+  true
+ ],
+ "R169": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R170": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R171": [
+  2,
+  "música",
+  true
+ ],
+ "R172": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R173": [
+  1,
+  "arte",
+  false
+ ],
+ "R174": [
+  1,
+  "educación",
+  true
+ ],
+ "R175": [
+  3,
+  "museos",
+  true
+ ],
+ "R176": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R177": [
+  1,
+  "clima",
+  true
+ ],
+ "R178": [
+  2,
+  "deportes",
+  false
+ ],
+ "R179": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R180": [
+  2,
+  "energía",
+  false
+ ],
+ "R181": [
+  2,
+  "música",
+  true
+ ],
+ "R182": [
+  3,
+  "ecología",
+  false
+ ],
+ "R183": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R184": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R185": [
+  3,
+  "ecología",
+  false
+ ],
+ "R186": [
+  1,
+  "clima",
+  true
+ ],
+ "R187": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R188": [
+  2,
+  "música",
+  true
+ ],
+ "R189": [
+  3,
+  "ecología",
+  true
+ ],
+ "R190": [
+  2,
+  "energía",
+  false
+ ],
+ "R191": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R192": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R193": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R194": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R195": [
+  1,
+  "clima",
+  false
+ ],
+ "R196": [
+  1,
+  "juegos",
+  false
+ ],
+ "R197": [
+  1,
+  "clima",
+  true
+ ],
+ "R198": [
+  3,
+  "cine",
+  true
+ ],
+ "R199": [
+  3,
+  "cine",
+  false
+ ],
+ "R200": [
+  2,
+  "turismo",
+  true
+ ],
+ "R201": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R202": [
+  3,
+  "museos",
+  true
+ ],
+ "R203": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R204": [
+  2,
+  "deportes",
+  true
+ ],
+ "R205": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R206": [
+  2,
+  "energía",
+  true
+ ],
+ "R207": [
+  1,
+  "comercio",
+  true
+ ],
+ "R208": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R209": [
+  1,
+  "juegos",
+  false
+ ],
+ "R210": [
+  1,
+  "clima",
+  true
+ ],
+ "R211": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R212": [
+  2,
+  "deportes",
+  true
+ ],
+ "R213": [
+  2,
+  "turismo",
+  false
+ ],
+ "R214": [
+  1,
+  "educación",
+  true
+ ],
+ "R215": [
+  3,
+  "ecología",
+  false
+ ],
+ "R216": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R217": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R218": [
+  2,
+  "música",
+  false
+ ],
+ "R219": [
+  1,
+  "comercio",
+  false
+ ],
+ "R220": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R221": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R222": [
+  1,
+  "arte",
+  false
+ ],
+ "R223": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R224": [
+  1,
+  "clima",
+  true
+ ],
+ "R225": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R226": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R227": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R228": [
+  1,
+  "arte",
+  true
+ ],
+ "R229": [
+  3,
+  "museos",
+  true
+ ],
+ "R230": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R231": [
+  2,
+  "turismo",
+  false
+ ],
+ "R232": [
+  2,
+  "turismo",
+  false
+ ],
+ "R233": [
+  2,
+  "música",
+  true
+ ],
+ "R234": [
+  3,
+  "museos",
+  false
+ ],
+ "R235": [
+  1,
+  "juegos",
+  false
+ ],
+ "R236": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R237": [
+  2,
+  "música",
+  true
+ ],
+ "R238": [
+  1,
+  "educación",
+  true
+ ],
+ "R239": [
+  2,
+  "energía",
+  false
+ ],
+ "R240": [
+  2,
+  "energía",
+  true
+ ],
+ "R241": [
+  3,
+  "ecología",
+  false
+ ],
+ "R242": [
+  3,
+  "cine",
+  false
+ ],
+ "R243": [
+  1,
+  "clima",
+  false
+ ],
+ "R244": [
+  1,
+  "comercio",
+  false
+ ],
+ "R245": [
+  1,
+  "educación",
+  false
+ ],
+ "R246": [
+  3,
+  "cine",
+  false
+ ],
+ "R247": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R248": [
+  1,
+  "juegos",
+  false
+ ],
+ "R249": [
+  1,
+  "educación",
+  false
+ ],
+ "R250": [
+  1,
+  "comercio",
+  false
+ ],
+ "R251": [
+  2,
+  "energía",
+  true
+ ],
+ "R252": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R253": [
+  3,
+  "ecología",
+  false
+ ],
+ "R254": [
+  2,
+  "deportes",
+  true
+ ],
+ "R255": [
+  2,
+  "música",
+  false
+ ],
+ "R256": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R257": [
+  3,
+  "cine",
+  false
+ ],
+ "R258": [
+  2,
+  "arquitectura",
+  true
+ ],
+ "R259": [
+  2,
+  "turismo",
+  false
+ ],
+ "R260": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R261": [
+  3,
+  "museos",
+  false
+ ],
+ "R262": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R263": [
+  3,
+  "ecología",
+  true
+ ],
+ "R264": [
+  3,
+  "museos",
+  true
+ ],
+ "R265": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R266": [
+  1,
+  "comercio",
+  true
+ ],
+ "R267": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R268": [
+  3,
+  "ecología",
+  true
+ ],
+ "R269": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R270": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R271": [
+  3,
+  "cine",
+  true
+ ],
+ "R272": [
+  2,
+  "música",
+  true
+ ],
+ "R273": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R274": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R275": [
+  1,
+  "clima",
+  true
+ ],
+ "R276": [
+  1,
+  "comercio",
+  true
+ ],
+ "R277": [
+  1,
+  "comercio",
+  true
+ ],
+ "R278": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R279": [
+  2,
+  "música",
+  false
+ ],
+ "R280": [
+  1,
+  "arte",
+  true
+ ],
+ "R281": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R282": [
+  2,
+  "energía",
+  true
+ ],
+ "R283": [
+  1,
+  "juegos",
+  true
+ ],
+ "R284": [
+  3,
+  "cine",
+  true
+ ],
+ "R285": [
+  2,
+  "música",
+  true
+ ],
+ "R286": [
+  1,
+  "comercio",
+  true
+ ],
+ "R287": [
+  2,
+  "música",
+  false
+ ],
+ "R288": [
+  3,
+  "astronomía",
+  false
+ ],
+ "R289": [
+  2,
+  "deportes",
+  true
+ ],
+ "R290": [
+  1,
+  "comercio",
+  false
+ ],
+ "R291": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R292": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R293": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R294": [
+  2,
+  "turismo",
+  false
+ ],
+ "R295": [
+  3,
+  "transporte marítimo",
+  true
+ ],
+ "R296": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R297": [
+  2,
+  "música",
+  false
+ ],
+ "R298": [
+  1,
+  "arte",
+  true
+ ],
+ "R299": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R300": [
+  2,
+  "deportes",
+  true
+ ],
+ "R301": [
+  1,
+  "arte",
+  true
+ ],
+ "R302": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R303": [
+  1,
+  "comercio",
+  true
+ ],
+ "R304": [
+  1,
+  "arte",
+  true
+ ],
+ "R305": [
+  2,
+  "música",
+  true
+ ],
+ "R306": [
+  3,
+  "cine",
+  true
+ ],
+ "R307": [
+  1,
+  "juegos",
+  true
+ ],
+ "R308": [
+  3,
+  "museos",
+  false
+ ],
+ "R309": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R310": [
+  3,
+  "astronomía",
+  true
+ ],
+ "R311": [
+  3,
+  "cine",
+  true
+ ],
+ "R312": [
+  3,
+  "cine",
+  false
+ ],
+ "R313": [
+  1,
+  "arte",
+  false
+ ],
+ "R314": [
+  3,
+  "museos",
+  true
+ ],
+ "R315": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R316": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R317": [
+  1,
+  "educación",
+  false
+ ],
+ "R318": [
+  1,
+  "educación",
+  true
+ ],
+ "R319": [
+  1,
+  "movilidad",
+  true
+ ],
+ "R320": [
+  2,
+  "energía",
+  false
+ ],
+ "R321": [
+  2,
+  "turismo",
+  false
+ ],
+ "R322": [
+  2,
+  "energía",
+  false
+ ],
+ "R323": [
+  2,
+  "alimentos",
+  false
+ ],
+ "R324": [
+  2,
+  "música",
+  false
+ ],
+ "R325": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R326": [
+  3,
+  "ecología",
+  true
+ ],
+ "R327": [
+  3,
+  "ecología",
+  true
+ ],
+ "R328": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R329": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R330": [
+  2,
+  "turismo",
+  true
+ ],
+ "R331": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R332": [
+  1,
+  "juegos",
+  false
+ ],
+ "R333": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R334": [
+  2,
+  "alimentos",
+  true
+ ],
+ "R335": [
+  2,
+  "deportes",
+  false
+ ],
+ "R336": [
+  1,
+  "educación",
+  false
+ ],
+ "R337": [
+  1,
+  "educación",
+  true
+ ],
+ "R338": [
+  1,
+  "clima",
+  false
+ ],
+ "R339": [
+  3,
+  "agricultura",
+  true
+ ],
+ "R340": [
+  1,
+  "clima",
+  true
+ ],
+ "R341": [
+  3,
+  "ecología",
+  true
+ ],
+ "R342": [
+  2,
+  "energía",
+  true
+ ],
+ "R343": [
+  1,
+  "comercio",
+  false
+ ],
+ "R344": [
+  1,
+  "clima",
+  false
+ ],
+ "R345": [
+  1,
+  "comercio",
+  false
+ ],
+ "R346": [
+  2,
+  "turismo",
+  false
+ ],
+ "R347": [
+  3,
+  "agricultura",
+  false
+ ],
+ "R348": [
+  3,
+  "museos",
+  false
+ ],
+ "R349": [
+  2,
+  "turismo",
+  true
+ ],
+ "R350": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R351": [
+  1,
+  "juegos",
+  true
+ ],
+ "R352": [
+  2,
+  "arquitectura",
+  false
+ ],
+ "R353": [
+  1,
+  "comercio",
+  false
+ ],
+ "R354": [
+  1,
+  "clima",
+  false
+ ],
+ "R355": [
+  1,
+  "arte",
+  false
+ ],
+ "R356": [
+  3,
+  "transporte marítimo",
+  false
+ ],
+ "R357": [
+  1,
+  "movilidad",
+  false
+ ],
+ "R358": [
+  1,
+  "comercio",
+  true
+ ],
+ "R359": [
+  1,
+  "comercio",
+  true
+ ],
+ "R360": [
+  2,
+  "música",
+  true
+ ]
+}

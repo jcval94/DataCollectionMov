@@ -1,0 +1,133 @@
+{
+  "schema_version": "human-feedback-checkpoint-1.0",
+  "checkpoint_id": "HF-00",
+  "dataset_id": "bob-ross-elementos",
+  "version": 2,
+  "created_at": "2026-11-28",
+  "phase": "Fase 1; retrospective packet / current review",
+  "status": "DRAFT",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "previous_checkpoint": "HF-00/v01",
+  "report_path": "report.html",
+  "report_starts_with_summary": true,
+  "executive_summary": {
+    "summary": "El catálogo distingue 403 episodios, 381 sin indicador de invitado y 22 con invitado; 3,221 marcas incluyen 34 flags de autoría (3,187 restantes). V02 mejora la comparación visual de prevalencias: 98/381 frente a 11/22 para montaña nevada, en lugar de comparar volúmenes brutos. Los 54 registros de evidencia incluyen 36 pendientes, 1 parcial y 17 revisados; revisado no equivale a confirmado. Aún no hay un insight sorprendente confirmado en este checkpoint de auditoría. Recomendamos priorizar asociaciones y calidad de las anotaciones; la repetición consecutiva pierde prioridad conforme al reenfoque de noviembre. No se añadieron observaciones ni experimentos. No se han verificado todas las escenas, y la revisión humana sigue pendiente.",
+    "delta": "V01: conteos brutos → V02: tasas con denominador por autoría y cobertura de registros; sin cambio del snapshot.",
+    "surprise": "Aún no hay un insight sorprendente confirmado en este checkpoint de auditoría.",
+    "recommendation": "Priorizar asociaciones y medición; conservar el nulo secuencial.",
+    "limitation": "Comparaciones descriptivas; créditos incompletos y QA visual integral pendiente."
+  },
+  "question_ids": [
+    "BR-05",
+    "BR-11"
+  ],
+  "dataset_hash": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "changes_since_prior": [
+    {
+      "description": "V01: conteos brutos → V02: tasas con denominador por autoría y cobertura de registros; sin cambio del snapshot.",
+      "previous": "HF-00/v01",
+      "current": "HF-00/v02",
+      "impact": "Mejora de comunicación y trazabilidad; sin nuevo experimento ni decisión humana.",
+      "evidence_ref": "data/visual_data.json"
+    }
+  ],
+  "insights": [
+    {
+      "id": "HF-00-I1",
+      "headline": "Aún no hay un insight sorprendente confirmado en este checkpoint de auditoría.",
+      "status": "INCONCLUSIVE",
+      "how": "Auditoría del snapshot y protocolo exploratorio reproducible; ver datos y scripts.",
+      "why": "Separar evidencia de afirmaciones heredadas, prevalencias y decisiones de representación.",
+      "what_for": "Orientar el siguiente experimento sin promover estilos ni mecanismos causales.",
+      "limitations": "Anotaciones sin validación visual; fuentes históricas parciales; no novedad mundial demostrada.",
+      "evidence_refs": [
+        "data/visual_data.json"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "chart_id": "hf00-prevalence",
+      "title": "Prevalencias, no conteos brutos",
+      "question_id": "BR-05",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "4926de9586164ba18cd791478f8a1a54e1d5470775c22d2ce19845034d495667",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios del grupo",
+      "unit": "porcentaje",
+      "baseline": "Cero; mismo dominio en ambas vistas",
+      "uncertainty": "Conteos exactos del catálogo; no inferencia poblacional.",
+      "alt_text": "Doce etiquetas por conteo global; se comparan n/N entre grupos desiguales. Etiquetas no aditivas; invitado no certifica identidad.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": false
+    },
+    {
+      "chart_id": "hf00-coverage",
+      "title": "¿Qué parte del registro se revisó?",
+      "question_id": "BR-11",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "data/visual_data.json",
+      "dataset_hash": "4926de9586164ba18cd791478f8a1a54e1d5470775c22d2ce19845034d495667",
+      "evidence_ref": "data/visual_data.json",
+      "code_ref": "../../../research/visualization/integration/build.py",
+      "population": "Matriz de afirmaciones",
+      "n": 54,
+      "denominator": "54 registros de evidencia; no fuentes independientes",
+      "unit": "registros",
+      "baseline": "Cero; estados del proceso",
+      "uncertainty": "Revisado no significa confirmado.",
+      "alt_text": "17 revisados, 1 parcial y 36 pendientes. No son 54 fuentes independientes.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false,
+      "adversarial": true
+    }
+  ],
+  "user_questions": [
+    {
+      "id": "HF-00-Q1",
+      "question": "¿Priorizamos asociaciones descriptivas y calidad de anotaciones antes de color?",
+      "options": [
+        "Asociaciones y anotación",
+        "Reorientar prioridades"
+      ],
+      "recommended_option": "Asociaciones y anotación",
+      "reason": "Priorizar asociaciones y medición; conservar el nulo secuencial.",
+      "impact_if_postponed": "Se conservan cálculos; no se promueve otra O2 ni se inicia audiovisual.",
+      "human_response": null,
+      "responded_at": null
+    }
+  ],
+  "recommendation": {
+    "proposed_action": "Priorizar asociaciones y medición; conservar el nulo secuencial.",
+    "default_action": "Conservar resultados y esperar decisión; sin nueva promoción O2",
+    "next_action": "Revisar evidencia, resolver QA visual y registrar decisión humana explícita.",
+    "prerequisites": [
+      "Decisión HF-02 para promoción O2",
+      "Permisos para nuevas imágenes",
+      "QA visual"
+    ]
+  },
+  "human_gate": "ORIENTATION",
+  "decision_status": "PENDING",
+  "human_approval_ref": null,
+  "qa": {
+    "summary_first": true,
+    "chart_provenance_checked": true,
+    "uncertainty_checked": true,
+    "mobile_checked": false,
+    "desktop_checked": false,
+    "keyboard_checked": false,
+    "references_resolve": true,
+    "has_adversarial_review": true,
+    "no_unverified_surprise": true
+  }
+}

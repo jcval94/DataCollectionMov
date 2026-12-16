@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-01T02:16:55Z",
+  "source": "metrobus",
+  "snapshot_id": "20261201T021652Z",
+  "snapshot_date": "2026-12-01",
+  "tables": [
+    {
+      "table": "metrobus_alerts",
+      "source": "metrobus",
+      "snapshot_id": "20261201T021652Z",
+      "snapshot_date": "2026-12-01",
+      "rows": 0,
+      "columns": 5,
+      "hash_sha256": "1282eed20001822c4b7ee0d00a4bc6afbea9c9b01eee33ef39fc389f82847466",
+      "cadence": "hourly_weekdays",
+      "current_path": "data/current/metrobus_alerts.csv",
+      "snapshot_path": "data/history/metrobus_alerts/20261201T021652Z.csv"
+    },
+    {
+      "table": "metrobus_trip_updates",
+      "source": "metrobus",
+      "snapshot_id": "20261201T021652Z",
+      "snapshot_date": "2026-12-01",
+      "rows": 0,
+      "columns": 5,
+      "hash_sha256": "1282eed20001822c4b7ee0d00a4bc6afbea9c9b01eee33ef39fc389f82847466",
+      "cadence": "hourly_weekdays",
+      "current_path": "data/current/metrobus_trip_updates.csv",
+      "snapshot_path": "data/history/metrobus_trip_updates/20261201T021652Z.csv"
+    },
+    {
+      "table": "metrobus_vehicle_positions",
+      "source": "metrobus",
+      "snapshot_id": "20261201T021652Z",
+      "snapshot_date": "2026-12-01",
+      "rows": 833,
+      "columns": 26,
+      "hash_sha256": "10ae420482523c946377b9562fb2d96b32e72850d4ec2631c50049e3c9599c22",
+      "cadence": "hourly_weekdays",
+      "current_path": "data/current/metrobus_vehicle_positions.csv",
+      "snapshot_path": "data/history/metrobus_vehicle_positions/20261201T021652Z.csv"
+    },
+    {
+      "table": "metrobus_vehicle_positions_enriched",
+      "source": "metrobus",
+      "snapshot_id": "20261201T021652Z",
+      "snapshot_date": "2026-12-01",
+      "rows": 833,
+      "columns": 38,
+      "hash_sha256": "8b1a2375dea3fcb399139fbe6f79d3b2ee81a9aca538bd8ec991e66e794c1901",
+      "cadence": "hourly_weekdays",
+      "current_path": "data/current/metrobus_vehicle_positions_enriched.csv",
+      "snapshot_path": "data/history/metrobus_vehicle_positions_enriched/20261201T021652Z.csv"
+    }
+  ]
+}

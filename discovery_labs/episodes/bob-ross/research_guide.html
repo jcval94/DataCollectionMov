@@ -1,0 +1,595 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bob Ross · Guía científica V5 · revisión integrada · AI Discovery Labs</title><meta name="description" content="Auditoría, secuencias, asociaciones y sensibilidad del agrupamiento: investigación reproducible de Bob Ross."><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8f5ee;color:#152e34;font:17px/1.65 system-ui,sans-serif}main,header,footer{max-width:1100px;margin:auto;padding:28px 24px}header{padding-bottom:0}h1,h2{font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(2.3rem,6vw,4.4rem)}h2{font-size:2rem;margin-top:0}h3{line-height:1.35}a{color:#17576a}nav{display:flex;flex-wrap:wrap;gap:14px;border-block:1px solid #c3cec8;padding:16px 0}section{margin:34px 0}summary{cursor:pointer;font-weight:700}summary span{font:12px system-ui;color:#4a6268}details{border:1px solid #becdc6;border-radius:9px;padding:20px;margin:18px 0;background:#fffdf8}details details{background:#f3f5ef}.result{border-left:4px solid #226070;padding-left:18px;margin:20px 0}.progressive{border-top:2px solid #b4c5bf;padding-top:15px}.status{background:#e9e1cf;padding:14px;border-left:4px solid #9a502f}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:15px}caption{text-align:left;padding:12px 0;font-weight:600}th,td{border-bottom:1px solid #c7d3cd;padding:10px;text-align:left;vertical-align:top}.scroll{overflow-x:auto}button,input,select{font:inherit;padding:10px;border:1px solid #557477;border-radius:4px;max-width:100%;width:100%}label{display:block;margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#153039;color:#eef5ef;padding:20px;font-size:14px}code{overflow-wrap:anywhere}p{max-width:85ch}.intro{font-size:19px}.meta{font-size:13px;color:#4f6367}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:white}:focus-visible{outline:3px solid #a34b2d;outline-offset:3px}#episode-detail{border:1px solid #a8bdb5;border-radius:8px;padding:20px;background:white;min-height:180px}@media(max-width:580px){main,header,footer{padding:20px 15px}body{font-size:16px}.result{padding-left:10px}details{padding:14px}.scroll table{min-width:520px}h2{font-size:1.7rem}}@media print{body{background:white}nav,.skip,input,select{display:none}details{break-inside:avoid}pre{background:#eee;color:black}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style><style>/* Scoped styles, no global selectors or external fonts. */
+.adl-visual { --adl-ink: #18343a; --adl-muted: #43575c; --adl-line: #cad5d7; --adl-teal: #155f68; --adl-red:#a63f27; font: 15px/1.5 system-ui, sans-serif; color:var(--adl-ink); max-width:100%; min-width:0; box-sizing:border-box; border:1px solid var(--adl-line); padding:clamp(10px,2vw,22px); border-radius:12px; background:#fff; }
+.adl-visual *, .adl-visual *::before, .adl-visual *::after {box-sizing:border-box}
+.adl-visual h2 {font-size:clamp(18px,2.3vw,24px); line-height:1.25; margin:0 0 .25rem}
+.adl-visual h3 {font-size:16px; margin:0 0 .5rem}
+.adl-visual .adl-qid,.adl-visual .adl-status {color:var(--adl-muted); margin:.3rem 0 .8rem}
+.adl-visual .adl-toolbar {display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:1rem 0}
+.adl-visual button,.adl-visual select {font:inherit; background:#fff; border:1px solid #597379; padding:8px 12px; min-height:44px; max-width:100%; color:var(--adl-ink); border-radius:6px; cursor:pointer}
+.adl-visual button:disabled {opacity:.55;cursor:default}
+.adl-visual button:focus-visible,.adl-visual select:focus-visible,.adl-visual summary:focus-visible,.adl-visual [tabindex]:focus-visible {outline:3px solid #925819;outline-offset:3px}
+.adl-visual dl {display:grid; grid-template-columns:minmax(80px,auto) minmax(0,1fr); gap:4px 12px; margin:.5rem 0}
+.adl-visual dt {font-weight:650;color:var(--adl-muted)}
+.adl-visual dd {margin:0; overflow-wrap:anywhere}
+.adl-visual .adl-context {border-top:1px solid var(--adl-line); border-bottom:1px solid var(--adl-line); padding:12px 0; font-size:14px}
+.adl-visual .adl-chartbox,.adl-visual .adl-tablebox {overflow:auto; max-width:100%; min-width:0; padding:2px}
+.adl-visual .adl-svg {display:block; max-width:none; font:12px system-ui,sans-serif; fill:var(--adl-ink)}
+.adl-visual .adl-axis {stroke:#597379;stroke-width:1}
+.adl-visual .adl-grid {stroke:#e3e9ea;stroke-width:1}
+.adl-visual .adl-reference {stroke:#8b5d19;stroke-dasharray:6 4;stroke-width:2}
+.adl-visual .adl-tick {font-size:11px}
+.adl-visual .adl-label,.adl-visual .adl-axis-label {font-size:12px;fill:#18343a}
+.adl-visual .adl-axis-label {font-weight:650}
+.adl-visual .adl-point,.adl-visual .adl-bar {fill:var(--adl-teal)}
+.adl-visual .adl-negative {fill:var(--adl-red)}
+.adl-visual .adl-interval,.adl-visual .adl-series {stroke:var(--adl-teal);stroke-width:2}
+.adl-visual .adl-mark {cursor:pointer}
+.adl-visual .adl-mark[aria-pressed="true"] .adl-hit,.adl-visual .adl-mark:focus .adl-hit {stroke:#925819;stroke-width:2}
+.adl-visual .adl-missing {fill:#43575c;font-style:italic}
+.adl-visual .adl-empty {background:#f2f5f5;padding:12px;border-radius:6px}
+.adl-visual .adl-inspector {border:1px solid var(--adl-line);border-left:4px solid var(--adl-teal);padding:12px;margin:12px 0; background:#f5f8f7;border-radius:6px}
+.adl-visual details {margin-top:8px;border-top:1px solid var(--adl-line);padding-top:10px}
+.adl-visual summary {font-weight:650;cursor:pointer;min-height:40px;padding:8px 0}
+.adl-visual table {border-collapse:collapse;min-width:100%;font-size:13px}
+.adl-visual th,.adl-visual td {text-align:left;padding:8px 12px;border-bottom:1px solid var(--adl-line);vertical-align:top}
+.adl-visual th {background:#edf3f3;white-space:nowrap}
+.adl-visual td button {min-height:40px;padding:4px 8px}
+@media(max-width:550px){.adl-visual dl{grid-template-columns:minmax(70px,100px) minmax(0,1fr)}.adl-visual .adl-toolbar{align-items:flex-start}.adl-visual .adl-toolbar label{flex-basis:100%}}
+
+.report-figure {margin:24px 0;padding:12px;border:1px solid #bccbc6;border-radius:10px;background:#fff;min-width:0}
+.report-figure figcaption h3 {margin-top:0}.report-figure .adl-visual button,.report-figure .adl-visual select {width:auto}
+.report-figure table {min-width:0}.report-figure [hidden] {display:none!important}.report-figure .scroll {overflow:auto}
+.report-figure [data-adl-fallback] td {overflow-wrap:anywhere}
+</style></head>
+<body><a class="skip" href="#contenido">Saltar al contenido</a><header><p class="meta">AI DISCOVERY LABS · AUGMENTED D. LAB · V5 · resultados 19 NOV 2026 · contexto revisado 25 NOV 2026</p></header>
+<main id="contenido"><section id="contexto" aria-labelledby="contexto-title">
+<h1 id="contexto-title">Bob Ross antes de los datos: los paisajes que conoció y los que enseñó a imaginar</h1>
+<p class="intro">Antes de enseñar a pintar en televisión, Bob Ross pasó veinte años en la Fuerza Aérea estadounidense. Nació y creció en Florida, pero durante su servicio fue destinado a Alaska: allí tomó clases de pintura y trabajó con paisajes que después aparecerían en su repertorio. La nieve, las montañas y los bosques tienen así un antecedente biográfico documentado; todavía queda por estudiar cuánto explica ese antecedente de lo que vemos en sus cuadros. <a href="https://news.va.gov/29031/air-force-veteran-bob-ross/">Fuente: Departamento de Asuntos de los Veteranos</a>.</p><p><strong>La televisión convirtió el paisaje en una clase.</strong> <em>The Joy of Painting</em> se emitió originalmente entre 1983 y 1994. Nuestro archivo abarca 403 episodios de 31 temporadas; identifica 381 sin invitado y 22 con invitado. Entre quienes tomaron el pincel estuvo su hijo Steve Ross. Esto importa: el catálogo no es una colección homogénea de decisiones de una sola persona. Además, un paisaje debía poder enseñarse dentro de un programa de aproximadamente media hora. <a href="https://americanhistory.si.edu/collections/object/nmah_1934709">Periodo documentado por el Smithsonian</a>; <a href="research/evidence/data_audit.json">conteos y autoría declarada en el archivo auditado</a>.</p><details><summary>Continuar contexto histórico: técnica, obras, enfermedad, legado y derechos</summary><p><strong>La rapidez tenía una técnica detrás.</strong> Ross aprendió de William Alexander el método de óleo húmedo sobre húmedo: aplicar pintura sobre capas aún frescas permite completar una escena sin esperar a que seque cada capa. Por eso, al investigar sus motivos, también debemos considerar qué paisajes resultaban adecuados para enseñar esa técnica. Es una explicación que habrá que contrastar, junto con la memoria de los lugares donde vivió. <a href="https://www.bobross.com/about-bob-ross/">Fuente: biografía de Bob Ross Inc.</a></p><p><strong>Un episodio no equivale a un único cuadro físico.</strong> El Smithsonian conserva tres versiones de <em>On a Clear Day</em>, de 1988: el estudio que sirvió de referencia, la pintura realizada durante la grabación y la versión para el libro. Este caso documenta preparación y variación de una misma composición; no permite afirmar que las tres versiones de cada episodio estén localizadas. <a href="https://americanhistory.si.edu/collections/object/nmah_1934706">Estudio</a> · <a href="https://americanhistory.si.edu/collections/object/nmah_1934709">grabación</a> · <a href="https://americanhistory.si.edu/collections/object/nmah_1934712">libro</a>.</p><p><strong>La enfermedad pertenece a su historia, pero todavía no explica los datos.</strong> Ross murió de linfoma en 1995. La tabla no contiene su estado emocional, datos clínicos ni fechas de creación de cada obra. Las fechas del diagnóstico discrepan entre relatos secundarios: no podemos convertir cuadros oscuros o escenas invernales en indicadores de tristeza o enfermedad. <a href="https://news.va.gov/29031/air-force-veteran-bob-ross/">Fuente biográfica</a> · <a href="entry_pack/CONTEXT_CLAIMS.md">discrepancias y límites documentales</a>.</p><p><strong>Su legado está repartido entre empresa, familia y museos.</strong> Bob Ross Inc., fundada por Bob y Jane Ross junto con Walt y Annette Kowalski, fue parte del litigio promovido por RSR Art, empresa vinculada a Steve Ross. La resolución judicial de 2019 favoreció a Bob Ross Inc. respecto de los derechos discutidos. La empresa declaró en 2021 que la apelación terminó tras un acuerdo; es una fuente parte del conflicto, y no afirmamos aquí que exista hoy una causa abierta. Propiedad de un lienzo, derechos de reproducción y uso comercial del nombre son cuestiones distintas. <a href="https://law.justia.com/cases/federal/district-courts/virginia/vaedce/1:2017cv01077/373893/74/">Resolución judicial</a> · <a href="https://experience.bobross.com/2021/08/26/public-statement-from-bob-ross-inc/">declaración de la empresa</a>.</p><p><strong>El Smithsonian recibió una selección, no la mayoría de su obra.</strong> Su Museo Nacional de Historia Estadounidense incorporó cuatro pinturas en 2019. El catálogo consultado el 25 de noviembre de 2026 sitúa la versión televisiva de <em>On a Clear Day</em> en <em>Entertainment Nation</em>; las versiones de estudio y libro figuran sin exposición. Pertenecer a una colección no equivale a estar expuesto ni concede permiso de reproducción. <a href="https://amhistory.si.edu/docs/NMAH_report_2019.pdf">Informe institucional de 2019, p. 39</a> · <a href="https://americanhistory.si.edu/collections/object/nmah_1934709">catálogo de la versión televisiva</a>.</p><p><strong>La pregunta que abre esta historia:</strong> ¿qué parte de los paisajes de Ross refleja lugares que conocía, qué parte corresponde a su repertorio técnico y qué parte podría relacionarse con experiencias documentadas de su vida? De ahí nace otra exploración: ¿cómo adaptaríamos ese lenguaje pictórico a una región distinta, por ejemplo la selva de Chiapas o el altiplano mexicano? Esa adaptación sería un escenario creativo con supuestos explícitos, no una predicción comprobada de lo que Ross habría pintado.</p><p class="meta">Revisión contextual: 25 de noviembre de 2026. Hechos históricos, conteos del archivo e hipótesis se distinguen en el texto. <a href="research/CONTEXT_BRIEF.md">Registro de fuentes y discrepancias</a> · <a href="research/REFOCUS_2026-11-25.md">Qué cerramos y qué profundizamos tras el feedback de JC</a>. Los resultados siguientes corresponden a la ejecución anterior; el reenfoque no añade experimentos nuevos.</p></details></section>
+
+<section id="resumen"><h2>Resumen ejecutivo · qué cambió</h2>
+<p>En los paisajes televisivos de Ross, cabañas e invierno coinciden 28 veces en 381 episodios sin indicador de invitado, frente a 11.96 esperadas; lago y río coinciden solo 3 veces frente a 42.64 esperadas bajo independencia global. No son reglas causales. Tres registros de 67 ceros forman un grupo aparente en k-medoids; esto enseña que un algoritmo puede descubrir codificación, no estilos. Cuatro pruebas de secuencia no sustentan evitación deliberada. La revisión V5 integra figuras y exploradores sobre los cálculos archivados, sin nuevos experimentos.</p><p><strong>Recomendación:</strong> revisar las anotaciones y la asociación lago–río antes de profundizar; PCA, nuevos algoritmos y geografía real continúan como diseños. Los cálculos O2 históricos permanecen retenidos, HF-02 y aprobación de Fase 1 siguen PENDING. No hay autorización audiovisual ni publicación aprobada.</p></section><p class="status">FASE 1 · PENDIENTE DE APROBACIÓN. O1 exploratorias ejecutadas y sensibilidad pendiente de HF-02. Storyboard, guion audiovisual y video BLOQUEADOS.</p>
+<nav aria-label="Índice"><a href="#objetivo">Objetivo</a><a href="#datos">Datos</a><a href="#escenas">Descubrimientos</a><a href="#preguntas">Banco canónico</a><a href="#inspector">Inspector</a><a href="#limites">Límites</a><a href="#reproducir">Reproducir</a></nav>
+<section id="objetivo"><h2>Objetivo y utilidad</h2><p><strong>Cómo:</strong> auditar CSV, fijar nulos, ejecutar offline y guardar resultados, incertidumbre y sensibilidad. <strong>Por qué:</strong> patrones llamativos pueden depender de filas vacías, prevalencias o distancias. <strong>Para qué:</strong> distinguir resultados reproducibles de interpretaciones injustificadas y convertirlos en un laboratorio de unos 45 minutos.</p></section>
+<section id="datos"><h2>Los datos y su frontera</h2><p>Snapshot original: <strong>403 × 69; 67 indicadores</strong>, 66,315 bytes y <strong>3,221 marcas positivas</strong>. 381 episodios GUEST=0 y 22 GUEST=1; no sustituyen créditos independientes. SHA-256: <code>42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf</code>.</p>
+<ul><li>PERSON existe: S03E10. CHIMNEY no existe.</li><li>Dos títulos repetidos: MOUNTAIN WATERFALL y LAKESIDE CABIN. La llave es EPISODE.</li><li>Tres filas de 67 ceros: S09E10, S15E04, S26E10. Se conservan; al excluirlas como la viñeta R se pasa de 381 a 378.</li><li>Subtipos no siempre activan su etiqueta superior. No se corrigieron valores sin evidencia visual.</li><li>12 familias mediante OR, definidas en run.py; montaña y nieve comparten SNOWY_MOUNTAIN.</li></ul>
+<p>La publicación de Graten et al. presenta 3,324 en su resumen y 3,224 en su sección de datos. El CSV fijado suma 3,221; la causa histórica sigue sin resolverse. <a href="research/SOURCE_REVIEW.md">Fuentes y contradicciones</a> · <a href="research/evidence/data_audit.json">Auditoría completa</a>.</p>
+<p>Etiquetas: CC BY 4.0, atribución a Walt Hickey/FiveThirtyEight; publicamos transformaciones y resultados propios. Sin permisos transferidos sobre obras, videos o transcripciones. Paletas externas: cobertura técnica 403/403, modelado bloqueado por permisos pendientes.</p></section>
+<section id="escenas"><h2>Laboratorio guiado · 45 minutos</h2><p>5 min de contexto y medición; 15 min asociaciones; 12 min agrupamiento; 8 min atlas y diseños; 5 min de cierre adversarial y decisiones. Los títulos son preguntas, las cifras conservan su universo.</p>
+<h3>1 · La gramática de los paisajes</h3>
+<p>Independencia global = lo que esperaríamos si ambos motivos se combinaran según sus prevalencias. Cabaña–invierno: lift 2.34 (28/11.96); bajo permutación intratemporada, p≈0.0001. Lago–río: lift 0.070 (3/42.64), q BH≈1.02e−22; este contraste no tiene control estacional general ni IC disponible. Montaña–nieve comparte una columna y no es evidencia independiente. De 66 pares, 34 tienen q&lt;.05; no son 34 descubrimientos independientes.</p><figure class="report-figure" id="ross-o1-contrasts"><figcaption><h3>Dos relaciones, direcciones opuestas</h3><p>Cabaña–invierno supera la expectativa global; lago–río aparece mucho menos. No se infiere exclusión deliberada ni causalidad. </p></figcaption><div data-adl-mount="ross-o1-contrasts"></div><div data-adl-fallback="ross-o1-contrasts"><p><strong>Comparación global</strong> · n=381 · 381 episodios; márgenes de cada pareja · episodios · Esperado por independencia global; no control estacional general · Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Categoría</th><th scope="col">Episodios</th><th scope="col">Pareja</th><th scope="col">Comparación</th></tr></thead><tbody><tr><td>cw-o</td><td>Cabaña/invierno · obs.</td><td>28</td><td>CABIN/WINTER</td><td>Observado</td></tr><tr><td>cw-e</td><td>Cabaña/invierno · esp.</td><td>11.958005249343833</td><td>CABIN/WINTER</td><td>Independencia</td></tr><tr><td>lr-o</td><td>Lago/río · obs.</td><td>3</td><td>LAKE/RIVER</td><td>Observado</td></tr><tr><td>lr-e</td><td>Lago/río · esp.</td><td>42.63517060367454</td><td>LAKE/RIVER</td><td>Independencia</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-o1-cw-lift"><figcaption><h3>Cabaña–invierno: incertidumbre del lift</h3><p>Lift 2.34; intervalo de temporadas 1.80–2.90. Excluir los tres registros de ceros da lift 2.32. No es evidencia causal. </p></figcaption><div data-adl-mount="ross-o1-cw-lift"></div><div data-adl-fallback="ross-o1-cw-lift"><p><strong>381 episodios</strong> · n=381 · 381 episodios; bootstrap de temporadas (2,000 réplicas) · lift (razón) · Independencia = 1 · IC percentil 95% por temporadas; no aplica a todas las parejas.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Pareja</th><th scope="col">Lift</th><th scope="col">P2.5</th><th scope="col">P97.5</th><th scope="col">Coincidencias</th><th scope="col">Esperado</th></tr></thead><tbody><tr><td>cw</td><td>Cabaña/invierno</td><td>2.341527655838455</td><td>1.7951878782641033</td><td>2.895414320718223</td><td>28</td><td>11.958005249343833</td></tr></tbody></table></div></div></figure>
+<p>Explora los 66 pares, soporte, tabla 2×2, cero explícito, dependencias y episodios concretos: <a href="research/visualization/associations/index.html">abrir explorador de asociaciones</a>. <a href="research/visualization/associations/charts/heatmap.svg">Matriz estática alternativa</a>.</p>
+<h3>2 · Cuando la medición crea un grupo</h3><p>Los grupos de Jaccard k=4 tienen tamaños 236, 106, 36 y 3; las tres observaciones son S09E10, S15E04 y S26E10. No se observaron directamente sus pinturas; 67 ceros son registros, no ausencia visual demostrada. El grid archivado prueba cinco k; no valida géneros artísticos.</p><figure class="report-figure" id="ross-o1-k4"><figcaption><h3>¿Un grupo minúsculo es un estilo?</h3><p>Tres registros con 67 ceros forman un grupo; no son cuadros vacíos comprobados. </p></figcaption><div data-adl-mount="ross-o1-k4"></div><div data-adl-fallback="ross-o1-k4"><p><strong>k=4 · Jaccard</strong> · n=381 · 381 observaciones en k-medoids Jaccard; k=4 · episodios · Tamaño 0; suma de grupos=381 · Tamaños exactos del cálculo archivado; no categorías artísticas.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Grupo</th><th scope="col">Episodios</th><th scope="col">Representante / medoid</th></tr></thead><tbody><tr><td>g1</td><td>Grupo 1</td><td>236</td><td>S01E04</td></tr><tr><td>g2</td><td>Grupo 2</td><td>106</td><td>S01E01</td></tr><tr><td>g3</td><td>Grupo 3</td><td>36</td><td>S09E02</td></tr><tr><td>g4</td><td>Grupo 4 · ceros</td><td>3</td><td>S09E10</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-o1-grid"><figcaption><h3>El grupo de tres persiste en todas las k archivadas</h3><p>El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4. </p></figcaption><div data-adl-mount="ross-o1-grid"></div><div data-adl-fallback="ross-o1-grid"><p><strong>k=2…6</strong> · n=381 · 381 observaciones por configuración · episodios · Mínimo tamaño de grupo; no es silhouette · Grid archivado; pertenencia completa solo guardada para k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">k</th><th scope="col">Tamaño menor</th><th scope="col">Medoid de grupo menor</th></tr></thead><tbody><tr><td>k2</td><td>k=2</td><td>3</td><td>S09E10</td></tr><tr><td>k3</td><td>k=3</td><td>3</td><td>S09E10</td></tr><tr><td>k4</td><td>k=4</td><td>3</td><td>S09E10</td></tr><tr><td>k5</td><td>k=5</td><td>3</td><td>S09E10</td></tr><tr><td>k6</td><td>k=6</td><td>3</td><td>S09E10</td></tr></tbody></table></div></div></figure>
+<p>El contraste completo de representación y los cálculos de segundo orden previos al protocolo se conservan para decisión humana, <strong>no se promueven</strong> como descubrimientos: <a href="human_feedback/HF-02/v02/report.html">HF-02 v02 (DRAFT)</a>. PCA y otros algoritmos permanecen pendientes. <a href="research/visualization/integration/cluster_review.html">Laboratorio de revisión de agrupamientos existentes</a>.</p>
+<h3>3 · Negativo útil: una secuencia no demuestra estrategia</h3><p>372 transiciones dentro de temporada, sin puentear huecos. La expectativa exacta de océano es 1.38; observar cero es compatible con esta prueba. El ajuste Holm controla cuatro pruebas; ninguna sustenta inhibición.</p><figure class="report-figure" id="ross-o1-sequence"><figcaption><h3>Cero repeticiones no demuestra evitación</h3><p>Punto=esperanza, banda=percentiles del nulo; la tabla muestra observado y p Holm. Ninguna prueba respalda inhibición. </p></figcaption><div data-adl-mount="ross-o1-sequence"></div><div data-adl-fallback="ross-o1-sequence"><p><strong>Todos</strong> · n=403 · 372 transiciones contiguas dentro de 31 temporadas · adyacencias · Esperanza exacta condicionada; observado en tabla/inspector · Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Motivo</th><th scope="col">Esperanza nula</th><th scope="col">P2.5 nulo</th><th scope="col">P97.5 nulo</th><th scope="col">Observado</th><th scope="col">p Holm</th></tr></thead><tbody><tr><td>OCEAN</td><td>OCEAN</td><td>1.3846153846153846</td><td>0.0</td><td>4.0</td><td>0</td><td>0.42195780421957807</td></tr><tr><td>OVAL_FRAME</td><td>OVAL_FRAME</td><td>3.5384615384615388</td><td>1.0</td><td>7.0</td><td>1</td><td>0.38636136386361364</td></tr><tr><td>WINTER</td><td>WINTER</td><td>9.692307692307693</td><td>5.0</td><td>15.0</td><td>6</td><td>0.38636136386361364</td></tr><tr><td>CABIN</td><td>CABIN</td><td>10.000000000000002</td><td>5.0</td><td>15.0</td><td>9</td><td>0.43665633436656337</td></tr></tbody></table></div></div></figure>
+<p>La secuencia se conserva como microejercicio, no como línea principal. <a href="research/results/sequence.csv">Las tres poblaciones calculadas</a>.</p>
+</section><section id="preguntas"><h2>Un banco · 18 investigaciones</h2><p>Las fichas conservan su diseño canónico. O1 medidas de BR-07, BR-09 y BR-14 con límites explícitos; BR-10 bloqueada. BR-09 conserva cálculos de sensibilidad realizados antes de integrarse el protocolo HF. Su promoción editorial está retenida hasta HF-02; ninguna decisión humana se infiere.</p><details class="story-arc" id="br-01" >
+<summary><span>BR-01 · PLAN_ONLY / BLOCKED_CONTEXT_TIMELINE</span><br>¿Cambió la pintura cuando cambió la vida de Bob Ross?</summary>
+<p><strong>O1:</strong> Examinar tendencias por temporada de familias de motivos, diversidad y escenas raras, sin fechas clínicas superpuestas por defecto.</p><p><strong>Denominador:</strong> n de episodios por temporada; separar GUEST</p>
+<p><strong>Modelo del diseño:</strong> M03 · Modelo binomial segmentado con detección restringida de cambio. Busca cambios descriptivos en tasas temporales sin postular que una enfermedad los causó.</p>
+<p><strong>Contraste del diseño:</strong> Prueba de quiebre por bootstrap/permutación de bloques con corrección de búsqueda; intervalos por temporada.</p><p><strong>Rival:</strong> Calendario de producción y reordenamiento de emisión, sin inferir efecto de enfermedad.</p>
+<p><strong>Datos y puertas:</strong> CSV entero; FECHAS externas grabación/emisión y cronología médica como contexto separable.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-02" >
+<summary><span>BR-02 · PLAN_ONLY / PLANNED_DATA_FEASIBLE</span><br>¿Pintaba recuerdos de Alaska o una fórmula televisiva?</summary>
+<p><strong>O1:</strong> Comparar tasas de escenas con montañas/nieve/bosques y sus coocurrencias a lo largo del programa.</p><p><strong>Denominador:</strong> n por temporada y por grupo; no contar tags como episodios</p>
+<p><strong>Modelo del diseño:</strong> M02 · GAM binomial penalizado. Permite estudiar trayectorias no lineales sin fingir rupturas puntuales.</p>
+<p><strong>Contraste del diseño:</strong> Tendencia binomial e intervalos por temporada, comparación contra un GLM lineal por remuestreo.</p><p><strong>Rival:</strong> Formato de producción y etiquetado de montaña/nieve frente a recuerdos de Alaska.</p>
+<p><strong>Datos y puertas:</strong> CSV; entrevistas verificables sobre Alaska y aprendizaje de pintura.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-03" >
+<summary><span>BR-03 · PLAN_ONLY / PLANNED_DATA_FEASIBLE</span><br>¿El estilo evolucionó, o solo cambió qué dibujaba en televisión?</summary>
+<p><strong>O1:</strong> Medir tasas multivariadas y diversidad de motivos por temporada con n explícito.</p><p><strong>Denominador:</strong> episodios de cada temporada, no total fijo para todas las celdas</p>
+<p><strong>Modelo del diseño:</strong> M04 · Beta-binomial jerárquico con shrinkage. Estabiliza estimaciones de temporadas pequeñas y evita confundir ruido con cambios de estilo.</p>
+<p><strong>Contraste del diseño:</strong> Contrastes de tasas con intervalos/predicción posterior y sensibilidad a definición de eras.</p><p><strong>Rival:</strong> Definición del diccionario, selección de motivos y composición de episodios; estilo pictórico no observado.</p>
+<p><strong>Datos y puertas:</strong> CSV S01–S31, paleta e imágenes con derechos solo si autorizadas.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-04" >
+<summary><span>BR-04 · PLAN_ONLY / PLANNED_DATA_FEASIBLE</span><br>¿Y si la pintura más extraña fuera la pista de una temporada extraordinaria?</summary>
+<p><strong>O1:</strong> Obtener score de rareza por episodio usando doce motivos y comparar con vecinos similares.</p><p><strong>Denominador:</strong> n episodios por temporada y por grupo</p>
+<p><strong>Modelo del diseño:</strong> M05 · Isolation Forest con comparador por distancia Jaccard. Prioriza perfiles inusuales sin inventar una variable objetivo.</p>
+<p><strong>Contraste del diseño:</strong> Test por permutación de concentración estacional e intervalos bootstrap de rankings.</p><p><strong>Rival:</strong> Errores de codificación, combinaciones escasas o cambios de métrica frente a excepcionalidad histórica.</p>
+<p><strong>Datos y puertas:</strong> 403 episodios, GUEST, doce familias; fotografías verificadas opcionales.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-05" >
+<summary><span>BR-05 · PLAN_ONLY / COUNT_VERIFIED_MODEL_NOT_RUN</span><br>¿Por qué recordamos a Bob Ross por los árboles si su catálogo es más amplio?</summary>
+<p><strong>O1:</strong> Contrastar TREE/TREES y sus ausencias con denominadores explícitos para anfitrión e invitados.</p><p><strong>Denominador:</strong> 381 anfitrión; declarar 22 invitados por separado</p>
+<p><strong>Modelo del diseño:</strong> M01 · GLM logístico de presencia de árbol vs temporada/motivos no redundantes. Permite explorar tendencia y covariables sin reducir la investigación a un conteo.</p>
+<p><strong>Contraste del diseño:</strong> IC binomial exacto para proporción sin árboles y contraste de tendencia por temporada.</p><p><strong>Rival:</strong> Definiciones alternativas de árbol y sesgo de codificación; arquetipo cultural requiere fuentes.</p>
+<p><strong>Datos y puertas:</strong> TREE,TREES, GUEST,temporada, otras etiquetas; fuentes culturales que acrediten la asociación popular.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-06" >
+<summary><span>BR-06 · PLAN_ONLY / BLOCKED_EXTERNAL_VERSIONS</span><br>¿Eran accidentes felices o decisiones cuidadosamente preparadas?</summary>
+<p><strong>O1:</strong> Documentar testimonios sobre versiones de referencia, grabación y libros; describir repetición de motivos del CSV.</p><p><strong>Denominador:</strong> n episodios en CSV y n versiones documentalmente corroboradas, sin 3×403 inventado</p>
+<p><strong>Modelo del diseño:</strong> M17 · Modelo de simulación Monte Carlo de escenarios de diseño/selección. Muestra qué conclusiones dependerían de supuestos sobre versiones no observadas, sin afirmar haberlas medido.</p>
+<p><strong>Contraste del diseño:</strong> Análisis de sensibilidad y límites de identificación para versiones no observadas; sin p-values ficticios.</p><p><strong>Rival:</strong> Sesgo documental y versiones no localizadas; ninguna etiqueta identifica improvisación.</p>
+<p><strong>Datos y puertas:</strong> Archivo original; entrevistas de producción y posible correspondencia entre tres versiones externas.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-07">
+<summary><span>BR-07 · EXECUTED_PARTIAL</span><br>¿Qué combinaciones de paisajes sorprenden más de lo que sugieren las frecuencias?</summary>
+<p><strong>O1:</strong> Estimar tasas marginales y coocurrencias sobre los 381 episodios del anfitrión.</p><p><strong>Denominador:</strong> 381 episodios anfitrión; frecuencia marginal por motivo</p>
+<p><strong>Modelo del diseño:</strong> M10 · Modelo log-lineal / reglas de asociación con baseline de independencia. Separa popularidad marginal de asociación verdadera entre características.</p>
+<p><strong>Contraste del diseño:</strong> Fisher exacto por par y FDR, con lift e IC para asociaciones elegidas.</p><p><strong>Rival:</strong> Dependencia lógica de etiquetas y mezcla de temporadas frente a afinidad real de motivos.</p>
+<p><strong>Datos y puertas:</strong> Matriz binaria de 12 familias, dependencia explícita SNOWY_MOUNTAIN.</p><p><a href="#escenas">Resultados O1 medidos, matriz y soporte en el laboratorio.</a></p><p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-08" >
+<summary><span>BR-08 · PLAN_ONLY / DESCRIPTIVE_VERIFIED_MODEL_NOT_RUN</span><br>¿Qué sucede con el paisaje cuando Bob cede el pincel?</summary>
+<p><strong>O1:</strong> Comparar prevalencias y patrones con n visibles, sin interpretar causalidad.</p><p><strong>Denominador:</strong> 381 y 22, con n efectivo por temporada al estratificar</p>
+<p><strong>Modelo del diseño:</strong> M19 · Modelo multinivel regularizado por temporada. Permite explorar diferencias controlando composición temporal sin sobreinterpretar n=22.</p>
+<p><strong>Contraste del diseño:</strong> Fisher exacto e intervalos para diferencia de proporciones (n pequeño).</p><p><strong>Rival:</strong> Selección editorial de invitados y tareas distintas, no efecto causal de identidad.</p>
+<p><strong>Datos y puertas:</strong> GUEST,temporada,motivos, identidad invitado si se obtiene externa.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-09">
+<summary><span>BR-09 · EXECUTED_PARTIAL</span><br>¿Descubre el algoritmo cuatro estilos, o solo cuatro salas arbitrarias?</summary>
+<p><strong>O1:</strong> Construir k-medoids Jaccard sobre doce familias y describir perfiles y medoids.</p><p><strong>Denominador:</strong> 381 observaciones; por cluster informar n</p>
+<p><strong>Modelo del diseño:</strong> M07 · K-medoids Jaccard frente a clustering aglomerativo y Euclídea. Los medoids son episodios reales y las distancias se ajustan a indicadores binarios.</p>
+<p><strong>Contraste del diseño:</strong> ARI entre particiones e intervalos bootstrap de estabilidad por grupo.</p><p><strong>Rival:</strong> El clustering captura la ontología de etiquetas y no estilos humanos.</p>
+<p><strong>Datos y puertas:</strong> 12 familias de 381 episodios; obras reales solo derechos y mapping verificados.</p><p><a href="#escenas">Tamaños y control de ceros en el laboratorio; sensibilidad histórica retenida en HF-02.</a></p><p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-10" >
+<summary><span>BR-10 · PLAN_ONLY / BLOCKED_EXTERNAL_PALETTES</span><br>¿Cambió de paleta aunque sus paisajes parecieran los mismos?</summary>
+<p><strong>O1:</strong> Conseguir paletas por episodio y evaluar cobertura del join 1:1.</p><p><strong>Denominador:</strong> n de matches por temporada y motivo; no asumir cobertura completa</p>
+<p><strong>Modelo del diseño:</strong> M09 · Análisis de correspondencias múltiples para paletas categóricas. Explora asociaciones latentes entre colores etiquetados y motivos sin confundirlas con estilo.</p>
+<p><strong>Contraste del diseño:</strong> Permutación para cambio de composición por era y corrección de multiplicidad.</p><p><strong>Rival:</strong> Fotografía, iluminación, digitalización y cobertura desigual por temporada.</p>
+<p><strong>Datos y puertas:</strong> Datos de paletas externos con licencia y claves temporada/episodio; CSV original no contiene colores.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-11" >
+<summary><span>BR-11 · PLAN_ONLY / BLOCKED_EXTERNAL_COVERAGE</span><br>¿Y si los 403 episodios fueran solo la cara visible de su obra?</summary>
+<p><strong>O1:</strong> Mapear el universo documentado y la cobertura real de cada fuente, sin sumar obras heterogéneas como filas equivalentes.</p><p><strong>Denominador:</strong> n episodios observados; denominadores externos desconocidos</p>
+<p><strong>Modelo del diseño:</strong> M17 · Simulación de sesgo de cobertura y escenarios límite. Expone la incertidumbre sobre piezas ausentes sin inventar observaciones individuales.</p>
+<p><strong>Contraste del diseño:</strong> Análisis de sensibilidad de prevalencias con límites superior/inferior bajo escenarios declarados.</p><p><strong>Rival:</strong> Sobrevivencia documental, archivo incompleto y versiones repetidas frente a obra distinta.</p>
+<p><strong>Datos y puertas:</strong> 403 episodios, fuentes NPR sobre tres versiones, AP sobre siete obras temporada 32.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-12" >
+<summary><span>BR-12 · PLAN_ONLY / PLAN_ONLY_BUSINESS_DATA_MISSING</span><br>¿Podemos diseñar un museo sin confundir organización con rentabilidad?</summary>
+<p><strong>O1:</strong> Comparar agrupamiento por reglas y por k-medoids según tamaño y diversidad de motivos.</p><p><strong>Denominador:</strong> n episodios asignados por sala; parámetros simulados declarados</p>
+<p><strong>Modelo del diseño:</strong> M21 · Optimización discreta/simulación de asignación con restricciones declaradas. Distingue un problema de diseño operativo de una predicción de ingresos ausente del dataset.</p>
+<p><strong>Contraste del diseño:</strong> Monte Carlo de sensibilidad de tamaños y prueba de permutación de diferencia frente a asignación aleatoria.</p><p><strong>Rival:</strong> Parámetros arbitrarios de visitantes y capacidad, ausentes del dataset.</p>
+<p><strong>Datos y puertas:</strong> 381 episodios anfitrión y escenarios explícitamente hipotéticos; costos no observados.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-13" >
+<summary><span>BR-13 · PLAN_ONLY / PLAN_ONLY_PREVIOUS_REFERENCE_TO_VERIFY</span><br>¿Cuándo un modelo «mejor» empieza a responder la pregunta equivocada?</summary>
+<p><strong>O1:</strong> Definir un target de motivo independiente y baseline por prevalencia; entrenar solo en fase posterior si se autoriza.</p><p><strong>Denominador:</strong> n del holdout por temporada y clase; no incluir target derivado en features</p>
+<p><strong>Modelo del diseño:</strong> M11 · Random Forest controlado y baseline logístico; tuning Optuna opcional M18 solo si aporta. Permite ilustrar leakage y comparación honesta de modelos supervisados.</p>
+<p><strong>Contraste del diseño:</strong> Test de permutación de performance OOS e intervalos por bootstrap de grupo.</p><p><strong>Rival:</strong> Fuga de información y overfitting frente a señal genuina de motivos.</p>
+<p><strong>Datos y puertas:</strong> 67 etiquetas originales, target definido SIN derivadas equivalentes, fechas si disponibles.</p>
+<p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-14">
+<summary><span>BR-14 · EXECUTED_EXPLORATORY</span><br>¿Eran los paisajes una secuencia con memoria o una mezcla de motivos?</summary>
+<p><strong>O1:</strong> Definir orden SxxExx con advertencia sobre diferencia entre grabación/emisión y medir transiciones de motivos.</p><p><strong>Denominador:</strong> n transiciones válidas por temporada, no 403 independientes</p>
+<p><strong>Modelo del diseño:</strong> M14 · Cadena de Markov de estados de motivos agregados, HMM opcional si datos lo permiten. Investiga dependencia temporal sin requerir LSTM con 31 temporadas.</p>
+<p><strong>Contraste del diseño:</strong> Permutación del orden dentro de temporada + intervalo para diferencias de transición vs prevalencia base.</p><p><strong>Rival:</strong> Secuencia de producción vs emisión y grupos de episodios planificados.</p>
+<p><strong>Datos y puertas:</strong> IDs de episodios y familias, calendario de emisión para validar orden.</p><p><a href="#escenas">Resultado nulo y tabla de datos en el laboratorio.</a></p><p><a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a> · <a href="research/PROTOCOL.md">Protocolo ejecutado: alcance y diferencias frente al diseño</a></p></details><details class="story-arc" id="br-15"><summary><span>BR-15 · PLAN_ONLY / BLOCKED_EXTERNAL_RATINGS_RIGHTS_AND_JOIN · JC</span><br>¿Qué paisajes reciben mejores calificaciones en IMDb?</summary><p><strong>Pregunta:</strong> ¿Qué relación hay entre las calificaciones de IMDb de cada episodio y el contenido etiquetado de los cuadros?</p><p><strong>Por qué importa:</strong> La valoración del público ofrece un criterio externo al catálogo. Permite preguntar si nieve, cabañas, agua, complejidad o rareza se asocian con la recepción del episodio, sin equipararla a calidad artística.</p><p><strong>Evidencia de partida:</strong> El catálogo contiene 403 episodios, 381 con GUEST=0 y 22 con GUEST=1; BR-07 ya documenta asociaciones compositivas. No se dispone aquí de ratings ni cobertura IMDb verificada.</p><p><strong>O1 planificado:</strong> Verificar derechos, identificar la serie por ID de IMDb y enlazar temporada/episodio y título cotejado (nunca por título solo). Auditar 403/403 candidatos, faltantes, duplicados, discrepancias y número de votos. Con un snapshot fechado y permitido, comparar calificación por familia, cabaña–invierno, lago/río, diversidad y rareza, con n por motivo, intervalos y distribución de votos.</p><p><strong>Denominador:</strong> n de episodios enlazados/403 y por subgrupo/motivo; numVotes se declara aparte</p><p><strong>Modelo del diseño:</strong> M12 · Regresión supervisada Elastic Net (M12) para predecir averageRating; Random Forest regressor (M11) como challenger. Predice la valoración agregada de un episodio no visto usando exclusivamente motivos del cuadro; compara regularización lineal y relaciones no lineales. La capacidad predictiva no demuestra causalidad ni calidad artística.</p><p><strong>Contraste del diseño:</strong> Contrastes preespecificados de diferencias de calificación por motivo, con permutación bloqueada por temporada/autoría cuando sea viable, IC por bootstrap de temporadas y corrección BH para familias.</p><p><strong>Datos y puertas:</strong> CSV de episodios y familias; IMDb title.episode/title.basics para parentTconst, tconst, seasonNumber, episodeNumber y títulos; title.ratings para averageRating/numVotes. Snapshot, reglas de join, cobertura y licencia verificadas antes de descarga/uso; no scraping ni redistribución sin permiso.</p><p><strong>Visualización prevista:</strong> Dotplot de diferencias con IC y n, cobertura/votos por temporada, gráfico real vs predicho OOF y MAE por modelo con IC; inspector por EPISODE, solo datos permitidos.</p><p><strong>Advertencia:</strong> IMDb agrega votos de usuarios y no representa a todos los espectadores ni al mérito del cuadro. Análisis primario con igual peso por episodio; votos como sensibilidad/indicador de cobertura, nunca tratar numVotes como observaciones independientes ni confundir popularidad con rating. No datos IMDb descargados ni resultados.</p><p><a href="research/results/o1_results.json">o1_results.json</a> · <a href="data/elements-by-episode.csv">elements-by-episode.csv</a> · <a href="https://data.imdb.com/non-commercial-datasets/">Documentación externa (no datos)</a> · <a href="research/PROTOCOL_BR15_BR17.md#br-15">Protocolo metodológico detallado (PLAN_ONLY)</a> · <a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a></p></details><details class="story-arc" id="br-16"><summary><span>BR-16 · PLAN_ONLY / PLANNED_DATA_FEASIBLE · ADL</span><br>¿Existe el paisaje más típico de Bob Ross, o nunca apareció en su programa?</summary><p><strong>Pregunta:</strong> ¿El prototipo construido por prevalencias individuales coincide con algún episodio, o las dependencias entre motivos producen un arquetipo marginal inexistente y perfiles conjuntos diferentes?</p><p><strong>Por qué importa:</strong> En BR-07, cabaña–invierno aparece 28 veces frente a 11.96 esperadas y lago–río solo 3 frente a 42.64. Si las partes tienen afinidades y exclusiones, el promedio marginal puede ocultar la gramática global; esta pregunta contrasta la figura completa, no repite los 66 pares.</p><p><strong>Evidencia de partida:</strong> Coocurrencias archivadas BR-07 en 381 GUEST=0: 28 vs 11.96, y 3 vs 42.64 bajo independencia global. No se ha calculado un prototipo ni su soporte.</p><p><strong>O1 planificado:</strong> Preespecificar representación primaria de 12 familias y prototipo modal Bernoulli (presencia si prevalencia &gt;0.5; empate ausencia); mostrar número de motivos. Comparar con un prototipo de igual cardinalidad típica (mediana de motivos activos redondeada hacia abajo; seleccionar prevalencias top-k, desempate por ID) y con el perfil conjunto modal observado. Medir soporte exacto, distancias y episodios más cercanos; preservar 381 registros y sensibilidad 378.</p><p><strong>Denominador:</strong> n episodios de cada holdout y perfil; soporte n/N, no número de etiquetas</p><p><strong>Modelo del diseño:</strong> M10 · Modelo Bernoulli log-lineal regularizado de interacciones. Contrasta independencia de motivos con interacciones preespecificadas para asignar probabilidad a perfiles completos, en vez de describir solo afinidades de pares.</p><p><strong>Contraste del diseño:</strong> Contraste de soporte del prototipo definido en entrenamiento en temporadas retenidas frente a un nulo de permutación intratemporada por columnas no redundantes; IC bootstrap por temporadas y sensibilidad a cardinalidad.</p><p><strong>Datos y puertas:</strong> CSV; definiciones de familias y dependencias estructurales; resultados BR-07 como antecedente, no como confirmación; 381 GUEST=0 y 378 como sensibilidad.</p><p><strong>Visualización prevista:</strong> Tres perfiles binarios lado a lado (marginal, cardinalidad típica y modal observado), soporte n/N y vecinos reales; adversarial: sensibilidad a representación y tamaño del perfil; inspector por EPISODE y discrepancias de etiquetas, sin dibujos sintéticos.</p><p><strong>Advertencia:</strong> Perfil no observado en este catálogo no significa físicamente imposible, ni que Ross nunca lo pintara fuera de los episodios. Etiquetas dependientes pueden generar prototipos incompatibles por construcción.</p><p><a href="research/results/o1_results.json">o1_results.json</a> · <a href="research/results/associations.csv">associations.csv</a> · <a href="research/PROTOCOL_BR15_BR17.md#br-16">Protocolo metodológico detallado (PLAN_ONLY)</a> · <a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a></p></details><details class="story-arc" id="br-17"><summary><span>BR-17 · PLAN_ONLY / PLANNED_DATA_FEASIBLE · ADL</span><br>¿Cuántos cuadros hermanos se distinguen por un solo motivo?</summary><p><strong>Pregunta:</strong> ¿Cuántos episodios tienen un vecino que difiere en exactamente una etiqueta de contenido no redundante, qué motivo los separa y dónde ocurren esas alternativas compositivas?</p><p><strong>Por qué importa:</strong> BR-09 encuentra grupos 236/106/36/3 y tres registros de 67 ceros alteran su interpretación. En lugar de forzar estilos discretos, una red local de cambios mínimos permite explorar qué distingue escenas similares, excepciones lago–río y cabañas sin afirmar gemelos visuales.</p><p><strong>Evidencia de partida:</strong> BR-09 O1 archivado: k=4 tamaños 236,106,36,3; S09E10/S15E04/S26E10 tienen 67 ceros registrados. BR-07: lago–río 3 vs 42.64. No se han medido pares de cambio mínimo.</p><p><strong>O1 planificado:</strong> Predefinir etiquetas de contenido sin flags de autoría ni redundancias deterministas; usar Hamming (=1 discrepancia) y Jaccard como sensibilidad. Enumerar pares no ordenados por ID, perfiles idénticos aparte, vecinos más cercanos con todos los empates, n/N de episodios con al menos un vecino y motivos de diferencia; separar anfitrión/invitados y repetir 381/378.</p><p><strong>Denominador:</strong> n episodios elegibles para cobertura; n pares únicos a distancia 1 para composición de aristas; declarar ties</p><p><strong>Modelo del diseño:</strong> M06 · Modelo de vecindad local por distancia Jaccard con umbral Hamming. Identifica alternativas locales a una agrupación global y conserva casos reales; mide proximidad del repertorio anotado, no similitud pictórica física.</p><p><strong>Contraste del diseño:</strong> Prueba de concentración de motivos de diferencia y cobertura de vecinos frente a permutaciones de swaps que preserven carga por episodio y frecuencias por etiqueta dentro de temporada; IC/remuestreo por temporada, no tratar pares dependientes como independientes.</p><p><strong>Datos y puertas:</strong> CSV de 403 episodios y ontología; IDs y temporadas; pertenencia a grupos existentes solo como contexto opcional; evidencia visual independiente únicamente con derechos.</p><p><strong>Visualización prevista:</strong> Red de vecinos de distancia uno (IDs) con aristas por motivo; ficha comparativa de dos episodios con marcas comunes y discrepantes. Adversarial: distribución de distancia, n/N y sensibilidad 381/378 y granularidad; no imágenes.</p><p><strong>Advertencia:</strong> Una diferencia de etiqueta no equivale a una pincelada ni decisión deliberada; las familias pueden solaparse. No llamar a registros de ceros cuadros vacíos. No inferir proximidad espacial, fecha de creación ni causalidad.</p><p><a href="research/results/o1_results.json">o1_results.json</a> · <a href="research/results/cluster_assignments.csv">cluster_assignments.csv</a> · <a href="research/results/associations.csv">associations.csv</a> · <a href="research/PROTOCOL_BR15_BR17.md#br-17">Protocolo metodológico detallado (PLAN_ONLY)</a> · <a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a></p></details><details class="story-arc" id="br-18"><summary><span>BR-18 · PLAN_ONLY / BLOCKED_EXTERNAL_COMPARABLE_CORPUS · JC</span><br>¿Qué distingue a Bob Ross de otros pintores: es un outlier en alguna categoría?</summary><p><strong>Pregunta:</strong> ¿En qué motivos, combinaciones, diversidad compositiva o repetición de repertorio se sitúa Bob Ross en los extremos de distribuciones de pintores comparables, y qué diferencias persisten al controlar género, medio, periodo y procedencia?</p><p><strong>Por qué importa:</strong> JC propone contrastar a Ross con otros pintores. BR-04, BR-09, BR-16 y BR-17 estudian rareza y estructura dentro del catálogo televisivo; no pueden responder singularidad entre artistas. Una comparación externa podría separar un lenguaje individual del formato didáctico.</p><p><strong>Evidencia de partida:</strong> CSV fijado: 403 episodios, 381 sin indicador de invitado y 22 invitados; etiquetas binarias, no imágenes ni inventario de toda su obra. No existe aún un corpus externo homologado, medición común ni resultado interartistas.</p><p><strong>O1 planificado:</strong> Auditar fuentes y derechos; fijar antes de observar diferencias dos cohortes: pintores paisajistas de medio y periodo comparables (principal) y otros instructores/paisajistas de formato similar cuando haya cobertura (control de formato); el arte de otros géneros será solo contraste secundario estratificado. Construir una ontología común y verificar con doble anotación ciega al artista cuando sea posible. Definir obras distintas, versiones y duplicados; resumir por pintor prevalencias de motivos, afinidades preespecificadas, diversidad y repetición de repertorio ajustadas por tamaño de muestra. Comparar a Ross con la distribución de artistas, no con todas las obras agrupadas.</p><p><strong>Denominador:</strong> n artistas elegibles por cohorte y n obras distintas por artista; informar cobertura, faltantes y unidad de remuestreo</p><p><strong>Modelo del diseño:</strong> M05 · Isolation Forest sobre perfiles por artista con comparador multivariante robusto y percentiles. Identifica singularidad multivariante cuando hay suficientes artistas comparables; mantener los percentiles por atributo para explicar el resultado sin confundir rareza con mérito ni comparar una obra con un artista.</p><p><strong>Contraste del diseño:</strong> Contraste separado de diferencias de prevalencia ajustadas y percentiles/rangos empíricos respecto a artistas de referencia; bootstrap jerárquico artista→obra para intervalos, análisis de sensibilidad a remuestreo equilibrado y corrección BH sobre categorías previamente declaradas si procede. Reportar resolución de cola y no tratar obras del mismo pintor como independientes.</p><p><strong>Datos y puertas:</strong> CSV Ross y catálogos de obras externas de paisajistas con ID de artista/obra, fecha o rango, género, medio, fuente, cobertura y licencias verificadas; metadatos de museo/colecciones abiertas como candidatos por auditar, no fuentes confirmadas. Anotación común y muestra de calibración cruzada; imágenes solo si sus derechos permiten el uso. No confundir episodios con versiones físicas de una pintura.</p><p><strong>Visualización prevista:</strong> Forest plot/dotplot de percentiles y magnitud por motivo, distribución de perfiles a nivel artista con Ross destacado y bandas de incertidumbre, tabla de cobertura por colección/cohorte, ejemplos y contraejemplos autorizados. Sin gráficas numéricas hasta tener datos reales.</p><p><strong>Advertencia:</strong> PLAN_ONLY. No se comparará con «todos los pintores» ni se afirmará que Ross es excepcional, mejor o peor sin una población definida. Sesgo de supervivencia museística, selección de obras, época, género, medio, formato televisivo y anotación son rivales explícitos. Color, pincelada y técnica requieren medidas independientes autorizadas; la fama y la calidad artística no están observadas.</p><p><a href="research/results/o1_results.json">o1_results.json</a> · <a href="research/QUESTION_CLOSURE_AUDIT.md">QUESTION_CLOSURE_AUDIT.md</a> · <a href="entry_pack/questions_master.json">Ficha canónica y planes internos</a></p></details></section>
+<section id="inspector"><h2>Atlas de observaciones · 403 episodios</h2><p>31 temporadas × 13 episodios; 381 GUEST=0 y 22 GUEST=1. El atlas conserva ID estable, selección persistente, atributos permitidos y asignaciones exploratorias existentes; invitados no tienen asignación O1 ni scores PCA inventados. No hay imágenes de obras.</p>
+<p><a href="research/visualization/atlas/index.html">Abrir atlas interactivo y seleccionar episodios</a> · <a href="research/visualization/pca/index.html">Laboratorio PCA (PLAN_ONLY; sin figuras cuantitativas)</a> · <a href="research/visualization/hf-audit/index.html">Auditoría de visualización V4/HF v01</a>.</p><p>IDs de los tres registros sin marcas: S09E10, S15E04, S26E10. La llave es EPISODE; hay títulos repetidos. <a href="research/visualization/atlas/data/atlas.json">Datos derivados del atlas</a>.</p></section>
+<section id="limites"><h2>Lo que no sabemos todavía</h2><p>Las etiquetas no verifican presencia visual, causa, intención, emoción, fecha de rodaje, estilo ni identificación geográfica real. El caso Alaska plantea una pregunta comparativa, no una prueba biográfica. No confundir composición, exposición televisiva y obra física. Color e imágenes requieren permisos.</p><p>El control histórico de sensibilidad O2 se conserva en <a href="human_feedback/HF-02/v02/report.html">HF-02 v02</a> para decisión explícita. PCA y métodos jerárquico, Bernoulli y densidad son planes; no se publican cifras de ramas en revisión. Fase 1 PENDING; DR-04, DR-05b, HF-03/HF-04 no activados; audiovisual BLOQUEADO.</p></section>
+<section id="reproducir"><h2>Reproducibilidad y siguiente decisión</h2><pre>cd discovery_labs/episodes/bob-ross
+python research/render_guide.py
+python -m unittest discover -s tests -v
+python entry_pack/validate_pack.py</pre>
+<p>Python ≥3.11, biblioteca estándar y sin red para repetir. Semilla 20261119; 10,000 permutaciones y 2,000 bootstrap. Bandas nulas no son IC de efecto. Remuestrear 31 temporadas no las convierte en muestra aleatoria de toda su obra.</p>
+<p><a href="research/results/o1_results.json">O1</a> · <a href="research/progressive_results/br09_o2.json">O2</a> · <a href="research/evidence/reconciliation.csv">Conciliación</a> · <a href="research/evidence/ranking.json">Ranking</a> · <a href="research/README.md">Informe</a> · <a href="research/QA.md">QA ejecutado</a>.</p>
+<p class="meta">V4 archivada: <a href="research_guide.v4.html">versión histórica</a>. V5 añade visualizaciones reutilizables, sin cambiar los resultados ni aprobar HF-02. Aprobación humana del commit PENDIENTE; audiovisual BLOQUEADO.</p></section></main>
+<footer>Walt Hickey / FiveThirtyEight · Datos CC BY 4.0 · AI Discovery Labs · REM[AI]N HUMAN</footer>
+<script type="application/json" id="adl-report-charts">[{"chart":{"chart_id":"ross-o1-contrasts","title":"Dos relaciones, direcciones opuestas","question_id":"BR-07","type":"bar","chart_path":"research_guide.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json","dataset_hash":"13ccbc98a7e949b0a5ffb7d00f7b0eca7e4e95734eed7fd16012f7021f047133","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/hf-audit/evidence/numerical_checks.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; márgenes de cada pareja","unit":"episodios","baseline":"Esperado por independencia global; no control estacional general","uncertainty":"Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.","alt_text":"Cabaña–invierno supera la expectativa global; lago–río aparece mucho menos. No se infiere exclusión deliberada ni causalidad.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":false},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Categoría"},{"key":"value","label":"Episodios"},{"key":"pair","label":"Pareja"},{"key":"note","label":"Comparación"}],"views":[{"id":"all","label":"Comparación global","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; márgenes de cada pareja","unit":"episodios","baseline":"Esperado por independencia global; no control estacional general","uncertainty":"Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.","reference_value":null},"rows":[{"id":"cw-o","label":"Cabaña/invierno · obs.","value":28,"pair":"CABIN/WINTER","note":"Observado"},{"id":"cw-e","label":"Cabaña/invierno · esp.","value":11.958005249343833,"pair":"CABIN/WINTER","note":"Independencia"},{"id":"lr-o","label":"Lago/río · obs.","value":3,"pair":"LAKE/RIVER","note":"Observado"},{"id":"lr-e","label":"Lago/río · esp.","value":42.63517060367454,"pair":"LAKE/RIVER","note":"Independencia"}]}],"inspectorFields":["label","value","pair","note"]},{"chart":{"chart_id":"ross-o1-cw-lift","title":"Cabaña–invierno: incertidumbre del lift","question_id":"BR-07","type":"interval","chart_path":"research_guide.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; bootstrap de temporadas (2,000 réplicas)","unit":"lift (razón)","baseline":"Independencia = 1","uncertainty":"IC percentil 95% por temporadas; no aplica a todas las parejas.","alt_text":"Lift 2.34; intervalo de temporadas 1.80–2.90. Excluir los tres registros de ceros da lift 2.32. No es evidencia causal.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":false},"spec":{"type":"interval","label":"label","value":"value","lower":"lo","upper":"hi","valueLabel":"Lift"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Pareja"},{"key":"value","label":"Lift"},{"key":"lo","label":"P2.5"},{"key":"hi","label":"P97.5"},{"key":"support","label":"Coincidencias"},{"key":"expected","label":"Esperado"}],"views":[{"id":"all","label":"381 episodios","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; bootstrap de temporadas (2,000 réplicas)","unit":"lift (razón)","baseline":"Independencia = 1","uncertainty":"IC percentil 95% por temporadas; no aplica a todas las parejas.","reference_value":1},"rows":[{"id":"cw","label":"Cabaña/invierno","value":2.341527655838455,"lo":1.7951878782641033,"hi":2.895414320718223,"support":28,"expected":11.958005249343833}]}],"inspectorFields":["label","value","lo","hi","support","expected"]},{"chart":{"chart_id":"ross-o1-k4","title":"¿Un grupo minúsculo es un estilo?","question_id":"BR-09","type":"bar","chart_path":"research_guide.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones en k-medoids Jaccard; k=4","unit":"episodios","baseline":"Tamaño 0; suma de grupos=381","uncertainty":"Tamaños exactos del cálculo archivado; no categorías artísticas.","alt_text":"Tres registros con 67 ceros forman un grupo; no son cuadros vacíos comprobados.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Grupo"},{"key":"value","label":"Episodios"},{"key":"medoid","label":"Representante / medoid"}],"views":[{"id":"all","label":"k=4 · Jaccard","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones en k-medoids Jaccard; k=4","unit":"episodios","baseline":"Tamaño 0; suma de grupos=381","uncertainty":"Tamaños exactos del cálculo archivado; no categorías artísticas.","reference_value":null},"rows":[{"id":"g1","label":"Grupo 1","value":236,"medoid":"S01E04"},{"id":"g2","label":"Grupo 2","value":106,"medoid":"S01E01"},{"id":"g3","label":"Grupo 3","value":36,"medoid":"S09E02"},{"id":"g4","label":"Grupo 4 · ceros","value":3,"medoid":"S09E10"}]}],"inspectorFields":["label","value","medoid"]},{"chart":{"chart_id":"ross-o1-grid","title":"El grupo de tres persiste en todas las k archivadas","question_id":"BR-09","type":"bar","chart_path":"research_guide.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones por configuración","unit":"episodios","baseline":"Mínimo tamaño de grupo; no es silhouette","uncertainty":"Grid archivado; pertenencia completa solo guardada para k=4.","alt_text":"El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"k"},{"key":"value","label":"Tamaño menor"},{"key":"medoid","label":"Medoid de grupo menor"}],"views":[{"id":"all","label":"k=2…6","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones por configuración","unit":"episodios","baseline":"Mínimo tamaño de grupo; no es silhouette","uncertainty":"Grid archivado; pertenencia completa solo guardada para k=4.","reference_value":null},"rows":[{"id":"k2","label":"k=2","value":3,"medoid":"S09E10"},{"id":"k3","label":"k=3","value":3,"medoid":"S09E10"},{"id":"k4","label":"k=4","value":3,"medoid":"S09E10"},{"id":"k5","label":"k=5","value":3,"medoid":"S09E10"},{"id":"k6","label":"k=6","value":3,"medoid":"S09E10"}]}],"inspectorFields":["label","value","medoid"]},{"chart":{"chart_id":"ross-o1-sequence","title":"Cero repeticiones no demuestra evitación","question_id":"BR-14","type":"interval","chart_path":"research_guide.html","data_source":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","dataset_hash":"a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168","evidence_ref":"repo:discovery_labs/episodes/bob-ross/research/results/o1_results.json","code_ref":"repo:discovery_labs/episodes/bob-ross/research/visualization/integration/build.py","population":"403 episodios","n":403,"denominator":"372 transiciones contiguas dentro de 31 temporadas","unit":"adyacencias","baseline":"Esperanza exacta condicionada; observado en tabla/inspector","uncertainty":"Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.","alt_text":"Punto=esperanza, banda=percentiles del nulo; la tabla muestra observado y p Holm. Ninguna prueba respalda inhibición.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"interval","label":"label","value":"value","lower":"lo","upper":"hi","valueLabel":"Adyacencias 1→1"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Motivo"},{"key":"value","label":"Esperanza nula"},{"key":"lo","label":"P2.5 nulo"},{"key":"hi","label":"P97.5 nulo"},{"key":"obs","label":"Observado"},{"key":"p","label":"p Holm"}],"views":[{"id":"all","label":"Todos","context":{"population":"403 episodios","n":403,"denominator":"372 transiciones contiguas dentro de 31 temporadas","unit":"adyacencias","baseline":"Esperanza exacta condicionada; observado en tabla/inspector","uncertainty":"Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.","reference_value":null},"rows":[{"id":"OCEAN","label":"OCEAN","value":1.3846153846153846,"lo":0.0,"hi":4.0,"obs":0,"p":0.42195780421957807},{"id":"OVAL_FRAME","label":"OVAL_FRAME","value":3.5384615384615388,"lo":1.0,"hi":7.0,"obs":1,"p":0.38636136386361364},{"id":"WINTER","label":"WINTER","value":9.692307692307693,"lo":5.0,"hi":15.0,"obs":6,"p":0.38636136386361364},{"id":"CABIN","label":"CABIN","value":10.000000000000002,"lo":5.0,"hi":15.0,"obs":9,"p":0.43665633436656337}]}],"inspectorFields":["label","value","lo","hi","obs","p"]}]</script><script>/* AI Discovery Labs: local, dependency-free rendering of precomputed evidence.
+ * No network, calculations of
+ * scientific metrics, or implicit disclosure of observation fields.
+ */
+(function (root, factory) {
+  "use strict";
+  const api = factory();
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  else root.ADLVisual = api;
+})(globalThis, function () {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const TYPES = new Set(["bar", "line", "scatter", "interval", "heatmap"]);
+  const isNum = v => typeof v === "number" && Number.isFinite(v);
+  const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+  const check = (ok, msg) => { if (!ok) throw new Error(msg); };
+  const missing = v => v === null || v === undefined;
+  const display = v => missing(v) ? "Sin dato" : String(v);
+  const fmt = v => isNum(v) ? new Intl.NumberFormat("es-MX", {maximumSignificantDigits: 6}).format(v) : display(v);
+  const esc = s => String(s);
+  const uniq = a => [...new Set(a)];
+  const nonempty = x => typeof x === "string" && x.trim().length > 0;
+
+  // Project BEFORE serialization/publication; never send raw private rows to the browser.
+  function projectRows(rows, fields, idKey = "id") {
+    check(Array.isArray(rows), "rows debe ser array");
+    check(Array.isArray(fields) && fields.length > 0, "fields debe declarar columnas permitidas");
+    const keys = fields.map(f => f.key);
+    check(keys.every(nonempty) && new Set(keys).size === keys.length, "fields: claves únicas");
+    check(keys.includes(idKey), "El identificador debe estar permitido");
+    const ids = new Set();
+    return rows.map((row, i) => {
+      check(row && typeof row === "object" && !Array.isArray(row), "Fila inválida: " + i);
+      const projected = Object.create(null);
+      for (const k of keys) {
+        const v = own(row, k) ? row[k] : null;
+        check(v === null || typeof v === "string" || typeof v === "boolean" || isNum(v),
+          "Valor no escalar/finito en " + k);
+        projected[k] = v;
+      }
+      const id = projected[idKey];
+      check(nonempty(id) && !ids.has(id), "ID vacío o duplicado: " + id);
+      ids.add(id);
+      return projected;
+    });
+  }
+
+  // Strings with a spreadsheet formula prefix are escaped; numbers retain sign.
+  function csvCell(v) {
+    if (missing(v)) return "";
+    let str = String(v);
+    if (typeof v === "string" && /^[\s\u0000-\u001f]*[=+\-@]/u.test(str)) str = "'" + str;
+    return /[",\r\n]/.test(str) ? '"' + str.replace(/"/g, '""') + '"' : str;
+  }
+  function toCSV(rows, fields) {
+    // Unique headers, use stable keys, null is an empty cell rather than zero.
+    return [fields.map(f => csvCell(f.key)).join(","),
+      ...rows.map(r => fields.map(f => csvCell(r[f.key])).join(","))].join("\r\n") + "\r\n";
+  }
+
+  function domain(values, {zero = false, reference = null} = {}) {
+    const a = values.filter(isNum);
+    if (zero) a.push(0);
+    if (isNum(reference)) a.push(reference);
+    if (!a.length) return [0, 1];
+    let lo = Infinity, hi = -Infinity;
+    for (const v of a) {lo=Math.min(lo,v); hi=Math.max(hi,v);}
+    if (lo === hi) {
+      const pad = lo===0?1:Math.max(Math.abs(lo) * 0.1, 1e-9);
+      lo -= pad; hi += pad;
+    }
+    check(isNum(lo)&&isNum(hi)&&isNum(hi-lo)&&hi>lo,"Dominio numérico fuera de rango");
+    return [lo, hi];
+  }
+  const scale = (d, r) => x => r[0] + (x - d[0]) * (r[1] - r[0]) / (d[1] - d[0]);
+  function ticks(d, n=5) { return Array.from({length:n}, (_,i)=> d[0]+(d[1]-d[0])*i/(n-1)); }
+  function lineSegments(rows, xKey, yKey) {
+    const segments = []; let part = [];
+    for (const row of rows) {
+      if (isNum(row[xKey]) && isNum(row[yKey])) part.push(row);
+      else if (part.length) { segments.push(part); part = []; }
+    }
+    if (part.length) segments.push(part);
+    return segments;
+  }
+  const CONTEXT = ["population", "n", "denominator", "unit", "baseline", "uncertainty"];
+  const CHART_FIELDS=["chart_id","title","question_id","type","chart_path","data_source","dataset_hash","evidence_ref","code_ref",...CONTEXT,"alt_text","rights_status","mobile_checked","desktop_checked","adversarial"];
+  const pick=(obj,keys)=>Object.fromEntries(keys.filter(k=>own(obj,k)).map(k=>[k,obj[k]]));
+  function normalize(config) {
+    check(config && typeof config === "object", "Configuración requerida");
+    const {chart, spec, fields, views} = config;
+    check(chart && ["chart_id","title","question_id","chart_path","data_source","evidence_ref","code_ref","alt_text"].every(k=>nonempty(chart[k])), "Metadatos incompletos");
+    check(typeof chart.mobile_checked==="boolean" && typeof chart.desktop_checked==="boolean", "Indicadores QA requeridos");
+    check(["DATA_ONLY","AUTHORIZED_IMAGE"].includes(chart.rights_status), "Derechos bloqueados/no declarados");
+    check(spec && TYPES.has(spec.type), "Tipo visual no soportado");
+    check(chart.type === spec.type, "Tipo de gráfica no coincide con el manifiesto");
+    check(Array.isArray(fields) && fields.length>0 && fields.every(f => f && nonempty(f.key) && nonempty(f.label)), "fields requiere key y label");
+    const idKey = config.idKey || "id";
+    const keys = new Set(fields.map(f => f.key));
+    const required = ({bar:["label","value"],interval:["label","value","lower","upper"],
+      line:["x","y"],scatter:["x","y"],heatmap:["x","y","value"]})[spec.type];
+    const configured = ["label","value","lower","upper","x","y"].filter(k=>own(spec,k));
+    for (const k of required) check(keys.has(spec[k]), "Campo requerido: " + k);
+    for (const k of configured) check(keys.has(spec[k]), "Campo no permitido: " + k);
+    check(!spec.lower || ["interval","line","scatter"].includes(spec.type), "Límites no soportados para esta gráfica");
+    check((spec.lower === undefined) === (spec.upper === undefined), "Declarar ambos límites");
+    if (spec.type === "scatter" || spec.type === "line") {
+      check(nonempty(spec.xLabel) && nonempty(spec.yLabel), "Etiquetas de ejes requeridas");
+    } else if (spec.type === "heatmap") {
+      check(nonempty(spec.xLabel) && nonempty(spec.yLabel), "Etiquetas de ejes requeridas");
+    } else check(nonempty(spec.valueLabel), "Etiqueta de eje requerida");
+    check(Array.isArray(views) && views.length>0, "Se necesitan vistas precalculadas");
+    const viewIds = new Set();
+    const normalized = views.map(v => {
+      check(v && nonempty(v.id) && nonempty(v.label) && !viewIds.has(v.id), "Vista inválida/duplicada");
+      viewIds.add(v.id);
+      const c = v.context;
+      check(c && CONTEXT.every(k=>k === "n" ? Number.isInteger(c.n) && c.n >= 0 : nonempty(c[k])),
+        "Cada filtro requiere contexto completo (n, denominador, referencia, incertidumbre...)");
+      check(c.reference_value === undefined || c.reference_value === null || isNum(c.reference_value), "Referencia numérica no finita");
+      const rows = projectRows(v.rows,fields,idKey);
+      check(!(c.n===0 && rows.length), "n=0 no admite marcas de evidencia");
+      if(v === views[0]) for (const key of CONTEXT) check(c[key] === chart[key], "Contexto inicial no coincide: " + key);
+      const seen = new Set(); let prev = -Infinity;
+      for (const r of rows) {
+        const numeric = spec.type === "heatmap" ? ["value"] : spec.type === "bar" ? ["value"] :
+          spec.type === "interval" ? ["value","lower","upper"] : ["x","y",...(["lower","upper"].filter(k=>own(spec,k)))];
+        for (const k of numeric) check(r[spec[k]] === null || isNum(r[spec[k]]), "Valor numérico inválido: " + spec[k]);
+        if (spec.type === "line") {
+          check(isNum(r[spec.x]) && r[spec.x] > prev, "Línea requiere x numérico, único y ascendente");
+          prev = r[spec.x];
+        }
+        if (spec.type === "bar" || spec.type === "interval") {
+          check(nonempty(r[spec.label]), "Etiqueta categórica requerida");
+          check(!seen.has(r[spec.label]), "Categoría duplicada"); seen.add(r[spec.label]);
+        }
+        if (spec.type === "heatmap") {
+          check(nonempty(r[spec.x]) && nonempty(r[spec.y]), "Categorías de heatmap requeridas");
+          const cell=JSON.stringify([r[spec.x],r[spec.y]]);
+          check(!seen.has(cell), "Celda duplicada"); seen.add(cell);
+        }
+        if (spec.lower && spec.upper) {
+          const value=r[spec.value || spec.y], lo=r[spec.lower], hi=r[spec.upper];
+          check((lo === null && hi === null) || (isNum(value)&&isNum(lo)&&isNum(hi)&&lo<=value&&value<=hi), "Intervalo inválido/no contiene estimación");
+        }
+      }
+      return {id:v.id,label:v.label,context:pick(c,[...CONTEXT,"reference_value"]),rows};
+    });
+    if (spec.valueDomain !== undefined) {
+      check(["bar","interval","heatmap"].includes(spec.type) && Array.isArray(spec.valueDomain) &&
+        spec.valueDomain.length===2 && spec.valueDomain.every(isNum) &&
+        spec.valueDomain[0]<spec.valueDomain[1] && isNum(spec.valueDomain[1]-spec.valueDomain[0]),"Dominio fijo inválido");
+      const [lo,hi]=spec.valueDomain;
+      check(spec.type!=="bar"||(lo<=0&&hi>=0),"Una barra debe incluir cero");
+      for(const view of normalized){
+        const values=view.rows.flatMap(r=>[r[spec.value],r[spec.lower],r[spec.upper]]);
+        values.push(view.context.reference_value);
+        check(values.filter(isNum).every(v=>lo<=v&&v<=hi),"Dominio fijo excluye datos o referencia");
+      }
+    }
+    const inspectorFields=config.inspectorFields || fields.map(f=>f.key);
+    check(Array.isArray(inspectorFields)&&inspectorFields.every(k=>keys.has(k)), "Inspector contiene campos no autorizados");
+    return {chart:pick(chart,CHART_FIELDS), spec:{...spec,...(spec.valueDomain?{valueDomain:[...spec.valueDomain]}:{})}, fields:fields.map(f=>pick(f,["key","label"])), idKey, views:normalized, inspectorFields:[...inspectorFields]};
+  }
+
+  // All precomputed views share the same axis extent; changing the filter
+  // cannot silently rescale a comparison. Each view still declares its own reference.
+  function sharedDomain(conf, keys, zero=false, includeReferences=false) {
+    if(conf.spec.valueDomain && keys.includes(conf.spec.value))return [...conf.spec.valueDomain];
+    const values=[];
+    for (const view of conf.views) {
+      for (const row of view.rows) for (const k of keys) values.push(row[k]);
+      if (includeReferences) values.push(view.context.reference_value);
+    }
+    return domain(values,{zero});
+  }
+
+  function exportView(conf, view) {
+    const {chart,fields,idKey}=conf;
+    return JSON.stringify({chart:{...chart},view_id:view.id,view_label:view.label,
+      context:{...view.context},fields,id_key:idKey,rows:projectRows(view.rows,fields,idKey)},null,2)+"\n";
+  }
+
+  // Uses textContent/createElement, never innerHTML or string-interpolated markup.
+  function element(tag, text, attrs={}) {
+    const el=document.createElement(tag);
+    if (text !== undefined && text !== null) el.textContent=esc(text);
+    for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+    return el;
+  }
+  function svgEl(tag,attrs={},txt) {
+    const el=document.createElementNS(NS,tag);
+    for (const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+    if(txt!==undefined)el.textContent=String(txt);
+    return el;
+  }
+  const add=(parent,tag,attrs,txt)=>{const el=svgEl(tag,attrs,txt);parent.append(el);return el;};
+  const text=(svg,x,y,t,extra={})=>add(svg,"text",{x,y,...extra},t);
+  const line=(svg,x1,y1,x2,y2,extra={})=>add(svg,"line",{x1,y1,x2,y2,...extra});
+  function makeSVG(w,h,chart) {
+    const svg=svgEl("svg",{width:w,height:h,viewBox:"0 0 "+w+" "+h,role:"group","aria-label":chart.title,"class":"adl-svg"});
+    add(svg,"title",{},chart.title);
+    add(svg,"desc",{},chart.alt_text);
+    return svg;
+  }
+  function mark(svg,row,choose,idKey,label) {
+    const g=add(svg,"g",{role:"button",tabindex:0,"aria-label":label,"aria-pressed":"false","data-mark-id":row[idKey],"class":"adl-mark"});
+    add(g,"title",{},label);
+    const chooseIt=()=>choose(row[idKey]);
+    g.addEventListener("click",chooseIt);
+    g.addEventListener("focus",chooseIt);
+    g.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"||e.pointerType==="pen")chooseIt();});
+    g.addEventListener("keydown",e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();chooseIt();}});
+    return g;
+  }
+  const abbreviate = (s,n) => s.length>n?s.slice(0,n-1)+"…":s;
+  function xAxis(svg,d,s,x0,x1,y,label) {
+    line(svg,x0,y,x1,y,{class:"adl-axis"});
+    for(const x of ticks(d,x1-x0<260?3:5)) {line(svg,s(x),y,s(x),y+4,{class:"adl-axis"});text(svg,s(x),y+17,fmt(x),{"text-anchor":"middle",class:"adl-tick"});}
+    text(svg,(x0+x1)/2,y+36,label,{"text-anchor":"middle",class:"adl-axis-label"});
+  }
+  function refLine(svg,s,ref,y1,y2){if(isNum(ref))line(svg,s(ref),y1,s(ref),y2,{class:"adl-reference"});}
+  function renderBars(conf,view,w,choose) {
+    const {spec,chart,idKey}=conf, rows=view.rows;
+    const interval = spec.type==="interval";
+    const h = Math.max(148, rows.length*35+74), top=16, bottom=h-48;
+    const labelWidth=Math.min(190,Math.max(92,w*0.34)), x0=labelWidth, x1=w-30;
+    const ref=view.context.reference_value;
+    const d=sharedDomain(conf,interval?[spec.value,spec.lower,spec.upper]:[spec.value],!interval,true);
+    const sx=scale(d,[x0,x1]), svg=makeSVG(w,h,chart);
+    xAxis(svg,d,sx,x0,x1,bottom,spec.valueLabel);
+    if(!interval)line(svg,sx(0),top,sx(0),bottom,{class:"adl-axis"});
+    refLine(svg,sx,ref,top,bottom);
+    rows.forEach((r,i)=>{
+      const y=top+16+i*35, v=r[spec.value], l=r[spec.label];
+      text(svg,x0-8,y+4,abbreviate(l,Math.max(9,Math.floor((labelWidth-10)/7))),{"text-anchor":"end",class:"adl-label"});
+      const a=l+": "+display(v)+(interval&&isNum(r[spec.lower])?" ["+r[spec.lower]+", "+r[spec.upper]+"]":"");
+      const g=mark(svg,r,choose,idKey,a);
+      add(g,"rect",{x:x0-4,y:y-15,width:x1-x0+10,height:30,fill:"transparent",class:"adl-hit"});
+      if (v===null) {text(g,x0+4,y+4,"Sin dato",{class:"adl-missing"});return;}
+      if(interval) {
+        if(isNum(r[spec.lower])) {
+          line(g,sx(r[spec.lower]),y,sx(r[spec.upper]),y,{class:"adl-interval"});
+          for (const v of [r[spec.lower],r[spec.upper]])line(g,sx(v),y-5,sx(v),y+5,{class:"adl-interval"});
+        }
+        add(g,"circle",{cx:sx(v),cy:y,r:5,class:"adl-point"});
+      } else if(v===0) add(g,"circle",{cx:sx(0),cy:y,r:4,class:"adl-point"});
+      else add(g,"rect",{x:Math.min(sx(0),sx(v)),y:y-9,width:Math.abs(sx(v)-sx(0)),height:18,
+        class:v<0?"adl-negative":"adl-bar"});
+    });
+    return svg;
+  }
+  function renderXY(conf,view,w,choose) {
+    const {spec,chart,idKey}=conf,rows=view.rows,h=300,x0=60,x1=w-28,y0=20,y1=h-59;
+    const dX=sharedDomain(conf,[spec.x]),dY=sharedDomain(conf,[spec.y,spec.lower,spec.upper],false,true);
+    const sx=scale(dX,[x0,x1]),sy=scale(dY,[y1,y0]),svg=makeSVG(w,h,chart);
+    xAxis(svg,dX,sx,x0,x1,y1,spec.xLabel);
+    line(svg,x0,y0,x0,y1,{class:"adl-axis"});
+    for(const v of ticks(dY)){line(svg,x0,sy(v),x1,sy(v),{class:"adl-grid"});text(svg,x0-6,sy(v)+4,fmt(v),{"text-anchor":"end",class:"adl-tick"});}
+    text(svg,14,(y0+y1)/2,spec.yLabel,{transform:"rotate(-90 14 "+(y0+y1)/2+")","text-anchor":"middle",class:"adl-axis-label"});
+    if(isNum(view.context.reference_value))line(svg,x0,sy(view.context.reference_value),x1,sy(view.context.reference_value),{class:"adl-reference"});
+    if(spec.type==="line")for(const seg of lineSegments(rows,spec.x,spec.y)){
+      if(seg.length>1)add(svg,"polyline",{points:seg.map(r=>sx(r[spec.x])+","+sy(r[spec.y])).join(" "),class:"adl-series",fill:"none"});
+    }
+    for(const r of rows)if(isNum(r[spec.x])&&isNum(r[spec.y])){
+      const x=sx(r[spec.x]),y=sy(r[spec.y]);
+      const g=mark(svg,r,choose,idKey,r[idKey]+": "+r[spec.x]+", "+r[spec.y]);
+      if(spec.lower&&isNum(r[spec.lower])){
+        line(g,x,sy(r[spec.lower]),x,sy(r[spec.upper]),{class:"adl-interval"});
+        for(const v of [r[spec.lower],r[spec.upper]])line(g,x-5,sy(v),x+5,sy(v),{class:"adl-interval"});
+      }
+      add(g,"circle",{cx:x,cy:y,r:12,fill:"transparent",class:"adl-hit"});
+      add(g,"circle",{cx:x,cy:y,r:5,class:"adl-point"});
+    }
+    return svg;
+  }
+  function cellColor(v,ref,lo,hi) {
+    if(v===null)return "#e5e7eb";
+    // A shared range keeps equal deviations equally saturated; exact values stay visible.
+    if(isNum(ref)){
+      const t=Math.abs(v-ref)/Math.max(Math.abs(ref-lo),Math.abs(hi-ref),1e-12);
+      const target=v<ref?[166,63,39]:[21,99,108];
+      return "rgb("+target.map(c=>Math.round(250+(c-250)*Math.min(1,t))).join(",")+")";
+    }
+    const t=(v-lo)/Math.max(hi-lo,1e-12);
+    return "rgb("+[21,99,108].map(c=>Math.round(235+(c-235)*t)).join(",")+")";
+  }
+  function renderHeatmap(conf,view,w,choose) {
+    const {spec,chart,idKey}=conf,rows=view.rows;
+    const xs=uniq(rows.map(r=>r[spec.x])),ys=uniq(rows.map(r=>r[spec.y]));
+    const left=112,top=52,cell=Math.max(54,Math.min(100,(w-left-16)/Math.max(xs.length,1)));
+    w=Math.max(w,left+xs.length*cell+20);
+    const h=Math.max(168,top+ys.length*38+45),svg=makeSVG(w,h,chart);
+    const ref=view.context.reference_value;
+    const [lo,hi]=sharedDomain(conf,[spec.value],false,true);
+    const map=new Map(rows.map(r=>[JSON.stringify([r[spec.x],r[spec.y]]),r]));
+    text(svg,left+(xs.length*cell)/2,13,spec.xLabel,{"text-anchor":"middle",class:"adl-axis-label"});
+    xs.forEach((x,i)=>text(svg,left+i*cell+cell/2,39,abbreviate(x,Math.max(6,Math.floor(cell/7))),{"text-anchor":"middle",class:"adl-label"}));
+    ys.forEach((y,j)=>{
+      text(svg,left-8,top+j*38+23,abbreviate(y,14),{"text-anchor":"end",class:"adl-label"});
+      xs.forEach((x,i)=>{
+        const r=map.get(JSON.stringify([x,y])),v=r?r[spec.value]:null, xx=left+i*cell,yy=top+j*38;
+        const g=r?mark(svg,r,choose,idKey,y+" / "+x+": "+display(v)):svg;
+        add(g,"rect",{x:xx,y:yy,width:cell-2,height:36,fill:cellColor(v,ref,lo,hi),stroke:"#bac2c4",class:"adl-hit"});
+        // A light, opaque backing keeps text readable even on the darkest cell.
+        add(g,"rect",{x:xx+3,y:yy+8,width:cell-8,height:20,rx:3,fill:"#fff",opacity:.92});
+        text(g,xx+cell/2,yy+22,v===null?"—":fmt(v),{"text-anchor":"middle",class:"adl-label"});
+      });
+    });
+    text(svg,12,top+ys.length*38+18,"— sin dato · cero es un valor",{class:"adl-label"});
+    text(svg,12,30,spec.yLabel,{class:"adl-axis-label"});
+    text(svg,12,top+ys.length*38+34,(isNum(ref)?"Centro: "+fmt(ref)+" · ":"")+"Escala: "+fmt(lo)+" a "+fmt(hi),{class:"adl-label"});
+    return svg;
+  }
+
+  function mount(root,rawConfig) {
+    check(root&&root.nodeType===1,"Elemento raíz requerido");
+    const conf=normalize(rawConfig);
+    const {spec,chart,fields,idKey,views,inspectorFields}=conf;
+    root.replaceChildren();root.classList.add("adl-visual");
+    const heading=element("h2",chart.title),qid=element("p","Pregunta: "+chart.question_id,{class:"adl-qid"});
+    root.append(heading,qid,element("p",chart.alt_text,{class:"adl-description"}));
+    const toolbar=element("div",null,{class:"adl-toolbar"}),viewLabel=element("label","Vista ");
+    const select=element("select",null,{"aria-label":"Vista de datos"});
+    views.forEach(v=>select.append(element("option",v.label,{value:v.id})));
+    viewLabel.append(select);
+    const reset=element("button","Restablecer",{type:"button"});
+    const exportBtn=element("button","Exportar CSV",{type:"button"});
+    const jsonBtn=element("button","Exportar JSON",{type:"button"});
+    toolbar.append(viewLabel,reset,exportBtn,jsonBtn);root.append(toolbar);
+    const context=element("dl",null,{class:"adl-context","aria-label":"Contexto científico"});
+    const status=element("p","",{class:"adl-status",role:"status","aria-live":"polite"});
+    const chartBox=element("div",null,{class:"adl-chartbox",role:"region","aria-label":"Gráfica desplazable",tabindex:0});
+    const inspector=element("section",null,{class:"adl-inspector","aria-label":"Inspector de observación","aria-live":"polite"});
+    const tableDetails=element("details",null,{class:"adl-table-details"});
+    tableDetails.append(element("summary","Datos exactos de la vista"));
+    const tableBox=element("div",null,{class:"adl-tablebox",role:"region","aria-label":"Tabla desplazable",tabindex:0});
+    tableDetails.append(tableBox);
+    const provenance=element("details",null,{class:"adl-provenance"});
+    provenance.append(element("summary","Evidencia y procedencia"));
+    const pd=element("dl");
+    const pfields=[["Gráfica",chart.chart_id],["Fuente",chart.data_source],["Evidencia",chart.evidence_ref],["Código",chart.code_ref],["Hash",chart.dataset_hash||"No registrado"],["Derechos",chart.rights_status]];
+    pfields.forEach(([k,v])=>pd.append(element("dt",k),element("dd",v)));provenance.append(pd);
+    root.append(context,status,chartBox,inspector,tableDetails,provenance);
+    let active=views[0],selected=null,disposed=false,lastWidth=0;
+    function inspect(id,emit=true) {
+      const row=active.rows.find(r=>r[idKey]===id);
+      if(!row)return false;
+      const changed=selected!==id;
+      selected=id;
+      inspector.replaceChildren(element("h3","Observación · "+id));
+      const dl=element("dl");
+      inspectorFields.forEach(k=>dl.append(element("dt",fields.find(f=>f.key===k).label),element("dd",display(row[k]))));
+      inspector.append(dl);
+      for(const g of chartBox.querySelectorAll("[data-mark-id]"))g.setAttribute("aria-pressed",String(g.getAttribute("data-mark-id")===id));
+      if(emit&&changed)root.dispatchEvent(new CustomEvent("adl:selection",{detail:{id,chartId:chart.chart_id,viewId:active.id},bubbles:true}));
+      return true;
+    }
+    function clearSelection() {
+      selected=null;inspector.replaceChildren(element("h3","Inspector de observación"),element("p","Selecciona una marca o el identificador en la tabla."));
+    }
+    function draw() {
+      const width=Math.max(310,Math.floor(chartBox.clientWidth||root.clientWidth||640)-4);
+      lastWidth=width;chartBox.replaceChildren();
+      if(!active.rows.length) {chartBox.append(element("p","Sin datos en esta vista.",{class:"adl-empty"}));return;}
+      const drawable=active.rows.some(r=> spec.type==="line"||spec.type==="scatter"?isNum(r[spec.x])&&isNum(r[spec.y]):isNum(r[spec.value]));
+      if(!drawable)chartBox.append(element("p","No hay valores numéricos medidos en esta vista; consulta los registros disponibles.",{class:"adl-empty"}));
+      const svg=(spec.type==="heatmap"?renderHeatmap:spec.type==="bar"||spec.type==="interval"?renderBars:renderXY)(conf,active,width,inspect);
+      chartBox.append(svg);
+      if(selected!==null)inspect(selected,false);
+    }
+    function render() {
+      context.replaceChildren();
+      const c=active.context;
+      [["Población",c.population],["n",c.n],["Denominador",c.denominator],["Unidad",c.unit],["Referencia",c.baseline],["Incertidumbre",c.uncertainty],...(isNum(c.reference_value)?[["Valor de referencia",c.reference_value]]:[])].forEach(([k,v])=>context.append(element("dt",k),element("dd",display(v))));
+      status.textContent=active.label+" · "+active.rows.length+" registros de presentación · n = "+c.n;
+      clearSelection();draw();
+      const tbl=element("table"),head=element("thead"),hr=element("tr");
+      fields.forEach(f=>hr.append(element("th",f.label,{scope:"col"})));head.append(hr);tbl.append(head);
+      const body=element("tbody");
+      active.rows.forEach(r=>{
+        const tr=element("tr");
+        fields.forEach(f=>{
+          const td=element("td");
+          if(f.key===idKey){const b=element("button",r[idKey],{type:"button","aria-label":"Inspeccionar "+r[idKey]});b.addEventListener("click",()=>inspect(r[idKey]));td.append(b);}
+          else td.textContent=display(r[f.key]);
+          tr.append(td);
+        });body.append(tr);
+      });tbl.append(body);tableBox.replaceChildren(tbl);exportBtn.disabled=!active.rows.length;jsonBtn.disabled=!active.rows.length;
+    }
+    function setView(id) {
+      const v=views.find(v=>v.id===id);
+      if(!v)return false;
+      active=v;select.value=v.id;render();return true;
+    }
+    function getCSV(){return toCSV(active.rows,fields);}
+    select.addEventListener("change",()=>setView(select.value));
+    reset.addEventListener("click",()=>setView(views[0].id));
+    function download(content,extension,mime) {
+      const blob=new Blob([content],{type:mime});
+      const url=URL.createObjectURL(blob),a=element("a",null,{href:url,download:chart.chart_id.replace(/[^a-zA-Z0-9_-]/g,"_")+"-"+active.id.replace(/[^a-zA-Z0-9_-]/g,"_")+"."+extension});
+      root.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    }
+    const getJSON=()=>exportView(conf,active);
+    exportBtn.addEventListener("click",()=>download(getCSV(),"csv","text/csv;charset=utf-8"));
+    jsonBtn.addEventListener("click",()=>download(getJSON(),"json","application/json;charset=utf-8"));
+    render();
+    const observer=typeof ResizeObserver==="function"?new ResizeObserver(()=>{
+      if(!disposed&&Math.max(310,Math.floor(chartBox.clientWidth||root.clientWidth||640)-4)!==lastWidth)draw();
+    }):null;
+    if(observer)observer.observe(chartBox);
+    return Object.freeze({setView,select:id=>inspect(id),getCSV,getJSON,getView:()=>active.id,destroy:()=>{disposed=true;if(observer)observer.disconnect();root.replaceChildren();}});
+  }
+
+  // For host pages that need a visible fail-closed error instead of an exception.
+  function mountSafe(root,config) {
+    try { return {ok:true,controller:mount(root,config)}; }
+    catch (error) {
+      root.replaceChildren(element("p","No se puede mostrar la visualización: configuración o evidencia inválida.",{role:"alert",class:"adl-empty"}));
+      root.classList.add("adl-visual");
+      return {ok:false,error};
+    }
+  }
+  return Object.freeze({mount,mountSafe,projectRows,toCSV,normalize,domain,lineSegments,cellColor,sharedDomain,exportView});
+});
+</script>
+<script>
+(function () {
+  const configs=JSON.parse(document.getElementById("adl-report-charts").textContent);
+  for(const conf of configs){
+    const fig=document.getElementById(conf.chart.chart_id);
+    if(!fig)continue;
+    const mounted=ADLVisual.mountSafe(fig.querySelector("[data-adl-mount]"),conf);
+    if(mounted.ok)fig.querySelector("[data-adl-fallback]").hidden=true;
+  }
+})();
+</script></body></html>

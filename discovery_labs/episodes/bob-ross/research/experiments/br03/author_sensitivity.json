@@ -1,0 +1,217 @@
+{
+  "source_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "status": "DOCUMENTARY_FLAG_DISCREPANCY; sensitivity only",
+  "episode": "S29E06",
+  "flags_original": {
+    "GUEST": 0,
+    "STEVE_ROSS": 0
+  },
+  "source": "https://cdn.aptonline.org/Sites/APTWW/LIVE/Joy_of_Painting_with_Bob_Ross_The/The_Joy_of_Painting_with_Bob_Ross_-_Episode_Descriptions_-_Seasons_2_-_31_20241209100000.pdf",
+  "source_locator": "Season 29, episode 2906; APT names Steve Ross",
+  "water": {
+    "flag381": {
+      "n": 381,
+      "lake": 131,
+      "river": 124,
+      "both_ids": [
+        "S07E06",
+        "S25E04",
+        "S29E06"
+      ],
+      "both_with_waterfall": 3,
+      "expected_global": 42.63517060367454,
+      "expected_by_season": 37.53379953379954
+    },
+    "quarantine380": {
+      "n": 380,
+      "lake": 130,
+      "river": 123,
+      "both_ids": [
+        "S07E06",
+        "S25E04"
+      ],
+      "both_with_waterfall": 2,
+      "expected_global": 42.078947368421055,
+      "expected_by_season": 36.91258741258741
+    }
+  },
+  "temporal": {
+    "flag381": {
+      "01–10": {
+        "n": 119,
+        "diversity": 0.6489712834286258,
+        "mean_indicators": 3.630252100840336,
+        "counts": {
+          "arboles": 110,
+          "montanas": 50,
+          "lagos": 49,
+          "rios": 32,
+          "mar": 11,
+          "nieve": 48,
+          "cascadas": 7,
+          "estructuras": 30,
+          "nubes": 64,
+          "rocas": 22,
+          "sol": 9,
+          "flores": 0
+        }
+      },
+      "11–20": {
+        "n": 125,
+        "diversity": 0.6703732718894009,
+        "mean_indicators": 3.624,
+        "counts": {
+          "arboles": 112,
+          "montanas": 49,
+          "lagos": 34,
+          "rios": 52,
+          "mar": 11,
+          "nieve": 49,
+          "cascadas": 13,
+          "estructuras": 27,
+          "nubes": 65,
+          "rocas": 27,
+          "sol": 11,
+          "flores": 3
+        }
+      },
+      "21–31": {
+        "n": 137,
+        "diversity": 0.6968720395700859,
+        "mean_indicators": 3.335766423357664,
+        "counts": {
+          "arboles": 123,
+          "montanas": 51,
+          "lagos": 48,
+          "rios": 40,
+          "mar": 12,
+          "nieve": 49,
+          "cascadas": 18,
+          "estructuras": 27,
+          "nubes": 38,
+          "rocas": 28,
+          "sol": 18,
+          "flores": 5
+        }
+      }
+    },
+    "quarantine380": {
+      "01–10": {
+        "n": 119,
+        "diversity": 0.6489712834286258,
+        "mean_indicators": 3.630252100840336,
+        "counts": {
+          "arboles": 110,
+          "montanas": 50,
+          "lagos": 49,
+          "rios": 32,
+          "mar": 11,
+          "nieve": 48,
+          "cascadas": 7,
+          "estructuras": 30,
+          "nubes": 64,
+          "rocas": 22,
+          "sol": 9,
+          "flores": 0
+        }
+      },
+      "11–20": {
+        "n": 125,
+        "diversity": 0.6703732718894009,
+        "mean_indicators": 3.624,
+        "counts": {
+          "arboles": 112,
+          "montanas": 49,
+          "lagos": 34,
+          "rios": 52,
+          "mar": 11,
+          "nieve": 49,
+          "cascadas": 13,
+          "estructuras": 27,
+          "nubes": 65,
+          "rocas": 27,
+          "sol": 11,
+          "flores": 3
+        }
+      },
+      "21–31": {
+        "n": 136,
+        "diversity": 0.6976148113566415,
+        "mean_indicators": 3.3088235294117645,
+        "counts": {
+          "arboles": 122,
+          "montanas": 50,
+          "lagos": 47,
+          "rios": 39,
+          "mar": 12,
+          "nieve": 48,
+          "cascadas": 17,
+          "estructuras": 27,
+          "nubes": 37,
+          "rocas": 28,
+          "sol": 18,
+          "flores": 5
+        }
+      }
+    },
+    "quarantine377_no_zeros": {
+      "01–10": {
+        "n": 118,
+        "diversity": 0.6429707925470638,
+        "mean_indicators": 3.6610169491525424,
+        "counts": {
+          "arboles": 110,
+          "montanas": 50,
+          "lagos": 49,
+          "rios": 32,
+          "mar": 11,
+          "nieve": 48,
+          "cascadas": 7,
+          "estructuras": 30,
+          "nubes": 64,
+          "rocas": 22,
+          "sol": 9,
+          "flores": 0
+        }
+      },
+      "11–20": {
+        "n": 124,
+        "diversity": 0.6650134876924806,
+        "mean_indicators": 3.653225806451613,
+        "counts": {
+          "arboles": 112,
+          "montanas": 49,
+          "lagos": 34,
+          "rios": 52,
+          "mar": 11,
+          "nieve": 49,
+          "cascadas": 13,
+          "estructuras": 27,
+          "nubes": 65,
+          "rocas": 27,
+          "sol": 11,
+          "flores": 3
+        }
+      },
+      "21–31": {
+        "n": 135,
+        "diversity": 0.693101599585845,
+        "mean_indicators": 3.3333333333333335,
+        "counts": {
+          "arboles": 122,
+          "montanas": 50,
+          "lagos": 47,
+          "rios": 39,
+          "mar": 12,
+          "nieve": 48,
+          "cascadas": 17,
+          "estructuras": 27,
+          "nubes": 37,
+          "rocas": 28,
+          "sol": 18,
+          "flores": 5
+        }
+      }
+    }
+  }
+}
