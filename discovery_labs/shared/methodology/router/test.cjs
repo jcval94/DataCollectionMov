@@ -28,3 +28,4 @@ for(const row of [...rows,...extra]){
  assert(!r.authorize&&!r.execute)
 }
 console.log('Router regressions: '+(extra.length+rows.length))
+assert(route('Convoca el comité creativo').read.includes('forge/committee/protocol.md'))
