@@ -23,6 +23,9 @@ class MethodologyContractTests(unittest.TestCase):
     def test_adversarial(self):
         subprocess.run([NODE, str(METHOD / "redtest.cjs")], check=True, timeout=30)
 
+    def test_experimental_suite(self):
+        subprocess.run([NODE, str(METHOD / "bench.cjs")], check=True, timeout=60)
+
     def test_fixture_bundle_cli(self):
         proc = subprocess.run(
             [NODE, str(METHOD / "validate.cjs"), "--validate",
