@@ -1,0 +1,37 @@
+/* Scoped styles, no global selectors or external fonts. */
+.adl-visual { --adl-ink: #18343a; --adl-muted: #43575c; --adl-line: #cad5d7; --adl-teal: #155f68; --adl-red:#a63f27; font: 15px/1.5 system-ui, sans-serif; color:var(--adl-ink); max-width:100%; min-width:0; box-sizing:border-box; border:1px solid var(--adl-line); padding:clamp(10px,2vw,22px); border-radius:12px; background:#fff; }
+.adl-visual *, .adl-visual *::before, .adl-visual *::after {box-sizing:border-box}
+.adl-visual h2 {font-size:clamp(18px,2.3vw,24px); line-height:1.25; margin:0 0 .25rem}
+.adl-visual h3 {font-size:16px; margin:0 0 .5rem}
+.adl-visual .adl-qid,.adl-visual .adl-status {color:var(--adl-muted); margin:.3rem 0 .8rem}
+.adl-visual .adl-toolbar {display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:1rem 0}
+.adl-visual button,.adl-visual select {font:inherit; background:#fff; border:1px solid #597379; padding:8px 12px; min-height:44px; max-width:100%; color:var(--adl-ink); border-radius:6px; cursor:pointer}
+.adl-visual button:disabled {opacity:.55;cursor:default}
+.adl-visual button:focus-visible,.adl-visual select:focus-visible,.adl-visual summary:focus-visible,.adl-visual [tabindex]:focus-visible {outline:3px solid #925819;outline-offset:3px}
+.adl-visual dl {display:grid; grid-template-columns:minmax(80px,auto) minmax(0,1fr); gap:4px 12px; margin:.5rem 0}
+.adl-visual dt {font-weight:650;color:var(--adl-muted)}
+.adl-visual dd {margin:0; overflow-wrap:anywhere}
+.adl-visual .adl-context {border-top:1px solid var(--adl-line); border-bottom:1px solid var(--adl-line); padding:12px 0; font-size:14px}
+.adl-visual .adl-chartbox,.adl-visual .adl-tablebox {overflow:auto; max-width:100%; min-width:0; padding:2px}
+.adl-visual .adl-svg {display:block; max-width:none; font:12px system-ui,sans-serif; fill:var(--adl-ink)}
+.adl-visual .adl-axis {stroke:#597379;stroke-width:1}
+.adl-visual .adl-grid {stroke:#e3e9ea;stroke-width:1}
+.adl-visual .adl-reference {stroke:#8b5d19;stroke-dasharray:6 4;stroke-width:2}
+.adl-visual .adl-tick {font-size:11px}
+.adl-visual .adl-label,.adl-visual .adl-axis-label {font-size:12px;fill:#18343a}
+.adl-visual .adl-axis-label {font-weight:650}
+.adl-visual .adl-point,.adl-visual .adl-bar {fill:var(--adl-teal)}
+.adl-visual .adl-negative {fill:var(--adl-red)}
+.adl-visual .adl-interval,.adl-visual .adl-series {stroke:var(--adl-teal);stroke-width:2}
+.adl-visual .adl-mark {cursor:pointer}
+.adl-visual .adl-mark[aria-pressed="true"] .adl-hit,.adl-visual .adl-mark:focus .adl-hit {stroke:#925819;stroke-width:2}
+.adl-visual .adl-missing {fill:#43575c;font-style:italic}
+.adl-visual .adl-empty {background:#f2f5f5;padding:12px;border-radius:6px}
+.adl-visual .adl-inspector {border:1px solid var(--adl-line);border-left:4px solid var(--adl-teal);padding:12px;margin:12px 0; background:#f5f8f7;border-radius:6px}
+.adl-visual details {margin-top:8px;border-top:1px solid var(--adl-line);padding-top:10px}
+.adl-visual summary {font-weight:650;cursor:pointer;min-height:40px;padding:8px 0}
+.adl-visual table {border-collapse:collapse;min-width:100%;font-size:13px}
+.adl-visual th,.adl-visual td {text-align:left;padding:8px 12px;border-bottom:1px solid var(--adl-line);vertical-align:top}
+.adl-visual th {background:#edf3f3;white-space:nowrap}
+.adl-visual td button {min-height:40px;padding:4px 8px}
+@media(max-width:550px){.adl-visual dl{grid-template-columns:minmax(70px,100px) minmax(0,1fr)}.adl-visual .adl-toolbar{align-items:flex-start}.adl-visual .adl-toolbar label{flex-basis:100%}}

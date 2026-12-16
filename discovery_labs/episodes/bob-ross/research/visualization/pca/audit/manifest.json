@@ -1,0 +1,55 @@
+{
+  "status": "ARCHIVE_AUDIT_ONLY_NOT_REVIEWED",
+  "question_id": "BR-09",
+  "base_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "pr20_head": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+  "dataset_hash": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "sources": {
+    "research/continuation_guide.html": "0a5f59babbded2065054f12497654b7baf73863f274df0a59dd84e646913aa61",
+    "research/continuation_manifest.json": "03d62461a844f6c8654686f7e3a35224ac7d3c0e89370f935404f52c4cb937e7",
+    "research/run_continuation.py": "654a770ec51df2f76dff70cce1b4ff1138d6c77b9e1c4955a8e2a9001a2b85df",
+    "research/CONTINUATION_PROTOCOL.md": "e47417755cb2359fbb6d302f3b5772f9574e1e314901bed2601c3c72b7397904",
+    "data/elements-by-episode.csv": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf"
+  },
+  "atlas_sha256": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466",
+  "gate_unchanged": true,
+  "charts": [],
+  "audit_figures": [
+    {
+      "id": "BR09-PCA-AUDIT-01",
+      "data": "audit.json#/variants",
+      "kind": "archived variance vs archived null P95",
+      "n": "381 or 378",
+      "unit": "fraction of total variance",
+      "status": "UNREVIEWED ARCHIVE",
+      "uncertainty": "Null P95, not confidence interval; not rerun",
+      "rights": "DATA_ONLY"
+    },
+    {
+      "id": "BR09-PCA-AUDIT-02",
+      "data": "audit.json#/comparisons",
+      "kind": "matched rounded score correlation",
+      "n": "common IDs",
+      "unit": "Pearson r",
+      "status": "ARCHIVE DIAGNOSTIC",
+      "uncertainty": "First four archived components only; not bootstrap",
+      "rights": "DATA_ONLY"
+    }
+  ],
+  "files": {
+    "audit.json": "b03690a399820a95b1fc65f4aa65565dc894720718e2b1b483343aaa120dd43d",
+    "index.html": "ca6cd8d6db08b93ab217dc0982177069d0e2479022a0e467f9208a177ebec1fe"
+  },
+  "code": {
+    "audit_pr20.py": "3554761627c4c390d50e5491e3448e7291e0c2d59987803a564533ee489bcfc3",
+    "render_audit.py": "8914ac61dc069494e3210169fb81b09ca45374157c6be7dea6538650f7814da7",
+    "PROTOCOL.md": "f4d3aacb01b76671a8dce350ea931b3d5383a79b56ac172dd3d5c1d29fb60c4c",
+    "README.md": "bd83d0449da4017e68c9d377571ade5f7deafd4e6f1848a360c4a2f611e10d2e",
+    "test_audit.py": "a0145f18c96d62b9da38cdf44ada9152021542fb8dab8b197a9f3a148ad790d7"
+  },
+  "qa": {
+    "scientific_approval": false,
+    "browser_checked": false,
+    "full_csv_verified": false
+  }
+}

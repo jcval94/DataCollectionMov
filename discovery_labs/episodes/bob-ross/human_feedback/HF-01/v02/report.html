@@ -1,0 +1,487 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HF-01 v02 · Bob Ross · revisión científica</title><style>body{margin:0;background:#f8f5ee;color:#152e34;font:16px/1.6 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:16px}h1{line-height:1.2}h2{margin-top:24px}a{color:#17576a}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #c3cec8;text-align:left;padding:7px}.status{padding:12px;background:#f9ebce;border-left:4px solid #9a502f}.scroll{overflow:auto}code{overflow-wrap:anywhere}:focus-visible{outline:3px solid #a34b2d}</style><style>/* Scoped styles, no global selectors or external fonts. */
+.adl-visual { --adl-ink: #18343a; --adl-muted: #43575c; --adl-line: #cad5d7; --adl-teal: #155f68; --adl-red:#a63f27; font: 15px/1.5 system-ui, sans-serif; color:var(--adl-ink); max-width:100%; min-width:0; box-sizing:border-box; border:1px solid var(--adl-line); padding:clamp(10px,2vw,22px); border-radius:12px; background:#fff; }
+.adl-visual *, .adl-visual *::before, .adl-visual *::after {box-sizing:border-box}
+.adl-visual h2 {font-size:clamp(18px,2.3vw,24px); line-height:1.25; margin:0 0 .25rem}
+.adl-visual h3 {font-size:16px; margin:0 0 .5rem}
+.adl-visual .adl-qid,.adl-visual .adl-status {color:var(--adl-muted); margin:.3rem 0 .8rem}
+.adl-visual .adl-toolbar {display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:1rem 0}
+.adl-visual button,.adl-visual select {font:inherit; background:#fff; border:1px solid #597379; padding:8px 12px; min-height:44px; max-width:100%; color:var(--adl-ink); border-radius:6px; cursor:pointer}
+.adl-visual button:disabled {opacity:.55;cursor:default}
+.adl-visual button:focus-visible,.adl-visual select:focus-visible,.adl-visual summary:focus-visible,.adl-visual [tabindex]:focus-visible {outline:3px solid #925819;outline-offset:3px}
+.adl-visual dl {display:grid; grid-template-columns:minmax(80px,auto) minmax(0,1fr); gap:4px 12px; margin:.5rem 0}
+.adl-visual dt {font-weight:650;color:var(--adl-muted)}
+.adl-visual dd {margin:0; overflow-wrap:anywhere}
+.adl-visual .adl-context {border-top:1px solid var(--adl-line); border-bottom:1px solid var(--adl-line); padding:12px 0; font-size:14px}
+.adl-visual .adl-chartbox,.adl-visual .adl-tablebox {overflow:auto; max-width:100%; min-width:0; padding:2px}
+.adl-visual .adl-svg {display:block; max-width:none; font:12px system-ui,sans-serif; fill:var(--adl-ink)}
+.adl-visual .adl-axis {stroke:#597379;stroke-width:1}
+.adl-visual .adl-grid {stroke:#e3e9ea;stroke-width:1}
+.adl-visual .adl-reference {stroke:#8b5d19;stroke-dasharray:6 4;stroke-width:2}
+.adl-visual .adl-tick {font-size:11px}
+.adl-visual .adl-label,.adl-visual .adl-axis-label {font-size:12px;fill:#18343a}
+.adl-visual .adl-axis-label {font-weight:650}
+.adl-visual .adl-point,.adl-visual .adl-bar {fill:var(--adl-teal)}
+.adl-visual .adl-negative {fill:var(--adl-red)}
+.adl-visual .adl-interval,.adl-visual .adl-series {stroke:var(--adl-teal);stroke-width:2}
+.adl-visual .adl-mark {cursor:pointer}
+.adl-visual .adl-mark[aria-pressed="true"] .adl-hit,.adl-visual .adl-mark:focus .adl-hit {stroke:#925819;stroke-width:2}
+.adl-visual .adl-missing {fill:#43575c;font-style:italic}
+.adl-visual .adl-empty {background:#f2f5f5;padding:12px;border-radius:6px}
+.adl-visual .adl-inspector {border:1px solid var(--adl-line);border-left:4px solid var(--adl-teal);padding:12px;margin:12px 0; background:#f5f8f7;border-radius:6px}
+.adl-visual details {margin-top:8px;border-top:1px solid var(--adl-line);padding-top:10px}
+.adl-visual summary {font-weight:650;cursor:pointer;min-height:40px;padding:8px 0}
+.adl-visual table {border-collapse:collapse;min-width:100%;font-size:13px}
+.adl-visual th,.adl-visual td {text-align:left;padding:8px 12px;border-bottom:1px solid var(--adl-line);vertical-align:top}
+.adl-visual th {background:#edf3f3;white-space:nowrap}
+.adl-visual td button {min-height:40px;padding:4px 8px}
+@media(max-width:550px){.adl-visual dl{grid-template-columns:minmax(70px,100px) minmax(0,1fr)}.adl-visual .adl-toolbar{align-items:flex-start}.adl-visual .adl-toolbar label{flex-basis:100%}}
+
+.report-figure {margin:24px 0;padding:12px;border:1px solid #bccbc6;border-radius:10px;background:#fff;min-width:0}
+.report-figure figcaption h3 {margin-top:0}.report-figure .adl-visual button,.report-figure .adl-visual select {width:auto}
+.report-figure table {min-width:0}.report-figure [hidden] {display:none!important}.report-figure .scroll {overflow:auto}
+.report-figure [data-adl-fallback] td {overflow-wrap:anywhere}
+</style></head><body><main>
+<h1>HF-01 · revisión v02</h1><p class="status">2026-11-28 · DRAFT · PENDING · resultados archivados, no aprobación</p>
+<section aria-labelledby="summary-title"><h2 id="summary-title">Resumen ejecutivo</h2><p>El resultado más interesante de composición ya medido es 28 cabañas–invierno frente a 11.96 esperadas en 381 episodios; el lift 2.34 conserva una señal bajo los controles archivados. Lago–río coincide 3 veces frente a 42.64 bajo independencia global, sin control estacional general. No son mecanismos causales. Tres registros con 67 ceros forman un grupo de tamaño tres en el grid k=2…6; las asignaciones exactas se conservan para k=4. Las cuatro pruebas de secuencia siguen sin sustentar evitación. V02 visualiza resultados previos y anomalías con trazabilidad, sin nuevos contrastes. Recomendamos revisar primero anotaciones y la exclusión lago–río como pregunta descriptiva. No hay aprobación científica ni certificación visual de navegador.</p></section>
+<section><h2>Desde v01</h2><p>V01: nulo secuencial y k=4 → V02: asociación O/E, intervalo, grid y nulo; mismos experimentos.</p><p>Cómo: comparación de observados y esperados, bootstrap de temporadas y controles archivados. Por qué: distinguir prevalencia, volumen y codificación. Para qué: seleccionar una pregunta falsable. El q de lago–río no implica control de temporada ni causalidad.</p><p><a href="../v01/report.html">Versión anterior, intacta</a></p></section>
+<section><h2>Evidencia y controles</h2><figure class="report-figure" id="ross-o1-contrasts"><figcaption><h3>Dos relaciones, direcciones opuestas</h3><p>Cabaña–invierno supera la expectativa global; lago–río aparece mucho menos. No se infiere exclusión deliberada ni causalidad. </p></figcaption><div data-adl-mount="ross-o1-contrasts"></div><div data-adl-fallback="ross-o1-contrasts"><p><strong>Comparación global</strong> · n=381 · 381 episodios; márgenes de cada pareja · episodios · Esperado por independencia global; no control estacional general · Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Categoría</th><th scope="col">Episodios</th><th scope="col">Pareja</th><th scope="col">Comparación</th></tr></thead><tbody><tr><td>cw-o</td><td>Cabaña/invierno · obs.</td><td>28</td><td>CABIN/WINTER</td><td>Observado</td></tr><tr><td>cw-e</td><td>Cabaña/invierno · esp.</td><td>11.958005249343833</td><td>CABIN/WINTER</td><td>Independencia</td></tr><tr><td>lr-o</td><td>Lago/río · obs.</td><td>3</td><td>LAKE/RIVER</td><td>Observado</td></tr><tr><td>lr-e</td><td>Lago/río · esp.</td><td>42.63517060367454</td><td>LAKE/RIVER</td><td>Independencia</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-o1-cw-lift"><figcaption><h3>Cabaña–invierno: incertidumbre del lift</h3><p>Lift 2.34; intervalo de temporadas 1.80–2.90. Excluir los tres registros de ceros da lift 2.32. No es evidencia causal. </p></figcaption><div data-adl-mount="ross-o1-cw-lift"></div><div data-adl-fallback="ross-o1-cw-lift"><p><strong>381 episodios</strong> · n=381 · 381 episodios; bootstrap de temporadas (2,000 réplicas) · lift (razón) · Independencia = 1 · IC percentil 95% por temporadas; no aplica a todas las parejas.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Pareja</th><th scope="col">Lift</th><th scope="col">P2.5</th><th scope="col">P97.5</th><th scope="col">Coincidencias</th><th scope="col">Esperado</th></tr></thead><tbody><tr><td>cw</td><td>Cabaña/invierno</td><td>2.341527655838455</td><td>1.7951878782641033</td><td>2.895414320718223</td><td>28</td><td>11.958005249343833</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-o1-grid"><figcaption><h3>El grupo de tres persiste en todas las k archivadas</h3><p>El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4. </p></figcaption><div data-adl-mount="ross-o1-grid"></div><div data-adl-fallback="ross-o1-grid"><p><strong>k=2…6</strong> · n=381 · 381 observaciones por configuración · episodios · Mínimo tamaño de grupo; no es silhouette · Grid archivado; pertenencia completa solo guardada para k=4.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">k</th><th scope="col">Tamaño menor</th><th scope="col">Medoid de grupo menor</th></tr></thead><tbody><tr><td>k2</td><td>k=2</td><td>3</td><td>S09E10</td></tr><tr><td>k3</td><td>k=3</td><td>3</td><td>S09E10</td></tr><tr><td>k4</td><td>k=4</td><td>3</td><td>S09E10</td></tr><tr><td>k5</td><td>k=5</td><td>3</td><td>S09E10</td></tr><tr><td>k6</td><td>k=6</td><td>3</td><td>S09E10</td></tr></tbody></table></div></div></figure><figure class="report-figure" id="ross-o1-sequence"><figcaption><h3>Cero repeticiones no demuestra evitación</h3><p>Punto=esperanza, banda=percentiles del nulo; la tabla muestra observado y p Holm. Ninguna prueba respalda inhibición. </p></figcaption><div data-adl-mount="ross-o1-sequence"></div><div data-adl-fallback="ross-o1-sequence"><p><strong>Todos</strong> · n=403 · 372 transiciones contiguas dentro de 31 temporadas · adyacencias · Esperanza exacta condicionada; observado en tabla/inspector · Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.</p><div class="scroll" tabindex="0" aria-label="Tabla de datos"><table><thead><tr><th scope="col">ID</th><th scope="col">Motivo</th><th scope="col">Esperanza nula</th><th scope="col">P2.5 nulo</th><th scope="col">P97.5 nulo</th><th scope="col">Observado</th><th scope="col">p Holm</th></tr></thead><tbody><tr><td>OCEAN</td><td>OCEAN</td><td>1.3846153846153846</td><td>0.0</td><td>4.0</td><td>0</td><td>0.42195780421957807</td></tr><tr><td>OVAL_FRAME</td><td>OVAL_FRAME</td><td>3.5384615384615388</td><td>1.0</td><td>7.0</td><td>1</td><td>0.38636136386361364</td></tr><tr><td>WINTER</td><td>WINTER</td><td>9.692307692307693</td><td>5.0</td><td>15.0</td><td>6</td><td>0.38636136386361364</td></tr><tr><td>CABIN</td><td>CABIN</td><td>10.000000000000002</td><td>5.0</td><td>15.0</td><td>9</td><td>0.43665633436656337</td></tr></tbody></table></div></div></figure></section>
+<section><h2>Decisiones para revisión, no aprobadas</h2><p>Auditar registros de ceros y contraste descriptivo lago–río.</p><ul><li>¿Qué revisamos primero: los tres registros de ceros, lago–río o cabañas–invierno?<br>Opciones: Registros de ceros / Lago–río / Cabañas–invierno. Recomendación v02: Registros de ceros. Si se pospone: Se conservan cálculos; no se promueve otra O2 ni se inicia audiovisual..</li></ul><p>Por defecto: conservar cálculos, esperar HF-02, no activar O2/O3 ni audiovisual.</p></section>
+<section><h2>Límites, evidencia y reproducibilidad</h2><p>Sin validación de anotaciones ni control estacional de todos los pares.</p><p><a href="checkpoint.json">Metadatos</a> · <a href="data/visual_data.json">Datos derivados y procedencia</a> · <a href="feedback.md">Decisión registrada</a> · <a href="../../../research_guide.html">Guía científica</a> · <a href="../../../research/visualization/hf-audit/README.md">Auditoría</a>.</p><p>Fuente: Walt Hickey/FiveThirtyEight, CC BY 4.0. Sin obras, imágenes ni video. SHA-256 del snapshot: <code>42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf</code>; datos de esta revisión: <code>e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9</code>.</p></section>
+</main><script type="application/json" id="adl-report-charts">[{"chart":{"chart_id":"ross-o1-contrasts","title":"Dos relaciones, direcciones opuestas","question_id":"BR-07","type":"bar","chart_path":"report.html","data_source":"data/visual_data.json","dataset_hash":"e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9","evidence_ref":"data/visual_data.json","code_ref":"../../../research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; márgenes de cada pareja","unit":"episodios","baseline":"Esperado por independencia global; no control estacional general","uncertainty":"Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.","alt_text":"Cabaña–invierno supera la expectativa global; lago–río aparece mucho menos. No se infiere exclusión deliberada ni causalidad.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":false},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Categoría"},{"key":"value","label":"Episodios"},{"key":"pair","label":"Pareja"},{"key":"note","label":"Comparación"}],"views":[{"id":"all","label":"Comparación global","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; márgenes de cada pareja","unit":"episodios","baseline":"Esperado por independencia global; no control estacional general","uncertainty":"Esperados descriptivos; cabaña–invierno sí tiene control estacional separado.","reference_value":null},"rows":[{"id":"cw-o","label":"Cabaña/invierno · obs.","value":28,"pair":"CABIN/WINTER","note":"Observado"},{"id":"cw-e","label":"Cabaña/invierno · esp.","value":11.958005249343833,"pair":"CABIN/WINTER","note":"Independencia"},{"id":"lr-o","label":"Lago/río · obs.","value":3,"pair":"LAKE/RIVER","note":"Observado"},{"id":"lr-e","label":"Lago/río · esp.","value":42.63517060367454,"pair":"LAKE/RIVER","note":"Independencia"}]}],"inspectorFields":["label","value","pair","note"]},{"chart":{"chart_id":"ross-o1-cw-lift","title":"Cabaña–invierno: incertidumbre del lift","question_id":"BR-07","type":"interval","chart_path":"report.html","data_source":"data/visual_data.json","dataset_hash":"e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9","evidence_ref":"data/visual_data.json","code_ref":"../../../research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; bootstrap de temporadas (2,000 réplicas)","unit":"lift (razón)","baseline":"Independencia = 1","uncertainty":"IC percentil 95% por temporadas; no aplica a todas las parejas.","alt_text":"Lift 2.34; intervalo de temporadas 1.80–2.90. Excluir los tres registros de ceros da lift 2.32. No es evidencia causal.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":false},"spec":{"type":"interval","label":"label","value":"value","lower":"lo","upper":"hi","valueLabel":"Lift"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Pareja"},{"key":"value","label":"Lift"},{"key":"lo","label":"P2.5"},{"key":"hi","label":"P97.5"},{"key":"support","label":"Coincidencias"},{"key":"expected","label":"Esperado"}],"views":[{"id":"all","label":"381 episodios","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 episodios; bootstrap de temporadas (2,000 réplicas)","unit":"lift (razón)","baseline":"Independencia = 1","uncertainty":"IC percentil 95% por temporadas; no aplica a todas las parejas.","reference_value":1},"rows":[{"id":"cw","label":"Cabaña/invierno","value":2.341527655838455,"lo":1.7951878782641033,"hi":2.895414320718223,"support":28,"expected":11.958005249343833}]}],"inspectorFields":["label","value","lo","hi","support","expected"]},{"chart":{"chart_id":"ross-o1-grid","title":"El grupo de tres persiste en todas las k archivadas","question_id":"BR-09","type":"bar","chart_path":"report.html","data_source":"data/visual_data.json","dataset_hash":"e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9","evidence_ref":"data/visual_data.json","code_ref":"../../../research/visualization/integration/build.py","population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones por configuración","unit":"episodios","baseline":"Mínimo tamaño de grupo; no es silhouette","uncertainty":"Grid archivado; pertenencia completa solo guardada para k=4.","alt_text":"El mínimo tamaño es tres en los cinco valores de k; no se afirma identidad completa de miembros salvo k=4.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"bar","label":"label","value":"value","valueLabel":"Valor · unidad en contexto"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"k"},{"key":"value","label":"Tamaño menor"},{"key":"medoid","label":"Medoid de grupo menor"}],"views":[{"id":"all","label":"k=2…6","context":{"population":"Episodios GUEST=0","n":381,"denominator":"381 observaciones por configuración","unit":"episodios","baseline":"Mínimo tamaño de grupo; no es silhouette","uncertainty":"Grid archivado; pertenencia completa solo guardada para k=4.","reference_value":null},"rows":[{"id":"k2","label":"k=2","value":3,"medoid":"S09E10"},{"id":"k3","label":"k=3","value":3,"medoid":"S09E10"},{"id":"k4","label":"k=4","value":3,"medoid":"S09E10"},{"id":"k5","label":"k=5","value":3,"medoid":"S09E10"},{"id":"k6","label":"k=6","value":3,"medoid":"S09E10"}]}],"inspectorFields":["label","value","medoid"]},{"chart":{"chart_id":"ross-o1-sequence","title":"Cero repeticiones no demuestra evitación","question_id":"BR-14","type":"interval","chart_path":"report.html","data_source":"data/visual_data.json","dataset_hash":"e2596058c8553f6decdb157d3b25faa32224fff7c59cc33761079ee7536ef7a9","evidence_ref":"data/visual_data.json","code_ref":"../../../research/visualization/integration/build.py","population":"403 episodios","n":403,"denominator":"372 transiciones contiguas dentro de 31 temporadas","unit":"adyacencias","baseline":"Esperanza exacta condicionada; observado en tabla/inspector","uncertainty":"Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.","alt_text":"Punto=esperanza, banda=percentiles del nulo; la tabla muestra observado y p Holm. Ninguna prueba respalda inhibición.","rights_status":"DATA_ONLY","mobile_checked":false,"desktop_checked":false,"adversarial":true},"spec":{"type":"interval","label":"label","value":"value","lower":"lo","upper":"hi","valueLabel":"Adyacencias 1→1"},"fields":[{"key":"id","label":"ID"},{"key":"label","label":"Motivo"},{"key":"value","label":"Esperanza nula"},{"key":"lo","label":"P2.5 nulo"},{"key":"hi","label":"P97.5 nulo"},{"key":"obs","label":"Observado"},{"key":"p","label":"p Holm"}],"views":[{"id":"all","label":"Todos","context":{"population":"403 episodios","n":403,"denominator":"372 transiciones contiguas dentro de 31 temporadas","unit":"adyacencias","baseline":"Esperanza exacta condicionada; observado en tabla/inspector","uncertainty":"Percentiles 95% del nulo, no IC de efecto; ajuste Holm de cuatro motivos.","reference_value":null},"rows":[{"id":"OCEAN","label":"OCEAN","value":1.3846153846153846,"lo":0.0,"hi":4.0,"obs":0,"p":0.42195780421957807},{"id":"OVAL_FRAME","label":"OVAL_FRAME","value":3.5384615384615388,"lo":1.0,"hi":7.0,"obs":1,"p":0.38636136386361364},{"id":"WINTER","label":"WINTER","value":9.692307692307693,"lo":5.0,"hi":15.0,"obs":6,"p":0.38636136386361364},{"id":"CABIN","label":"CABIN","value":10.000000000000002,"lo":5.0,"hi":15.0,"obs":9,"p":0.43665633436656337}]}],"inspectorFields":["label","value","lo","hi","obs","p"]}]</script><script>/* AI Discovery Labs: local, dependency-free rendering of precomputed evidence.
+ * No network, calculations of
+ * scientific metrics, or implicit disclosure of observation fields.
+ */
+(function (root, factory) {
+  "use strict";
+  const api = factory();
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  else root.ADLVisual = api;
+})(globalThis, function () {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const TYPES = new Set(["bar", "line", "scatter", "interval", "heatmap"]);
+  const isNum = v => typeof v === "number" && Number.isFinite(v);
+  const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+  const check = (ok, msg) => { if (!ok) throw new Error(msg); };
+  const missing = v => v === null || v === undefined;
+  const display = v => missing(v) ? "Sin dato" : String(v);
+  const fmt = v => isNum(v) ? new Intl.NumberFormat("es-MX", {maximumSignificantDigits: 6}).format(v) : display(v);
+  const esc = s => String(s);
+  const uniq = a => [...new Set(a)];
+  const nonempty = x => typeof x === "string" && x.trim().length > 0;
+
+  // Project BEFORE serialization/publication; never send raw private rows to the browser.
+  function projectRows(rows, fields, idKey = "id") {
+    check(Array.isArray(rows), "rows debe ser array");
+    check(Array.isArray(fields) && fields.length > 0, "fields debe declarar columnas permitidas");
+    const keys = fields.map(f => f.key);
+    check(keys.every(nonempty) && new Set(keys).size === keys.length, "fields: claves únicas");
+    check(keys.includes(idKey), "El identificador debe estar permitido");
+    const ids = new Set();
+    return rows.map((row, i) => {
+      check(row && typeof row === "object" && !Array.isArray(row), "Fila inválida: " + i);
+      const projected = Object.create(null);
+      for (const k of keys) {
+        const v = own(row, k) ? row[k] : null;
+        check(v === null || typeof v === "string" || typeof v === "boolean" || isNum(v),
+          "Valor no escalar/finito en " + k);
+        projected[k] = v;
+      }
+      const id = projected[idKey];
+      check(nonempty(id) && !ids.has(id), "ID vacío o duplicado: " + id);
+      ids.add(id);
+      return projected;
+    });
+  }
+
+  // Strings with a spreadsheet formula prefix are escaped; numbers retain sign.
+  function csvCell(v) {
+    if (missing(v)) return "";
+    let str = String(v);
+    if (typeof v === "string" && /^[\s\u0000-\u001f]*[=+\-@]/u.test(str)) str = "'" + str;
+    return /[",\r\n]/.test(str) ? '"' + str.replace(/"/g, '""') + '"' : str;
+  }
+  function toCSV(rows, fields) {
+    // Unique headers, use stable keys, null is an empty cell rather than zero.
+    return [fields.map(f => csvCell(f.key)).join(","),
+      ...rows.map(r => fields.map(f => csvCell(r[f.key])).join(","))].join("\r\n") + "\r\n";
+  }
+
+  function domain(values, {zero = false, reference = null} = {}) {
+    const a = values.filter(isNum);
+    if (zero) a.push(0);
+    if (isNum(reference)) a.push(reference);
+    if (!a.length) return [0, 1];
+    let lo = Infinity, hi = -Infinity;
+    for (const v of a) {lo=Math.min(lo,v); hi=Math.max(hi,v);}
+    if (lo === hi) {
+      const pad = lo===0?1:Math.max(Math.abs(lo) * 0.1, 1e-9);
+      lo -= pad; hi += pad;
+    }
+    check(isNum(lo)&&isNum(hi)&&isNum(hi-lo)&&hi>lo,"Dominio numérico fuera de rango");
+    return [lo, hi];
+  }
+  const scale = (d, r) => x => r[0] + (x - d[0]) * (r[1] - r[0]) / (d[1] - d[0]);
+  function ticks(d, n=5) { return Array.from({length:n}, (_,i)=> d[0]+(d[1]-d[0])*i/(n-1)); }
+  function lineSegments(rows, xKey, yKey) {
+    const segments = []; let part = [];
+    for (const row of rows) {
+      if (isNum(row[xKey]) && isNum(row[yKey])) part.push(row);
+      else if (part.length) { segments.push(part); part = []; }
+    }
+    if (part.length) segments.push(part);
+    return segments;
+  }
+  const CONTEXT = ["population", "n", "denominator", "unit", "baseline", "uncertainty"];
+  const CHART_FIELDS=["chart_id","title","question_id","type","chart_path","data_source","dataset_hash","evidence_ref","code_ref",...CONTEXT,"alt_text","rights_status","mobile_checked","desktop_checked","adversarial"];
+  const pick=(obj,keys)=>Object.fromEntries(keys.filter(k=>own(obj,k)).map(k=>[k,obj[k]]));
+  function normalize(config) {
+    check(config && typeof config === "object", "Configuración requerida");
+    const {chart, spec, fields, views} = config;
+    check(chart && ["chart_id","title","question_id","chart_path","data_source","evidence_ref","code_ref","alt_text"].every(k=>nonempty(chart[k])), "Metadatos incompletos");
+    check(typeof chart.mobile_checked==="boolean" && typeof chart.desktop_checked==="boolean", "Indicadores QA requeridos");
+    check(["DATA_ONLY","AUTHORIZED_IMAGE"].includes(chart.rights_status), "Derechos bloqueados/no declarados");
+    check(spec && TYPES.has(spec.type), "Tipo visual no soportado");
+    check(chart.type === spec.type, "Tipo de gráfica no coincide con el manifiesto");
+    check(Array.isArray(fields) && fields.length>0 && fields.every(f => f && nonempty(f.key) && nonempty(f.label)), "fields requiere key y label");
+    const idKey = config.idKey || "id";
+    const keys = new Set(fields.map(f => f.key));
+    const required = ({bar:["label","value"],interval:["label","value","lower","upper"],
+      line:["x","y"],scatter:["x","y"],heatmap:["x","y","value"]})[spec.type];
+    const configured = ["label","value","lower","upper","x","y"].filter(k=>own(spec,k));
+    for (const k of required) check(keys.has(spec[k]), "Campo requerido: " + k);
+    for (const k of configured) check(keys.has(spec[k]), "Campo no permitido: " + k);
+    check(!spec.lower || ["interval","line","scatter"].includes(spec.type), "Límites no soportados para esta gráfica");
+    check((spec.lower === undefined) === (spec.upper === undefined), "Declarar ambos límites");
+    if (spec.type === "scatter" || spec.type === "line") {
+      check(nonempty(spec.xLabel) && nonempty(spec.yLabel), "Etiquetas de ejes requeridas");
+    } else if (spec.type === "heatmap") {
+      check(nonempty(spec.xLabel) && nonempty(spec.yLabel), "Etiquetas de ejes requeridas");
+    } else check(nonempty(spec.valueLabel), "Etiqueta de eje requerida");
+    check(Array.isArray(views) && views.length>0, "Se necesitan vistas precalculadas");
+    const viewIds = new Set();
+    const normalized = views.map(v => {
+      check(v && nonempty(v.id) && nonempty(v.label) && !viewIds.has(v.id), "Vista inválida/duplicada");
+      viewIds.add(v.id);
+      const c = v.context;
+      check(c && CONTEXT.every(k=>k === "n" ? Number.isInteger(c.n) && c.n >= 0 : nonempty(c[k])),
+        "Cada filtro requiere contexto completo (n, denominador, referencia, incertidumbre...)");
+      check(c.reference_value === undefined || c.reference_value === null || isNum(c.reference_value), "Referencia numérica no finita");
+      const rows = projectRows(v.rows,fields,idKey);
+      check(!(c.n===0 && rows.length), "n=0 no admite marcas de evidencia");
+      if(v === views[0]) for (const key of CONTEXT) check(c[key] === chart[key], "Contexto inicial no coincide: " + key);
+      const seen = new Set(); let prev = -Infinity;
+      for (const r of rows) {
+        const numeric = spec.type === "heatmap" ? ["value"] : spec.type === "bar" ? ["value"] :
+          spec.type === "interval" ? ["value","lower","upper"] : ["x","y",...(["lower","upper"].filter(k=>own(spec,k)))];
+        for (const k of numeric) check(r[spec[k]] === null || isNum(r[spec[k]]), "Valor numérico inválido: " + spec[k]);
+        if (spec.type === "line") {
+          check(isNum(r[spec.x]) && r[spec.x] > prev, "Línea requiere x numérico, único y ascendente");
+          prev = r[spec.x];
+        }
+        if (spec.type === "bar" || spec.type === "interval") {
+          check(nonempty(r[spec.label]), "Etiqueta categórica requerida");
+          check(!seen.has(r[spec.label]), "Categoría duplicada"); seen.add(r[spec.label]);
+        }
+        if (spec.type === "heatmap") {
+          check(nonempty(r[spec.x]) && nonempty(r[spec.y]), "Categorías de heatmap requeridas");
+          const cell=JSON.stringify([r[spec.x],r[spec.y]]);
+          check(!seen.has(cell), "Celda duplicada"); seen.add(cell);
+        }
+        if (spec.lower && spec.upper) {
+          const value=r[spec.value || spec.y], lo=r[spec.lower], hi=r[spec.upper];
+          check((lo === null && hi === null) || (isNum(value)&&isNum(lo)&&isNum(hi)&&lo<=value&&value<=hi), "Intervalo inválido/no contiene estimación");
+        }
+      }
+      return {id:v.id,label:v.label,context:pick(c,[...CONTEXT,"reference_value"]),rows};
+    });
+    if (spec.valueDomain !== undefined) {
+      check(["bar","interval","heatmap"].includes(spec.type) && Array.isArray(spec.valueDomain) &&
+        spec.valueDomain.length===2 && spec.valueDomain.every(isNum) &&
+        spec.valueDomain[0]<spec.valueDomain[1] && isNum(spec.valueDomain[1]-spec.valueDomain[0]),"Dominio fijo inválido");
+      const [lo,hi]=spec.valueDomain;
+      check(spec.type!=="bar"||(lo<=0&&hi>=0),"Una barra debe incluir cero");
+      for(const view of normalized){
+        const values=view.rows.flatMap(r=>[r[spec.value],r[spec.lower],r[spec.upper]]);
+        values.push(view.context.reference_value);
+        check(values.filter(isNum).every(v=>lo<=v&&v<=hi),"Dominio fijo excluye datos o referencia");
+      }
+    }
+    const inspectorFields=config.inspectorFields || fields.map(f=>f.key);
+    check(Array.isArray(inspectorFields)&&inspectorFields.every(k=>keys.has(k)), "Inspector contiene campos no autorizados");
+    return {chart:pick(chart,CHART_FIELDS), spec:{...spec,...(spec.valueDomain?{valueDomain:[...spec.valueDomain]}:{})}, fields:fields.map(f=>pick(f,["key","label"])), idKey, views:normalized, inspectorFields:[...inspectorFields]};
+  }
+
+  // All precomputed views share the same axis extent; changing the filter
+  // cannot silently rescale a comparison. Each view still declares its own reference.
+  function sharedDomain(conf, keys, zero=false, includeReferences=false) {
+    if(conf.spec.valueDomain && keys.includes(conf.spec.value))return [...conf.spec.valueDomain];
+    const values=[];
+    for (const view of conf.views) {
+      for (const row of view.rows) for (const k of keys) values.push(row[k]);
+      if (includeReferences) values.push(view.context.reference_value);
+    }
+    return domain(values,{zero});
+  }
+
+  function exportView(conf, view) {
+    const {chart,fields,idKey}=conf;
+    return JSON.stringify({chart:{...chart},view_id:view.id,view_label:view.label,
+      context:{...view.context},fields,id_key:idKey,rows:projectRows(view.rows,fields,idKey)},null,2)+"\n";
+  }
+
+  // Uses textContent/createElement, never innerHTML or string-interpolated markup.
+  function element(tag, text, attrs={}) {
+    const el=document.createElement(tag);
+    if (text !== undefined && text !== null) el.textContent=esc(text);
+    for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+    return el;
+  }
+  function svgEl(tag,attrs={},txt) {
+    const el=document.createElementNS(NS,tag);
+    for (const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+    if(txt!==undefined)el.textContent=String(txt);
+    return el;
+  }
+  const add=(parent,tag,attrs,txt)=>{const el=svgEl(tag,attrs,txt);parent.append(el);return el;};
+  const text=(svg,x,y,t,extra={})=>add(svg,"text",{x,y,...extra},t);
+  const line=(svg,x1,y1,x2,y2,extra={})=>add(svg,"line",{x1,y1,x2,y2,...extra});
+  function makeSVG(w,h,chart) {
+    const svg=svgEl("svg",{width:w,height:h,viewBox:"0 0 "+w+" "+h,role:"group","aria-label":chart.title,"class":"adl-svg"});
+    add(svg,"title",{},chart.title);
+    add(svg,"desc",{},chart.alt_text);
+    return svg;
+  }
+  function mark(svg,row,choose,idKey,label) {
+    const g=add(svg,"g",{role:"button",tabindex:0,"aria-label":label,"aria-pressed":"false","data-mark-id":row[idKey],"class":"adl-mark"});
+    add(g,"title",{},label);
+    const chooseIt=()=>choose(row[idKey]);
+    g.addEventListener("click",chooseIt);
+    g.addEventListener("focus",chooseIt);
+    g.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"||e.pointerType==="pen")chooseIt();});
+    g.addEventListener("keydown",e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();chooseIt();}});
+    return g;
+  }
+  const abbreviate = (s,n) => s.length>n?s.slice(0,n-1)+"…":s;
+  function xAxis(svg,d,s,x0,x1,y,label) {
+    line(svg,x0,y,x1,y,{class:"adl-axis"});
+    for(const x of ticks(d,x1-x0<260?3:5)) {line(svg,s(x),y,s(x),y+4,{class:"adl-axis"});text(svg,s(x),y+17,fmt(x),{"text-anchor":"middle",class:"adl-tick"});}
+    text(svg,(x0+x1)/2,y+36,label,{"text-anchor":"middle",class:"adl-axis-label"});
+  }
+  function refLine(svg,s,ref,y1,y2){if(isNum(ref))line(svg,s(ref),y1,s(ref),y2,{class:"adl-reference"});}
+  function renderBars(conf,view,w,choose) {
+    const {spec,chart,idKey}=conf, rows=view.rows;
+    const interval = spec.type==="interval";
+    const h = Math.max(148, rows.length*35+74), top=16, bottom=h-48;
+    const labelWidth=Math.min(190,Math.max(92,w*0.34)), x0=labelWidth, x1=w-30;
+    const ref=view.context.reference_value;
+    const d=sharedDomain(conf,interval?[spec.value,spec.lower,spec.upper]:[spec.value],!interval,true);
+    const sx=scale(d,[x0,x1]), svg=makeSVG(w,h,chart);
+    xAxis(svg,d,sx,x0,x1,bottom,spec.valueLabel);
+    if(!interval)line(svg,sx(0),top,sx(0),bottom,{class:"adl-axis"});
+    refLine(svg,sx,ref,top,bottom);
+    rows.forEach((r,i)=>{
+      const y=top+16+i*35, v=r[spec.value], l=r[spec.label];
+      text(svg,x0-8,y+4,abbreviate(l,Math.max(9,Math.floor((labelWidth-10)/7))),{"text-anchor":"end",class:"adl-label"});
+      const a=l+": "+display(v)+(interval&&isNum(r[spec.lower])?" ["+r[spec.lower]+", "+r[spec.upper]+"]":"");
+      const g=mark(svg,r,choose,idKey,a);
+      add(g,"rect",{x:x0-4,y:y-15,width:x1-x0+10,height:30,fill:"transparent",class:"adl-hit"});
+      if (v===null) {text(g,x0+4,y+4,"Sin dato",{class:"adl-missing"});return;}
+      if(interval) {
+        if(isNum(r[spec.lower])) {
+          line(g,sx(r[spec.lower]),y,sx(r[spec.upper]),y,{class:"adl-interval"});
+          for (const v of [r[spec.lower],r[spec.upper]])line(g,sx(v),y-5,sx(v),y+5,{class:"adl-interval"});
+        }
+        add(g,"circle",{cx:sx(v),cy:y,r:5,class:"adl-point"});
+      } else if(v===0) add(g,"circle",{cx:sx(0),cy:y,r:4,class:"adl-point"});
+      else add(g,"rect",{x:Math.min(sx(0),sx(v)),y:y-9,width:Math.abs(sx(v)-sx(0)),height:18,
+        class:v<0?"adl-negative":"adl-bar"});
+    });
+    return svg;
+  }
+  function renderXY(conf,view,w,choose) {
+    const {spec,chart,idKey}=conf,rows=view.rows,h=300,x0=60,x1=w-28,y0=20,y1=h-59;
+    const dX=sharedDomain(conf,[spec.x]),dY=sharedDomain(conf,[spec.y,spec.lower,spec.upper],false,true);
+    const sx=scale(dX,[x0,x1]),sy=scale(dY,[y1,y0]),svg=makeSVG(w,h,chart);
+    xAxis(svg,dX,sx,x0,x1,y1,spec.xLabel);
+    line(svg,x0,y0,x0,y1,{class:"adl-axis"});
+    for(const v of ticks(dY)){line(svg,x0,sy(v),x1,sy(v),{class:"adl-grid"});text(svg,x0-6,sy(v)+4,fmt(v),{"text-anchor":"end",class:"adl-tick"});}
+    text(svg,14,(y0+y1)/2,spec.yLabel,{transform:"rotate(-90 14 "+(y0+y1)/2+")","text-anchor":"middle",class:"adl-axis-label"});
+    if(isNum(view.context.reference_value))line(svg,x0,sy(view.context.reference_value),x1,sy(view.context.reference_value),{class:"adl-reference"});
+    if(spec.type==="line")for(const seg of lineSegments(rows,spec.x,spec.y)){
+      if(seg.length>1)add(svg,"polyline",{points:seg.map(r=>sx(r[spec.x])+","+sy(r[spec.y])).join(" "),class:"adl-series",fill:"none"});
+    }
+    for(const r of rows)if(isNum(r[spec.x])&&isNum(r[spec.y])){
+      const x=sx(r[spec.x]),y=sy(r[spec.y]);
+      const g=mark(svg,r,choose,idKey,r[idKey]+": "+r[spec.x]+", "+r[spec.y]);
+      if(spec.lower&&isNum(r[spec.lower])){
+        line(g,x,sy(r[spec.lower]),x,sy(r[spec.upper]),{class:"adl-interval"});
+        for(const v of [r[spec.lower],r[spec.upper]])line(g,x-5,sy(v),x+5,sy(v),{class:"adl-interval"});
+      }
+      add(g,"circle",{cx:x,cy:y,r:12,fill:"transparent",class:"adl-hit"});
+      add(g,"circle",{cx:x,cy:y,r:5,class:"adl-point"});
+    }
+    return svg;
+  }
+  function cellColor(v,ref,lo,hi) {
+    if(v===null)return "#e5e7eb";
+    // A shared range keeps equal deviations equally saturated; exact values stay visible.
+    if(isNum(ref)){
+      const t=Math.abs(v-ref)/Math.max(Math.abs(ref-lo),Math.abs(hi-ref),1e-12);
+      const target=v<ref?[166,63,39]:[21,99,108];
+      return "rgb("+target.map(c=>Math.round(250+(c-250)*Math.min(1,t))).join(",")+")";
+    }
+    const t=(v-lo)/Math.max(hi-lo,1e-12);
+    return "rgb("+[21,99,108].map(c=>Math.round(235+(c-235)*t)).join(",")+")";
+  }
+  function renderHeatmap(conf,view,w,choose) {
+    const {spec,chart,idKey}=conf,rows=view.rows;
+    const xs=uniq(rows.map(r=>r[spec.x])),ys=uniq(rows.map(r=>r[spec.y]));
+    const left=112,top=52,cell=Math.max(54,Math.min(100,(w-left-16)/Math.max(xs.length,1)));
+    w=Math.max(w,left+xs.length*cell+20);
+    const h=Math.max(168,top+ys.length*38+45),svg=makeSVG(w,h,chart);
+    const ref=view.context.reference_value;
+    const [lo,hi]=sharedDomain(conf,[spec.value],false,true);
+    const map=new Map(rows.map(r=>[JSON.stringify([r[spec.x],r[spec.y]]),r]));
+    text(svg,left+(xs.length*cell)/2,13,spec.xLabel,{"text-anchor":"middle",class:"adl-axis-label"});
+    xs.forEach((x,i)=>text(svg,left+i*cell+cell/2,39,abbreviate(x,Math.max(6,Math.floor(cell/7))),{"text-anchor":"middle",class:"adl-label"}));
+    ys.forEach((y,j)=>{
+      text(svg,left-8,top+j*38+23,abbreviate(y,14),{"text-anchor":"end",class:"adl-label"});
+      xs.forEach((x,i)=>{
+        const r=map.get(JSON.stringify([x,y])),v=r?r[spec.value]:null, xx=left+i*cell,yy=top+j*38;
+        const g=r?mark(svg,r,choose,idKey,y+" / "+x+": "+display(v)):svg;
+        add(g,"rect",{x:xx,y:yy,width:cell-2,height:36,fill:cellColor(v,ref,lo,hi),stroke:"#bac2c4",class:"adl-hit"});
+        // A light, opaque backing keeps text readable even on the darkest cell.
+        add(g,"rect",{x:xx+3,y:yy+8,width:cell-8,height:20,rx:3,fill:"#fff",opacity:.92});
+        text(g,xx+cell/2,yy+22,v===null?"—":fmt(v),{"text-anchor":"middle",class:"adl-label"});
+      });
+    });
+    text(svg,12,top+ys.length*38+18,"— sin dato · cero es un valor",{class:"adl-label"});
+    text(svg,12,30,spec.yLabel,{class:"adl-axis-label"});
+    text(svg,12,top+ys.length*38+34,(isNum(ref)?"Centro: "+fmt(ref)+" · ":"")+"Escala: "+fmt(lo)+" a "+fmt(hi),{class:"adl-label"});
+    return svg;
+  }
+
+  function mount(root,rawConfig) {
+    check(root&&root.nodeType===1,"Elemento raíz requerido");
+    const conf=normalize(rawConfig);
+    const {spec,chart,fields,idKey,views,inspectorFields}=conf;
+    root.replaceChildren();root.classList.add("adl-visual");
+    const heading=element("h2",chart.title),qid=element("p","Pregunta: "+chart.question_id,{class:"adl-qid"});
+    root.append(heading,qid,element("p",chart.alt_text,{class:"adl-description"}));
+    const toolbar=element("div",null,{class:"adl-toolbar"}),viewLabel=element("label","Vista ");
+    const select=element("select",null,{"aria-label":"Vista de datos"});
+    views.forEach(v=>select.append(element("option",v.label,{value:v.id})));
+    viewLabel.append(select);
+    const reset=element("button","Restablecer",{type:"button"});
+    const exportBtn=element("button","Exportar CSV",{type:"button"});
+    const jsonBtn=element("button","Exportar JSON",{type:"button"});
+    toolbar.append(viewLabel,reset,exportBtn,jsonBtn);root.append(toolbar);
+    const context=element("dl",null,{class:"adl-context","aria-label":"Contexto científico"});
+    const status=element("p","",{class:"adl-status",role:"status","aria-live":"polite"});
+    const chartBox=element("div",null,{class:"adl-chartbox",role:"region","aria-label":"Gráfica desplazable",tabindex:0});
+    const inspector=element("section",null,{class:"adl-inspector","aria-label":"Inspector de observación","aria-live":"polite"});
+    const tableDetails=element("details",null,{class:"adl-table-details"});
+    tableDetails.append(element("summary","Datos exactos de la vista"));
+    const tableBox=element("div",null,{class:"adl-tablebox",role:"region","aria-label":"Tabla desplazable",tabindex:0});
+    tableDetails.append(tableBox);
+    const provenance=element("details",null,{class:"adl-provenance"});
+    provenance.append(element("summary","Evidencia y procedencia"));
+    const pd=element("dl");
+    const pfields=[["Gráfica",chart.chart_id],["Fuente",chart.data_source],["Evidencia",chart.evidence_ref],["Código",chart.code_ref],["Hash",chart.dataset_hash||"No registrado"],["Derechos",chart.rights_status]];
+    pfields.forEach(([k,v])=>pd.append(element("dt",k),element("dd",v)));provenance.append(pd);
+    root.append(context,status,chartBox,inspector,tableDetails,provenance);
+    let active=views[0],selected=null,disposed=false,lastWidth=0;
+    function inspect(id,emit=true) {
+      const row=active.rows.find(r=>r[idKey]===id);
+      if(!row)return false;
+      const changed=selected!==id;
+      selected=id;
+      inspector.replaceChildren(element("h3","Observación · "+id));
+      const dl=element("dl");
+      inspectorFields.forEach(k=>dl.append(element("dt",fields.find(f=>f.key===k).label),element("dd",display(row[k]))));
+      inspector.append(dl);
+      for(const g of chartBox.querySelectorAll("[data-mark-id]"))g.setAttribute("aria-pressed",String(g.getAttribute("data-mark-id")===id));
+      if(emit&&changed)root.dispatchEvent(new CustomEvent("adl:selection",{detail:{id,chartId:chart.chart_id,viewId:active.id},bubbles:true}));
+      return true;
+    }
+    function clearSelection() {
+      selected=null;inspector.replaceChildren(element("h3","Inspector de observación"),element("p","Selecciona una marca o el identificador en la tabla."));
+    }
+    function draw() {
+      const width=Math.max(310,Math.floor(chartBox.clientWidth||root.clientWidth||640)-4);
+      lastWidth=width;chartBox.replaceChildren();
+      if(!active.rows.length) {chartBox.append(element("p","Sin datos en esta vista.",{class:"adl-empty"}));return;}
+      const drawable=active.rows.some(r=> spec.type==="line"||spec.type==="scatter"?isNum(r[spec.x])&&isNum(r[spec.y]):isNum(r[spec.value]));
+      if(!drawable)chartBox.append(element("p","No hay valores numéricos medidos en esta vista; consulta los registros disponibles.",{class:"adl-empty"}));
+      const svg=(spec.type==="heatmap"?renderHeatmap:spec.type==="bar"||spec.type==="interval"?renderBars:renderXY)(conf,active,width,inspect);
+      chartBox.append(svg);
+      if(selected!==null)inspect(selected,false);
+    }
+    function render() {
+      context.replaceChildren();
+      const c=active.context;
+      [["Población",c.population],["n",c.n],["Denominador",c.denominator],["Unidad",c.unit],["Referencia",c.baseline],["Incertidumbre",c.uncertainty],...(isNum(c.reference_value)?[["Valor de referencia",c.reference_value]]:[])].forEach(([k,v])=>context.append(element("dt",k),element("dd",display(v))));
+      status.textContent=active.label+" · "+active.rows.length+" registros de presentación · n = "+c.n;
+      clearSelection();draw();
+      const tbl=element("table"),head=element("thead"),hr=element("tr");
+      fields.forEach(f=>hr.append(element("th",f.label,{scope:"col"})));head.append(hr);tbl.append(head);
+      const body=element("tbody");
+      active.rows.forEach(r=>{
+        const tr=element("tr");
+        fields.forEach(f=>{
+          const td=element("td");
+          if(f.key===idKey){const b=element("button",r[idKey],{type:"button","aria-label":"Inspeccionar "+r[idKey]});b.addEventListener("click",()=>inspect(r[idKey]));td.append(b);}
+          else td.textContent=display(r[f.key]);
+          tr.append(td);
+        });body.append(tr);
+      });tbl.append(body);tableBox.replaceChildren(tbl);exportBtn.disabled=!active.rows.length;jsonBtn.disabled=!active.rows.length;
+    }
+    function setView(id) {
+      const v=views.find(v=>v.id===id);
+      if(!v)return false;
+      active=v;select.value=v.id;render();return true;
+    }
+    function getCSV(){return toCSV(active.rows,fields);}
+    select.addEventListener("change",()=>setView(select.value));
+    reset.addEventListener("click",()=>setView(views[0].id));
+    function download(content,extension,mime) {
+      const blob=new Blob([content],{type:mime});
+      const url=URL.createObjectURL(blob),a=element("a",null,{href:url,download:chart.chart_id.replace(/[^a-zA-Z0-9_-]/g,"_")+"-"+active.id.replace(/[^a-zA-Z0-9_-]/g,"_")+"."+extension});
+      root.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    }
+    const getJSON=()=>exportView(conf,active);
+    exportBtn.addEventListener("click",()=>download(getCSV(),"csv","text/csv;charset=utf-8"));
+    jsonBtn.addEventListener("click",()=>download(getJSON(),"json","application/json;charset=utf-8"));
+    render();
+    const observer=typeof ResizeObserver==="function"?new ResizeObserver(()=>{
+      if(!disposed&&Math.max(310,Math.floor(chartBox.clientWidth||root.clientWidth||640)-4)!==lastWidth)draw();
+    }):null;
+    if(observer)observer.observe(chartBox);
+    return Object.freeze({setView,select:id=>inspect(id),getCSV,getJSON,getView:()=>active.id,destroy:()=>{disposed=true;if(observer)observer.disconnect();root.replaceChildren();}});
+  }
+
+  // For host pages that need a visible fail-closed error instead of an exception.
+  function mountSafe(root,config) {
+    try { return {ok:true,controller:mount(root,config)}; }
+    catch (error) {
+      root.replaceChildren(element("p","No se puede mostrar la visualización: configuración o evidencia inválida.",{role:"alert",class:"adl-empty"}));
+      root.classList.add("adl-visual");
+      return {ok:false,error};
+    }
+  }
+  return Object.freeze({mount,mountSafe,projectRows,toCSV,normalize,domain,lineSegments,cellColor,sharedDomain,exportView});
+});
+</script>
+<script>
+(function () {
+  const configs=JSON.parse(document.getElementById("adl-report-charts").textContent);
+  for(const conf of configs){
+    const fig=document.getElementById(conf.chart.chart_id);
+    if(!fig)continue;
+    const mounted=ADLVisual.mountSafe(fig.querySelector("[data-adl-mount]"),conf);
+    if(mounted.ok)fig.querySelector("[data-adl-fallback]").hidden=true;
+  }
+})();
+</script></body></html>

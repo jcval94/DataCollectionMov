@@ -39,3 +39,8 @@ El feedback del 25 de noviembre también orienta prioridades: cerrar la repetici
 - Antes de continuar, leer entry_pack/HANDOFF_CONTEXT_ASSOCIATIONS_CLUSTERS_PCA.md y research/PCA_DESIGN.md.
 - Responder obligatoriamente en la siguiente investigación: «Si hiciéramos PCA sobre los datos, ¿qué interpretación tendría cada vector?». Vincular a BR-09, sin crear un segundo banco ni afirmar resultados aún no calculados. Distinguir direcciones, scores, cargas y varianza; revisar escala, datos binarios, redundancias, casos de ambos extremos y estabilidad.
 - El prompt portable está en entry_pack/PROMPT_NEXT_CHAT_CONTEXT_PCA.md. El traspaso documenta investigación previa y diseño pendiente; no añade una aprobación científica o audiovisual.
+
+## Skill de visualización durante la investigación
+
+- Cargar [scientific-visual-storytelling](../../shared/skills/scientific-visual-storytelling/SKILL.md) antes de explorar datos o generar/revisar gráficas en cada nueva investigación, no esperar al HTML final. Aplicarla a BR-07 (asociaciones), BR-09 (agrupamientos y PCA), sensibilidad, resultados negativos y Human Feedback, además de cualquier ruta pertinente. Reutilizar el renderizador y lector vigentes: no cambiar herramientas ni iniciar experimentos por obligación de la skill.
+- Mantener los criterios específicos de `entry_pack/VISUAL_DESIGN.md`, `research/PCA_DESIGN.md`, el protocolo humano y los estados de ejecución. La skill es complementaria; no modifica resultados ni aprobaciones existentes.

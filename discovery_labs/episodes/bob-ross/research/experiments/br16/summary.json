@@ -1,0 +1,1567 @@
+{
+  "source_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "gates": {
+    "O1": "Explicit request for BR-16 on the existing 403-episode snapshot; descriptive, held-season model and independent null only",
+    "O2": "BLOCKED_PENDING_HF02",
+    "O3": "BLOCKED",
+    "approval": "PENDING",
+    "audiovisual": "BLOCKED"
+  },
+  "populations": {
+    "families_host": {
+      "n": 381,
+      "n_features": 12,
+      "distinct_profiles": 122,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "arboles"
+          ],
+          "cardinality": 1,
+          "support": 10,
+          "exact_ids": [
+            "S15E10",
+            "S17E11",
+            "S18E11",
+            "S19E10",
+            "S21E09",
+            "S23E02",
+            "S24E07",
+            "S28E05",
+            "S28E07",
+            "S30E04"
+          ]
+        },
+        "cardinality": {
+          "active": [
+            "arboles",
+            "montanas",
+            "nieve",
+            "nubes"
+          ],
+          "cardinality": 4,
+          "support": 6,
+          "exact_ids": [
+            "S01E02",
+            "S07E10",
+            "S09E04",
+            "S22E10",
+            "S26E03",
+            "S28E03"
+          ]
+        },
+        "joint": {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve"
+          ],
+          "cardinality": 4,
+          "support": 20,
+          "exact_ids": [
+            "S01E07",
+            "S02E01",
+            "S04E13",
+            "S06E08",
+            "S13E13",
+            "S18E06",
+            "S20E13",
+            "S21E01",
+            "S21E06",
+            "S21E12",
+            "S23E13",
+            "S24E11",
+            "S25E01",
+            "S25E03",
+            "S28E01",
+            "S28E12",
+            "S29E03",
+            "S29E13",
+            "S30E02",
+            "S30E11"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve"
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 20,
+          "ids": [
+            "S01E07",
+            "S02E01",
+            "S04E13",
+            "S06E08",
+            "S13E13",
+            "S18E06",
+            "S20E13",
+            "S21E01",
+            "S21E06",
+            "S21E12",
+            "S23E13",
+            "S24E11",
+            "S25E01",
+            "S25E03",
+            "S28E01",
+            "S28E12",
+            "S29E03",
+            "S29E13",
+            "S30E02",
+            "S30E11"
+          ]
+        }
+      ],
+      "catalogue_support": {
+        "marginal": {
+          "guest": 0,
+          "all": 10
+        },
+        "cardinality": {
+          "guest": 1,
+          "all": 7
+        },
+        "joint": {
+          "guest": 0,
+          "all": 20
+        }
+      },
+      "oof": {
+        "marginal": {
+          "support": 10,
+          "n": 381,
+          "mean_hamming": 2.711286089238845,
+          "mean_jaccard": 0.7103362079740032,
+          "trained_profiles": {
+            "100000000000": 31
+          }
+        },
+        "cardinality": {
+          "support": 6,
+          "n": 381,
+          "mean_hamming": 3.2808398950131235,
+          "mean_jaccard": 0.5942007249093864,
+          "trained_profiles": {
+            "110001001000": 31
+          }
+        },
+        "joint": {
+          "support": 17,
+          "n": 381,
+          "mean_hamming": 3.459317585301837,
+          "mean_jaccard": 0.6054961879765028,
+          "trained_profiles": {
+            "111001000000": 30,
+            "101000000000": 1
+          }
+        }
+      },
+      "permutation": {
+        "marginal": {
+          "observed": 10,
+          "mean": 13.9644,
+          "delta": -3.9643999999999995,
+          "interval95": [
+            8.0,
+            21.0
+          ],
+          "p_two_sided": 0.2937706229377062,
+          "mc_se_tail_iid": 0.0035397385072184592,
+          "replicates": 10000
+        },
+        "cardinality": {
+          "observed": 6,
+          "mean": 6.3969,
+          "delta": -0.3968999999999996,
+          "interval95": [
+            2.0,
+            12.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.0049857837741203,
+          "replicates": 10000,
+          "p_holm_secondary": 1.0
+        },
+        "joint": {
+          "observed": 17,
+          "mean": 12.0499,
+          "delta": 4.950100000000001,
+          "interval95": [
+            0.0,
+            21.0
+          ],
+          "p_two_sided": 0.47395260473952605,
+          "mc_se_tail_iid": 0.004252063668849206,
+          "replicates": 10000,
+          "p_holm_secondary": 0.9479052094790521
+        }
+      },
+      "model": {
+        "mean_losses": [
+          5.722036716157399,
+          4.836090704102829
+        ],
+        "delta_baseline_minus_model": 0.8859460120545612,
+        "delta_bootstrap95": [
+          0.76935980623853,
+          0.9984434951876361
+        ],
+        "bootstrap_replicates": 2000
+      },
+      "swap": {
+        "statistics": {
+          "marginal": {
+            "observed": 10,
+            "mean": 8.3025,
+            "delta": 1.6974999999999998,
+            "interval95": [
+              5.0,
+              11.0
+            ],
+            "p_two_sided": null,
+            "mc_se_tail_iid": null,
+            "replicates": 10000
+          },
+          "cardinality": {
+            "observed": 6,
+            "mean": 4.3822,
+            "delta": 1.6178,
+            "interval95": [
+              1.0,
+              8.0
+            ],
+            "p_two_sided": 0.5447455254474552,
+            "mc_se_tail_iid": null,
+            "replicates": 10000,
+            "p_holm_secondary": 0.5447455254474552
+          },
+          "joint": {
+            "observed": 17,
+            "mean": 9.0499,
+            "delta": 7.950100000000001,
+            "interval95": [
+              0.0,
+              17.0
+            ],
+            "p_two_sided": 0.08859114088591141,
+            "mc_se_tail_iid": null,
+            "replicates": 10000,
+            "p_holm_secondary": 0.17718228177182282
+          }
+        },
+        "diagnostics": {
+          "marginal": {
+            "rhat": 1.0120056003164375,
+            "ess": 422.27899611233204,
+            "valid": false
+          },
+          "cardinality": {
+            "rhat": 1.003456420981506,
+            "ess": 1086.4217380511789,
+            "valid": true
+          },
+          "joint": {
+            "rhat": 1.001544873138266,
+            "ess": 2357.370001347565,
+            "valid": true
+          }
+        }
+      }
+    },
+    "families_host_complete": {
+      "n": 378,
+      "n_features": 12,
+      "distinct_profiles": 121,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "arboles"
+          ],
+          "cardinality": 1,
+          "support": 10,
+          "exact_ids": [
+            "S15E10",
+            "S17E11",
+            "S18E11",
+            "S19E10",
+            "S21E09",
+            "S23E02",
+            "S24E07",
+            "S28E05",
+            "S28E07",
+            "S30E04"
+          ]
+        },
+        "cardinality": {
+          "active": [
+            "arboles",
+            "montanas",
+            "nieve",
+            "nubes"
+          ],
+          "cardinality": 4,
+          "support": 6,
+          "exact_ids": [
+            "S01E02",
+            "S07E10",
+            "S09E04",
+            "S22E10",
+            "S26E03",
+            "S28E03"
+          ]
+        },
+        "joint": {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve"
+          ],
+          "cardinality": 4,
+          "support": 20,
+          "exact_ids": [
+            "S01E07",
+            "S02E01",
+            "S04E13",
+            "S06E08",
+            "S13E13",
+            "S18E06",
+            "S20E13",
+            "S21E01",
+            "S21E06",
+            "S21E12",
+            "S23E13",
+            "S24E11",
+            "S25E01",
+            "S25E03",
+            "S28E01",
+            "S28E12",
+            "S29E03",
+            "S29E13",
+            "S30E02",
+            "S30E11"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve"
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 20,
+          "ids": [
+            "S01E07",
+            "S02E01",
+            "S04E13",
+            "S06E08",
+            "S13E13",
+            "S18E06",
+            "S20E13",
+            "S21E01",
+            "S21E06",
+            "S21E12",
+            "S23E13",
+            "S24E11",
+            "S25E01",
+            "S25E03",
+            "S28E01",
+            "S28E12",
+            "S29E03",
+            "S29E13",
+            "S30E02",
+            "S30E11"
+          ]
+        }
+      ],
+      "oof": {
+        "marginal": {
+          "support": 10,
+          "n": 378,
+          "mean_hamming": 2.7248677248677247,
+          "mean_jaccard": 0.7080372889896699,
+          "trained_profiles": {
+            "100000000000": 31
+          }
+        },
+        "cardinality": {
+          "support": 6,
+          "n": 378,
+          "mean_hamming": 3.2751322751322753,
+          "mean_jaccard": 0.5909800957420005,
+          "trained_profiles": {
+            "110001001000": 31
+          }
+        },
+        "joint": {
+          "support": 17,
+          "n": 378,
+          "mean_hamming": 3.455026455026455,
+          "mean_jaccard": 0.6023652053413958,
+          "trained_profiles": {
+            "111001000000": 30,
+            "101000000000": 1
+          }
+        }
+      },
+      "permutation": {
+        "marginal": {
+          "observed": 10,
+          "mean": 13.5176,
+          "delta": -3.5176,
+          "interval95": [
+            7.0,
+            20.0
+          ],
+          "p_two_sided": 0.37136286371362864,
+          "mc_se_tail_iid": 0.0038882993563836192,
+          "replicates": 10000
+        },
+        "cardinality": {
+          "observed": 6,
+          "mean": 5.8787,
+          "delta": 0.12129999999999974,
+          "interval95": [
+            2.0,
+            11.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.004988618181418355,
+          "replicates": 10000,
+          "p_holm_secondary": 1.0
+        },
+        "joint": {
+          "observed": 17,
+          "mean": 11.6156,
+          "delta": 5.384399999999999,
+          "interval95": [
+            0.0,
+            20.0
+          ],
+          "p_two_sided": 0.395960403959604,
+          "mc_se_tail_iid": 0.003984572308132456,
+          "replicates": 10000,
+          "p_holm_secondary": 0.791920807919208
+        }
+      },
+      "model": {
+        "mean_losses": [
+          5.723026898808094,
+          4.840337972706779
+        ],
+        "delta_baseline_minus_model": 0.8826889261013114,
+        "delta_bootstrap95": [
+          0.763783709691152,
+          1.0029378585883924
+        ],
+        "bootstrap_replicates": 2000
+      },
+      "swap": {
+        "statistics": {
+          "marginal": {
+            "observed": 10,
+            "mean": 8.3644,
+            "delta": 1.6356000000000002,
+            "interval95": [
+              5.0,
+              11.0
+            ],
+            "p_two_sided": null,
+            "mc_se_tail_iid": null,
+            "replicates": 10000
+          },
+          "cardinality": {
+            "observed": 6,
+            "mean": 4.4781,
+            "delta": 1.5218999999999996,
+            "interval95": [
+              1.0,
+              9.0
+            ],
+            "p_two_sided": 0.5573442655734426,
+            "mc_se_tail_iid": null,
+            "replicates": 10000,
+            "p_holm_secondary": 0.5573442655734426
+          },
+          "joint": {
+            "observed": 17,
+            "mean": 8.8648,
+            "delta": 8.1352,
+            "interval95": [
+              0.0,
+              17.0
+            ],
+            "p_two_sided": 0.08359164083591641,
+            "mc_se_tail_iid": null,
+            "replicates": 10000,
+            "p_holm_secondary": 0.16718328167183283
+          }
+        },
+        "diagnostics": {
+          "marginal": {
+            "rhat": 1.0177290186081243,
+            "ess": 366.2791194088776,
+            "valid": false
+          },
+          "cardinality": {
+            "rhat": 1.002233639372518,
+            "ess": 1360.978459918982,
+            "valid": true
+          },
+          "joint": {
+            "rhat": 1.0006815849473363,
+            "ess": 2282.2396077278845,
+            "valid": true
+          }
+        }
+      }
+    },
+    "families_guest": {
+      "n": 22,
+      "n_features": 12,
+      "distinct_profiles": 15,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "arboles",
+            "lagos",
+            "nieve",
+            "nubes"
+          ],
+          "cardinality": 4,
+          "support": 0,
+          "exact_ids": []
+        },
+        "cardinality": {
+          "active": [
+            "arboles",
+            "lagos",
+            "nieve",
+            "nubes"
+          ],
+          "cardinality": 4,
+          "support": 0,
+          "exact_ids": []
+        },
+        "joint": {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve",
+            "nubes"
+          ],
+          "cardinality": 5,
+          "support": 6,
+          "exact_ids": [
+            "S03E13",
+            "S07E09",
+            "S08E11",
+            "S10E09",
+            "S25E05",
+            "S31E11"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve",
+            "nubes"
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "support": 6,
+          "ids": [
+            "S03E13",
+            "S07E09",
+            "S08E11",
+            "S10E09",
+            "S25E05",
+            "S31E11"
+          ]
+        }
+      ]
+    },
+    "families_all": {
+      "n": 403,
+      "n_features": 12,
+      "distinct_profiles": 127,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "arboles"
+          ],
+          "cardinality": 1,
+          "support": 10,
+          "exact_ids": [
+            "S15E10",
+            "S17E11",
+            "S18E11",
+            "S19E10",
+            "S21E09",
+            "S23E02",
+            "S24E07",
+            "S28E05",
+            "S28E07",
+            "S30E04"
+          ]
+        },
+        "cardinality": {
+          "active": [
+            "arboles",
+            "montanas",
+            "nieve",
+            "nubes"
+          ],
+          "cardinality": 4,
+          "support": 7,
+          "exact_ids": [
+            "S01E02",
+            "S04E11",
+            "S07E10",
+            "S09E04",
+            "S22E10",
+            "S26E03",
+            "S28E03"
+          ]
+        },
+        "joint": {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve"
+          ],
+          "cardinality": 4,
+          "support": 20,
+          "exact_ids": [
+            "S01E07",
+            "S02E01",
+            "S04E13",
+            "S06E08",
+            "S13E13",
+            "S18E06",
+            "S20E13",
+            "S21E01",
+            "S21E06",
+            "S21E12",
+            "S23E13",
+            "S24E11",
+            "S25E01",
+            "S25E03",
+            "S28E01",
+            "S28E12",
+            "S29E03",
+            "S29E13",
+            "S30E02",
+            "S30E11"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve"
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 20,
+          "ids": [
+            "S01E07",
+            "S02E01",
+            "S04E13",
+            "S06E08",
+            "S13E13",
+            "S18E06",
+            "S20E13",
+            "S21E01",
+            "S21E06",
+            "S21E12",
+            "S23E13",
+            "S24E11",
+            "S25E01",
+            "S25E03",
+            "S28E01",
+            "S28E12",
+            "S29E03",
+            "S29E13",
+            "S30E02",
+            "S30E11"
+          ]
+        },
+        {
+          "active": [
+            "arboles",
+            "montanas",
+            "lagos",
+            "nieve",
+            "nubes"
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "support": 20,
+          "ids": [
+            "S01E04",
+            "S01E12",
+            "S02E08",
+            "S02E13",
+            "S03E13",
+            "S04E09",
+            "S06E03",
+            "S07E09",
+            "S08E11",
+            "S10E01",
+            "S10E06",
+            "S10E09",
+            "S11E08",
+            "S14E01",
+            "S14E13",
+            "S16E01",
+            "S16E05",
+            "S20E01",
+            "S25E05",
+            "S31E11"
+          ]
+        }
+      ]
+    },
+    "content_host": {
+      "n": 381,
+      "n_features": 41,
+      "distinct_profiles": 323,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "CONIFER",
+            "DECIDUOUS",
+            "TREE"
+          ],
+          "cardinality": 3,
+          "support": 0,
+          "exact_ids": []
+        },
+        "cardinality": {
+          "active": [
+            "CLOUDS",
+            "CONIFER",
+            "DECIDUOUS",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 6,
+          "support": 0,
+          "exact_ids": []
+        },
+        "joint": {
+          "active": [
+            "BUSHES",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 6,
+          "support": 5,
+          "exact_ids": [
+            "S06E08",
+            "S18E06",
+            "S25E01",
+            "S29E13",
+            "S30E11"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [
+            "BUSHES",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 5,
+          "ids": [
+            "S06E08",
+            "S18E06",
+            "S25E01",
+            "S29E13",
+            "S30E11"
+          ]
+        },
+        {
+          "active": [
+            "BUSHES",
+            "CLOUDS",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 5,
+          "ids": [
+            "S01E04",
+            "S02E08",
+            "S02E13",
+            "S04E09",
+            "S16E05"
+          ]
+        }
+      ],
+      "catalogue_support": {
+        "marginal": {
+          "guest": 0,
+          "all": 0
+        },
+        "cardinality": {
+          "guest": 0,
+          "all": 0
+        },
+        "joint": {
+          "guest": 0,
+          "all": 5
+        }
+      },
+      "oof": {
+        "marginal": {
+          "support": 0,
+          "n": 381,
+          "mean_hamming": 5.2808398950131235,
+          "mean_jaccard": 0.7131570674877763,
+          "trained_profiles": {
+            "00000000000110000000000000000000000010000": 31
+          }
+        },
+        "cardinality": {
+          "support": 0,
+          "n": 381,
+          "mean_hamming": 5.83989501312336,
+          "mean_jaccard": 0.6339362591331095,
+          "trained_profiles": {
+            "00000000001110000000000001000000010010000": 31
+          }
+        },
+        "joint": {
+          "support": 0,
+          "n": 381,
+          "mean_hamming": 6.590551181102362,
+          "mean_jaccard": 0.667842240873737,
+          "trained_profiles": {
+            "00000010000100000000010001000000010010000": 26,
+            "00000010001100000000010001000000010010000": 5
+          }
+        }
+      },
+      "permutation": {
+        "marginal": {
+          "observed": 0,
+          "mean": 0.5633,
+          "delta": -0.5633,
+          "interval95": [
+            0.0,
+            2.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.004955542356114058,
+          "replicates": 10000
+        },
+        "cardinality": {
+          "observed": 0,
+          "mean": 0.2145,
+          "delta": -0.2145,
+          "interval95": [
+            0.0,
+            1.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.003946182690330752,
+          "replicates": 10000,
+          "p_holm_secondary": 1.0
+        },
+        "joint": {
+          "observed": 0,
+          "mean": 0.2313,
+          "delta": -0.2313,
+          "interval95": [
+            0.0,
+            3.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.002776610325421191,
+          "replicates": 10000,
+          "p_holm_secondary": 1.0
+        }
+      }
+    },
+    "content_host_complete": {
+      "n": 378,
+      "n_features": 41,
+      "distinct_profiles": 322,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "CONIFER",
+            "DECIDUOUS",
+            "TREE"
+          ],
+          "cardinality": 3,
+          "support": 0,
+          "exact_ids": []
+        },
+        "cardinality": {
+          "active": [
+            "CLOUDS",
+            "CONIFER",
+            "DECIDUOUS",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 6,
+          "support": 0,
+          "exact_ids": []
+        },
+        "joint": {
+          "active": [
+            "BUSHES",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 6,
+          "support": 5,
+          "exact_ids": [
+            "S06E08",
+            "S18E06",
+            "S25E01",
+            "S29E13",
+            "S30E11"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [
+            "BUSHES",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 5,
+          "ids": [
+            "S06E08",
+            "S18E06",
+            "S25E01",
+            "S29E13",
+            "S30E11"
+          ]
+        },
+        {
+          "active": [
+            "BUSHES",
+            "CLOUDS",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 5,
+          "ids": [
+            "S01E04",
+            "S02E08",
+            "S02E13",
+            "S04E09",
+            "S16E05"
+          ]
+        }
+      ],
+      "oof": {
+        "marginal": {
+          "support": 0,
+          "n": 378,
+          "mean_hamming": 5.298941798941799,
+          "mean_jaccard": 0.7108805362773618,
+          "trained_profiles": {
+            "00000000000110000000000000000000000010000": 31
+          }
+        },
+        "cardinality": {
+          "support": 0,
+          "n": 378,
+          "mean_hamming": 5.838624338624339,
+          "mean_jaccard": 0.6310309913484516,
+          "trained_profiles": {
+            "00000000001110000000000001000000010010000": 31
+          }
+        },
+        "joint": {
+          "support": 0,
+          "n": 378,
+          "mean_hamming": 6.595238095238095,
+          "mean_jaccard": 0.6652060681822586,
+          "trained_profiles": {
+            "00000010000100000000010001000000010010000": 26,
+            "00000010001100000000010001000000010010000": 5
+          }
+        }
+      },
+      "permutation": {
+        "marginal": {
+          "observed": 0,
+          "mean": 0.5455,
+          "delta": -0.5455,
+          "interval95": [
+            0.0,
+            2.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.004942356846668287,
+          "replicates": 10000
+        },
+        "cardinality": {
+          "observed": 0,
+          "mean": 0.2122,
+          "delta": -0.2122,
+          "interval95": [
+            0.0,
+            1.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.003937601569865393,
+          "replicates": 10000,
+          "p_holm_secondary": 1.0
+        },
+        "joint": {
+          "observed": 0,
+          "mean": 0.2255,
+          "delta": -0.2255,
+          "interval95": [
+            0.0,
+            3.0
+          ],
+          "p_two_sided": 1.0,
+          "mc_se_tail_iid": 0.0027296253442754526,
+          "replicates": 10000,
+          "p_holm_secondary": 1.0
+        }
+      }
+    },
+    "content_guest": {
+      "n": 22,
+      "n_features": 41,
+      "distinct_profiles": 19,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "CLOUDS",
+            "DECIDUOUS",
+            "LAKE",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 5,
+          "support": 0,
+          "exact_ids": []
+        },
+        "cardinality": {
+          "active": [
+            "CLOUDS",
+            "CONIFER",
+            "DECIDUOUS",
+            "LAKE",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 6,
+          "support": 0,
+          "exact_ids": []
+        },
+        "joint": {
+          "active": [],
+          "cardinality": 0,
+          "support": 3,
+          "exact_ids": [
+            "S05E12",
+            "S07E05",
+            "S16E06"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 3,
+          "ids": [
+            "S05E12",
+            "S07E05",
+            "S16E06"
+          ]
+        }
+      ]
+    },
+    "content_all": {
+      "n": 403,
+      "n_features": 41,
+      "distinct_profiles": 334,
+      "profiles": {
+        "marginal": {
+          "active": [
+            "CONIFER",
+            "DECIDUOUS",
+            "TREE"
+          ],
+          "cardinality": 3,
+          "support": 0,
+          "exact_ids": []
+        },
+        "cardinality": {
+          "active": [
+            "CLOUDS",
+            "CONIFER",
+            "DECIDUOUS",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "cardinality": 6,
+          "support": 0,
+          "exact_ids": []
+        },
+        "joint": {
+          "active": [],
+          "cardinality": 0,
+          "support": 6,
+          "exact_ids": [
+            "S05E12",
+            "S07E05",
+            "S09E10",
+            "S15E04",
+            "S16E06",
+            "S26E10"
+          ]
+        }
+      },
+      "mode_ties": [
+        {
+          "active": [],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 6,
+          "ids": [
+            "S05E12",
+            "S07E05",
+            "S09E10",
+            "S15E04",
+            "S16E06",
+            "S26E10"
+          ]
+        },
+        {
+          "active": [
+            "BUSHES",
+            "CLOUDS",
+            "CONIFER",
+            "LAKE",
+            "MOUNTAIN",
+            "SNOW",
+            "TREE"
+          ],
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 6,
+          "ids": [
+            "S01E04",
+            "S02E08",
+            "S02E13",
+            "S04E09",
+            "S16E05",
+            "S25E05"
+          ]
+        }
+      ]
+    }
+  }
+}

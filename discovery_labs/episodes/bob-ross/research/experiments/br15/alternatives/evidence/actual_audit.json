@@ -1,0 +1,303 @@
+{
+  "catalogue_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "source_receipts": {
+    "show": {
+      "url": "https://api.tvmaze.com/shows/7222",
+      "retrieved_utc": "2026-11-30T04:30:26.386721+00:00",
+      "bytes": 1147,
+      "sha256": "3a6ae81ec4bf86fc1022b4f789f25f90119929af6c66cf58e52a45ba835c6ff0",
+      "http_status": 200,
+      "mode": "previous successful direct API response"
+    },
+    "episodes": {
+      "url": "https://api.tvmaze.com/shows/7222/episodes",
+      "retrieved_utc": "2026-11-30T04:29:26.001423+00:00",
+      "bytes": 190272,
+      "sha256": "9fd69e29ae3817934644e5e6e827fc90807390b1146bb455de72e79c91e3a4d8",
+      "http_status": 200,
+      "mode": "previous successful direct API response"
+    }
+  },
+  "retained_fields": "Minimum metadata and coverage only; no summaries, artwork, video, users, or web extraction",
+  "source": "TVmaze",
+  "licence": "CC BY-SA; TVmaze API attribution and ShareAlike; https://www.tvmaze.com/api#licensing",
+  "show_url": "https://www.tvmaze.com/shows/7222/the-joy-of-painting",
+  "show_id": 7222,
+  "start": "1983-01-11",
+  "end": "1994-05-17",
+  "series_rating_NOT_episode_target": 7.1,
+  "source_episode_rows": 403,
+  "source_unique_ids": 403,
+  "source_rating_null": 403,
+  "source_valid_numeric_ratings": 0,
+  "source_extra_positions": 0,
+  "catalogue_candidates": 403,
+  "host_candidates": 381,
+  "guest_candidates": 22,
+  "matched_positions": 403,
+  "title_matches": 382,
+  "statuses": {
+    "NO_RATING": 382,
+    "TITLE_MISMATCH": 21
+  },
+  "host_statuses": {
+    "NO_RATING": 360,
+    "TITLE_MISMATCH": 21
+  },
+  "valid_host_ratings": 0,
+  "valid_host_seasons": 0,
+  "vote_count_available": false,
+  "numeric_coverage_gate": false,
+  "train_status": "BLOCKED_NO_EPISODE_TARGET",
+  "models_executed": false,
+  "by_season": [
+    {
+      "season": 1,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 2,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 3,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 4,
+      "candidates": 13,
+      "host": 11,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 5,
+      "candidates": 13,
+      "host": 9,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 6,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 7,
+      "candidates": 13,
+      "host": 11,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 8,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 9,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 10,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 11,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 12,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 13,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 14,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 15,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 16,
+      "candidates": 13,
+      "host": 11,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 17,
+      "candidates": 13,
+      "host": 11,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 18,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 19,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 20,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 2
+    },
+    {
+      "season": 21,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 22,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 23,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 24,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 1
+    },
+    {
+      "season": 25,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    },
+    {
+      "season": 26,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 2
+    },
+    {
+      "season": 27,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 2
+    },
+    {
+      "season": 28,
+      "candidates": 13,
+      "host": 13,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 3
+    },
+    {
+      "season": 29,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 2
+    },
+    {
+      "season": 30,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 3
+    },
+    {
+      "season": 31,
+      "candidates": 13,
+      "host": 12,
+      "matched_positions": 13,
+      "valid_ratings": 0,
+      "title_mismatches": 0
+    }
+  ]
+}

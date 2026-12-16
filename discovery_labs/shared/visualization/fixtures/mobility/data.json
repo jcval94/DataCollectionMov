@@ -1,0 +1,243 @@
+{
+  "synthetic": true,
+  "description": "FIXTURE SINTÉTICO: valores inventados exclusivamente para QA; no constituyen evidencia.",
+  "title": "Movilidad ficticia",
+  "charts": [
+    {
+      "id": "mobility-od",
+      "title": "Matriz origen–destino (fixture)",
+      "question_id": "fixture-M1",
+      "alt_text": "Matriz de lift ficticio centrada en uno; 0 es un valor, el guion representa ausencia de dato.",
+      "spec": {
+        "type": "heatmap",
+        "x": "destination",
+        "y": "origin",
+        "value": "lift",
+        "xLabel": "Destino",
+        "yLabel": "Origen"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "origin",
+          "label": "Origen"
+        },
+        {
+          "key": "destination",
+          "label": "Destino"
+        },
+        {
+          "key": "lift",
+          "label": "Lift"
+        },
+        {
+          "key": "note",
+          "label": "Nota"
+        }
+      ],
+      "inspectorFields": [
+        "origin",
+        "destination",
+        "lift",
+        "note"
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Todos los viajes",
+          "context": {
+            "population": "60 viajes ficticios",
+            "n": 60,
+            "denominator": "60 viajes con origen y destino, matriz precalculada",
+            "unit": "lift (razón)",
+            "baseline": "Lift neutro = 1; 0 es un valor observado",
+            "uncertainty": "Sin inferencia; datos sintéticos.",
+            "reference_value": 1
+          },
+          "rows": [
+            {
+              "id": "m1",
+              "origin": "Norte",
+              "destination": "Centro",
+              "lift": 0,
+              "note": "Cero explícito",
+              "private_test_marker": "NOT_FOR_BROWSER_OR_EXPORT"
+            },
+            {
+              "id": "m2",
+              "origin": "Norte",
+              "destination": "Sur",
+              "lift": 2,
+              "note": "Inventado"
+            },
+            {
+              "id": "m3",
+              "origin": "Oeste",
+              "destination": "Centro",
+              "lift": 1,
+              "note": "Neutro"
+            },
+            {
+              "id": "m4",
+              "origin": "Oeste",
+              "destination": "Sur",
+              "lift": null,
+              "note": "No medido"
+            },
+            {
+              "id": "m5",
+              "origin": "Sur",
+              "destination": "Centro",
+              "lift": 0.5,
+              "note": "Inventado"
+            },
+            {
+              "id": "m6",
+              "origin": "Sur",
+              "destination": "Sur",
+              "lift": 1.5,
+              "note": "Inventado"
+            }
+          ]
+        },
+        {
+          "id": "morning",
+          "label": "Solo mañana",
+          "context": {
+            "population": "20 viajes ficticios de mañana",
+            "n": 20,
+            "denominator": "20 viajes matutinos con origen y destino",
+            "unit": "lift (razón)",
+            "baseline": "Lift neutro = 1; 0 es un valor observado",
+            "uncertainty": "Sin inferencia; datos sintéticos.",
+            "reference_value": 1
+          },
+          "rows": [
+            {
+              "id": "m1",
+              "origin": "Norte",
+              "destination": "Centro",
+              "lift": 0,
+              "note": "Cero explícito"
+            },
+            {
+              "id": "m2",
+              "origin": "Norte",
+              "destination": "Sur",
+              "lift": 1.5,
+              "note": "Inventado"
+            },
+            {
+              "id": "m3",
+              "origin": "Oeste",
+              "destination": "Centro",
+              "lift": 1,
+              "note": "Neutro"
+            },
+            {
+              "id": "m4",
+              "origin": "Oeste",
+              "destination": "Sur",
+              "lift": null,
+              "note": "No medido"
+            },
+            {
+              "id": "m5",
+              "origin": "Sur",
+              "destination": "Centro",
+              "lift": 0.7,
+              "note": "Inventado"
+            },
+            {
+              "id": "m6",
+              "origin": "Sur",
+              "destination": "Sur",
+              "lift": 1.1,
+              "note": "Inventado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobility-scatter",
+      "title": "Tiempo y viajes por zona (fixture)",
+      "question_id": "fixture-M2",
+      "alt_text": "Puntos ficticios de duración y viajes; un registro no tiene duración y permanece en la tabla.",
+      "spec": {
+        "type": "scatter",
+        "x": "minutes",
+        "y": "trips",
+        "xLabel": "Duración (min)",
+        "yLabel": "Viajes"
+      },
+      "fields": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "zone",
+          "label": "Zona"
+        },
+        {
+          "key": "minutes",
+          "label": "Minutos"
+        },
+        {
+          "key": "trips",
+          "label": "Viajes"
+        }
+      ],
+      "inspectorFields": [
+        "zone",
+        "minutes",
+        "trips"
+      ],
+      "views": [
+        {
+          "id": "all",
+          "label": "Zonas ficticias",
+          "context": {
+            "population": "12 zonas ficticias",
+            "n": 12,
+            "denominator": "12 zonas; cuatro registros de presentación",
+            "unit": "minutos y viajes agregados",
+            "baseline": "Sin referencia numérica; ejes absolutos",
+            "uncertainty": "Sin inferencia ni causalidad; datos sintéticos.",
+            "reference_value": null
+          },
+          "rows": [
+            {
+              "id": "s1",
+              "zone": "Zona A",
+              "minutes": 5,
+              "trips": 0
+            },
+            {
+              "id": "s2",
+              "zone": "Zona B",
+              "minutes": 10,
+              "trips": 12
+            },
+            {
+              "id": "s3",
+              "zone": "Zona C",
+              "minutes": 20,
+              "trips": 9
+            },
+            {
+              "id": "s4",
+              "zone": "Zona D",
+              "minutes": null,
+              "trips": 14
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

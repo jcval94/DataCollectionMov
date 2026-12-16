@@ -1,0 +1,65 @@
+{
+  "schema": "adl-br09-scoped-study-execution-1.0",
+  "question_id": "BR-09",
+  "decision_id": "BR09-HF02-LOCAL-2026-11-29",
+  "date": "2026-11-29",
+  "protocol_commit": "5045526ac9b1857100ba99385477ce3dac561940",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "audit_ref": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+  "scope": "O2_BR09_SCOPED_PRIVATE_REVIEW_NOT_SCIENTIFIC_APPROVAL",
+  "status": "EXECUTED_PRIVATE_EVIDENCE_WITHHELD",
+  "global_hf02": "PENDING_UNCHANGED",
+  "publication": "NOT_SYNCED_NOT_PROMOTED",
+  "seed": 20261129,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "threadpoolctl": "3.6.0",
+    "matplotlib": "3.10.8",
+    "reportlab": "4.4.9",
+    "pillow": "13.0.0"
+  },
+  "execution_design": {
+    "baseline_cells": 20,
+    "null_replicates_attempted": 199,
+    "temporal_replicates_attempted": 6,
+    "dropout_replicates_attempted": 20,
+    "fixed_cell_attempts": 2270,
+    "threadpool_limit": 1,
+    "original_runner_executed": false
+  },
+  "input_sha256": {
+    "data.csv": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+    "pr20_guide.html": "0a5f59babbded2065054f12497654b7baf73863f274df0a59dd84e646913aa61",
+    "pr20_manifest.json": "03d62461a844f6c8654686f7e3a35224ac7d3c0e89370f935404f52c4cb937e7",
+    "pr20_protocol.md": "e47417755cb2359fbb6d302f3b5772f9574e1e314901bed2601c3c72b7397904",
+    "pr20_run.py": "654a770ec51df2f76dff70cce1b4ff1138d6c77b9e1c4955a8e2a9001a2b85df",
+    "run.py": "8dadb05dafbc2fd4a2ebdcc47270af9d2cde2e94b3ab1d5d17ebed2a34cd174e"
+  },
+  "code_sha256": {
+    "DECISION.json": "3c4dc4e8fd9252cbcd764a9858b8aec06c141beee9adfb8293ef963cdba0613f",
+    "PROTOCOL_CORES.md": "b9b39ac393cda6669fe1ce90ddaf3425d3785bf0d0164d03930527923b686087",
+    "README.md": "6843f8959719864a051942c9240804324b6a9f4a8049f9a2baea1325558c3eb7",
+    "build_private.py": "9f32cd3fcfc5c6a8d4b4c5fa21fc832dace9656059d09e863f3dd007df32c0a3",
+    "requirements.txt": "4bb32f5dfbc60fdf321406551487a445c83da97c2cee9e5fbfb4e974d2314c4c",
+    "run_study.py": "454fbc190d2639d7f60aa0ae090dc9cbf5a25d264334cce54030ab646d9c94ac",
+    "test_study.py": "e9ce503d5cbffb4066fe638a2c6db18b289d7b0b9d75297df77236d931d4a464"
+  },
+  "private_artifact_sha256": {
+    "Bob-Ross-BR09-estudio-privado.html": "91fd4e5e1312b19232f18ef3029a393ef2c6bde56ae4d82846353772f7711013",
+    "Bob-Ross-BR09-estudio-privado.pdf": "1c94ebfafd92a7c71943b90f9b582f779fd75cdfd045929e345830cc413d3157",
+    "Bob-Ross-BR09-evidencia-privada.json": "dfb6f43cdba58da2543da07896c8b2ca6e224a11ebdb58d2059076d560dc3e8b"
+  },
+  "qa": {
+    "study_unit_tests": 7,
+    "status": "PASS_WITH_FROZEN_REAL_INPUTS",
+    "result_integrity": "PASS",
+    "pdf_poppler_visual_review": "PASS_7_PAGES",
+    "html_semantic_structure": "PASS",
+    "html_browser_qa": "NOT_EXECUTED_CHROMIUM_UNAVAILABLE",
+    "global_scientific_review": "PENDING",
+    "quantitative_results_in_repo": false
+  }
+}

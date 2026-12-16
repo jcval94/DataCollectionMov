@@ -1,0 +1,45 @@
+{
+  "schema": "adl-cluster-method-catalog-1.0",
+  "methods": [
+    {
+      "id": "kmedoids",
+      "name": "K-medoids",
+      "status": "O1_ARCHIVED",
+      "representation": "12 familias binarias; GUEST=0; incluye tres filas de ceros",
+      "metric": "Jaccard",
+      "parameters": "k=2…6 archivadas; pertenencia por ID disponible solo para k=4",
+      "comparison": "Silhouette dentro del mismo espacio Jaccard; tamaños, representación y estabilidad son preguntas distintas.",
+      "artifact": "research/results/o1_results.json#/BR-09"
+    },
+    {
+      "id": "hierarchical",
+      "name": "Agrupamiento jerárquico",
+      "status": "PLAN_ONLY",
+      "representation": "12 familias y sensibilidad de representación, universo y ceros acordados previamente",
+      "metric": "Distancia Jaccard, enlaces promedio/completo propuestos",
+      "parameters": "Definir cortes de dendrograma y reglas de empate antes de ejecutar",
+      "comparison": "Comparar sobre mismos IDs; silhouette en espacio común y matriz de coasignación; no comparar geometrías distintas.",
+      "artifact": null
+    },
+    {
+      "id": "bernoulli",
+      "name": "Clases latentes Bernoulli",
+      "status": "PLAN_ONLY",
+      "representation": "Indicadores binarios no redundantes; declarar dependencias de la ontología",
+      "metric": "Verosimilitud Bernoulli y asignación/probabilidad posterior",
+      "parameters": "Número de clases, inicializaciones, regularización y criterio OOS pendientes de aprobación",
+      "comparison": "Evaluar log-verosimilitud fuera de muestra y estabilidad; explicitar incertidumbre de pertenencia; no equiparar log-score a silhouette.",
+      "artifact": null
+    },
+    {
+      "id": "density",
+      "name": "Agrupamiento por densidad",
+      "status": "PLAN_ONLY",
+      "representation": "Misma población y matriz de distancias preespecificadas",
+      "metric": "DBSCAN sobre Jaccard propuesto",
+      "parameters": "eps y min_samples pendientes; reportar ruido, cobertura y n efectivo",
+      "comparison": "ARI/coasignación sobre IDs comunes con política explícita de ruido; no ocultar no asignados ni seleccionar por una métrica favorable.",
+      "artifact": null
+    }
+  ]
+}

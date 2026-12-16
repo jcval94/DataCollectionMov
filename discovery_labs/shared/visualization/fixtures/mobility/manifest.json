@@ -1,0 +1,55 @@
+{
+  "episode_id": "fixture-mobility",
+  "module_id": "shared-visualization-mobility",
+  "source_commit": "ed37bcbda1b8d98003fb0b9c4f5488b35e9cb9e9",
+  "status": "DRAFT",
+  "charts": [
+    {
+      "chart_id": "mobility-od",
+      "title": "Matriz origen–destino (fixture)",
+      "question_id": "fixture-M1",
+      "type": "heatmap",
+      "chart_path": "index.html#mobility-od",
+      "data_source": "data.json",
+      "dataset_hash": "afdc3d6b48e837042215525e814e88f3322eee92c84845bec45b2af4c316f120",
+      "evidence_ref": "data.json#mobility-od",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "60 viajes ficticios",
+      "n": 60,
+      "denominator": "60 viajes con origen y destino, matriz precalculada",
+      "unit": "lift (razón)",
+      "baseline": "Lift neutro = 1; 0 es un valor observado",
+      "uncertainty": "Sin inferencia; datos sintéticos.",
+      "alt_text": "Matriz de lift ficticio centrada en uno; 0 es un valor, el guion representa ausencia de dato.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    },
+    {
+      "chart_id": "mobility-scatter",
+      "title": "Tiempo y viajes por zona (fixture)",
+      "question_id": "fixture-M2",
+      "type": "scatter",
+      "chart_path": "index.html#mobility-scatter",
+      "data_source": "data.json",
+      "dataset_hash": "afdc3d6b48e837042215525e814e88f3322eee92c84845bec45b2af4c316f120",
+      "evidence_ref": "data.json#mobility-scatter",
+      "code_ref": "repo:discovery_labs/shared/visualization/build_fixtures.py",
+      "population": "12 zonas ficticias",
+      "n": 12,
+      "denominator": "12 zonas; cuatro registros de presentación",
+      "unit": "minutos y viajes agregados",
+      "baseline": "Sin referencia numérica; ejes absolutos",
+      "uncertainty": "Sin inferencia ni causalidad; datos sintéticos.",
+      "alt_text": "Puntos ficticios de duración y viajes; un registro no tiene duración y permanece en la tabla.",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    }
+  ],
+  "limitations": [
+    "FIXTURE SINTÉTICO: no es evidencia ni resultado de AI Discovery Labs.",
+    "source_commit identifica la revisión del contrato previa a la implementación.",
+    "QA automatizado separado; los indicadores de revisión humana siguen en false."
+  ]
+}

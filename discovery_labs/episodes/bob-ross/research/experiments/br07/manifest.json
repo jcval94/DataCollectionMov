@@ -1,0 +1,77 @@
+{
+  "question_id": "BR-07",
+  "status": "O1_EXPLORATORY_DRAFT",
+  "base_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "raw_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "gates": {
+    "HF02": "PENDING",
+    "O2": "BLOCKED_PENDING_HF02",
+    "O3": "CONDITIONAL",
+    "audiovisual": "BLOCKED"
+  },
+  "inputs": {
+    "data/elements-by-episode.csv": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+    "research/results/associations.csv": "85301a296801438790eff346aa2f52a29e7e48cc4135485a423559181a1cb2bb",
+    "research/results/o1_results.json": "a5ebf37ac6559c6eadc6a406a793b697f9fa687cc32b4597c13c71e26210a168",
+    "research/visualization/associations/data/associations.json": "3d23fc93fb42b6b7076b89ef8d5e48605543558a8b292d817a15a6ed80f450c9",
+    "research/visualization/atlas/data/atlas.json": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466",
+    "research/execution_registry.json": "d0bfbee7267d1f3e384bd87ccf4dde7b33e4bfa9f85327a5a8d91231a2bf5615",
+    "human_feedback/HF-02/v02/checkpoint.json": "203bcdb9d3425656e2bc2e573ce421f6e1331364f0ef1a4c28b657f7d8d33894",
+    "DICCIONARIO.md": "4a59b42a456064251af78de72cdeed8fa86df529511d6fad3d04ba6d50279fa6",
+    "data/manifest.json": "417dfff5d07ffef8615cdd4ad1712e7ecf17ecc2bfbdae6ef9d142d617378a7a",
+    "research/results/run_manifest.json": "5980f481d367a45105afd7b7978be7a7745e2ac5eb1214f13b2468dac1c37b92"
+  },
+  "code": {
+    "analyze.py": "b505f22689488700d0a5d959f405d33d8169d0cd670800df4adce46bff18b944",
+    "render.py": "b6d0e3957af5cff6839d33933b260fd8139f01e82c78e3108a2b12e5b0bdebc4",
+    "PROTOCOL.md": "60b10164cb5df82f731217185bbd80d01ec953f9117d6cf905bd5dc08005d3e3",
+    "pr20_audit_input.json": "b36fff94c8e8f5a5ec98514d449202e5ac93e3ed13f2e274c0a1566fd669f491"
+  },
+  "outputs": {
+    "pairs.csv": "3f99a240ce21db4fedd3b313cf7b76291886b4d20087bae788e566e8c4b67081",
+    "seasons.csv": "2bb19caff2f2baf1574ad10c63533f53021b4aa544cdd0e92ec76dd2ed51da0a",
+    "cases.csv": "aa9dfdb141bc1c2a57ccb977a330b26264ab7108a45a5413396f4fe3b09fc6f1",
+    "ontology.csv": "0bff6e3ff948832183c7977bac138cf9acf54952e07e1cfa4681e3d8cb972152",
+    "triples.csv": "5ad71ec11ff74ca16982b5b9fd2fb9986071d2eb86210acc0d04172433f54df4",
+    "audit_report.json": "c900b23160db9c1c9e6aa9c173660252e042f2ae66439afcc678f92a6f87aaba",
+    "index.html": "0cd2dfd14ec53d6654c126ef2e507e7f31d616dffc0ab36db13938202cfba80d"
+  },
+  "charts": [
+    {
+      "chart_id": "BR07-COMPARE",
+      "question_id": "BR-07",
+      "population": "381 GUEST=0",
+      "unit": "episodio",
+      "data_ref": "pairs.csv",
+      "code_ref": "render.py",
+      "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+      "uncertainty": "Archived q/p; CABIN-WINTER historical block-bootstrap IC",
+      "rights": "dataset CC BY 4.0 only",
+      "description": "Observed vs global and stratified expected"
+    },
+    {
+      "chart_id": "BR07-SEASON-CONTRIB",
+      "question_id": "BR-07",
+      "population": "381 GUEST=0",
+      "unit": "episodio",
+      "data_ref": "seasons.csv",
+      "code_ref": "render.py",
+      "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+      "uncertainty": "Descriptive only; no seasonal inference",
+      "rights": "dataset CC BY 4.0 only",
+      "description": "31 season contributions, signs and noninformative cells"
+    },
+    {
+      "chart_id": "BR07-PR20-AUDIT",
+      "question_id": "BR-07",
+      "population": "381 GUEST=0",
+      "unit": "episodio",
+      "data_ref": "audit_report.json",
+      "code_ref": "render.py",
+      "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+      "uncertainty": "Draft PR20 only, 399 season resamples; not promoted",
+      "rights": "dataset CC BY 4.0 only",
+      "description": "Draft estimate and interval"
+    }
+  ]
+}

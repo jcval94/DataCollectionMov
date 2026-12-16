@@ -1,0 +1,30 @@
+{
+  "episode_id": "bob-ross",
+  "module_id": "br15",
+  "question_id": "BR-15",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "status": "BLOCKED",
+  "scientific_execution": "NOT_EXECUTED",
+  "imdb_data_acquired": false,
+  "rating_coverage": null,
+  "ratings_observed": null,
+  "o1_approval": "PENDING",
+  "hf02": "PENDING",
+  "publication": "NOT_AUTHORIZED",
+  "source": "The existing run.py loader and pinned CSV; official IMDb documentation only",
+  "charts": [],
+  "planned_charts": [
+    "ross-rating-motifs: coverage and votes",
+    "ross-rating-motifs: adjusted effect forest plot",
+    "ross-rating-motifs: observed vs OOF and residuals",
+    "ross-rating-motifs: baseline/model error and paired uncertainty",
+    "ross-rating-motifs: coefficients and holdout permutation importance"
+  ],
+  "design_artifact": "report.html",
+  "limitations": [
+    "No compatible rights reference for intended ADL use; no permitted snapshot.",
+    "No verified complete crosswalk, number of votes or rating coverage.",
+    "No scientific O1 execution or result approval; no O2/O3.",
+    "No measured IMDb figures; diagram uses only verified Ross catalogue counts."
+  ]
+}

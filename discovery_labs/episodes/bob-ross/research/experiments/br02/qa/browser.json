@@ -1,0 +1,136 @@
+{
+  "browser": "141.0.7390.37",
+  "scope": "BR-02 render plus atlas link/selection roundtrip, not entire atlas QA",
+  "results": [
+    {
+      "width": 360,
+      "cards": 23,
+      "category_counts": {
+        "1": 8,
+        "2": 12,
+        "3": 3
+      },
+      "no_horizontal_overflow": true,
+      "scroll_width": 360,
+      "keyboard_navigation_and_toggle": true,
+      "toggle": "tap",
+      "exact_downloads": [
+        "coverage.csv",
+        "candidates.json"
+      ],
+      "local_links_verified": true,
+      "atlas_ids_reload_return": [
+        "S01E02",
+        "S24E03",
+        "S31E06"
+      ],
+      "external_requests": [],
+      "page_errors": [],
+      "http_errors": []
+    },
+    {
+      "width": 390,
+      "cards": 23,
+      "category_counts": {
+        "1": 8,
+        "2": 12,
+        "3": 3
+      },
+      "no_horizontal_overflow": true,
+      "scroll_width": 390,
+      "keyboard_navigation_and_toggle": true,
+      "toggle": "tap",
+      "exact_downloads": [
+        "coverage.csv",
+        "candidates.json"
+      ],
+      "local_links_verified": true,
+      "atlas_ids_reload_return": [
+        "S01E02",
+        "S24E03",
+        "S31E06"
+      ],
+      "external_requests": [],
+      "page_errors": [],
+      "http_errors": []
+    },
+    {
+      "width": 768,
+      "cards": 23,
+      "category_counts": {
+        "1": 8,
+        "2": 12,
+        "3": 3
+      },
+      "no_horizontal_overflow": true,
+      "scroll_width": 768,
+      "keyboard_navigation_and_toggle": true,
+      "toggle": "click",
+      "exact_downloads": [
+        "coverage.csv",
+        "candidates.json"
+      ],
+      "local_links_verified": true,
+      "atlas_ids_reload_return": [
+        "S01E02",
+        "S24E03",
+        "S31E06"
+      ],
+      "external_requests": [],
+      "page_errors": [],
+      "http_errors": []
+    },
+    {
+      "width": 1280,
+      "cards": 23,
+      "category_counts": {
+        "1": 8,
+        "2": 12,
+        "3": 3
+      },
+      "no_horizontal_overflow": true,
+      "scroll_width": 1280,
+      "keyboard_navigation_and_toggle": true,
+      "toggle": "click",
+      "exact_downloads": [
+        "coverage.csv",
+        "candidates.json"
+      ],
+      "local_links_verified": true,
+      "atlas_ids_reload_return": [
+        "S01E02",
+        "S24E03",
+        "S31E06"
+      ],
+      "external_requests": [],
+      "page_errors": [],
+      "http_errors": []
+    },
+    {
+      "width": 1440,
+      "cards": 23,
+      "category_counts": {
+        "1": 8,
+        "2": 12,
+        "3": 3
+      },
+      "no_horizontal_overflow": true,
+      "scroll_width": 1440,
+      "keyboard_navigation_and_toggle": true,
+      "toggle": "click",
+      "exact_downloads": [
+        "coverage.csv",
+        "candidates.json"
+      ],
+      "local_links_verified": true,
+      "atlas_ids_reload_return": [
+        "S01E02",
+        "S24E03",
+        "S31E06"
+      ],
+      "external_requests": [],
+      "page_errors": [],
+      "http_errors": []
+    }
+  ]
+}

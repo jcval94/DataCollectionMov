@@ -12,6 +12,8 @@ No editar fuera de esta ruta sin aprobación.
 
 ## Motor compartido (no duplicar)
 - discovery_labs/shared/skills/question-forge/SKILL.md
+- discovery_labs/shared/skills/scientific-visual-storytelling/SKILL.md
+- discovery_labs/shared/templates/VISUAL_DESIGN_TEMPLATE.md
 - discovery_labs/shared/model_catalog/MODEL_SET.md
 - discovery_labs/shared/templates/ENTRY_PACK_TEMPLATE.md
 - discovery_labs/shared/validators/validate_entry_pack.py

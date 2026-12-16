@@ -1,0 +1,35 @@
+name: Ross BR-15 TVmaze source audit
+on:
+  pull_request:
+    paths:
+      - 'discovery_labs/episodes/bob-ross/research/experiments/br15/alternatives/**'
+      - '.github/workflows/ross-br15-tvmaze-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: discovery_labs/episodes/bob-ross/research/experiments/br15/alternatives
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test data gate
+        run: python -m unittest -v test_tvmaze
+      - name: Audit permitted endpoints only
+        run: |
+          python audit_tvmaze.py --fetch --output "$RUNNER_TEMP/ross-tvmaze"
+          python build_coverage.py --audit "$RUNNER_TEMP/ross-tvmaze/actual_audit.json" --output "$RUNNER_TEMP/ross-tvmaze/coverage.svg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ross-br15-tvmaze-metadata-coverage
+          path: |
+            ${{ runner.temp }}/ross-tvmaze/actual_audit.json
+            ${{ runner.temp }}/ross-tvmaze/coverage.svg
+          retention-days: 14
+          if-no-files-found: error

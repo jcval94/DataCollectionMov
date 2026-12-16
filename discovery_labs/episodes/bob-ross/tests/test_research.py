@@ -83,7 +83,7 @@ class AuditTests(unittest.TestCase):
     def test_progressive_publication_requires_measured_parent(self):
         bank=json.loads((ROOT/'entry_pack/questions_master.json').read_text())['questions']
         page=(ROOT/'research_guide.html').read_text()
-        self.assertEqual(page.count('class="story-arc"'),14)
+        self.assertEqual(page.count('class="story-arc"'),len(bank))
         for q in bank:
             if q['id']!='BR-09':self.assertNotIn(q['o2'],page)
             self.assertNotIn(q['o3'],page)
@@ -136,7 +136,7 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(registry['executions']['BR-09']['o2_publication_status'],'WITHHELD_PENDING_HF02')
         page=(ROOT/'research_guide.html').read_text()
         self.assertNotIn('O2 activada y medida',page)
-        self.assertLess(page.index('id="resumen"'),page.index('<img'))
+        self.assertLess(page.index('id="resumen"'),page.index('<figure'))
 
 
 if __name__=='__main__':unittest.main()

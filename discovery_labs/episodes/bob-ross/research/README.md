@@ -1,5 +1,9 @@
 # Bob Ross · investigación científica ejecutable · 19-11-2026
 
+> **Metodologías propuestas BR-15–17:** [protocolos detallados](PROTOCOL_BR15_BR17.md) (recepción IMDb con regresión supervisada, paisaje típico, cuadros hermanos). Solo diseño, sin resultados nuevos ni modificación de gates.
+
+> **Propuesta V5 (28-11-2026):** [guía integrada](../research_guide.html) · [integración y QA](visualization/integration/README.md) · [HF v02](../human_feedback/README.md). DRAFT/PENDING, sin nuevas ejecuciones ni promoción O2. Historia y resultados previos conservados.
+
 > **Orientación editorial del 25-11-2026:** [contexto histórico de apertura y fuentes](CONTEXT_BRIEF.md) · [decisiones de cierre, profundización y pregunta geográfica](REFOCUS_2026-11-25.md). La guía incorpora la nueva apertura; los resultados de este informe se conservan como evidencia de la ejecución del 19-11, sin atribuirles nuevas pruebas ni aprobaciones.
 
 Se auditó el snapshot, se conciliaron los tres DR y sus diez H con las 14 BR existentes, se ejecutaron tres O1 exploratorias y se activó/respondió únicamente BR-09-O2 tras DR-05a. No se inició audiovisual ni se aprobó la investigación.
