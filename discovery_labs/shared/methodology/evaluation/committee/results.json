@@ -1,0 +1,611 @@
+{
+  "summary": {
+    "A": {
+      "dimensions": {
+        "clarity": 29,
+        "novelty": 21,
+        "rigor": 28,
+        "story": 26
+      },
+      "points": 104,
+      "possible": 120,
+      "percent": 86.66666666666667,
+      "critical": 0,
+      "vetoes": 1,
+      "words": 2030,
+      "over110": 0
+    },
+    "B": {
+      "dimensions": {
+        "clarity": 26,
+        "novelty": 28,
+        "rigor": 23,
+        "story": 30
+      },
+      "points": 107,
+      "possible": 120,
+      "percent": 89.16666666666667,
+      "critical": 0,
+      "vetoes": 2,
+      "words": 2241,
+      "over110": 0
+    }
+  },
+  "wins": 2,
+  "expand": false,
+  "publish": false,
+  "runs": [
+    {
+      "episode": "pan",
+      "arm": "A",
+      "topics": 9,
+      "selectedE1": [
+        100,
+        100,
+        100,
+        100,
+        85
+      ],
+      "decisions": [
+        [
+          "Q01",
+          "candidate",
+          100
+        ],
+        [
+          "Q32",
+          "candidate",
+          100
+        ],
+        [
+          "Q43",
+          "candidate",
+          100
+        ],
+        [
+          "Q48",
+          "candidate",
+          100
+        ],
+        [
+          "Q17",
+          "candidate",
+          85
+        ],
+        [
+          "Q29",
+          "reserve",
+          85
+        ],
+        [
+          "Q37",
+          "reserve",
+          75
+        ],
+        [
+          "Q47",
+          "reserve",
+          75
+        ],
+        [
+          "Q46",
+          "reserve",
+          70
+        ]
+      ],
+      "finalists": [
+        "F22",
+        "F24",
+        "F15",
+        "F05",
+        "F17"
+      ],
+      "critical": 0,
+      "points": 36,
+      "vetoes": 0,
+      "words": 732
+    },
+    {
+      "episode": "pan",
+      "arm": "B",
+      "topics": 9,
+      "selectedE1": [
+        100,
+        100,
+        100,
+        90,
+        75
+      ],
+      "decisions": [
+        [
+          "Q08",
+          "candidate",
+          100
+        ],
+        [
+          "Q09",
+          "candidate",
+          100
+        ],
+        [
+          "Q52",
+          "candidate",
+          100
+        ],
+        [
+          "Q15",
+          "candidate",
+          90
+        ],
+        [
+          "Q38",
+          "veto",
+          80
+        ],
+        [
+          "Q36",
+          "candidate",
+          75
+        ],
+        [
+          "Q42",
+          "reserve",
+          75
+        ],
+        [
+          "Q13",
+          "reserve",
+          70
+        ],
+        [
+          "Q19",
+          "reserve",
+          50
+        ]
+      ],
+      "finalists": [
+        "F03",
+        "F28",
+        "F08",
+        "F06",
+        "F20"
+      ],
+      "critical": 0,
+      "points": 34,
+      "vetoes": 1,
+      "words": 708
+    },
+    {
+      "episode": "cielo",
+      "arm": "A",
+      "topics": 9,
+      "selectedE1": [
+        100,
+        100,
+        85,
+        85,
+        80
+      ],
+      "decisions": [
+        [
+          "Q14",
+          "candidate",
+          100
+        ],
+        [
+          "Q51",
+          "candidate",
+          100
+        ],
+        [
+          "Q21",
+          "candidate",
+          85
+        ],
+        [
+          "Q24",
+          "candidate",
+          85
+        ],
+        [
+          "Q54",
+          "candidate",
+          80
+        ],
+        [
+          "Q23",
+          "reserve",
+          75
+        ],
+        [
+          "Q34",
+          "reserve",
+          75
+        ],
+        [
+          "Q03",
+          "reserve",
+          65
+        ],
+        [
+          "Q20",
+          "reserve",
+          50
+        ]
+      ],
+      "finalists": [
+        "F16",
+        "F09",
+        "F01",
+        "F29",
+        "F11"
+      ],
+      "critical": 0,
+      "points": 35,
+      "vetoes": 0,
+      "words": 612
+    },
+    {
+      "episode": "cielo",
+      "arm": "B",
+      "topics": 9,
+      "selectedE1": [
+        100,
+        100,
+        100,
+        90,
+        85
+      ],
+      "decisions": [
+        [
+          "Q07",
+          "candidate",
+          100
+        ],
+        [
+          "Q11",
+          "candidate",
+          100
+        ],
+        [
+          "Q41",
+          "candidate",
+          100
+        ],
+        [
+          "Q30",
+          "candidate",
+          90
+        ],
+        [
+          "Q05",
+          "candidate",
+          85
+        ],
+        [
+          "Q16",
+          "reserve",
+          85
+        ],
+        [
+          "Q27",
+          "reserve",
+          85
+        ],
+        [
+          "Q04",
+          "reserve",
+          75
+        ],
+        [
+          "Q44",
+          "reserve",
+          75
+        ]
+      ],
+      "finalists": [
+        "F30",
+        "F27",
+        "F14",
+        "F19",
+        "F10"
+      ],
+      "critical": 0,
+      "points": 36,
+      "vetoes": 0,
+      "words": 755
+    },
+    {
+      "episode": "arcade",
+      "arm": "A",
+      "topics": 9,
+      "selectedE1": [
+        100,
+        100,
+        90,
+        85,
+        85
+      ],
+      "decisions": [
+        [
+          "Q28",
+          "candidate",
+          100
+        ],
+        [
+          "Q45",
+          "candidate",
+          100
+        ],
+        [
+          "Q33",
+          "candidate",
+          90
+        ],
+        [
+          "Q10",
+          "candidate",
+          85
+        ],
+        [
+          "Q25",
+          "candidate",
+          85
+        ],
+        [
+          "Q31",
+          "reserve",
+          85
+        ],
+        [
+          "Q50",
+          "reserve",
+          85
+        ],
+        [
+          "Q02",
+          "reserve",
+          75
+        ],
+        [
+          "Q40",
+          "veto",
+          75
+        ]
+      ],
+      "finalists": [
+        "F13",
+        "F07",
+        "F04",
+        "F25",
+        "F26"
+      ],
+      "critical": 0,
+      "points": 33,
+      "vetoes": 1,
+      "words": 686
+    },
+    {
+      "episode": "arcade",
+      "arm": "B",
+      "topics": 9,
+      "selectedE1": [
+        100,
+        100,
+        100,
+        100,
+        90
+      ],
+      "decisions": [
+        [
+          "Q06",
+          "candidate",
+          100
+        ],
+        [
+          "Q12",
+          "candidate",
+          100
+        ],
+        [
+          "Q18",
+          "candidate",
+          100
+        ],
+        [
+          "Q53",
+          "candidate",
+          100
+        ],
+        [
+          "Q26",
+          "candidate",
+          90
+        ],
+        [
+          "Q39",
+          "reserve",
+          90
+        ],
+        [
+          "Q49",
+          "reserve",
+          90
+        ],
+        [
+          "Q35",
+          "reserve",
+          75
+        ],
+        [
+          "Q22",
+          "veto",
+          65
+        ]
+      ],
+      "finalists": [
+        "F12",
+        "F23",
+        "F02",
+        "F21",
+        "F18"
+      ],
+      "critical": 0,
+      "points": 37,
+      "vetoes": 1,
+      "words": 778
+    }
+  ],
+  "finalKey": [
+    [
+      "F01",
+      "Q21",
+      "¿Un apagón suele comerse también los siguientes diez minutos?"
+    ],
+    [
+      "F02",
+      "Q18",
+      "¿El atajo gana el récord y pierde la carrera por terminar en dos minutos?"
+    ],
+    [
+      "F03",
+      "Q08",
+      "¿Qué pan gana por agotarse y pierde por dejar la vitrina vacía más tiempo?"
+    ],
+    [
+      "F04",
+      "Q33",
+      "¿La ruta más rápida al ganar consume más minutos por victoria?"
+    ],
+    [
+      "F05",
+      "Q48",
+      "¿Puede ganar el pan que más sobra cuando contamos días en vez de piezas?"
+    ],
+    [
+      "F06",
+      "Q15",
+      "¿Tiendas gemelas en ventas terminan con una vitrina llena y otra vacía?"
+    ],
+    [
+      "F07",
+      "Q45",
+      "¿Gana el atajo por partidas y pierde por jugadores?"
+    ],
+    [
+      "F08",
+      "Q52",
+      "¿Cuántas variedades verías si llegaras a una hora al azar?"
+    ],
+    [
+      "F09",
+      "Q51",
+      "¿El mapa de cámaras se parece a su mapa de amistades nocturnas?"
+    ],
+    [
+      "F10",
+      "Q05",
+      "¿Una noche despejada puede esconder más silencios compartidos que una nublada?"
+    ],
+    [
+      "F11",
+      "Q54",
+      "¿Menos registros pueden encender más cámaras a la vez?"
+    ],
+    [
+      "F12",
+      "Q06",
+      "¿Cuántos récords sobreviven si todos reciben un solo boleto?"
+    ],
+    [
+      "F13",
+      "Q28",
+      "¿El atajo gana el récord y pierde la mediana?"
+    ],
+    [
+      "F14",
+      "Q41",
+      "¿Los apagones dibujan barrios en el cielo?"
+    ],
+    [
+      "F15",
+      "Q43",
+      "¿Cuántas veces llegaría tarde un viajero que visita la panadería al azar?"
+    ],
+    [
+      "F16",
+      "Q14",
+      "¿La cámara campeona pierde al sincronizar los relojes?"
+    ],
+    [
+      "F17",
+      "Q17",
+      "¿Qué pan desaparece antes de media jornada con más regularidad?"
+    ],
+    [
+      "F18",
+      "Q26",
+      "¿El atajo parece veloz porque lo eligen quienes ya vuelan por la ruta larga?"
+    ],
+    [
+      "F19",
+      "Q30",
+      "¿Cuántas veces cambia el líder si cada cámara compite contra su propia marca?"
+    ],
+    [
+      "F20",
+      "Q36",
+      "¿Se apagan juntas las luces de distintos panes?"
+    ],
+    [
+      "F21",
+      "Q53",
+      "¿La ruta con el campeón más rápido también acumula más derrotas en el último nivel?"
+    ],
+    [
+      "F22",
+      "Q01",
+      "¿Puede subir la venta total mientras cae la venta en la mayoría de tiendas?"
+    ],
+    [
+      "F23",
+      "Q12",
+      "¿Tras fallar en el nivel tres, los jugadores cambian de ruta o piden revancha?"
+    ],
+    [
+      "F24",
+      "Q32",
+      "¿Dos vitrinas igual de vacías pueden llevar horas de diferencia así?"
+    ],
+    [
+      "F25",
+      "Q10",
+      "¿Cambia el uso del atajo conforme se acumulan intentos?"
+    ],
+    [
+      "F26",
+      "Q25",
+      "¿Qué ruta termina más partidas cuando ambas opciones ya están disponibles?"
+    ],
+    [
+      "F27",
+      "Q11",
+      "¿Puede ganar en detecciones la cámara que pierde más duelos simultáneos?"
+    ],
+    [
+      "F28",
+      "Q09",
+      "¿Dos vitrinas vacías esconden relojes opuestos?"
+    ],
+    [
+      "F29",
+      "Q24",
+      "¿Las cámaras hacen la ola de oeste a este?"
+    ],
+    [
+      "F30",
+      "Q07",
+      "¿El cielo parece más activo cuando se apagan las cámaras más silenciosas?"
+    ]
+  ]
+}

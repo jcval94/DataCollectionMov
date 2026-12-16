@@ -1,0 +1,272 @@
+[
+ [
+  "F01",
+  2,
+  1,
+  2,
+  1,
+  false,
+  "La sucesora intranocturna delimita bien el apagón y permite verificar su persistencia."
+ ],
+ [
+  "F02",
+  2,
+  2,
+  1,
+  2,
+  false,
+  "La prueba por jugador dual contrasta otra población y ponderación que la tasa por intento."
+ ],
+ [
+  "F03",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "Los dos denominadores separan frecuencia de agotamiento y tiempo sin oferta."
+ ],
+ [
+  "F04",
+  2,
+  2,
+  1,
+  2,
+  false,
+  "La permutación excluye a quienes nunca ganaron en una ruta aunque aportan minutos al cociente."
+ ],
+ [
+  "F05",
+  2,
+  1,
+  2,
+  2,
+  false,
+  "La comparación entre días y piezas tiene validación temporal y conserva los rangos conjuntos."
+ ],
+ [
+  "F06",
+  1,
+  2,
+  1,
+  2,
+  false,
+  "Cualquier sobrante cuenta como vitrina llena y exagera la discordancia."
+ ],
+ [
+  "F07",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "Mantener los mismos jugadores en ambos cálculos aísla el efecto del volumen de intentos."
+ ],
+ [
+  "F08",
+  1,
+  2,
+  1,
+  2,
+  false,
+  "El minuto relativo permite simular visitas pero mañana y tarde requieren definir tramos relativos al abrir."
+ ],
+ [
+  "F09",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "El contraste espacial se separa del agrupamiento y evita atribuir identidad a las señales."
+ ],
+ [
+  "F10",
+  2,
+  1,
+  2,
+  2,
+  false,
+  "La actividad plena distingue silencios de desconexiones y los umbrales permiten contrastar extremos."
+ ],
+ [
+  "F11",
+  1,
+  2,
+  1,
+  2,
+  false,
+  "Los horarios comunes por pareja pueden variar y no producir un único orden de noches para Kendall."
+ ],
+ [
+  "F12",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "El sorteo conserva los fallos y traduce la desigualdad de oportunidades en permanencia en el podio."
+ ],
+ [
+  "F13",
+  2,
+  1,
+  2,
+  2,
+  false,
+  "Igualar victorias protege la comparación de mínimos frente a tamaños de muestra distintos."
+ ],
+ [
+  "F14",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "El intercambio de ubicaciones permite contrastar proximidad conservando coincidencias de apagones."
+ ],
+ [
+  "F15",
+  2,
+  1,
+  2,
+  2,
+  false,
+  "La fracción exacta comprueba la simulación de llegadas sin atribuir demanda real."
+ ],
+ [
+  "F16",
+  2,
+  1,
+  2,
+  2,
+  false,
+  "Elegir finalistas antes de validar permite evaluar el liderazgo con exposición común."
+ ],
+ [
+  "F17",
+  2,
+  1,
+  2,
+  1,
+  false,
+  "La media jornada normaliza horarios y la segunda muestra comprueba la ventaja del líder."
+ ],
+ [
+  "F18",
+  1,
+  2,
+  1,
+  2,
+  false,
+  "La comparación interna entre ganadores duales no mide directamente quién elige el atajo según velocidad previa."
+ ],
+ [
+  "F19",
+  2,
+  2,
+  1,
+  2,
+  false,
+  "La mayoría por noche puede diferir de la mayoría por ventana cuando se excluyen empates."
+ ],
+ [
+  "F20",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "La producción conjunta delimita las parejas y la réplica anual controla hallazgos pasajeros."
+ ],
+ [
+  "F21",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "El denominador de llegadas al diez separa los fallos finales de los abandonos previos."
+ ],
+ [
+  "F22",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "Emparejar jornadas e incluir ceros permite contrastar crecimiento agregado y retrocesos locales."
+ ],
+ [
+  "F23",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "El intento consecutivo y el fallo en cuatro dan una referencia clara para el cambio de ruta."
+ ],
+ [
+  "F24",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "Fijar la mediana local antes de validar vuelve comparable el tamaño de las tandas agotadas."
+ ],
+ [
+  "F25",
+  2,
+  1,
+  2,
+  1,
+  false,
+  "Mostrar la población restante matiza la tendencia por experiencia ante retornos selectivos."
+ ],
+ [
+  "F26",
+  2,
+  0,
+  2,
+  1,
+  false,
+  "La tasa básica por ruta tiene un denominador sólido y escasa sorpresa narrativa."
+ ],
+ [
+  "F27",
+  2,
+  2,
+  1,
+  2,
+  false,
+  "La prueba de signos sobre totales nocturnos no contrasta la frecuencia de victorias por ventana."
+ ],
+ [
+  "F28",
+  1,
+  1,
+  2,
+  2,
+  false,
+  "La fracción de jornada es comparable pero falta precisar qué terciles se enfrentan."
+ ],
+ [
+  "F29",
+  2,
+  2,
+  2,
+  2,
+  false,
+  "El orden inverso ofrece un contraste visual de secuencias sin atribuir trayectorias."
+ ],
+ [
+  "F30",
+  2,
+  2,
+  1,
+  2,
+  false,
+  "El paso de actividad plena a parcial también modifica el panel sin contar como baja definida."
+ ]
+]
