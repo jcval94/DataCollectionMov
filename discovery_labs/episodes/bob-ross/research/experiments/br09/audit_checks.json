@@ -1,0 +1,15 @@
+{
+  "status": "READ_ONLY_STRUCTURAL_AUDIT_NOT_SCIENTIFIC_APPROVAL",
+  "main_base": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "draft_pr20_head": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+  "source_hash_checks": 4,
+  "manifest_entries": 43,
+  "scenario_membership_checks": 4,
+  "grid_count_checks": 92,
+  "fixed_size_checks": 20,
+  "archived_ari_checks": 40,
+  "reference_structure_checks": 10,
+  "raw_derived_files_verified": false,
+  "new_real_data_models": 0,
+  "publication": "WITHHELD_PENDING_HF02"
+}
