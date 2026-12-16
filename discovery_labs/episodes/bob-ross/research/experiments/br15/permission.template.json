@@ -1,0 +1,10 @@
+{
+  "scope": "BR-15",
+  "decision": "PENDING",
+  "reviewer": null,
+  "rights_reference": null,
+  "scientific_approval_reference": null,
+  "snapshot_date": null,
+  "permissions": {"audit_local": false, "train": false, "publish": false},
+  "files": {}
+}
