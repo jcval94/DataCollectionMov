@@ -1,28 +1,27 @@
-name: Bob Ross · exact-draft browser QA
+name: Bob Ross · integrated browser QA
 on:
   push:
     branches: [qa/ross-br07-br17-browser-2026-12-04]
-    paths: ['.github/workflows/ross-br07-br17-qa.yml']
-  pull_request:
     paths: ['.github/workflows/ross-br07-br17-qa.yml']
 permissions:
   contents: read
 jobs:
   exact-draft-browser:
     if: github.event_name == 'push' || github.head_ref == 'qa/ross-br07-br17-browser-2026-12-04'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     strategy:
       fail-fast: false
       matrix:
         include:
           - module: br07
-            sha: baad252d20630b28f2c301fd6fa248c344b96040
+            sha: 65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7
           - module: br17
-            sha: 598af40042ea4e9574f0f95f47fe1f3d54b3eaca
+            sha: 65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7
     steps:
       - uses: actions/checkout@v4
         with:
+          sparse-checkout: discovery_labs
           ref: ${{ matrix.sha }}
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -30,7 +29,7 @@ jobs:
           python-version: '3.12'
       - name: Install Chromium for Playwright
         run: |
-          python -m pip install playwright==1.55.0
+          python -m pip install playwright==1.56.0
           python -m playwright install --with-deps chromium
       - name: Test module in Chromium at 360 and 1280 px
         env:
