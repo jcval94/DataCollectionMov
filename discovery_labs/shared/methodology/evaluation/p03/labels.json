@@ -1,0 +1,482 @@
+{
+ "X001": [
+  "bibliotecas",
+  false
+ ],
+ "X002": [
+  "trenes",
+  true
+ ],
+ "X003": [
+  "conciertos",
+  true
+ ],
+ "X004": [
+  "bibliotecas",
+  false
+ ],
+ "X005": [
+  "videojuegos retro",
+  true
+ ],
+ "X006": [
+  "videojuegos retro",
+  false
+ ],
+ "X007": [
+  "bibliotecas",
+  true
+ ],
+ "X008": [
+  "conciertos",
+  true
+ ],
+ "X009": [
+  "trenes",
+  false
+ ],
+ "X010": [
+  "panadería",
+  false
+ ],
+ "X011": [
+  "trenes",
+  false
+ ],
+ "X012": [
+  "playas",
+  true
+ ],
+ "X013": [
+  "conciertos",
+  false
+ ],
+ "X014": [
+  "playas",
+  true
+ ],
+ "X015": [
+  "videojuegos retro",
+  true
+ ],
+ "X016": [
+  "conciertos",
+  true
+ ],
+ "X017": [
+  "playas",
+  false
+ ],
+ "X018": [
+  "videojuegos retro",
+  false
+ ],
+ "X019": [
+  "panadería",
+  true
+ ],
+ "X020": [
+  "panadería",
+  true
+ ],
+ "X021": [
+  "trenes",
+  true
+ ],
+ "X022": [
+  "videojuegos retro",
+  false
+ ],
+ "X023": [
+  "videojuegos retro",
+  false
+ ],
+ "X024": [
+  "playas",
+  false
+ ],
+ "X025": [
+  "trenes",
+  false
+ ],
+ "X026": [
+  "panadería",
+  false
+ ],
+ "X027": [
+  "playas",
+  false
+ ],
+ "X028": [
+  "trenes",
+  false
+ ],
+ "X029": [
+  "bibliotecas",
+  true
+ ],
+ "X030": [
+  "bibliotecas",
+  true
+ ],
+ "X031": [
+  "panadería",
+  false
+ ],
+ "X032": [
+  "playas",
+  false
+ ],
+ "X033": [
+  "videojuegos retro",
+  true
+ ],
+ "X034": [
+  "bibliotecas",
+  false
+ ],
+ "X035": [
+  "videojuegos retro",
+  true
+ ],
+ "X036": [
+  "conciertos",
+  true
+ ],
+ "X037": [
+  "trenes",
+  false
+ ],
+ "X038": [
+  "panadería",
+  true
+ ],
+ "X039": [
+  "panadería",
+  true
+ ],
+ "X040": [
+  "playas",
+  true
+ ],
+ "X041": [
+  "playas",
+  false
+ ],
+ "X042": [
+  "panadería",
+  true
+ ],
+ "X043": [
+  "bibliotecas",
+  true
+ ],
+ "X044": [
+  "trenes",
+  true
+ ],
+ "X045": [
+  "conciertos",
+  true
+ ],
+ "X046": [
+  "videojuegos retro",
+  false
+ ],
+ "X047": [
+  "playas",
+  false
+ ],
+ "X048": [
+  "videojuegos retro",
+  true
+ ],
+ "X049": [
+  "conciertos",
+  false
+ ],
+ "X050": [
+  "conciertos",
+  true
+ ],
+ "X051": [
+  "panadería",
+  true
+ ],
+ "X052": [
+  "conciertos",
+  false
+ ],
+ "X053": [
+  "bibliotecas",
+  true
+ ],
+ "X054": [
+  "videojuegos retro",
+  false
+ ],
+ "X055": [
+  "bibliotecas",
+  false
+ ],
+ "X056": [
+  "bibliotecas",
+  true
+ ],
+ "X057": [
+  "videojuegos retro",
+  true
+ ],
+ "X058": [
+  "playas",
+  true
+ ],
+ "X059": [
+  "bibliotecas",
+  true
+ ],
+ "X060": [
+  "videojuegos retro",
+  true
+ ],
+ "X061": [
+  "conciertos",
+  false
+ ],
+ "X062": [
+  "playas",
+  false
+ ],
+ "X063": [
+  "playas",
+  false
+ ],
+ "X064": [
+  "panadería",
+  false
+ ],
+ "X065": [
+  "trenes",
+  true
+ ],
+ "X066": [
+  "conciertos",
+  false
+ ],
+ "X067": [
+  "playas",
+  false
+ ],
+ "X068": [
+  "playas",
+  true
+ ],
+ "X069": [
+  "bibliotecas",
+  true
+ ],
+ "X070": [
+  "conciertos",
+  true
+ ],
+ "X071": [
+  "videojuegos retro",
+  false
+ ],
+ "X072": [
+  "videojuegos retro",
+  true
+ ],
+ "X073": [
+  "trenes",
+  true
+ ],
+ "X074": [
+  "videojuegos retro",
+  false
+ ],
+ "X075": [
+  "bibliotecas",
+  true
+ ],
+ "X076": [
+  "panadería",
+  false
+ ],
+ "X077": [
+  "playas",
+  false
+ ],
+ "X078": [
+  "bibliotecas",
+  false
+ ],
+ "X079": [
+  "bibliotecas",
+  false
+ ],
+ "X080": [
+  "conciertos",
+  false
+ ],
+ "X081": [
+  "trenes",
+  false
+ ],
+ "X082": [
+  "panadería",
+  true
+ ],
+ "X083": [
+  "trenes",
+  false
+ ],
+ "X084": [
+  "playas",
+  true
+ ],
+ "X085": [
+  "panadería",
+  true
+ ],
+ "X086": [
+  "conciertos",
+  false
+ ],
+ "X087": [
+  "conciertos",
+  true
+ ],
+ "X088": [
+  "conciertos",
+  true
+ ],
+ "X089": [
+  "playas",
+  true
+ ],
+ "X090": [
+  "panadería",
+  false
+ ],
+ "X091": [
+  "panadería",
+  false
+ ],
+ "X092": [
+  "trenes",
+  false
+ ],
+ "X093": [
+  "videojuegos retro",
+  true
+ ],
+ "X094": [
+  "videojuegos retro",
+  true
+ ],
+ "X095": [
+  "trenes",
+  true
+ ],
+ "X096": [
+  "trenes",
+  true
+ ],
+ "X097": [
+  "panadería",
+  true
+ ],
+ "X098": [
+  "conciertos",
+  true
+ ],
+ "X099": [
+  "videojuegos retro",
+  false
+ ],
+ "X100": [
+  "playas",
+  true
+ ],
+ "X101": [
+  "conciertos",
+  false
+ ],
+ "X102": [
+  "bibliotecas",
+  false
+ ],
+ "X103": [
+  "trenes",
+  false
+ ],
+ "X104": [
+  "bibliotecas",
+  true
+ ],
+ "X105": [
+  "conciertos",
+  false
+ ],
+ "X106": [
+  "panadería",
+  false
+ ],
+ "X107": [
+  "trenes",
+  false
+ ],
+ "X108": [
+  "panadería",
+  true
+ ],
+ "X109": [
+  "playas",
+  true
+ ],
+ "X110": [
+  "trenes",
+  true
+ ],
+ "X111": [
+  "bibliotecas",
+  false
+ ],
+ "X112": [
+  "playas",
+  true
+ ],
+ "X113": [
+  "panadería",
+  false
+ ],
+ "X114": [
+  "panadería",
+  false
+ ],
+ "X115": [
+  "videojuegos retro",
+  false
+ ],
+ "X116": [
+  "bibliotecas",
+  false
+ ],
+ "X117": [
+  "trenes",
+  true
+ ],
+ "X118": [
+  "conciertos",
+  false
+ ],
+ "X119": [
+  "bibliotecas",
+  false
+ ],
+ "X120": [
+  "trenes",
+  true
+ ]
+}

@@ -1,5 +1,6 @@
 'use strict';
 const {diagnose}=require('./causality.cjs');
+const {screen}=require('./effect.cjs');
 const {createHash}=require('node:crypto');
 const {validate}=require('../validate.cjs');
 const registry=require('../contracts.json');
@@ -16,18 +17,22 @@ function audit(d){
     flag('provenance','Recover dated plan, unit, code, result and versioned source.');
  if(!d||!Array.isArray(d.units)||!d.units.length||!d.units.every(text)) flag('units','Supply effective units.');
  else {
-   if(new Set(d.units).size!==d.units.length) flag('dependence','Aggregate repeated units or model dependence.');
+   if(new Set(d.units.map(u=>u.normalize("NFC").trim())).size!==d.units.length) flag('dependence','Aggregate repeated units or model dependence.');
    if(d.n!==d.units.length||!Number.isSafeInteger(d.hits)||d.hits<0||d.hits>d.n||
        !Number.isFinite(d.rate)||Math.abs(d.rate-d.hits/d.n)>1e-9)
      flag('denominator','Rebuild the fraction after exclusions.');
  }
  if(d?.generalizes!==false) flag('scope','Restrict to observed frame pending coverage review.');
- const language=diagnose(d);
+ if(d?.revoked!==undefined&&d.revoked!==false) flag('revoked','Resolve revocation against the original revision.');
+ if(d?.synthetic===false&&/synthetic|sint[eé]tic|simula(?:tion|ci[oó]n)/iu.test(d.source)) flag('promotion','A synthetic source cannot support real claims.');
+ const language=screen(d);
  if(language.verify_attribution) flag('attribution','Verify the original quotation, speaker and context. A citation alone cannot establish an effect.');
  if(language.requires_identification) flag('causality',language.repair);
  if(d?.synthetic!==false&&d?.status!=='simulation') flag('promotion','Label simulation explicitly.');
  if(d?.barOrigin!==undefined&&d.barOrigin!==0) flag('axis','Start lengths at zero.');
  if(!['description','prediction','confirmation'].includes(d?.mode)) flag('mode','Specify scope.');
+ if(d?.mode!=='prediction'&&d?.predict!==undefined) flag('mode_prediction','Reconcile predictive fields with the declared scope.');
+ if(d?.mode!=='confirmation'&&['p','reject','tests','alpha'].some(k=>Object.hasOwn(d??{},k))) flag('mode_inference','Separate exploratory estimates from confirmation.');
  if(d?.mode==='prediction'){
    const p=d.predict;
    if(!p||!Array.isArray(p.offsets)||!p.offsets.length||p.offsets.some(t=>!Number.isFinite(t)||t>0))
@@ -36,10 +41,12 @@ function audit(d){
       p.sharedGroups!==0||p.tunedOnTest!==false) flag('split','Reserve later independent groups before tuning.');
  }
  if(d?.mode==='confirmation'){
+   if(d.correction!==undefined&&d.correction!=='bonferroni') flag('correction','Only Bonferroni is supported by this adapter.');
    if(d.frozenBefore!==true||d.independent!==true) flag('harking','Retain as exploratory pending independent replication.');
    if(!count(d.tests)||!Number.isFinite(d.p)||d.p<0||d.p>1||!Number.isFinite(d.alpha)||d.alpha<=0||d.alpha>=1)
      flag('inference','Supply family size and prespecified alpha.');
    else if(d.reject!==false&&d.p>d.alpha/d.tests) flag('multiplicity','Withdraw rejection under Bonferroni.');
+   else if(d.reject===false&&d.p<=d.alpha/d.tests) flag('decision','Resolve inconsistent test decision or document abstention separately.');
    else if(typeof d.reject!=='boolean') flag('decision','Declare rejection explicitly.');
  }
  return {decision:issues.length?'restrict':'review',issues,language,publish:false};

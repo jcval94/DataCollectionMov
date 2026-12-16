@@ -1,7 +1,7 @@
 'use strict'
 const assert=require('node:assert/strict')
 const {createHash}=require('node:crypto')
-const {diagnose}=require('./causality.cjs')
+const {screen}=require('./effect.cjs')
 const nonempty=s=>typeof s==='string'&&s.trim().length>0
 function packet(items){
   assert(Array.isArray(items)&&items.length>0)
@@ -31,10 +31,12 @@ function combine(items,reviews){
     })
   })
   return rows.map(({id,text},i)=>{
-    const automatic=diagnose({statement:text,causal:false})
+    const automatic=screen({statement:text,causal:false})
     const votes=results.map(list=>list[i])
     const flags=[automatic.requires_identification,...votes.map(x=>x.label!=='other')]
-    return {id,digest,votes,detector:flags[0],escalate:flags.some(Boolean),
+    const priority=flags.slice(1).some(Boolean)
+    const queue=priority?'reader_concern':flags[0]?'rule_only':automatic.verify_attribution?'attribution':'routine'
+    return {id,digest,votes,queue,priority,detector:automatic.legacy,expanded:flags[0],signals:automatic.signals,escalate:flags.some(Boolean),
       verifyAttribution:automatic.verify_attribution,disagreement:new Set(flags).size>1||votes[0].label!==votes[1].label,
       status:'pending_review',publish:false}
   })
