@@ -1,0 +1,20 @@
+'use strict'
+const {execFileSync}=require('node:child_process')
+const assert=require('node:assert/strict')
+const invoke=(...args)=>JSON.parse(execFileSync(process.execPath,args,{cwd:__dirname,encoding:'utf8',timeout:10000}))
+const gates=invoke('gates.cjs')
+assert.deepEqual(gates,require("./gates.json"))
+assert.equal(gates.invalidationIncludingClaim,22)
+assert.equal(gates.publish,false)
+const result=invoke('run.cjs','check')
+assert.equal(result.runs.length,6)
+assert.equal(result.publish,false)
+const ids=result.runs.flatMap(r=>r.finalists)
+assert.equal(new Set(ids).size,ids.length)
+for(const r of result.runs){
+ assert.equal(r.decisions.length,9)
+ assert(r.finalists.length<=5)
+ assert.equal(r.selectedE1.length,r.finalists.length)
+ assert(r.points>=0&&r.points<=8*(r.finalists.length-r.critical))
+}
+console.log(JSON.stringify({gates,finalists:ids.length,summary:result.summary}))
