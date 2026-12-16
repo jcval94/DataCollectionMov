@@ -1,0 +1,70 @@
+{
+  "digest": "0dcd6a73caa31bada92ba112fe1bfea84dff7d9e6ea7679bce5c2c11e8a34d9d",
+  "reviewer": "audit",
+  "rows": [
+    {
+      "id": "0931e30fd41b7501",
+      "verdict": "reject",
+      "objection": "Exigir una copia y 30 aperturas por año usa el año 2 para formar los cuartiles del año 1. Tampoco se define «casi siempre».",
+      "stop": "Replantear si no se congela la cohorte con el año 1 y se separan bajas de validación.",
+      "group": "ranking-disponibilidad"
+    },
+    {
+      "id": "0d2b330cefd10aee",
+      "verdict": "keep",
+      "objection": "El denominador mide jornadas por título, no ejemplares. Las devoluciones del día no acreditan el orden de movimientos.",
+      "stop": "Suspender si el inventario no es de apertura. Sin variación, limitarse al conteo.",
+      "group": "salida-sin-stock"
+    },
+    {
+      "id": "116d3f0e45c3c611",
+      "verdict": "keep",
+      "objection": "El óptimo puede favorecer libros disponibles que nadie pide. La cobertura solo valora encontrar una portada.",
+      "stop": "Detener si no se distingue catálogo ausente de registro perdido o no se certifica el máximo.",
+      "group": "cobertura-cartel"
+    },
+    {
+      "id": "1ba250dc234b5be2",
+      "verdict": "keep",
+      "objection": "Los estratos semanales dentro de mes pueden ser casi inmóviles. Las rachas y los festivos rompen la intercambiabilidad.",
+      "stop": "Retirar la inferencia si no cambia la estadística al permutar o si persiste dependencia residual.",
+      "group": "sincronia-sedes"
+    },
+    {
+      "id": "24642107f19df746",
+      "verdict": "keep",
+      "objection": "Reordenar préstamos puede romper la secuencia del inventario. La rareza del bosque no mide por sí sola la brecha entre empatados.",
+      "stop": "Omitir el contraste con estratos invariantes o dependencia incompatible. Sin soporte del bosque, dejar los pares descriptivos.",
+      "group": "concentracion-semanal"
+    },
+    {
+      "id": "3ce700455871a3b6",
+      "verdict": "keep",
+      "objection": "La longitud del mes puede revelar la fecha. Doce rotaciones no permiten declarar significación al 5 %.",
+      "stop": "Abandonar si hay perfiles vacíos o indistinguibles. No atribuir el acierto al contenido si desaparece al igualar días.",
+      "group": "huella-mensual"
+    },
+    {
+      "id": "3f55704933310bde",
+      "verdict": "keep",
+      "objection": "Las distintas fechas de presencia cambian los pesos. Un mismo título participa en muchos pares y vuelve dependientes las inversiones.",
+      "stop": "Suspender y auditar si persiste una inversión con fechas y sedes idénticas para ambos títulos.",
+      "group": "inversion-agregada"
+    },
+    {
+      "id": "79d665c3b5a2e01e",
+      "verdict": "keep",
+      "objection": "La permanencia futura solo sirve para identificar censura después de puntuar todos los lunes elegibles. Usarla para elegir a quién puntuar sería fuga.",
+      "stop": "Detener si no se reconstruyen los cortes históricos o si se usa disponibilidad futura para puntuar.",
+      "group": "reactivacion"
+    },
+    {
+      "id": "e71a7d678ce1c5b5",
+      "verdict": "reject",
+      "objection": "Elegir una sede máxima por título admite superventas de toda la red. El contraste medio no identifica obras inadvertidas fuera de una única sede.",
+      "stop": "Reformular la pregunta o predefinir invisibilidad en el resto de la red y persistencia por título antes del contraste.",
+      "group": "singularidad-local"
+    }
+  ],
+  "commitment": "35f9dbf0b73036a5988c59276f6cc280ca963fffa00fb00afab872deb5396e5a"
+}

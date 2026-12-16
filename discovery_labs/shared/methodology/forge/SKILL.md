@@ -54,3 +54,7 @@ El motor previo (SHA256 de index.cjs 9392f412b91a2972ffcb512232dff0b7979897bc5d0
 ### Revisión de unidad antes de mostrar las tarjetas
 
 Subrayar cada sujeto de la pregunta y localizarlo en la unidad y el denominador. Una red de tramos permite modelar minutos entre puntos. Para hablar de pasajeros perjudicados se necesitarían datos adicionales sobre usuarios, aforo y uso. Un sensor no equivale a una familia. Si la pregunta cambia de población, cambiar el sujeto o detenerla y declarar la ampliación necesaria. Revisar también si el público entiende qué representa la referencia sin leer el modelo.
+
+### Comité creativo experimental
+
+Si se piden alternativas de varios agentes o una refutación independiente antes de HF-00, consultar [protocolo y CLI](committee/protocol.md). Solo ejemplos sintéticos. El coordinador convoca autores y revisores por separado. No se invocan modelos externos automáticamente. Los borradores no sustituyen el banco de preguntas.

@@ -60,3 +60,9 @@ No se abrió otro tablero. Consolidar #45 si se identifica el privado. La secuen
 |P03|1 In progress|science e integrador, audit y production|Baja detección de promesas indirectas. No promover.|
 
 P03, tercera ronda del mismo ciclo. El integrador añadió second-read.cjs, production preparó 40 frases y forge y story realizaron lecturas ciegas separadas. [Resultados y límites](CYCLE_02.md#tercera-ronda--cuándo-aporta-valor-otro-lector). Mantener In progress hasta réplica independiente.
+
+## Integración y comité · 15 dic 2026
+
+P00–P13 tienen implementación piloto en main tras fusionar #46 a #51 por orden, hasta 030b0e6. Merged es estado del código. Las condiciones de aceptación científica y editorial siguen abiertas. Los estados anteriores son cortes históricos. Sin release ni aprobación de investigación. Véase #45 para la trazabilidad de GitHub.
+
+P02 · prioridad 1 · Review · [Comité creativo](forge/committee/protocol.md). Integrador y cinco agentes de sesión, revisión de implementación por science. Inicio 15 dic. Esfuerzo observado y costos desconocidos. Node, JSON, nueve planes, cinco finalistas. Requiere réplica frente a autor único antes de aceptación. No se usa la selección de este caso de prueba para aprobar un episodio.

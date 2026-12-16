@@ -1,4 +1,6 @@
 # AI Discovery Labs — metodología de skills v1.0.0-rc.1
+
+**Comité creativo** · [Cinco preguntas de bibliotecas](forge/committee/QUESTIONS.md) · [Procedimiento](forge/committee/protocol.md) · Diseño sintético previo a HF-00.
 **Para agentes** · [Seleccionar módulo](router/SKILL.md) · [Segundo ciclo de evaluación](CYCLE_02.md)
 
 
