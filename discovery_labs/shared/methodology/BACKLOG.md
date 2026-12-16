@@ -48,3 +48,13 @@ Todas las órdenes siguen abiertas. Inicio 14 dic para P00 y 15 dic para P01–1
 |P13|1 In progress|integrador / audit (pines), revisión integral pendiente|PR de integración · 41 artefactos, falta evaluación reservada|
 
 No se abrió otro tablero. Consolidar #45 si se identifica el privado. La secuencia de PRs apilados evita reescribir ramas ajenas. Al integrar cada base, verificar la base del PR siguiente, comparar solo su delta y repetir CI. No cerrar por la mera existencia del PR.
+
+## Segundo ciclo · 15 dic 2026
+
+[Resultados, pruebas y criterios](CYCLE_02.md). Mismos estados abiertos, sin cerrar tareas ni sustituir el primer corte. Inicio del ciclo 15 dic, fecha de término y costo desconocidos, sin compras. Recurso observado: seis agentes especializados y un integrador, Node y suite Python local. Horas y tokens no medidos.
+
+|Orden|Prioridad y estado|Responsables y revisores de sesión|Resultado y siguiente control|
+|---|---|---|---|
+|P00/P13|1 Review|integrador, casos de scout y story|Enrutamiento consultivo. Mantener revisión de rutas ambiguas.|
+|P02|1 In progress|forge e integrador, audit, scout y story|Redes y geografía. Repetir ensayo ciego con nuevos temas tras corregir unidad de análisis.|
+|P03|1 In progress|science e integrador, audit y production|Baja detección de promesas indirectas. No promover.|

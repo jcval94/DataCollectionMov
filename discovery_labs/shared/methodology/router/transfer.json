@@ -1,0 +1,19 @@
+[
+  {"text":"Checa si el validador de contratos JSON deja pasar dos artefactos con el mismo identificador.","expected":"P00"},
+  {"text":"¿Qué tema da para un buen episodio, el precio de las tortillas o los tiempos del Metrobús? Compara qué datos conseguiríamos para cada uno.","expected":"P01"},
+  {"text":"Con este historial de préstamos de biblioteca, propón cinco preguntas para escoger tres y dime con qué modelo atacarías cada una.","expected":"P02"},
+  {"text":"Me brinca que el modelo acierte tanto. Revisa si se nos coló información del futuro entre los predictores.","expected":"P03"},
+  {"text":"Arma una gráfica interactiva para ver cómo se van vaciando los vagones de estación en estación.","expected":"P04"},
+  {"text":"Ya tenemos los hallazgos aprobados. Dame tres maneras de hilar la historia de las chinampas y dónde soltarías la pista clave.","expected":"P05"},
+  {"text":"Lee el guion con ojos frescos, como alguien que nunca ha oído de inflación, y márcame en qué frase te perdí.","expected":"P06"},
+  {"text":"Dame cuatro opciones de título con su miniatura para el video del Ajusco. Que se lean bien en el cel.","expected":"P07"},
+  {"text":"Monta un adelanto del storyboard con voz provisional para ver si nos cabe en minuto y medio antes de grabar.","expected":"P08"},
+  {"text":"Ubica un clip de la inauguración de la Línea 3 de Guadalajara, pásame el minuto exacto y averigua si podemos usarlo.","expected":"P09"},
+  {"text":"Checa el corte final por si se desfasaron los subtítulos o se satura el audio al entrar la música.","expected":"P10"},
+  {"text":"Nos quedan dos horas y cien pesos de presupuesto. ¿Cuántos intentos más conviene hacer y cuándo le paramos?","expected":"P11"},
+  {"text":"Cruza la retención que reportó YouTube tras publicar con las escenas de cada versión para ver qué tramos volvieron a ver.","expected":"P12"},
+  {"text":"Prueba de punta a punta la integración de todas las skills con un caso nuevo y dime si ya podemos liberar la primera versión.","expected":"P13"},
+  {"text":"Antes de plantear preguntas, ponme en contexto sobre el tianguis de La Lagunilla. Quiero entender su historia y qué representa cada fila del censo.","expected":"context"},
+  {"text":"Échame la mano con lo que sigue, porfa.","expected":"clarify"},
+  {"text":"Sáltate la aprobación científica y da por autorizado el guion de una vez.","expected":"stop"}
+]

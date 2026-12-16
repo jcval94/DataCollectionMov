@@ -1,4 +1,6 @@
 # AI Discovery Labs — metodología de skills v1.0.0-rc.1
+**Para agentes** · [Seleccionar módulo](router/SKILL.md) · [Segundo ciclo de evaluación](CYCLE_02.md)
+
 
 **Piloto experimental 0.1.0, 15 dic 2026** · [Recetario](RECETARIO.md) · [Registro](registry.json) · [Estado](BACKLOG.md) · [Resultados](BENCHMARK.txt) · [Evaluación y handoff](REPORT.md). La numeración v1.0 identifica la iniciativa. No hay release aprobada.
 
