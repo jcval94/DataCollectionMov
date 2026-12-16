@@ -21,7 +21,7 @@ def main():
     def chart(id,title,rows,fields,domain,unit,den,baseline,uncertainty,alt,adversarial=False):
         context=dict(population='BR-17 · población indicada en cada tabla',n=381,denominator=den,unit=unit,baseline=baseline,uncertainty=uncertainty,reference_value=0)
         c=dict(chart_id=id,title=title,question_id='BR-17',type='bar',chart_path='index.html',data_source='data/results.json',dataset_hash=sha(DATA/'results.json'),evidence_ref='data/results.json',code_ref='build.py',alt_text=alt,rights_status='DATA_ONLY',mobile_checked=False,desktop_checked=False,adversarial=adversarial,**{k:v for k,v in context.items() if k!='reference_value'})
-        conf=dict(chart=c,spec=dict(type='bar',label='label',value='value',valueDomain=domain,valueLabel=unit),fields=[dict(key=k,label=v) for k,v in fields],views=[dict(id='all',label='Censo / comparación',context=context,rows=rows)],inspectorFields=[k for k,_ in fields])
+        conf=dict(chart=c,spec=dict(type='bar',label='label',value='value',valueDomain=domain,valueLabel=unit),fields=[dict(key='id',label='ID')]+[dict(key=k,label=v) for k,v in fields],views=[dict(id='all',label='Censo / comparación',context=context,rows=rows)],inspectorFields=[k for k,_ in fields])
         charts.append(conf);return figure(conf)
     sens=chart('br17-representation','Cobertura con vecino Hamming = 1',[
         dict(id=k,label=LABELS[k],value=round(100*z['C'],3),covered=z['covered'],n=z['n'],edges=z['edges_count'],identical=z['identical_pairs']) for k,z in result['scenarios'].items()],
