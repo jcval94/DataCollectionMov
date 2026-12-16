@@ -14,9 +14,9 @@ jobs:
       matrix:
         include:
           - module: br07
-            sha: 65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7
+            sha: 20eb854539aa1685a3e213b626402084563284c3
           - module: br17
-            sha: 65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7
+            sha: 20eb854539aa1685a3e213b626402084563284c3
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,7 +63,8 @@ jobs:
             b=p.chromium.launch()
             result["chromium"]=b.version
             for width in (360,1280):
-              page=b.new_page(viewport={"width":width,"height":900},has_touch=width==360,accept_downloads=True)
+              context=b.new_context(viewport={"width":width,"height":900},has_touch=width==360,accept_downloads=True)
+              page=context.new_page()
               errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
               page.set_default_timeout(3000)
               def render():
@@ -134,7 +135,7 @@ jobs:
               check(width,"atlas opens exact selected observation",atlas)
               check(width,"no page JavaScript errors",lambda: not errors or (_ for _ in ()).throw(AssertionError(errors)))
               page.screenshot(path=str(out/f"{module}-{width}.png"))
-              page.close()
+              context.close()
             b.close()
           server.shutdown()
           (out/"results.json").write_text(json.dumps(result,indent=2)+"\n")
