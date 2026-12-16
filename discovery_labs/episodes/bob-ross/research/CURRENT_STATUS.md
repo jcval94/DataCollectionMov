@@ -1,16 +1,28 @@
-# Episodio Ross · estado de cierre y ruta de revisión
+# Bob Ross · qué podemos contar con los datos
 
-**Corte verificado en GitHub: 3 de diciembre de 2026.** Bob Ross llevó a la televisión una técnica de pintura que permite hacer un paisaje en minutos. Este episodio de AI Discovery Labs usa el catálogo de 403 episodios de *The Joy of Painting* para preguntar qué patrones aparecen en sus motivos y cuánto dependen de las etiquetas con las que fueron registrados. El reto ya no es acumular modelos: es elegir qué contar sin confundir una etiqueta del catálogo con una observación de la pintura.
+**Corte del 16 de diciembre de 2026.** El Smithsonian conserva tres versiones físicas de *On a Clear Day*. En cambio, el catálogo registra una fila por episodio. Esa diferencia abre la pregunta del episodio. **Si dos cuadros comparten casi todas sus etiquetas, ¿se parecen a simple vista?** [Historia y fuentes](../CONTEXT_BRIEF.md) · [Banco de 18 preguntas](../entry_pack/QUESTIONS_MASTER.md) · [Registro de ejecución](execution_registry.json).
 
-**Resumen:** la guía V5 y el laboratorio base ya están en `main`; la auditoría visual de la siguiente versión y los estudios acotados existen en ramas de revisión. Ya hubo una prueba integrada de navegador y una sincronización autorizada del lector privado. No hay aprobación científica global: esta página **orienta la revisión** y no modifica el [registro canónico de ejecución](execution_registry.json), los resultados, las decisiones humanas ni el lector.
+## Dos pistas para la revisión interna
 
-La [auditoría de las 18 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respuestas acotadas, límites y próximos pasos; incluye el origen del pendiente geográfico BR-02-GEO y del PCA.
+1. **¿Por qué casi nunca aparecen juntos un lago y un río?** En los 381 episodios sin invitado según el CSV, las etiquetas coinciden tres veces frente a 37.53 esperadas si sus frecuencias se conservaran por temporada y se combinaran al azar. Las tres incluyen cascada. S29E06 figura como obra de Steve Ross en la guía de APT, aunque el CSV no lo marca. Al apartarlo quedan dos casos frente a 36.91 esperados. Conviene mostrar los contraejemplos y explicar cómo se anotó el agua antes de atribuir una intención al pintor. [BR-07](experiments/br07/README.md) · [Comprobación de autoría](PRIORITY_CLOSURE_2026-12-05.md).
+2. **¿Un arbusto hace diferentes a dos cuadros?** *A Walk in the Woods* y *Lazy River* difieren solo en la etiqueta de arbustos entre 29 motivos. Con ese vocabulario, 340 de 381 episodios tienen al menos un vecino que difiere en un motivo. Al reagrupar en 12 familias son 380. El diccionario cambia lo que detectamos. Para hablar de semejanza visual hace falta contrastar las pinturas con fuentes autorizadas. [BR-17](experiments/br17/README.md) · [S01E01](visualization/atlas/index.html#observation=S01E01) · [S02E10](visualization/atlas/index.html#observation=S02E10).
+
+**Recomendación editorial pendiente de JC.** Abrir con los dos cuadros y dejar los lagos y ríos como segunda pista. Mantener BR-09/PCA en el apéndice de revisión hasta resolver la evidencia pendiente. Conservar BR-15 congelada mientras no haya calificaciones autorizadas y suficientes. Es un borrador interno, sin aprobación de guion o publicación.
+
+## Qué cambió desde el 5 de diciembre
+
+- [#41](https://github.com/jcval94/DataCollectionMov/pull/41) archivó los módulos. Al cotejar los 93 archivos de #30, #33, #35, #36 y #37 contra [main](https://github.com/jcval94/DataCollectionMov/tree/65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7), todos coincidieron por SHA de blob. Se cerraron esos PR sin duplicar los cambios.
+- #20 incorporó siete archivos históricos. Se conservaron el banco y el registro vigentes. #31 y #32 integraron la auditoría de agrupamientos y las comprobaciones de fuentes de calificaciones, sin autorizar material privado ni entrenamiento con calificaciones reales.
+- [#34](https://github.com/jcval94/DataCollectionMov/pull/34) incorporó la auditoría visual y el [acta de las tres decisiones de JC](../human_feedback/HF-02/decisions/v03-2026-11-29.md). La [prueba integrada](https://github.com/jcval94/DataCollectionMov/actions/runs/49917218317) pasó. El acta conserva los límites de la auditoría, las búsquedas documentales y la sincronización privada.
+- [Prueba específica de #59](https://github.com/jcval94/DataCollectionMov/actions/runs/49922760091) sobre `20eb854` con el arnés aislado de #40. En [main antes del ajuste](https://github.com/jcval94/DataCollectionMov/actions/runs/49922213288) BR-17 mostraba las tablas de respaldo pero rechazaba tres gráficas por omitir el ID entre los campos permitidos. Además el arnés abría mal la pestaña del atlas. Tras corregir ambos problemas pasaron 22/22 verificaciones en Chromium a 360 y 1280 px, incluidas activación por teclado, tacto emulado a 360, descargas CSV (67 filas en BR-07 y 19 en la selección de BR-17) y selección efectiva de S07E06 y S01E01 en el atlas. Sin sincronización del lector ni cambios a los resultados.
 
 ## Actualización del 05-12-2026 · cierre de prioridades
 
 [Decisiones, resultados y sensibilidad de autoría](PRIORITY_CLOSURE_2026-12-05.md). BR-16/17: cerrar O1 para el relato actual, sin promover O2. BR-03: O1 descriptivo ejecutado. BR-07: evidencia descriptiva suficiente, interpretación artística condicionada; S29E06 se documenta como discrepancia de autoría y se analiza en sensibilidad. BR-02-GEO concluye su ronda documental; BR-09/PCA conserva auditoría provisional, BR-18/15 siguen bloqueadas. El mapa anterior de ramas y su corte del 03-12 se conserva como procedencia histórica. No se infiere HF-02 ni aprobación científica.
 
-## Mapa de evidencia: repositorio → revisión → aprobación
+## Archivo de revisión del 3 de diciembre
+
+La tabla refleja las ramas en esa fecha. Para el estado actual, consultar el corte de arriba.
 
 | Referencia | Estado verificado | Qué existe y qué no se debe concluir |
 | --- | --- | --- |
@@ -26,17 +38,9 @@ La [auditoría de las 18 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respues
 | [#37 · Cuadros hermanos BR-17](https://github.com/jcval94/DataCollectionMov/pull/37) | Borrador abierto; análisis inicial ejecutado | La magnitud cambia al cambiar la representación de motivos. Candidato didáctico para enseñar por qué una etiqueta no equivale a similitud visual. No inferir estilos. |
 | [#20 · Rama científica histórica](https://github.com/jcval94/DataCollectionMov/pull/20) | Borrador abierto; no fusionar por arrastre | Material auditado, no sustituto de artefactos faltantes ni de aprobación específica. Mantener separado. |
 
-Para compatibilidad, los handoffs fechados se conservan. Cuando describen al lector v3, piden ejecutar por primera vez la prueba integrada o llaman a BR-16/17 «solo protocolo», se refieren al estado de ese momento o de `main`, no al estado combinado con las ramas actuales. Los hallazgos de borrador no se convierten en contenido de `main` por estar enlazados aquí.
-
 ## Nueva pregunta del 03-12-2026
 
 BR-18 (propuesta por JC): ¿en qué categorías compositivas Bob Ross resulta atípico frente a pintores comparables? [Diseño canónico](../entry_pack/QUESTIONS_MASTER.md). Está bloqueada por falta de un corpus externo comparable y licenciado; no es un resultado ni una activación del checkpoint. Primero estudiar factibilidad; si no hay una cohorte defendible, conservarla como extensión futura y cerrar el episodio con la evidencia existente.
-
-## Qué haría primero
-
-1. **Cerrar la revisión técnica, sin repetirla por inercia.** Usar el [PR #34](https://github.com/jcval94/DataCollectionMov/pull/34) y su evidencia como referencia de la versión privada probada. Para cambios posteriores, probar solo los módulos/contratos afectados y sus enlaces a 360/1280. El lector privado no se mueve en esta actualización documental.
-2. **Preparar un borrador de cierre con dos arcos, no ocho.** Recomiendo «qué patrones de motivos parecen sorprendentes y cuándo se deshacen al cambiar de etiquetas»: contrastar BR-07 con BR-17; usar BR-16 como resultado negativo, BR-02 como contrapunto documental y BR-09/PCA solo según alcance y evidencia aprobados. Revisar los borradores por módulo con datos, códigos, derechos, límites y prueba de navegador donde falte; no fusionarlos todos para armar la historia.
-3. **Llevar al siguiente checkpoint solo decisiones que cambian el cierre.** Confirmar si BR-07/BR-17 sostienen el arco final; si BR-09/PCA va al cuerpo o a un apéndice privado; y si BR-15 se congela hasta obtener una fuente compatible con cobertura. La descripción de este punto no sustituye el acta ni marca respuestas.
 
 ## Límites explícitos
 
