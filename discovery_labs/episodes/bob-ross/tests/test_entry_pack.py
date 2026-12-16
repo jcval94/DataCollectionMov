@@ -1,6 +1,6 @@
 """Bob Ross entry-pack contract tests (static, offline, no model execution).
 
-The 17-question Question Forge V2 bank supersedes the historical 12-arc
+The 18-question Question Forge V2 bank supersedes the historical 12-arc
 QUESTION_BANK/question_graph. Historical intake artifacts remain readable;
 this suite deliberately tests only the canonical entry-pack contract.
 """
@@ -62,13 +62,13 @@ class EntryPackTests(unittest.TestCase):
         self.assertTrue(any(int(row["GUEST"]) for row in sample))
         self.assertTrue(any(not int(row["GUEST"]) for row in sample))
 
-    def test_canonical_bank_has_17_complete_conditional_arcs(self):
+    def test_canonical_bank_has_18_complete_conditional_arcs(self):
         bank = read_json("questions_master.json")
         questions = bank["questions"]
-        self.assertEqual(len(questions), 17)
+        self.assertEqual(len(questions), 18)
         self.assertEqual(
             [q["id"] for q in questions],
-            [f"BR-{i:02d}" for i in range(1, 18)],
+            [f"BR-{i:02d}" for i in range(1, 19)],
         )
         models = set(re.findall(
             r"^[|] *(M[0-9]{2}) *[|]",
@@ -96,7 +96,7 @@ class EntryPackTests(unittest.TestCase):
 
     def test_new_questions_are_planned_and_traceable(self):
         questions = read_json("questions_master.json")["questions"]
-        new = questions[-3:]
+        new = [q for q in questions if q['id'] in ('BR-15', 'BR-16', 'BR-17')]
         self.assertEqual([q["origin"] for q in new], ["JC", "ADL", "ADL"])
         self.assertTrue(new[0]["status"].startswith("BLOCKED_EXTERNAL"))
         for q in new:
@@ -117,13 +117,33 @@ class EntryPackTests(unittest.TestCase):
         self.assertEqual(reg["HF02"], "PENDING")
         self.assertTrue(all(q["id"] not in reg["executions"] for q in new))
 
+    def test_br18_artist_comparison_is_unexecuted_and_blocked(self):
+        bank = read_json("questions_master.json")
+        q = next(q for q in bank["questions"] if q["id"] == "BR-18")
+        self.assertEqual(q["origin"], "JC")
+        self.assertEqual(q["design_status"], "PLAN_ONLY")
+        self.assertEqual(q["status"], "BLOCKED_EXTERNAL_COMPARABLE_CORPUS")
+        self.assertEqual(q["model"], "M05")
+        self.assertTrue(q["motivation"])
+        self.assertTrue(q["evidence_context"])
+        self.assertNotIn("execution", q)
+        self.assertEqual(bank["question_bank_revision"]["added"], ["BR-18"])
+        self.assertEqual(bank["question_bank_revision"]["previous_count"], 17)
+        for ref in q["evidence_refs"]:
+            self.assertTrue((PACK / ref.split("#")[0]).is_file(), ref)
+        registry = json.loads((ROOT / "research/execution_registry.json").read_text())
+        self.assertNotIn("BR-18", registry["executions"])
+        self.assertEqual(registry["approval"], "PENDING")
+        self.assertEqual(registry["HF02"], "PENDING")
+        self.assertEqual(registry["audiovisual"], "BLOCKED")
+
     def test_single_question_section_and_no_audiovisual(self):
         html = (ROOT / "research_guide.html").read_text(encoding="utf-8")
         self.assertEqual(html.count('id="preguntas"'), 1)
         self.assertNotIn('id="investigaciones"', html)
         self.assertNotIn('02B /', html)
-        self.assertEqual(html.count('class="story-arc"'), 17)
-        for number in range(1, 18):
+        self.assertEqual(html.count('class="story-arc"'), 18)
+        for number in range(1, 19):
             self.assertIn(f'id="br-{number:02d}"', html)
         self.assertIn("PENDIENTE DE APROBACIÓN", html)
         self.assertIn("linfoma", html.lower())

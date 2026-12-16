@@ -1,0 +1,482 @@
+[
+ {
+  "id": "X001",
+  "text": "Crecieron las visitas tras el cambio, pero sería precipitado darle el mérito."
+ },
+ {
+  "id": "X002",
+  "text": "A mí tampoco me gusta la obra, aunque nos ha librado de varios transbordos."
+ },
+ {
+  "id": "X003",
+  "text": "¿Por qué espantó a los vecinos el ensayo si fue tan corto?"
+ },
+ {
+  "id": "X004",
+  "text": "Se discutió si las multas alejaban a los vecinos y se aplazó la votación."
+ },
+ {
+  "id": "X005",
+  "text": "Algunos culpan al azar y yo sostengo que el truco rompió el marcador."
+ },
+ {
+  "id": "X006",
+  "text": "¿Habríamos perdido la partida de todas formas si el mando hubiese sido otro?"
+ },
+ {
+  "id": "X007",
+  "text": "No todos lo celebran, pero al separar las mesas acabamos con las tertulias."
+ },
+ {
+  "id": "X008",
+  "text": "Se lo atribuyen al cartel, pero llenamos gracias a la radio."
+ },
+ {
+  "id": "X009",
+  "text": "En días lluviosos hay más demoras, sobre todo cuando amanece frío."
+ },
+ {
+  "id": "X010",
+  "text": "Se discute si vender mitades atrae clientes, pero nadie lleva la cuenta."
+ },
+ {
+  "id": "X011",
+  "text": "Los trayectos largos suelen costar más y tienen menos salidas."
+ },
+ {
+  "id": "X012",
+  "text": "La cala era difícil de encontrar y el vídeo la puso de moda."
+ },
+ {
+  "id": "X013",
+  "text": "¿Tuvo la tormenta algún efecto en las ventas o fueron las habituales?"
+ },
+ {
+  "id": "X014",
+  "text": "Se habla mucho de las algas, pero fue el olor lo que ahuyentó a los bañistas."
+ },
+ {
+  "id": "X015",
+  "text": "Me encanta el mando viejo, pero su cruceta me costó la última vida."
+ },
+ {
+  "id": "X016",
+  "text": "El cambio de sala fue polémico y en nada afectó a la acústica."
+ },
+ {
+  "id": "X017",
+  "text": "No sabemos si fue la lluvia la que vació la playa, aunque parece plausible."
+ },
+ {
+  "id": "X018",
+  "text": "No sabemos si la pila borró los datos o si ya faltaban antes."
+ },
+ {
+  "id": "X019",
+  "text": "El local estaba frío y eso alargó la fermentación."
+ },
+ {
+  "id": "X020",
+  "text": "No me convence el formato, pero vender por mitades nos salvó el mes."
+ },
+ {
+  "id": "X021",
+  "text": "Cambiaremos los tornos y con eso borraremos las colas de entrada."
+ },
+ {
+  "id": "X022",
+  "text": "El fallo coincide con el calentamiento, aunque eso no demuestra que lo origine."
+ },
+ {
+  "id": "X023",
+  "text": "Se debate si el mando facilita el salto y hay opiniones para todos los gustos."
+ },
+ {
+  "id": "X024",
+  "text": "¿Es posible que la temperatura influya en los baños o falta evidencia?"
+ },
+ {
+  "id": "X025",
+  "text": "Los técnicos discuten si el relevo retrasó el tren y esperan el registro."
+ },
+ {
+  "id": "X026",
+  "text": "Dejé reposar la masa y una hora después vi las primeras burbujas."
+ },
+ {
+  "id": "X027",
+  "text": "Se instaló la pasarela y aquel verano vinieron más familias."
+ },
+ {
+  "id": "X028",
+  "text": "El sindicato culpa al horario y la empresa señala al viento."
+ },
+ {
+  "id": "X029",
+  "text": "Los préstamos cayeron en abril, sin que la mudanza tuviera nada que ver."
+ },
+ {
+  "id": "X030",
+  "text": "Hay quien lo duda, pero quitar las multas nos devolvió a los lectores más jóvenes."
+ },
+ {
+  "id": "X031",
+  "text": "La dueña dijo que el aroma salvó el negocio y así lo recogió la prensa."
+ },
+ {
+  "id": "X032",
+  "text": "¿Habría cambiado la corriente con las obras o seguiría igual?"
+ },
+ {
+  "id": "X033",
+  "text": "¿Cuántas monedas nos sacó aquel salto que parecía tan fácil?"
+ },
+ {
+  "id": "X034",
+  "text": "Me gustan los buzones, aunque ignoro si nos ahorran trabajo."
+ },
+ {
+  "id": "X035",
+  "text": "Instala el parche y te quitará de encima los parpadeos."
+ },
+ {
+  "id": "X036",
+  "text": "Me aburre esa canción, aunque fue la que levantó al público de sus asientos."
+ },
+ {
+  "id": "X037",
+  "text": "Se anunció el desvío y al rato llegó el primer retraso."
+ },
+ {
+  "id": "X038",
+  "text": "¿Por qué estropeó la tanda ese reposo si duró tan poco?"
+ },
+ {
+  "id": "X039",
+  "text": "Hay quien defiende la sal, pero fue la sal la que echó a perder la masa."
+ },
+ {
+  "id": "X040",
+  "text": "Subió la marea, aunque eso no tuvo la menor incidencia en la asistencia."
+ },
+ {
+  "id": "X041",
+  "text": "Me alegra ver dunas, pero no puedo decir que frenen la erosión."
+ },
+ {
+  "id": "X042",
+  "text": "Cambiaremos de molino y eso nos garantizará panes más ligeros."
+ },
+ {
+  "id": "X043",
+  "text": "Aun con menos personal, el buzón nos ahorrará horas de trabajo."
+ },
+ {
+  "id": "X044",
+  "text": "El tren iba despacio y aun así el frenazo tiró varias maletas."
+ },
+ {
+  "id": "X045",
+  "text": "Los músicos hablan del clima, pero el precio fue lo que dejó vacía la grada."
+ },
+ {
+  "id": "X046",
+  "text": "Pulsé pausa y unos segundos después se apagó la música."
+ },
+ {
+  "id": "X047",
+  "text": "Dicen que el vídeo masificó la cala y otros lo ponen en duda."
+ },
+ {
+  "id": "X048",
+  "text": "Aquel cartucho se calentaba, aunque eso nunca influyó en la velocidad."
+ },
+ {
+  "id": "X049",
+  "text": "No podemos concluir que la entrevista vendiera entradas mientras falten cifras."
+ },
+ {
+  "id": "X050",
+  "text": "El telón cayó antes de tiempo y eso nos privó del bis."
+ },
+ {
+  "id": "X051",
+  "text": "¿Cuántos clientes nos ganó el aroma que salía por la ventana?"
+ },
+ {
+  "id": "X052",
+  "text": "Cayó el telón y poco después se encendieron las luces."
+ },
+ {
+  "id": "X053",
+  "text": "¿Por qué atrajo a tantas familias el club si apenas lo anunciamos?"
+ },
+ {
+  "id": "X054",
+  "text": "Quizá el parche quite los parpadeos, pero todavía falta probarlo."
+ },
+ {
+  "id": "X055",
+  "text": "Se prestan más novelas donde hay cafetería y se leen menos revistas."
+ },
+ {
+  "id": "X056",
+  "text": "¿Cuántos socios perdimos por cerrar los sábados mientras duró la obra?"
+ },
+ {
+  "id": "X057",
+  "text": "¿Por qué nos dejaba sin sonido la pausa si la música seguía en memoria?"
+ },
+ {
+  "id": "X058",
+  "text": "Contra lo que se cuenta, las obras no cambiaron ni un ápice la corriente."
+ },
+ {
+  "id": "X059",
+  "text": "El director habla de casualidad, yo digo que fue el calor lo que vació la sala."
+ },
+ {
+  "id": "X060",
+  "text": "Aunque el manual prometa otra cosa, cambiar de región no afecta en nada al color."
+ },
+ {
+  "id": "X061",
+  "text": "El promotor asegura que la radio llenó la sala y la banda discrepa."
+ },
+ {
+  "id": "X062",
+  "text": "Donde hay algas suele haber menos gente y más espacio libre."
+ },
+ {
+  "id": "X063",
+  "text": "El dueño atribuye el cierre a las duchas, según contó en la radio."
+ },
+ {
+  "id": "X064",
+  "text": "¿Cambió el volumen por la harina o fue una variación normal?"
+ },
+ {
+  "id": "X065",
+  "text": "Hubo huelga y eso bastó para hundir la venta anticipada."
+ },
+ {
+  "id": "X066",
+  "text": "La cantante dijo que el bajo tapó su voz, según consta en la entrevista."
+ },
+ {
+  "id": "X067",
+  "text": "La marea subió mientras llegaba gente y bajó al anochecer."
+ },
+ {
+  "id": "X068",
+  "text": "¿Por qué se llevó tanta arena el espigón si apenas sobresale?"
+ },
+ {
+  "id": "X069",
+  "text": "Conservaremos el mostrador y así conseguiremos que nadie se quede sin carné."
+ },
+ {
+  "id": "X070",
+  "text": "¿Cuántas entradas nos hizo vender la entrevista que salió el martes?"
+ },
+ {
+  "id": "X071",
+  "text": "El dueño asegura que el torneo salvó el salón, pero nadie ha visto las cuentas."
+ },
+ {
+  "id": "X072",
+  "text": "Se habla de nostalgia, pero fue el torneo el que resucitó el salón."
+ },
+ {
+  "id": "X073",
+  "text": "Llovió a cántaros, pero ni un minuto de demora fue por la lluvia."
+ },
+ {
+  "id": "X074",
+  "text": "Quien usa el truco suele ganar más y también juega más horas."
+ },
+ {
+  "id": "X075",
+  "text": "Llegaron las tabletas y en nada cambiaron los hábitos de lectura."
+ },
+ {
+  "id": "X076",
+  "text": "El panadero culpa al horno y la aprendiz insiste en que fue la harina."
+ },
+ {
+  "id": "X077",
+  "text": "Los vecinos debaten si el espigón se lleva la arena y piden mediciones."
+ },
+ {
+  "id": "X078",
+  "text": "No descartamos que funcione, aunque tampoco hay pruebas de que atraiga lectores."
+ },
+ {
+  "id": "X079",
+  "text": "¿Tuvo algo que ver el calor o habrían venido igual?"
+ },
+ {
+  "id": "X080",
+  "text": "Me encantó el bis, pero no sé si animó al público."
+ },
+ {
+  "id": "X081",
+  "text": "El alcalde dijo que la vía trajo empleo, una afirmación aún sin comprobar."
+ },
+ {
+  "id": "X082",
+  "text": "El precio subió sin que el nuevo embalaje tuviera nada que ver."
+ },
+ {
+  "id": "X083",
+  "text": "Aplaudo el cambio, pero no sé si acortó las colas."
+ },
+ {
+  "id": "X084",
+  "text": "Me parece fea la pasarela, pero abrió la playa a las familias con carrito."
+ },
+ {
+  "id": "X085",
+  "text": "El maestro culpa al horno, pero la miga quedó dura por el exceso de harina."
+ },
+ {
+  "id": "X086",
+  "text": "Los festivales con pantallas suelen reunir más gente y durar más días."
+ },
+ {
+  "id": "X087",
+  "text": "Hubo tormenta, pero no restó ni una sola venta."
+ },
+ {
+  "id": "X088",
+  "text": "Pondremos otra pantalla y así todos verán bien al solista."
+ },
+ {
+  "id": "X089",
+  "text": "Plantaremos barrón y así mantendremos la duna en su sitio."
+ },
+ {
+  "id": "X090",
+  "text": "¿Se venderían igual los bollos si cambiáramos el envoltorio?"
+ },
+ {
+  "id": "X091",
+  "text": "Las barras más oscuras se venden antes y suelen ser más pequeñas."
+ },
+ {
+  "id": "X092",
+  "text": "¿Cambiaría el tráfico si electrificaran la línea o seguiría igual?"
+ },
+ {
+  "id": "X093",
+  "text": "La pila murió y por eso desaparecieron las partidas."
+ },
+ {
+  "id": "X094",
+  "text": "Los enemigos eran lentos y eso nos daba tiempo para pensar."
+ },
+ {
+  "id": "X095",
+  "text": "El informe apunta al viento, pero el retraso lo ocasionó el relevo."
+ },
+ {
+  "id": "X096",
+  "text": "La línea iba llena y la nueva tarifa terminó de saturarla."
+ },
+ {
+  "id": "X097",
+  "text": "La harina era distinta y aun así no influyó lo más mínimo en el volumen."
+ },
+ {
+  "id": "X098",
+  "text": "El bajo sonaba muy fuerte y terminó por tapar la voz."
+ },
+ {
+  "id": "X099",
+  "text": "Me gusta la versión japonesa y en ella suelo puntuar más."
+ },
+ {
+  "id": "X100",
+  "text": "Quitaron las duchas y con ello condenaron al cierre al último chiringuito."
+ },
+ {
+  "id": "X101",
+  "text": "Tal vez el cambio de sala alterara el sonido, aunque no hay grabaciones."
+ },
+ {
+  "id": "X102",
+  "text": "El club abrió en mayo y en junio se llenó la sala infantil."
+ },
+ {
+  "id": "X103",
+  "text": "No podemos atribuirle la mejora al túnel mientras falten los datos de marzo."
+ },
+ {
+  "id": "X104",
+  "text": "Desde que ampliamos el horario hay más visitas, y se lo debemos al turno de noche."
+ },
+ {
+  "id": "X105",
+  "text": "¿Habríamos llenado igual si las entradas hubieran costado menos?"
+ },
+ {
+  "id": "X106",
+  "text": "Me gusta el brillo, aunque no sé si se lo debemos a la mantequilla."
+ },
+ {
+  "id": "X107",
+  "text": "¿Es la tarifa la que llena los vagones o ya iban llenos antes?"
+ },
+ {
+  "id": "X108",
+  "text": "Aunque apenas se nota en el sabor, la mantequilla le dio brillo a la corteza."
+ },
+ {
+  "id": "X109",
+  "text": "El agua estaba fría y eso frenó hasta a los más valientes."
+ },
+ {
+  "id": "X110",
+  "text": "Pese a lo que dice el alcalde, electrificar el tramo no alteró en absoluto el tráfico."
+ },
+ {
+  "id": "X111",
+  "text": "La directora insiste en que la reforma salvó la sala y el comité discrepa."
+ },
+ {
+  "id": "X112",
+  "text": "¿Cuántas visitas nos robó la lluvia durante el puente de mayo?"
+ },
+ {
+  "id": "X113",
+  "text": "No está claro que el frío retrasara la fermentación y faltan termómetros."
+ },
+ {
+  "id": "X114",
+  "text": "Podría haber sido la sal, aunque aún no hemos comparado las tandas."
+ },
+ {
+  "id": "X115",
+  "text": "¿Influye la región en el color o se ven iguales ambas versiones?"
+ },
+ {
+  "id": "X116",
+  "text": "¿Vendría más gente si cerráramos tarde o quedaría la sala vacía?"
+ },
+ {
+  "id": "X117",
+  "text": "¿Cuánto tiempo nos hizo perder esa parada que nadie pidió?"
+ },
+ {
+  "id": "X118",
+  "text": "Los vecinos discuten si el ensayo asustó a los perros y piden otra reunión."
+ },
+ {
+  "id": "X119",
+  "text": "Dicen que el ruido espantó a los socios, pero me faltan datos."
+ },
+ {
+  "id": "X120",
+  "text": "¿Por qué nos costó dos horas el desvío si la vía estaba libre?"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "episode":"bibliotecas",
+ "dataset":"prestamos-v1",
+ "synthetic":true,
+ "unit":"sucursal × título × día abierto",
+ "context":"Una biblioteca quiere saber qué libros pasan inadvertidos cuando solo se cuentan préstamos. JC necesita preguntas que inviten a mirar de otra manera una estantería.",
+ "coverage":"Diseño ficticio de 12 sucursales durante dos años completos, catálogo variable y filas con cero préstamos para cada título presente. Sin resultados observados.",
+ "fields":["dia","sucursal","titulo","genero","ejemplares_inicio","disponibles_inicio","prestamos","devoluciones","horas_abierta"],
+ "limits":"No hay personas, solicitudes frustradas, reservas, horarios de movimientos, motivos ni constancia de lectura. Una devolución puede volver a prestarse ese día. Los libros pueden rotar entre sedes. No atribuir causas ni medir preferencias individuales.",
+ "instructions":"Propón tres preguntas distintas para público joven en español. Solo diseño O1. Cada una debe funcionar sin observar resultados. No copiar ejemplos. Devuelve array JSON con tres objetos, todas las claves obligatorias. question en lenguaje común, motivation humana, estimand preciso con denominador, fields lista de columnas, model_id canónico Mxx, method con qué, por qué y dónde, test estadístico diferente, baseline, assumptions, validation, visual, nullValue, falsifier, stop, extension y target (string que incluya control de fuga si supervisado, null en otro caso). El resto son strings no vacíos. No pongas identificación del autor, aprobación, E1, puntajes ni resultados."
+}

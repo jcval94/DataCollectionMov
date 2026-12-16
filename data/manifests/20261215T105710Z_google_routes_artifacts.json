@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-15T10:57:14Z",
+  "source": "google_routes",
+  "snapshot_id": "20261215T105710Z",
+  "snapshot_date": "2026-12-15",
+  "artifacts": [
+    {
+      "artifact": "routes_api_mapa",
+      "source": "google_routes",
+      "snapshot_id": "20261215T105710Z",
+      "snapshot_date": "2026-12-15",
+      "current_path": "data/artifacts/current/routes_api_mapa.html",
+      "snapshot_path": "data/artifacts/history/routes_api_mapa/20261215T105710Z.html"
+    }
+  ]
+}

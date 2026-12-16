@@ -1,0 +1,79 @@
+{
+  "digest": "0dcd6a73caa31bada92ba112fe1bfea84dff7d9e6ea7679bce5c2c11e8a34d9d",
+  "reviewer": "production",
+  "rows": [
+    {
+      "id": "3f55704933310bde",
+      "I": 2,
+      "D": 2,
+      "V": 2,
+      "P": 2,
+      "reason": "La inversión del podio abre el misterio más claro. Igualar pesos ofrece una comprobación visual exacta incluso si ningún par se invierte."
+    },
+    {
+      "id": "116d3f0e45c3c611",
+      "I": 2,
+      "D": 2,
+      "V": 2,
+      "P": 2,
+      "reason": "El público puede elegir cinco portadas y comprobar su apuesta en otras fechas. Un empate también orienta una decisión concreta."
+    },
+    {
+      "id": "3ce700455871a3b6",
+      "I": 2,
+      "D": 2,
+      "V": 2,
+      "P": 2,
+      "reason": "Las tarjetas invitan a jugar. El contraste circular reconoce su propia resolución y quitar los superventas pone a prueba la pista menos obvia."
+    },
+    {
+      "id": "1ba250dc234b5be2",
+      "I": 2,
+      "D": 2,
+      "V": 2,
+      "P": 1,
+      "reason": "Ver las ventanas encenderse juntas y luego barajar fechas ilustra el azar. Pocos días intercambiables por estrato pueden dejar inmóvil el contraste."
+    },
+    {
+      "id": "24642107f19df746",
+      "I": 2,
+      "D": 2,
+      "V": 2,
+      "P": 1,
+      "reason": "Dos ritmos opuestos con idéntico total enseñan a mirar el calendario. El bosque exige más soporte y la permutación puede romper la continuidad del inventario."
+    },
+    {
+      "id": "0931e30fd41b7501",
+      "I": 2,
+      "D": 2,
+      "V": 2,
+      "P": 1,
+      "reason": "El libro invisible encaja con el tema. Comparar grupos permite comprobar persistencia, pero una ventaja de diez puntos no establece que salga casi siempre."
+    },
+    {
+      "id": "0d2b330cefd10aee",
+      "I": 2,
+      "D": 1,
+      "V": 2,
+      "P": 1,
+      "reason": "Una estantería vacía da una apertura memorable. La proporción de días activos responde otra unidad que el número de libros y un cero deja poco recorrido narrativo."
+    },
+    {
+      "id": "79d665c3b5a2e01e",
+      "I": 2,
+      "D": 1,
+      "V": 1,
+      "P": 1,
+      "reason": "La cuenta regresiva atrae, pero las bandas y la pérdida media miden desempeño agregado. Aclararía la diferencia entre conocer la elegibilidad el lunes y observar seguimiento completo después."
+    },
+    {
+      "id": "e71a7d678ce1c5b5",
+      "I": 1,
+      "D": 1,
+      "V": 2,
+      "P": 1,
+      "reason": "La pared de estantes funciona. Elegir una sede para cada título permite incluso superventas de toda la red y el contraste medio no identifica libros inadvertidos."
+    }
+  ],
+  "commitment": "35f9dbf0b73036a5988c59276f6cc280ca963fffa00fb00afab872deb5396e5a"
+}

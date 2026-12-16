@@ -1,0 +1,50 @@
+{
+  "schema": "adl-br09-closure-verification-1.0",
+  "date": "2026-12-02",
+  "scope": "TECHNICAL_CLOSURE_PRIVATE_STUDY_REVIEW_PENDING",
+  "frozen_study_commit": "336771f00477ac297109b7cfa02b9f8660b88f3d",
+  "audit_browser": {
+    "commit": "02df6dfbfc61c1d280916ce7529b42186e8c0b8a",
+    "run_id": 47046111868,
+    "job_id": 144046166458,
+    "conclusion": "success",
+    "checked_widths": [
+      360,
+      1280
+    ],
+    "scope": "ARCHIVED_O1_ONLY",
+    "checks": "browser_checks_47046111868.json",
+    "screenshot_review": "REVIEWED_BOTH_WIDTHS",
+    "artifact": {
+      "id": 15690547439,
+      "sha256": "91cd903ec8acfd5d650ea85bbb8a3ccac13743bd34672f96a80154a3b0aea1d1",
+      "retention_days": 14
+    },
+    "screenshot_sha256": {
+      "br09-360.png": "9218df61ca7f87f10d3000333b2945f8db88ba6ae92b56a960751a692a801728",
+      "br09-1280.png": "650147d0d47605faec3677d78eb28a8f2bfd56a67a55fd440ea6803f3ae28953"
+    },
+    "limits": "first Tab and href checked; no tap traversal, screen-reader or WCAG certification; HTML private not included"
+  },
+  "private_recovery": {
+    "source_manifest": "../study/execution_manifest.json",
+    "html_exact": true,
+    "json_exact": true,
+    "pdf_exact": false,
+    "pdf_source_sha256": "1c94ebfafd92a7c71943b90f9b582f779fd75cdfd045929e345830cc413d3157",
+    "pdf_recovered_sha256": "139ccedda276d942fd7b91b92ad6c941f019c0ecf56ff02c90f3533ed50a1b58",
+    "pdf_recovered_bytes": 343149,
+    "pdf_page_count": 7,
+    "all_four_figures_rgb_identical": true,
+    "selected_result_table_denominator_checks": "PASS",
+    "pdf_visual_review": "PASS",
+    "complete_equivalence": "NOT_VERIFIED",
+    "browser_qa": "BLOCKED_LOCAL_CHROMIUM_AND_BROWSER_EXTENSION_UNAVAILABLE",
+    "verifier": "../study/verify_delivery.py",
+    "verifier_exit_code": 2
+  },
+  "main_registry_blob": "975116211a16e28f9432f052bb65842bc49a7044",
+  "publication": "NOT_SYNCED_NOT_PROMOTED",
+  "hf02": "PENDING_UNCHANGED",
+  "audiovisual": "BLOCKED"
+}

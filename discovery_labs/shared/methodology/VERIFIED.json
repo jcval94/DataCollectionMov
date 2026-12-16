@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "synthetic": true,
+  "verified": true,
+  "publication": false,
+  "artifacts": 41,
+  "planned": [
+    "Si tapo weekday, ¿puedes recuperarlo con las demás pistas?",
+    "¿El caso más extraño solo tiene un ingrediente raro?",
+    "¿Hay más casos con todo o nada de lo esperable?",
+    "¿Qué pasaría si doblamos todos los rasgos sobre dos ejes?",
+    "¿Cambia la relación de rain con empty cuando aparece weekday?"
+  ],
+  "independent_example": "¿El mismo total significa que puedes volver al mismo lugar?",
+  "scenes": 8,
+  "simulated_metrics": 12,
+  "missing": [
+    "bikes:s7",
+    "bikes:s8"
+  ]
+}

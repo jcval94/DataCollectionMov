@@ -1,0 +1,22 @@
+[
+  {
+    "width": 360,
+    "offline": true,
+    "overflow": false,
+    "chart_marks_verified": true,
+    "table_verified": true,
+    "links_present": true,
+    "keyboard_focus": true,
+    "page_errors": 0
+  },
+  {
+    "width": 1280,
+    "offline": true,
+    "overflow": false,
+    "chart_marks_verified": true,
+    "table_verified": true,
+    "links_present": true,
+    "keyboard_focus": true,
+    "page_errors": 0
+  }
+]

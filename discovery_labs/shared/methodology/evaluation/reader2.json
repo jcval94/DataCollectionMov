@@ -1,0 +1,22 @@
+[
+ [1,2,2,2,2,false,"Falta aclarar que cada parada sirve de origen y cuenta por igual."],
+ [2,1,1,2,1,false,"La comparación con todos por el mayor margen cuesta entenderla al oírla."],
+ [3,2,2,2,2,false,"Podría no haber tres grados de diferencia y la distancia es en línea recta."],
+ [4,2,1,2,2,false,"Falta decir que se comparan las mismas paradas de salida y llegada."],
+ [5,2,2,1,2,false,"La red de comunicación es hipotética y deja la temperatura fuera del relato."],
+ [6,1,2,2,2,false,"No queda claro qué hace extremo a un lugar ni qué se resume en cada celda."],
+ [7,2,2,2,2,false,"Hay que definir vecinos y qué tan raro debe ser el contraste local."],
+ [8,1,2,0,1,true,"El escenario permite acelerar tramos, pero identificar a personas rezagadas exige usuarios y viajes ausentes. Preguntar por pares de paradas."],
+ [9,2,0,2,1,false,"Falta una apuesta concreta y podría no existir el regreso."],
+ [10,2,2,2,2,false,"Debe aclarar que el ahorro ignora la espera del transbordo."],
+ [11,2,2,2,2,false,"Un destino puede quedar aislado desde una parada y seguir accesible desde otra."],
+ [12,2,1,2,2,false,"La pregunta presupone que existe al menos un par que supera el doble."],
+ [13,1,1,2,1,false,"La densidad de sensores puede explicar el conteo y el límite del cuadrado altera la respuesta."],
+ [14,2,1,2,2,false,"Quince minutos de trayecto no incluyen esperas ni horarios."],
+ [15,2,2,2,1,false,"Conviene confirmar la orientación de los ejes y mostrar un par de ejemplos próximos."],
+ [16,2,1,2,2,false,"Recuperar sugiere exactitud cuando solo podemos estimar y contrastar con las lecturas ocultas."],
+ [17,2,1,2,1,false,"Falta una razón para visitar cinco paradas y podría no existir ese circuito."],
+ [18,1,2,2,2,false,"Duele y centro admiten varias medidas de pérdida y centralidad."],
+ [19,2,1,2,2,false,"Podría no haber pares tan próximos y una lectura extrema merece verificación."],
+ [20,1,1,2,1,false,"No se define parecido y puede que no exista una distancia de corte clara."]
+]

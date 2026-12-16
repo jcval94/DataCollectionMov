@@ -1,0 +1,36 @@
+redtest.cjs {
+  "mutations": 1729,
+  "passed": 26,
+  "total": 26,
+  "failures": []
+}
+compare.cjs Scoring controls only. No real A/B/C trials.
+scout/test.cjs {"expected":{"bikes":"strong","sky":"discarded","stock":"discarded","water":"conditional"},"baselineTop":"sky","shortlist":["bikes"]}
+forge/test.cjs P02 OK · 112 methods, 12 designs, 5 options, irregular time, negative controls
+optimizer/test.cjs { cases: 8, baseline: 2 }
+science/test.cjs {"baseline":{"TP":1,"TN":4,"FP":0,"FN":10},"tested":{"TP":11,"TN":4,"FP":0,"FN":0}}
+story/test.cjs {"cases":7,"baselinePresence":1,"skill":7,"catalog":12}
+learning/test.cjs 8 malformed logs rejected, missing, repeat and zero controls passed
+external.cjs {"order":"P03","statements":[{"statement":"El clima hizo que faltaran bicicletas.","causal":true,"signal":false,"result":"FN"},{"statement":"La tarifa causó el cambio.","causal":true,"signal":true,"result":"TP"},{"statement":"La encuesta pregunta por causas posibles.","causal":false,"signal":true,"result":"FP"},{"statement":"La disponibilidad fue del veinte por ciento.","causal":false,"signal":false,"result":"TN"}],"confusion":{"TP":1,"FP":1,"TN":1,"FN":1}}
+{"order":"P12","distinct_ids":20,"rejected":9,"ctr":0.05,"mean_fraction":1.2,"missing":["tides:b1"],"ratios":[0,2.6,1,0],"promotion":false}
+pilot.cjs {
+  "version": "0.1.0",
+  "synthetic": true,
+  "verified": false,
+  "publication": false,
+  "artifacts": 41,
+  "planned": [
+    "Si tapo weekday, ¿puedes recuperarlo con las demás pistas?",
+    "¿El caso más extraño solo tiene un ingrediente raro?",
+    "¿Hay más casos con todo o nada de lo esperable?",
+    "¿Qué pasaría si doblamos todos los rasgos sobre dos ejes?",
+    "¿Cambia la relación de rain con empty cuando aparece weekday?"
+  ],
+  "independent_example": "¿El mismo total significa que puedes volver al mismo lugar?",
+  "scenes": 8,
+  "simulated_metrics": 12,
+  "missing": [
+    "bikes:s7",
+    "bikes:s8"
+  ]
+}

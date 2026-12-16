@@ -1,0 +1,20 @@
+{
+  "question": "BR-16",
+  "source_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "authorization": {"O1": "Explicit request for BR-16 on the existing 403-episode snapshot; descriptive, held-season model and independent null only", "O2": "BLOCKED_PENDING_HF02", "O3": "BLOCKED", "approval": "PENDING", "audiovisual": "BLOCKED"},
+  "seed": 20261129,
+  "permutations": 10000,
+  "bootstrap": 2000,
+  "representations": {
+    "families": "Canonical run.FEATURES order; 12 OR-coded families",
+    "content": {
+      "exclude": ["GUEST", "STEVE_ROSS", "DIANE_ANDRE", "APPLE_FRAME", "CIRCLE_FRAME", "DOUBLE_OVAL_FRAME", "FLORIDA_FRAME", "FRAMED", "HALF_CIRCLE_FRAME", "HALF_OVAL_FRAME", "OVAL_FRAME", "RECTANGLE_3D_FRAME", "RECTANGULAR_FRAME", "SEASHELL_FRAME", "SPLIT_FRAME", "TOMB_FRAME", "TRIPLE_FRAME", "WINDOW_FRAME", "WOOD_FRAMED", "PORTRAIT", "TREES", "MOUNTAINS", "SNOWY_MOUNTAIN", "CIRRUS", "CUMULUS", "LAKES"],
+      "reason": "Authorship/frames and PORTRAIT (format), nested or singular/plural variants (collapse by OR; preserve parent and snow), not correlation-based pruning. Other content labels retained, even rare/constant. Potential semantic dependence remains.",
+      "aggregate": {"TREE": ["TREE","TREES"], "MOUNTAIN": ["MOUNTAIN","MOUNTAINS","SNOWY_MOUNTAIN"], "SNOW": ["SNOW","SNOWY_MOUNTAIN"], "CLOUDS": ["CLOUDS","CIRRUS","CUMULUS"], "LAKE": ["LAKE","LAKES"]}
+    }
+  },
+  "prototype_rules": {"marginal": "strictly > .5", "cardinality": "floor median; top k; family ID alphabetical tie", "joint": "most frequent full vector; lexicographically smallest bit vector on ties; list ties"},
+  "model": {"features": "12 main effects and 66 pair interactions, exact normalization over 4096 binary states", "objective": "summed negative log-likelihood + lambda/2 squared norm of all 78 coefficients; constant intercept cancels", "lambdas": [0.1,1,10], "inner_folds": 5, "outer": "leave one season out", "selection": "episode-weighted inner held-out log loss; ties (within 1e-10) favor larger penalty", "baseline": "Beta(.5,.5) smoothed product Bernoulli", "bootstrap": "paired seasons on fixed OOF losses; 2000 replicates"},
+  "null": {"primary": "permute each column within each season independently; reconstruct every held-season profile; two-sided add-one p for marginal, Holm for cardinality and joint; 10000 replicates", "adversarial": "four fixed-row/column-margin 2x2 swap chains within season, 2500 samples per chain; burn-in 10*positive cells, thinning positive cells; ESS >=1000 and split Rhat <=1.05 per statistic, nondegenerate, otherwise no p; 12-family representation", "seeds": "SeedSequence spawned separately for four population/representation permutations, two model bootstraps, and two swap chains ensembles"},
+  "decision": "Primary p<.05 with meaningful support difference, direction stable without zero rows and in content sensitivity; if zero observed and expected <5, limited power. O2 still requires HF02 explicit review; O3 requires O2 and external rival."
+}

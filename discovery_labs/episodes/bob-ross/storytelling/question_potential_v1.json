@@ -1,0 +1,955 @@
+{
+  "rubric": "discovery-question-potential-v1",
+  "snapshot": {
+    "canonical_blob": "83ce741bccce336be3d27f500a21983d73c3ec2f",
+    "legacy_blob": "83a568e179fdf62b5f870172ae8ba1b717cc3e06"
+  },
+  "dimensions": {
+    "I": 30,
+    "D": 30,
+    "V": 20,
+    "P": 20
+  },
+  "roots": [
+    {
+      "id": "BR-01",
+      "title": "¿Cambió la pintura cuando cambió la vida de Bob Ross?",
+      "question": "¿Existen rupturas verificables en motivos y complejidad hacia el final del programa, y hasta dónde podemos contrastarlas con acontecimientos personales?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 1,
+        "P": 1
+      },
+      "reason": "La tensión biográfica es potente; da para historia, pero para atribuir causas necesitaría separar rodaje, emisión y vida personal.",
+      "routes": [
+        {
+          "id": "BR-01-O1",
+          "condition": "primer contraste",
+          "question": "Examinar tendencias por temporada de familias de motivos, diversidad y escenas raras, sin fechas clínicas superpuestas por defecto.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-01-O2",
+          "condition": "condicional",
+          "question": "Si aparece una ruptura tardía, ¿se reproduce al separar invitados, reducir dimensionalidad y usar ventanas alternativas?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-01-O3",
+          "condition": "condicional",
+          "question": "¿Qué pasa al introducir cronologías verificadas de grabación y biografía y comparar causas rivales como cambios de producción, paletas y selección? ¿Qué parte NO puede atribuirse a la enfermedad?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-02",
+      "title": "¿Pintaba recuerdos de Alaska o una fórmula televisiva?",
+      "question": "¿Cómo cambian nieve, montañas y bosques entre temporadas, y qué evidencia externa sostiene la asociación con Alaska?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 1
+      },
+      "reason": "Reconocer Alaska es una entrada visual; la influencia de un recuerdo no se distingue del formato solo contando motivos.",
+      "routes": [
+        {
+          "id": "BR-02-O1",
+          "condition": "primer contraste",
+          "question": "Comparar tasas de escenas con montañas/nieve/bosques y sus coocurrencias a lo largo del programa.",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-02-O2",
+          "condition": "condicional",
+          "question": "Si se concentra un motivo en un periodo, ¿persiste dentro de episodios del anfitrión y con otras definiciones de montaña/nieve?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-02-O3",
+          "condition": "condicional",
+          "question": "¿Podemos distinguir recuerdos biográficos de preferencias del formato didáctico con entrevistas y archivos de producción?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-03",
+      "title": "¿El estilo evolucionó, o solo cambió qué dibujaba en televisión?",
+      "question": "¿Se alteró con el tiempo la mezcla de motivos y cuánta diversidad hay por temporada?",
+      "criteria": {
+        "I": 1,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Una comparación temporal puede desmentir que todos los episodios se parezcan y se puede mostrar por eras.",
+      "routes": [
+        {
+          "id": "BR-03-O1",
+          "condition": "primer contraste",
+          "question": "Medir tasas multivariadas y diversidad de motivos por temporada con n explícito.",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-03-O2",
+          "condition": "condicional",
+          "question": "Si dos eras difieren, ¿qué etiquetas explican la diferencia y cuánta heterogeneidad hay dentro de cada periodo?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-03-O3",
+          "condition": "condicional",
+          "question": "¿El contraste permanece al usar paletas, color o técnicas externas, o solo refleja nuestra codificación?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-04",
+      "title": "¿Y si la pintura más extraña fuera la pista de una temporada extraordinaria?",
+      "question": "¿Qué episodios y temporadas se apartan del repertorio habitual, según una definición explícita de rareza?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Encontrar un episodio que no encaja abre una búsqueda y permite enseñarlo junto a su vecino más parecido.",
+      "routes": [
+        {
+          "id": "BR-04-O1",
+          "condition": "primer contraste",
+          "question": "Obtener score de rareza por episodio usando doce motivos y comparar con vecinos similares.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-04-O2",
+          "condition": "condicional",
+          "question": "¿Las anomalías se acumulan en temporadas o tramos completos, tras normalizar por tamaño de temporada?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-04-O3",
+          "condition": "condicional",
+          "question": "¿El resultado sobrevive a cambiar métrica/contaminación, bootstrap por temporada y revisar etiquetas de casos extremos?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 1,
+            "P": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-05",
+      "title": "¿Por qué recordamos a Bob Ross por los árboles si su catálogo es más amplio?",
+      "question": "¿Cuánto describe el arquetipo de los «árboles felices» el repertorio y cómo evoluciona lo que no encaja en él?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Pone a prueba una imagen que todos pueden imaginar: el Ross sin árboles. Hay contraste visual y una forma clara de buscar excepciones.",
+      "routes": [
+        {
+          "id": "BR-05-O1",
+          "condition": "primer contraste",
+          "question": "Contrastar TREE/TREES y sus ausencias con denominadores explícitos para anfitrión e invitados.",
+          "criteria": {
+            "I": 2,
+            "D": 1,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-05-O2",
+          "condition": "condicional",
+          "question": "¿Los episodios sin árboles son un repertorio visual reconocible, y se agrupan por época o tema?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-05-O3",
+          "condition": "condicional",
+          "question": "¿La excepcionalidad sobrevive otra taxonomía y evidencia visual autorizada, o revela una limitación de las etiquetas?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-06",
+      "title": "¿Eran accidentes felices o decisiones cuidadosamente preparadas?",
+      "question": "¿Qué sabemos de la preparación real de los cuadros y qué parte de la aparente espontaneidad puede estudiarse con datos?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 1
+      },
+      "reason": "Parece espontáneo frente a cámara; comparar preparación y resultado funcionaría tanto si confirma como si niega la intuición.",
+      "routes": [
+        {
+          "id": "BR-06-O1",
+          "condition": "primer contraste",
+          "question": "Documentar testimonios sobre versiones de referencia, grabación y libros; describir repetición de motivos del CSV.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-06-O2",
+          "condition": "condicional",
+          "question": "¿Los cambios de combinaciones por temporada se explican por formato didáctico o por supuesta improvisación?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        },
+        {
+          "id": "BR-06-O3",
+          "condition": "condicional",
+          "question": "¿Qué corpus de obras y registros de producción permitiría comprobar las dos hipótesis rivales sin extrapolar del CSV?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-07",
+      "title": "¿Qué combinaciones de paisajes sorprenden más de lo que sugieren las frecuencias?",
+      "question": "¿Cuáles son los pares/tríos de motivos que realmente exceden su coocurrencia esperada?",
+      "criteria": {
+        "I": 1,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Las combinaciones inesperadas se pueden demostrar lado a lado; el método general de contar pares no es por sí solo una historia.",
+      "routes": [
+        {
+          "id": "BR-07-O1",
+          "condition": "primer contraste",
+          "question": "Estimar tasas marginales y coocurrencias sobre los 381 episodios del anfitrión.",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-07-O2",
+          "condition": "condicional",
+          "question": "¿Las asociaciones se concentran en temporadas o se mantienen entre épocas?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-07-O3",
+          "condition": "condicional",
+          "question": "¿Se sostienen al controlar pruebas múltiples, etiquetas construidas por OR y frecuencias base?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 1,
+            "P": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-08",
+      "title": "¿Qué sucede con el paisaje cuando Bob cede el pincel?",
+      "question": "¿Cómo cambia el repertorio etiquetado entre los 381 episodios del anfitrión y los 22 invitados?",
+      "criteria": {
+        "I": 1,
+        "D": 1,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Cambiar de pintor da una comparación clara; falta una incógnita visual específica que haga memorable el resultado.",
+      "routes": [
+        {
+          "id": "BR-08-O1",
+          "condition": "primer contraste",
+          "question": "Comparar prevalencias y patrones con n visibles, sin interpretar causalidad.",
+          "criteria": {
+            "I": 1,
+            "D": 1,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-08-O2",
+          "condition": "condicional",
+          "question": "¿Desaparecen diferencias al comparar dentro de temporadas con invitados?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 1,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-08-O3",
+          "condition": "condicional",
+          "question": "¿Qué hipótesis alternativas —tema programado, invitado elegido, época, estilo— pueden distinguirse con metadatos adicionales?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-09",
+      "title": "¿Descubre el algoritmo cuatro estilos, o solo cuatro salas arbitrarias?",
+      "question": "¿Qué perfiles de motivos aparecen al agrupar los episodios y qué significa realmente un grupo?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 1
+      },
+      "reason": "¿Son estilos o solo lo parecen? La comparación puede voltear una respuesta y distinguir el agrupamiento de lo que el público ve.",
+      "routes": [
+        {
+          "id": "BR-09-O1",
+          "condition": "primer contraste",
+          "question": "Construir k-medoids Jaccard sobre doce familias y describir perfiles y medoids.",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-09-O2",
+          "condition": "condicional",
+          "question": "¿Cuántos episodios cambian de grupo al modificar distancia, k o la etiqueta árbol?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-09-O3",
+          "condition": "condicional",
+          "question": "¿Evaluadores humanos reconocerían los mismos estilos viendo obras con permisos, o solo etiquetamos por nuestra ontología?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-10",
+      "title": "¿Cambió de paleta aunque sus paisajes parecieran los mismos?",
+      "question": "¿Se transformó el uso de colores por temporadas, incluso en motivos equivalentes?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Comparar escenas con el mismo motivo y otra paleta deja un contraste visual fuerte; el acceso posterior no cuenta para la nota.",
+      "routes": [
+        {
+          "id": "BR-10-O1",
+          "condition": "primer contraste",
+          "question": "Conseguir paletas por episodio y evaluar cobertura del join 1:1.",
+          "criteria": {
+            "I": 1,
+            "D": 1,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-10-O2",
+          "condition": "condicional",
+          "question": "Si hay una tendencia cromática, ¿persiste dentro de escenas con los mismos motivos?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-10-O3",
+          "condition": "condicional",
+          "question": "¿Es una señal de práctica artística o un sesgo de materiales, catalogación o disponibilidad de imágenes?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-11",
+      "title": "¿Y si los 403 episodios fueran solo la cara visible de su obra?",
+      "question": "¿Qué se pierde al estudiar solo episodios emitidos cuando existían versiones de referencia, libros y obras preparadas no emitidas?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 1,
+        "P": 1
+      },
+      "reason": "Pregunta por lo que dejó fuera la televisión; potente si existe una comparación, difícil de mostrar con el universo total indefinido.",
+      "routes": [
+        {
+          "id": "BR-11-O1",
+          "condition": "primer contraste",
+          "question": "Mapear el universo documentado y la cobertura real de cada fuente, sin sumar obras heterogéneas como filas equivalentes.",
+          "criteria": {
+            "I": 2,
+            "D": 1,
+            "V": 2,
+            "P": 1
+          }
+        },
+        {
+          "id": "BR-11-O2",
+          "condition": "condicional",
+          "question": "¿Podría la selección de emisiones explicar el repertorio que percibimos?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        },
+        {
+          "id": "BR-11-O3",
+          "condition": "condicional",
+          "question": "¿Qué conclusiones cambiarían bajo escenarios plausibles de sesgo de selección, una vez observadas muestras adicionales autorizadas?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-12",
+      "title": "¿Podemos diseñar un museo sin confundir organización con rentabilidad?",
+      "question": "¿Qué distribución de episodios en cuatro salas hace más clara y equilibrada una experiencia hipotética?",
+      "criteria": {
+        "I": 1,
+        "D": 1,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Se pueden probar dos repartos, pero la utilidad real exige otro criterio; el museo es un caso hipotético, no una audiencia real.",
+      "routes": [
+        {
+          "id": "BR-12-O1",
+          "condition": "primer contraste",
+          "question": "Comparar agrupamiento por reglas y por k-medoids según tamaño y diversidad de motivos.",
+          "criteria": {
+            "I": 1,
+            "D": 1,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-12-O2",
+          "condition": "condicional",
+          "question": "¿Qué salas se desequilibran al variar restricciones, k, prioridades o demanda hipotética?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-12-O3",
+          "condition": "condicional",
+          "question": "¿Qué datos reales de visitantes, capacidad y costos harían falta para convertir la curaduría en decisión de negocio?",
+          "criteria": {
+            "I": 1,
+            "D": 1,
+            "V": 1,
+            "P": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-13",
+      "title": "¿Cuándo un modelo «mejor» empieza a responder la pregunta equivocada?",
+      "question": "¿Cómo cambian calidad aparente y utilidad real al predecir motivos usando metadatos que no pertenecen al cuadro?",
+      "criteria": {
+        "I": 1,
+        "D": 2,
+        "V": 1,
+        "P": 2
+      },
+      "reason": "El contraste mejora real frente a truco de identificación es instructivo; necesita un ejemplo visual para no convertirse en clase de validación.",
+      "routes": [
+        {
+          "id": "BR-13-O1",
+          "condition": "primer contraste",
+          "question": "Definir un target de motivo independiente y baseline por prevalencia; entrenar solo en fase posterior si se autoriza.",
+          "criteria": {
+            "I": 1,
+            "D": 1,
+            "V": 1,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-13-O2",
+          "condition": "condicional",
+          "question": "¿Mejora el score si agregamos ID/temporada o proxies del target? ¿Es mejora espuria?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-13-O3",
+          "condition": "condicional",
+          "question": "¿Persiste OOS con holdout temporal, bloqueo por temporada y evaluación con features permitidas? ¿Cómo cambia la interpretación del alumno?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 1,
+            "P": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-14",
+      "title": "¿Eran los paisajes una secuencia con memoria o una mezcla de motivos?",
+      "question": "¿El motivo de un episodio ofrece información sobre el siguiente, más allá de la frecuencia base?",
+      "criteria": {
+        "I": 2,
+        "D": 1,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Pregunta clara y mostrable con episodios consecutivos; un resultado nulo también enseña, aunque no daría por sí solo una historia de producción.",
+      "routes": [
+        {
+          "id": "BR-14-O1",
+          "condition": "primer contraste",
+          "question": "Definir orden SxxExx con advertencia sobre diferencia entre grabación/emisión y medir transiciones de motivos.",
+          "criteria": {
+            "I": 2,
+            "D": 1,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-14-O2",
+          "condition": "condicional",
+          "question": "Si hay dependencia secuencial, ¿se concentra en determinadas temporadas o desaparece al permutar el orden?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-14-O3",
+          "condition": "condicional",
+          "question": "¿Es un fenómeno de programación televisiva, producción por lotes o una señal visual estable? ¿Qué fechas externas necesitamos?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-15",
+      "title": "¿Qué paisajes reciben mejores calificaciones en IMDb?",
+      "question": "¿Qué relación hay entre las calificaciones de IMDb de cada episodio y el contenido etiquetado de los cuadros?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "¿Lo que la audiencia califica alto comparte un motivo? Es contrastable en el diseño y visual incluso si la respuesta fuera no.",
+      "routes": [
+        {
+          "id": "BR-15-O1",
+          "condition": "primer contraste",
+          "question": "Verificar derechos, identificar la serie por ID de IMDb y enlazar temporada/episodio y título cotejado (nunca por título solo). Auditar 403/403 candidatos, faltantes, duplicados, discrepancias y número de votos. Con un snapshot fechado y permitido, comparar calificación por familia, cabaña–invierno, lago/río, diversidad y rareza, con n por motivo, intervalos y distribución de votos.",
+          "criteria": {
+            "I": 1,
+            "D": 1,
+            "V": 1,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-15-O2",
+          "condition": "condicional",
+          "question": "Si emergen diferencias reproducibles, ¿persisten al separar invitados, controlar temporada y cobertura, variar umbral de votos y usar una definición alternativa de rareza?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-15-O3",
+          "condition": "condicional",
+          "question": "Si persisten, ¿qué explicación rival sugieren popularidad, títulos, edición, reconocimiento de episodios y selección de usuarios de IMDb? Contrastar fuentes o cortes independientes si son autorizados.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-16",
+      "title": "¿Existe el paisaje más típico de Bob Ross, o nunca apareció en su programa?",
+      "question": "¿El prototipo construido por prevalencias individuales coincide con algún episodio, o las dependencias entre motivos producen un arquetipo marginal inexistente y perfiles conjuntos diferentes?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Construir el paisaje supuestamente más típico y buscar si existe permite mostrar las dos respuestas antes de revelar la comparación.",
+      "routes": [
+        {
+          "id": "BR-16-O1",
+          "condition": "primer contraste",
+          "question": "Preespecificar representación primaria de 12 familias y prototipo modal Bernoulli (presencia si prevalencia >0.5; empate ausencia); mostrar número de motivos. Comparar con un prototipo de igual cardinalidad típica (mediana de motivos activos redondeada hacia abajo; seleccionar prevalencias top-k, desempate por ID) y con el perfil conjunto modal observado. Medir soporte exacto, distancias y episodios más cercanos; preservar 381 registros y sensibilidad 378.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-16-O2",
+          "condition": "condicional",
+          "question": "Si el prototipo marginal es poco frecuente o ausente frente a su expectativa, ¿qué combinaciones conjuntas explican la discrepancia y se reproduce al cambiar representación o temporada?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-16-O3",
+          "condition": "condicional",
+          "question": "Si persiste la discrepancia, ¿es resultado de restricciones de composición o de etiquetas que se solapan, definición de familias y selección de obras? Contrastar diccionario y evidencia externa permitida.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-17",
+      "title": "¿Cuántos cuadros hermanos se distinguen por un solo motivo?",
+      "question": "¿Cuántos episodios tienen un vecino que difiere en exactamente una etiqueta de contenido no redundante, qué motivo los separa y dónde ocurren esas alternativas compositivas?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Elegir qué cambia entre dos fichas casi iguales convierte la comparación en una escena; no depende de que existan muchos vecinos.",
+      "routes": [
+        {
+          "id": "BR-17-O1",
+          "condition": "primer contraste",
+          "question": "Predefinir etiquetas de contenido sin flags de autoría ni redundancias deterministas; usar Hamming (=1 discrepancia) y Jaccard como sensibilidad. Enumerar pares no ordenados por ID, perfiles idénticos aparte, vecinos más cercanos con todos los empates, n/N de episodios con al menos un vecino y motivos de diferencia; separar anfitrión/invitados y repetir 381/378.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-17-O2",
+          "condition": "condicional",
+          "question": "Si hay episodios casi iguales, ¿se concentran los cambios mínimos en uno o pocos motivos o entre temporadas, después de controlar cuántas etiquetas tiene cada episodio?",
+          "criteria": {
+            "I": 1,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-17-O3",
+          "condition": "condicional",
+          "question": "Si existe concentración reproducible, ¿las anotaciones, redundancias y títulos/escenas reutilizadas explican los cambios? Revisar un conjunto adversarial de IDs contra evidencia autorizada antes de hablar de cuadros visualmente hermanos.",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "BR-18",
+      "title": "¿Qué distingue a Bob Ross de otros pintores: es un outlier en alguna categoría?",
+      "question": "¿En qué motivos, combinaciones, diversidad compositiva o repetición de repertorio se sitúa Bob Ross en los extremos de distribuciones de pintores comparables, y qué diferencias persisten al controlar género, medio, periodo y procedencia?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 1
+      },
+      "reason": "Comparar a Ross con otros pintores tiene alcance y un antes/después claro; qué cuenta como comparación justa es parte de la pregunta.",
+      "routes": [
+        {
+          "id": "BR-18-O1",
+          "condition": "primer contraste",
+          "question": "Auditar fuentes y derechos; fijar antes de observar diferencias dos cohortes: pintores paisajistas de medio y periodo comparables (principal) y otros instructores/paisajistas de formato similar cuando haya cobertura (control de formato); el arte de otros géneros será solo contraste secundario estratificado. Construir una ontología común y verificar con doble anotación ciega al artista cuando sea posible. Definir obras distintas, versiones y duplicados; resumir por pintor prevalencias de motivos, afinidades preespecificadas, diversidad y repetición de repertorio ajustadas por tamaño de muestra. Comparar a Ross con la distribución de artistas, no con todas las obras agrupadas.",
+          "criteria": {
+            "I": 2,
+            "D": 1,
+            "V": 2,
+            "P": 1
+          }
+        },
+        {
+          "id": "BR-18-O2",
+          "condition": "condicional",
+          "question": "Si Ross presenta una diferencia extrema estable en O1, ¿persiste tras emparejar género, periodo, medio, fuente y número de obras por pintor, variar codificación y excluir casos incompletos, o se explica por la colección/producción del programa?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 2,
+            "P": 2
+          }
+        },
+        {
+          "id": "BR-18-O3",
+          "condition": "condicional",
+          "question": "Si la diferencia persiste con referencias independientes, ¿la contrastan otras colecciones o catálogos autorizados, y qué evidencia artística o de producción distingue una firma compositiva de un sesgo de selección o medición?",
+          "criteria": {
+            "I": 2,
+            "D": 2,
+            "V": 1,
+            "P": 1
+          }
+        }
+      ]
+    }
+  ],
+  "entrusted_subquestions": [
+    {
+      "id": "BR-02-GEO",
+      "parent": "BR-02",
+      "question": "¿Qué paisajes de Ross corresponden a lugares reales que podríamos reconocer?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      },
+      "reason": "Pintura frente a vista real: se puede fallar de forma visible, incluso si identificamos una montaña pero no la orilla exacta."
+    },
+    {
+      "id": "BR-09-PCA",
+      "parent": "BR-09",
+      "question": "Si giramos los ejes de los motivos, ¿qué representa cada dirección nueva y qué cambia con otro diccionario?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 1
+      },
+      "reason": "El giro se puede ver y cada polo puede tener un contraejemplo; para darle significado hace falta definir qué esperaríamos ver bajo otra codificación."
+    }
+  ],
+  "legacy_aliases": [
+    {
+      "id": "D85-A",
+      "parent": "BR-12",
+      "question": "Un museo ficticio tiene cuatro salas: ¿cómo repartir episodios para cubrir motivos distintos sin saturar una sala?",
+      "criteria": {
+        "I": 1,
+        "D": 1,
+        "V": 2,
+        "P": 2
+      }
+    },
+    {
+      "id": "D85-B",
+      "parent": "BR-08",
+      "question": "¿Qué cambia en los motivos representados entre episodios del anfitrión e invitados?",
+      "criteria": {
+        "I": 1,
+        "D": 1,
+        "V": 2,
+        "P": 2
+      }
+    },
+    {
+      "id": "D85-C",
+      "parent": "BR-09",
+      "question": "¿Qué agrupamientos aparecen usando doce motivos y qué ocurre al cambiar la distancia?",
+      "criteria": {
+        "I": 1,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      }
+    },
+    {
+      "id": "D85-D1",
+      "parent": "BR-05",
+      "question": "¿Es verdad que todos los episodios de Bob Ross presentan árboles?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      }
+    },
+    {
+      "id": "D85-D2",
+      "parent": "BR-07",
+      "question": "¿Todos los episodios que incluyen montañas presentan nieve?",
+      "criteria": {
+        "I": 2,
+        "D": 2,
+        "V": 2,
+        "P": 2
+      }
+    },
+    {
+      "id": "D85-E",
+      "parent": "BR-13",
+      "question": "¿Por qué un clustering puede parecer mejor cuando añadimos el número de episodio, aunque el museo sólo busca motivos?",
+      "criteria": {
+        "I": 1,
+        "D": 2,
+        "V": 1,
+        "P": 2
+      }
+    }
+  ]
+}

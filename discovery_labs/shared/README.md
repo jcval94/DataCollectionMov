@@ -1,5 +1,7 @@
 # AI Discovery Labs · núcleo científico compartido
 
+Para iniciar un episodio desde cero, sigue la [receta completa de AI Discovery Labs](../README.md): idea, guía científica y guion de video.
+
 **Objetivo:** mantener UNA sola infraestructura reutilizable para las 86 fuentes y futuros episodios. Nada de 86 copias de skills, catálogos, validadores o plantillas. Los casos individuales conservan sus datos, fuentes, prompts específicos, investigación, hallazgos y visualizaciones.
 
 ## Componentes canónicos

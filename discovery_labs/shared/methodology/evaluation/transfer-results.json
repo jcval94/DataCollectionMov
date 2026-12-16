@@ -1,0 +1,48 @@
+{
+  "before": {
+    "tp": 1,
+    "tn": 15,
+    "fp": [
+      "Sería un error decir que el festival provocó la subida de las rentas."
+    ],
+    "fn": [
+      "Los huertos escolares hicieron que los niños comieran más verduras.",
+      "Con este cambio de horario conseguirás dormir una hora más cada noche.",
+      "La llegada del tranvía fue la razón por la que cerraron las tiendas pequeñas.",
+      "El letrero nuevo duplicó las visitas al museo.",
+      "Si pintas el techo de blanco, tu recibo de luz bajará a la mitad.",
+      "La música de fondo impidió que los clientes escucharan el aviso.",
+      "Gracias al club de lectura, el barrio recuperó sus espacios públicos.",
+      "La falta de sombra explica por completo el abandono de la plaza.",
+      "Abrir otra caja eliminará las filas en el supermercado.",
+      "Basta con mover la parada para que disminuya el tráfico en el centro.",
+      "El ascenso del equipo se debió al cambio de entrenador.",
+      "Trabajar en parejas disparó la productividad del taller.",
+      "Las luces del puerto ahuyentaron a las aves migratorias.",
+      "Por culpa de las obras, el restaurante perdió un tercio de sus clientes.",
+      "Instala este temporizador y ahorrarás veinte litros de agua al día."
+    ],
+    "precision": 0.5,
+    "recall": 0.0625,
+    "f1": 0.1111111111111111
+  },
+  "after": {
+    "tp": 9,
+    "tn": 16,
+    "fp": [],
+    "fn": [
+      "Con este cambio de horario conseguirás dormir una hora más cada noche.",
+      "La llegada del tranvía fue la razón por la que cerraron las tiendas pequeñas.",
+      "Si pintas el techo de blanco, tu recibo de luz bajará a la mitad.",
+      "La falta de sombra explica por completo el abandono de la plaza.",
+      "Basta con mover la parada para que disminuya el tráfico en el centro.",
+      "Las luces del puerto ahuyentaron a las aves migratorias.",
+      "Instala este temporizador y ahorrarás veinte litros de agua al día."
+    ],
+    "precision": 1,
+    "recall": 0.5625,
+    "f1": 0.72
+  },
+  "threshold": false,
+  "promotion": false
+}

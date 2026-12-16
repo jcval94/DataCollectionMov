@@ -1,5 +1,7 @@
 # Cierre de tareas visuales paralelas · 29-11-2026
 
+> **Bitácora histórica.** Para el estado posterior a esta integración, leer el [estado verificado y la ruta de cierre](../../CURRENT_STATUS.md). En particular, la revisión posterior en el PR #34 documentó QA real y la actualización del mismo lector privado; no cambió el gate científico.
+
 Solicitud de JC: consolidar lo necesario y poder cerrar las conversaciones de trabajo sin perder avances. Esta bitácora de **integración técnica** no aprueba la investigación ni autoriza actualización del lector.
 
 ## Actualización posterior a #28 · complemento reconstruido
@@ -35,7 +37,7 @@ El [adaptador provisional](cluster_review.html) conserva tamaños, perfiles, coa
 
 Antes de cerrar definitivamente esa tarea, recuperar desde la conversación original el parche o los archivos completos (idealmente, PR aislado bajo `research/visualization/clusters/`; si la subida sigue bloqueada, conservar un artefacto accesible), verificar SHA, inspeccionar diferencias contra el adaptador y reutilizar componentes comunes. Integrar mediante PR de seguimiento, no sobrescribir la guía ni los checkpoints actuales. Si no se puede recuperar, documentar la pérdida y reconstruir únicamente como un nuevo módulo, sin declarar equivalencia al original. Las otras cinco conversaciones ya tienen sus entregables trazables en Git; no requieren continuar para conservar avances.
 
-## Pendientes centralizados
+## Pendientes al cierre de esta bitácora (históricos)
 
 - QA real del HTML integrado en escritorio/móvil, teclado, tap, descargas y navegación; los flags reales siguen en false. Ejecutar los scripts de cada módulo y `integration/browser_qa.py` en Chromium disponible.
 - HF-02 PENDING: decidir BR-09, revisión de anotaciones y alcance de PCA. O2 histórico retenido, O3 condicional, audiovisual BLOQUEADO. No interpretar el merge técnico como `RESEARCH_APPROVED`.

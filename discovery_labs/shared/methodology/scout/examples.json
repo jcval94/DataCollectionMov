@@ -1,0 +1,297 @@
+{
+  "version": "0.1.0",
+  "cards": [
+    {
+      "id": "bikes",
+      "route": "outreach",
+      "promise": "¿Puede faltar una bici aunque sobren en la ciudad?",
+      "synthetic": true,
+      "visuals": [
+        "Reloj de estaciones vacías",
+        "Fichas que se redistribuyen"
+      ],
+      "risk": "No se observa demanda frustrada",
+      "context": "Viajes al trabajo",
+      "intuition": "Más bicis resolverían la espera",
+      "audience": "Jóvenes locales",
+      "effort": "medium",
+      "science": true,
+      "audiovisual": true,
+      "ratings": {
+        "curiosity": {
+          "value": 2,
+          "reason": "¿Puede faltar una bici aunque sobren en la ciudad?"
+        },
+        "surprise": {
+          "value": 2,
+          "reason": "Más bicis resolverían la espera"
+        },
+        "originality": {
+          "value": 1,
+          "reason": "Viajes al trabajo"
+        },
+        "visual": {
+          "value": 2,
+          "reason": "Reloj de estaciones vacías"
+        },
+        "human": {
+          "value": 2,
+          "reason": "Viajes al trabajo"
+        },
+        "relevance": {
+          "value": 2,
+          "reason": "Viajes al trabajo"
+        },
+        "teaching": {
+          "value": 2,
+          "reason": "Fichas que se redistribuyen"
+        }
+      },
+      "dataset": {
+        "unit": "estación y hora",
+        "source": "synthetic-original",
+        "fields": [
+          "station",
+          "hour",
+          "bikes",
+          "empty",
+          "full",
+          "rain",
+          "weekday"
+        ],
+        "sample": [
+          {
+            "station": "A",
+            "hour": 8,
+            "bikes": 0,
+            "empty": 1,
+            "full": 0,
+            "rain": 1,
+            "weekday": 1
+          }
+        ],
+        "rights": "usable",
+        "rights_ref": "synthetic-scenario-bikes",
+        "access_ref": "examples.json#bikes",
+        "complete": true,
+        "coverage": "Una zona simulada",
+        "size": 100,
+        "limitations": [
+          "No se observa demanda frustrada"
+        ]
+      }
+    },
+    {
+      "id": "sky",
+      "route": "outreach",
+      "promise": "¿Cuántas estrellas borra nuestra calle?",
+      "synthetic": true,
+      "visuals": [
+        "Cielo con capas",
+        "Dos campos enfrentados"
+      ],
+      "risk": "Clima confunde",
+      "context": "Contaminación lumínica",
+      "intuition": "Toda ausencia indica contaminación",
+      "audience": "Jóvenes locales",
+      "effort": "medium",
+      "science": true,
+      "audiovisual": true,
+      "ratings": {
+        "curiosity": {
+          "value": 2,
+          "reason": "¿Cuántas estrellas borra nuestra calle?"
+        },
+        "surprise": {
+          "value": 2,
+          "reason": "Toda ausencia indica contaminación"
+        },
+        "originality": {
+          "value": 2,
+          "reason": "Contaminación lumínica"
+        },
+        "visual": {
+          "value": 2,
+          "reason": "Cielo con capas"
+        },
+        "human": {
+          "value": 2,
+          "reason": "Contaminación lumínica"
+        },
+        "relevance": {
+          "value": 2,
+          "reason": "Contaminación lumínica"
+        },
+        "teaching": {
+          "value": 2,
+          "reason": "Dos campos enfrentados"
+        }
+      },
+      "dataset": {
+        "unit": "campo",
+        "source": "synthetic-original",
+        "fields": [
+          "light",
+          "stars"
+        ],
+        "sample": [
+          {
+            "light": 8,
+            "stars": 2
+          }
+        ],
+        "rights": "prohibited",
+        "rights_ref": "synthetic-scenario-sky",
+        "access_ref": "examples.json#sky",
+        "complete": true,
+        "coverage": "Una zona simulada",
+        "size": 100,
+        "limitations": [
+          "Clima confunde"
+        ]
+      }
+    },
+    {
+      "id": "stock",
+      "route": "business",
+      "promise": "¿Cuántas cajas caben en el inventario?",
+      "synthetic": true,
+      "visuals": [
+        "Pilas de cajas",
+        "Estante a escala"
+      ],
+      "risk": "Solo hay stock actual",
+      "context": "Auditoría logística",
+      "decisionMaker": "Bodega",
+      "options": "Recontar o aceptar",
+      "metric": "Diferencia en cajas",
+      "audience": "Jóvenes locales",
+      "effort": "medium",
+      "science": true,
+      "audiovisual": true,
+      "ratings": {
+        "curiosity": {
+          "value": 0,
+          "reason": "Solo hay stock actual"
+        },
+        "surprise": {
+          "value": 0,
+          "reason": "Solo hay stock actual"
+        },
+        "originality": {
+          "value": 0,
+          "reason": "Solo hay stock actual"
+        },
+        "visual": {
+          "value": 0,
+          "reason": "Solo hay stock actual"
+        },
+        "human": {
+          "value": 0,
+          "reason": "Solo hay stock actual"
+        },
+        "relevance": {
+          "value": 1,
+          "reason": "Auditoría logística"
+        },
+        "teaching": {
+          "value": 0,
+          "reason": "Solo hay stock actual"
+        }
+      },
+      "dataset": {
+        "unit": "registro",
+        "source": "synthetic-original",
+        "fields": [
+          "boxes"
+        ],
+        "sample": [
+          {
+            "boxes": 15
+          }
+        ],
+        "rights": "usable",
+        "rights_ref": "synthetic-scenario-stock",
+        "access_ref": "examples.json#stock",
+        "complete": true,
+        "coverage": "Una zona simulada",
+        "size": 100,
+        "limitations": [
+          "Solo hay stock actual"
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "route": "mexico",
+      "promise": "¿Cuántas calles quedan fuera del registro de agua?",
+      "synthetic": true,
+      "visuals": [
+        "Mapa de huecos",
+        "Calendario de reportes"
+      ],
+      "risk": "Subregistro sin internet",
+      "context": "Acceso al agua",
+      "beneficiary": "Familias",
+      "place": "Municipio ficticio",
+      "actor": "Operador municipal",
+      "audience": "Jóvenes locales",
+      "effort": "medium",
+      "science": true,
+      "audiovisual": true,
+      "ratings": {
+        "curiosity": {
+          "value": 2,
+          "reason": "¿Cuántas calles quedan fuera del registro de agua?"
+        },
+        "surprise": {
+          "value": 1,
+          "reason": "Subregistro sin internet"
+        },
+        "originality": {
+          "value": 2,
+          "reason": "Acceso al agua"
+        },
+        "visual": {
+          "value": 2,
+          "reason": "Mapa de huecos"
+        },
+        "human": {
+          "value": 2,
+          "reason": "Acceso al agua"
+        },
+        "relevance": {
+          "value": 2,
+          "reason": "Operador municipal"
+        },
+        "teaching": {
+          "value": 2,
+          "reason": "Calendario de reportes"
+        }
+      },
+      "dataset": {
+        "unit": "calle",
+        "source": "synthetic-original",
+        "fields": [
+          "street",
+          "logged"
+        ],
+        "sample": [
+          {
+            "street": "X",
+            "logged": true
+          }
+        ],
+        "rights": "unknown",
+        "rights_ref": null,
+        "access_ref": "examples.json#water",
+        "complete": false,
+        "coverage": "Una zona simulada",
+        "size": null,
+        "limitations": [
+          "Subregistro sin internet"
+        ]
+      }
+    }
+  ]
+}
