@@ -46,7 +46,7 @@ function plan(x){
     if(projected===null || x.cap[u]===null) unknown.push(u);
   }
   let decision;
-  if(!x.source_ok) decision='BLOCK_SOURCE';
+  if(!x.source_ok || ('rights' in x && x.rights!=='usable')) decision='BLOCK_SOURCE';
   else if(signal==='null') decision='REPORT_NULL';
   else if(excess.length) decision='REDUCE_SCOPE';
   else if(attempts>=max_attempts) decision='STOP_RETRIES';
