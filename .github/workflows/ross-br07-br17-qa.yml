@@ -1,7 +1,6 @@
 name: Bob Ross · integrated browser QA
 on:
-  push:
-    branches: [qa/ross-br07-br17-browser-2026-12-04]
+  pull_request:
     paths: ['.github/workflows/ross-br07-br17-qa.yml']
 permissions:
   contents: read
