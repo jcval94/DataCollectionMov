@@ -1,0 +1,15 @@
+{
+  "lot": "D",
+  "digest": "ebd5ecde26226d8ba724dcd0501aa8d91525ac7d72a0306505c9f43cd0eb09cb",
+  "keyHash": "e82588ea0163f1166cf9b480c5425e46da8039fb26695cfaa0d22de4e367f13f",
+  "engine": {
+    "causality": "9e3590ff3d3afa158ac6fc1a988138a89299b35529871f109cc7663226691f3a",
+    "effect": "4e8e9858da66dccafda9cf69b026908caf74f0d7dc32fa28878138cea6afce96",
+    "second-read": "5b442caac033b08e379e390e675668b257f97f5a3a0ed75113d6b723c6f86192"
+  },
+  "minRecall": 0.95,
+  "minPrecision": 0.9,
+  "primary": "union",
+  "positive": "CPNL",
+  "alert": "CPNLU"
+}
