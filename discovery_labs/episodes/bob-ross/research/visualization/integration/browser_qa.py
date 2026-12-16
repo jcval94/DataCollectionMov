@@ -25,7 +25,9 @@ def main():
                     expect(f.locator("svg[role=group]")).to_have_count(1)
                     expect(f.locator("[data-adl-fallback]")).to_be_hidden()
                     mark=f.locator("[data-mark-id]").first
-                    mark.focus();expect(mark).to_be_focused()
+                    mark.scroll_into_view_if_needed()
+                    page.evaluate("() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))")
+                    f.locator(".adl-chartbox").focus();page.keyboard.press("Tab");expect(mark).to_be_focused()
                     mark.press("Enter");expect(mark).to_have_attribute("aria-pressed","true")
                     if len(config["views"])>1:f.get_by_role("combobox").select_option(config["views"][1]["id"])
                     with page.expect_download() as download:f.get_by_role("button",name="Exportar JSON").click()
@@ -36,7 +38,7 @@ def main():
                 assert not errors and not net,(errors,net)
                 if args.screenshots:
                     args.screenshots.mkdir(parents=True,exist_ok=True)
-                    page.screenshot(path=str(args.screenshots/f"{target.parent.name}-{target.stem}-{width}.png"))
+                    page.screenshot(path=str(args.screenshots/f"{target.parent.parent.name}-{target.parent.name}-{target.stem}-{width}.png"))
                 page.close()
                 static=browser.new_page(viewport={"width":width,"height":850},java_script_enabled=False)
                 static.goto(target.as_uri())

@@ -1,0 +1,59 @@
+{
+  "base_commit": "77af440ab8efb83ef2e7fe7957412589c985b298",
+  "browser_launch_local": "BLOCKED",
+  "chromium": "wrapper targets missing /usr/lib/chromium/chromium",
+  "playwright_install": "HTTP 403 from CDN",
+  "connected_browser": "originating browser context required",
+  "cloud_browser": "local private project denied by origin policy",
+  "actual_html_360": true,
+  "actual_html_1280": true,
+  "keyboard": "PARTIAL_PASS_INTERMITTENT_INTEGRATION",
+  "touch": "AUTOMATED_PARTIAL_PASS",
+  "downloads": "PARTIAL_FAIL_REPEATED_JSON",
+  "full_accessibility": false,
+  "reader_synced": false,
+  "note": "Actual CI render and interaction attempted; booleans actual_html describe rendering, not acceptance. Manual accessibility and reader sync remain blocked.",
+  "ci_run": 46349617259,
+  "ci_commit": "474f91866fd5bef1c9c384b58cb9199b2a145941",
+  "browser": "Chromium 141.0.7390.37 (CI ubuntu-24.04)",
+  "ci_artifact": 15345503916,
+  "actual_partial": {
+    "associations": "PASS 360,390,768,1280,1440; tap, keyboard, filtered CSV",
+    "clusters": "PASS 360/1280 filters keyboard download fallback",
+    "pca": "PASS 360,390,768,1280,1440 fixture and PLAN_ONLY",
+    "guide_and_hf_v02": "PASS 360/1280 integration suite, keyboard downloads no-JS",
+    "shared_core": "PASS 4 fixture runs; no-JS missing-cell locator failed",
+    "atlas": "FAIL global overflow 360",
+    "transverse": "FAIL download event timeout in initial run"
+  },
+  "overall": "PARTIAL_FAIL_NOT_ACCEPTED",
+  "ci_final_run": 46350070465,
+  "ci_final_commit": "25698b01ea976cb4587c10e633d275a9f16eba39",
+  "ci_final_artifact": 15345763061,
+  "ci_final_artifact_sha256": "5bfd5a7dca6dea7f3900ae3898ab3e716c447abf0d529f580885db44d62e4700",
+  "final_transverse": {
+    "pages": 14,
+    "widths": [
+      360,
+      1280
+    ],
+    "captures": 28,
+    "pass": 23,
+    "fail": 5,
+    "fails": {
+      "atlas_360": "scrollWidth 609 > 360",
+      "cluster_review_both": "cluster-profile JSON 2 timeout",
+      "clusters_both": "ross-clusters-o1-group-sizes JSON k6 timeout"
+    }
+  },
+  "final_suites": {
+    "contracts": "PASS",
+    "shared_core": "PASS including no-JS fallback",
+    "associations": "PASS 5 widths",
+    "clusters": "PASS 360/1280 dedicated suite; repeated JSON FAIL transverse",
+    "pca": "PASS 5 widths fixture and PLAN_ONLY",
+    "legacy_integration": "FAIL intermittent Enter aria-pressed false; previous run PASS, transverse ross-o1-grid PASS",
+    "atlas": "FAIL 360 width; atlas deep link reload/back PASS from clusters 360/1280; complete inspector suite not completed",
+    "hf02_v03": "PASS 360/1280, 3 charts with 4 view states, keyboard/tap/JSON/CSV/fallback; no page errors or external requests"
+  }
+}

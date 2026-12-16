@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Offline Chromium interaction/viewport checks (optional QA dependency Playwright)."""
 import argparse
+import re
 import csv
 import io
 import json
@@ -159,7 +160,8 @@ def main():
             page = ctx.new_page()
             page.goto((HERE / "fixtures" / "commerce" / "index.html").as_uri())
             expect(page.locator("noscript table")).to_have_count(3)
-            expect(page.locator("noscript").get_by_text("Sin dato").first).to_be_visible()
+            missing = page.locator("noscript td").filter(has_text=re.compile(r"^Sin dato$")).first
+            expect(missing).to_be_visible()
         finally:
             ctx.close()
         browser.close()

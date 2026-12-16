@@ -1,0 +1,26 @@
+{
+  "status": "DRAFT",
+  "charts": [
+    {
+      "chart_id": "BR09-annotation-profiles",
+      "title": "Perfiles binarios distintos",
+      "question_id": "BR-09",
+      "type": "bar",
+      "chart_path": "report.html",
+      "data_source": "results.json",
+      "dataset_hash": "b2a3f7aab6734595c0ff35d30a14d3be7738ebc174369071b5c97a49bbd48f7d",
+      "evidence_ref": "results.json",
+      "code_ref": "audit.py",
+      "population": "381 registros GUEST=0",
+      "n": 381,
+      "denominator": "381 episodios; mismo universo para ambas representaciones",
+      "unit": "perfiles binarios distintos",
+      "baseline": "0; máximo teórico 381 perfiles",
+      "uncertainty": "Censo descriptivo del CSV fijo; cobertura y codificación, no IC; no mide información perdida ni estilos",
+      "alt_text": "352 de 381 perfiles distintos para 64 motivos; 122 de 381 para 12 familias",
+      "rights_status": "DATA_ONLY",
+      "mobile_checked": false,
+      "desktop_checked": false
+    }
+  ]
+}

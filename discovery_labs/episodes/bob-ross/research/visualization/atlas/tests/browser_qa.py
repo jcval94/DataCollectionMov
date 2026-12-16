@@ -32,7 +32,33 @@ with sync_playwright() as p:
         assert page.locator("#count").inner_text()=="403 / 403"
         assert page.locator(".episode-id").inner_text()=="S14E08"
         assert page.locator(".cell[aria-pressed=true]").get_attribute("data-id")=="S14E08"
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"page overflow {width}"
+        dimensions = page.evaluate("""() => ({
+            viewport: innerWidth, document: document.documentElement.scrollWidth,
+            regions: [...document.querySelectorAll('.scroll-grid,.table-scroll')].filter(e=>e.clientWidth>0)
+              .map(e=>({client:e.clientWidth,scroll:e.scrollWidth,right:e.getBoundingClientRect().right}))
+        })""")
+        if dimensions["document"] > width:
+            # Diagnose the source instead of clipping document overflow. Temporary
+            # mutations are diagnostic only: initial assertion will still fail.
+            diagnostic = page.evaluate("""() => {
+              const candidates=[...document.querySelectorAll('body > *, main > *, section > *, .workspace > *, .panel > *, details > *, .scroll-grid,.table-scroll, .sr-only')].filter(e=>!['SCRIPT','STYLE'].includes(e.tagName));
+              return candidates.map(e=>{
+                const before=e.getAttribute('style'); e.style.setProperty('display','none','important');
+                const sw=document.documentElement.scrollWidth;
+                if(before===null)e.removeAttribute('style');else e.setAttribute('style',before);
+                return {element:e.tagName+'#'+e.id+'.'+e.className,width:sw,rect:e.getBoundingClientRect().toJSON()};
+              }).filter(x=>x.width<document.documentElement.scrollWidth);
+            }""")
+            print("overflow diagnostics:",diagnostic,flush=True)
+        assert dimensions["document"] <= dimensions["viewport"], dimensions
+        assert page.locator("#source").evaluate("""e=>e.scrollWidth<=e.clientWidth+1"""), "provenance URL overflow"
+        assert all(r["right"] <= width+1 for r in dimensions["regions"]), dimensions
+        if width == 360:
+            assert dimensions["regions"][0]["scroll"] > dimensions["regions"][0]["client"], dimensions
+        # The wide, keyboard-accessible table must stay inside its own scrollport even when expanded.
+        page.locator("#tableSummary").click()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "open table overflow"
+        page.locator("#tableSummary").click()
         assert page.locator("#heatmap tbody tr").count()==93
         page.select_option("#author","guest")
         assert page.locator("#count").inner_text()=="22 / 403"
@@ -43,6 +69,14 @@ with sync_playwright() as p:
         page.select_option("#quality","zero")
         assert page.locator("#count").inner_text()=="3 / 403"
         assert page.locator("#grid .cell:not(.dim)").count()==3
+        # Dimmed but readable elements remain part of the keyboard-accessible catalogue.
+        contrast=page.locator('.cell.dim').first.evaluate("""e => {
+          const lum=c=>{const s=c.match(/[\\d.]+/g).slice(0,3).map(x=>+x/255).map(x=>x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4);
+            return 0.2126*s[0]+0.7152*s[1]+0.0722*s[2]};
+          const c=getComputedStyle(e),a=lum(c.color),b=lum(c.backgroundColor);
+          return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05);
+        }""")
+        assert contrast>=4.5, contrast
         page.select_option("#quality","")
         page.select_option("#season","14")
         assert page.locator("#count").inner_text()=="13 / 403"
@@ -101,8 +135,17 @@ with sync_playwright() as p:
             args.screenshots.mkdir(parents=True,exist_ok=True)
             page.locator("#explorer").scroll_into_view_if_needed()
             page.screenshot(path=args.screenshots/f"atlas-{width}.png")
+            if width in (360,1280):
+                page.locator("#source").scroll_into_view_if_needed()
+                page.screenshot(path=args.screenshots/f"atlas-source-{width}.png")
         assert not errors, errors
         assert not requests, requests
         print(f"PASS {width}px: 403 cells, offline, filters, empty, guest/zeros, tap/keyboard, events, reload, clusters, pairs, CSV and SVG")
+        nojs = browser.new_page(viewport={"width":width,"height":850},java_script_enabled=False)
+        nojs.goto(URL)
+        assert nojs.locator("noscript a").count()==2
+        assert nojs.locator("noscript a").first.is_visible()
+        assert nojs.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        nojs.close()
         context.close()
     browser.close()

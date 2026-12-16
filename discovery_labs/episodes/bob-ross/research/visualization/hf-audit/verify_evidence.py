@@ -205,7 +205,12 @@ def run():
     assert seq_path.read_bytes()==(R/'figures/sequence_null.svg').read_bytes()
     assert cluster_path.read_bytes()==(R/'figures/cluster_sensitivity.svg').read_bytes()
     guide=j(R/'guide_build.v4.json')
-    for rel,h in (guide['inputs']|guide['outputs']).items(): assert sha(E/('research_guide.v4.html' if rel=='research_guide.html' else rel))==h,rel
+    # The V4 manifest is immutable; PR #28 expanded the canonical bank.
+    # Resolve the original input by its archived bytes, never by the live bank.
+    archived = {'research_guide.html': 'research_guide.v4.html',
+                'entry_pack/questions_master.json': 'research/visualization/hf-audit/evidence/questions_master.v4.json'}
+    for rel,h in (guide['inputs']|guide['outputs']).items():
+        assert sha(E/archived.get(rel,rel))==h,rel
     assert sha(R/'render_guide_v4.py')==guide['renderer_sha256']
     for manifest,folder,key in [(j(R/'results/run_manifest.json'),R/'results','output_sha256'),
                                 (j(R/'progressive_results/manifest.json'),R/'progressive_results','outputs')]:

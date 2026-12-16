@@ -1,0 +1,86 @@
+{
+  "source_sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "atlas_data_sha256": "7013d93e2df3a22412db774f24045f0e3a658e171448d8f2c1bbf0d948bac466",
+  "design": "descriptive only; 64 motif tags exclude GUEST, STEVE_ROSS, DIANE_ANDRE; 67 raw binary fields include all three",
+  "all": {
+    "n": 403,
+    "raw_zero": 3,
+    "empty_12_families": 6,
+    "distinct_64_tag_profiles": 369,
+    "distinct_12_family_profiles": 127
+  },
+  "host": {
+    "n": 381,
+    "raw_zero": 3,
+    "empty_12_families": 3,
+    "distinct_64_tag_profiles": 352,
+    "distinct_12_family_profiles": 122
+  },
+  "host_without_raw_zeros": {
+    "n": 378,
+    "raw_zero": 0,
+    "empty_12_families": 0,
+    "distinct_64_tag_profiles": 351,
+    "distinct_12_family_profiles": 121
+  },
+  "empty_family_observations": [
+    {
+      "id": "S05E12",
+      "title": "INDIAN GIRL",
+      "guest": 1,
+      "raw_zero": false,
+      "tags": [
+        "PORTRAIT"
+      ],
+      "families": []
+    },
+    {
+      "id": "S07E05",
+      "title": "PORTRAIT OF SALLY",
+      "guest": 1,
+      "raw_zero": false,
+      "tags": [
+        "PORTRAIT"
+      ],
+      "families": []
+    },
+    {
+      "id": "S09E10",
+      "title": "COUNTRY CHARM",
+      "guest": 0,
+      "raw_zero": true,
+      "tags": [],
+      "families": []
+    },
+    {
+      "id": "S15E04",
+      "title": "PEACEFUL REFLECTIONS",
+      "guest": 0,
+      "raw_zero": true,
+      "tags": [],
+      "families": []
+    },
+    {
+      "id": "S16E06",
+      "title": "CONTEMPLATIVE LADY",
+      "guest": 1,
+      "raw_zero": false,
+      "tags": [
+        "PORTRAIT"
+      ],
+      "families": []
+    },
+    {
+      "id": "S26E10",
+      "title": "PURPLE MOUNTAIN RANGE",
+      "guest": 0,
+      "raw_zero": true,
+      "tags": [],
+      "families": []
+    }
+  ],
+  "family_overlap": {
+    "SNOWY_MOUNTAIN": 2
+  },
+  "status": "DOCUMENTARY_DISCREPANCY_NOT_RECODED"
+}

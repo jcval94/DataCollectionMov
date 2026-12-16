@@ -1,0 +1,41 @@
+name: Bob Ross — integrated visual acceptance
+on:
+  pull_request:
+    paths:
+      - 'discovery_labs/episodes/bob-ross/research/visualization/**'
+      - 'discovery_labs/episodes/bob-ross/human_feedback/**'
+      - 'discovery_labs/shared/visualization/**'
+      - '.github/workflows/bob-ross-visual-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-acceptance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Local contracts and numerical checks
+        run: bash discovery_labs/episodes/bob-ross/research/visualization/integration/qa/run_contracts.sh
+      - name: Provision browser (CI only)
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Browser acceptance (offline pages, both viewports)
+        run: |
+          set -o pipefail
+          mkdir -p qa-browser-evidence
+          bash discovery_labs/episodes/bob-ross/research/visualization/integration/qa/run_browser.sh qa-browser-evidence 2>&1 | tee qa-browser-evidence/browser.log
+      - name: Preserve QA evidence (no publication)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bob-ross-visual-qa
+          path: qa-browser-evidence/
+          if-no-files-found: warn

@@ -1,0 +1,796 @@
+[
+  {
+    "page": "discovery_labs/episodes/bob-ross/research_guide.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "ross-o1-contrasts",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-cw-lift",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-k4",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-grid",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-sequence",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research_guide-360.png",
+    "download_count": 10,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "ross-o1-k4",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-grid",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "cluster-profile",
+        "checked_views": [
+          "all",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "stage": "CSV 3",
+        "status": "PASS"
+      },
+      {
+        "chart": "cluster-transition-euclidean",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "cluster-transition-without_tree",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--integration--cluster_review-360.png",
+    "download_count": 18,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/associations/index.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--associations--index-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--atlas--index-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "ross-clusters-o1-silhouette",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-clusters-o1-group-sizes",
+        "checked_views": [
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "k6"
+        ],
+        "stage": "CSV k6",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--clusters--index-360.png",
+    "download_count": 12,
+    "fallback": "PASS",
+    "atlas_navigation": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/pca/index.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--pca--index-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--hf-audit--index-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "hf00-prevalence",
+        "checked_views": [
+          "host",
+          "guest"
+        ],
+        "stage": "CSV guest",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf00-coverage",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-00--v02--report-360.png",
+    "download_count": 6,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "ross-o1-contrasts",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-cw-lift",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-grid",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-sequence",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-01--v02--report-360.png",
+    "download_count": 8,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "hf02-grid",
+        "checked_views": [
+          "all",
+          "without-zero"
+        ],
+        "stage": "CSV without-zero",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf02-matching",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-02--v02--report-360.png",
+    "download_count": 6,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html",
+    "width": 360,
+    "charts": [
+      {
+        "chart": "hf02-v03-k4",
+        "checked_views": [
+          "k4"
+        ],
+        "stage": "CSV k4",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf02-v03-grid",
+        "checked_views": [
+          "all",
+          "without-zero"
+        ],
+        "stage": "CSV without-zero",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf02-v03-matching",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-02--v03--report-360.png",
+    "download_count": 8,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--integration--qa--report-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/experiments/br09/annotation_audit/report.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--experiments--br09--annotation_audit--report-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/shared/visualization/fixtures/commerce/index.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--shared--visualization--fixtures--commerce--index-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/shared/visualization/fixtures/mobility/index.html",
+    "width": 360,
+    "charts": [],
+    "issues": [],
+    "width_actual": 360,
+    "scroll_width": 360,
+    "screenshot": "discovery_labs--shared--visualization--fixtures--mobility--index-360.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research_guide.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "ross-o1-contrasts",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-cw-lift",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-k4",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-grid",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-sequence",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research_guide-1280.png",
+    "download_count": 10,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/integration/cluster_review.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "ross-o1-k4",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-grid",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "cluster-profile",
+        "checked_views": [
+          "all",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "stage": "CSV 3",
+        "status": "PASS"
+      },
+      {
+        "chart": "cluster-transition-euclidean",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "cluster-transition-without_tree",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--integration--cluster_review-1280.png",
+    "download_count": 18,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/associations/index.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--associations--index-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/atlas/index.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--atlas--index-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/clusters/index.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "ross-clusters-o1-silhouette",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-clusters-o1-group-sizes",
+        "checked_views": [
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "k6"
+        ],
+        "stage": "CSV k6",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--clusters--index-1280.png",
+    "download_count": 12,
+    "fallback": "PASS",
+    "atlas_navigation": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/pca/index.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--pca--index-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/hf-audit/index.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--hf-audit--index-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-00/v02/report.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "hf00-prevalence",
+        "checked_views": [
+          "host",
+          "guest"
+        ],
+        "stage": "CSV guest",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf00-coverage",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-00--v02--report-1280.png",
+    "download_count": 6,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-01/v02/report.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "ross-o1-contrasts",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-cw-lift",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-grid",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      },
+      {
+        "chart": "ross-o1-sequence",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-01--v02--report-1280.png",
+    "download_count": 8,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v02/report.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "hf02-grid",
+        "checked_views": [
+          "all",
+          "without-zero"
+        ],
+        "stage": "CSV without-zero",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf02-matching",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-02--v02--report-1280.png",
+    "download_count": 6,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/human_feedback/HF-02/v03/report.html",
+    "width": 1280,
+    "charts": [
+      {
+        "chart": "hf02-v03-k4",
+        "checked_views": [
+          "k4"
+        ],
+        "stage": "CSV k4",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf02-v03-grid",
+        "checked_views": [
+          "all",
+          "without-zero"
+        ],
+        "stage": "CSV without-zero",
+        "status": "PASS"
+      },
+      {
+        "chart": "hf02-v03-matching",
+        "checked_views": [
+          "all"
+        ],
+        "stage": "CSV all",
+        "status": "PASS"
+      }
+    ],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--human_feedback--HF-02--v03--report-1280.png",
+    "download_count": 8,
+    "fallback": "PASS",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/visualization/integration/qa/report.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--visualization--integration--qa--report-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/episodes/bob-ross/research/experiments/br09/annotation_audit/report.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--episodes--bob-ross--research--experiments--br09--annotation_audit--report-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/shared/visualization/fixtures/commerce/index.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--shared--visualization--fixtures--commerce--index-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  },
+  {
+    "page": "discovery_labs/shared/visualization/fixtures/mobility/index.html",
+    "width": 1280,
+    "charts": [],
+    "issues": [],
+    "width_actual": 1280,
+    "scroll_width": 1280,
+    "screenshot": "discovery_labs--shared--visualization--fixtures--mobility--index-1280.png",
+    "errors": [],
+    "network": [],
+    "status": "PASS"
+  }
+]

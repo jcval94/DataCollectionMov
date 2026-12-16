@@ -94,3 +94,7 @@ rutas relativas (guía, módulos, checkpoints, archivos de evidencia), verificar
 el lector existente en escritorio/móvil/teclado y mantener sus restricciones
 de acceso. El CSV CC BY 4.0 no resuelve derechos de imágenes, paletas ni video.
 Fase 1 PENDING; O2 WITHHELD_PENDING_HF02; O3 y audiovisual no activados.
+
+## Auditoría posterior a #29 (29-11-2026)
+
+[Informe de QA integrado](qa/report.html) · [evidencias y reproducción](qa/README.md) · [HF-02 v03](../../../human_feedback/HF-02/v03/report.html). Se corrige la referencia histórica V4 sin cambiar los archivos ya publicados. Los gates y el lector siguen intactos; no se certifica QA interactiva hasta observar la ejecución real.

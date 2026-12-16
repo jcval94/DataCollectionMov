@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bob Ross · Informes científicos</title>
+<meta name="description" content="Lee los resultados científicos, la auditoría, la revisión pendiente y la guía completa de Bob Ross.">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font:16px/1.5 system-ui,sans-serif;color:#16343a;background:#f3f6f5;display:flex;flex-direction:column}header{background:#fff;border-bottom:1px solid #cddbd6;padding:12px 20px}.title{display:flex;justify-content:space-between;gap:12px;align-items:center}.title strong{font-size:17px}.title small{color:#5b6c6c;font-size:13px}nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}button{font:inherit;font-size:15px;padding:8px 13px;border:1px solid #b4c9c0;border-radius:7px;background:#fff;color:#16343a;cursor:pointer}button[aria-selected=true]{background:#205e69;color:#fff;border-color:#205e69}button:focus-visible{outline:3px solid #aa5038;outline-offset:2px}main{flex:1;min-height:0}iframe{width:100%;height:100%;display:block;border:0;background:#f6f8f9}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:5px;z-index:10;background:white;padding:8px}noscript{display:block;padding:12px}a{color:#205e69}@media(max-width:540px){header{padding:10px 12px}.title{align-items:flex-start;flex-direction:column;gap:1px}.title strong{font-size:16px}.title small{font-size:12px}nav{gap:5px;margin-top:7px;flex-wrap:nowrap;overflow:auto;padding:4px 0;scrollbar-width:thin}button{padding:7px 9px;font-size:14px;flex:0 0 auto;min-height:44px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#documento">Saltar al informe</a>
+<header>
+<div class="title"><strong>Bob Ross · AI Discovery Labs</strong><small>Contexto y revisión · 29 nov 2026 · Investigación no aprobada</small></div>
+<nav role="tablist" aria-label="Elegir informe">
+<button type="button" role="tab" aria-selected="false" data-path="human_feedback/HF-01/v02/report.html">Hallazgos</button>
+<button type="button" role="tab" aria-selected="false" data-path="human_feedback/HF-00/v02/report.html">Auditoría</button>
+<button type="button" role="tab" aria-selected="false" data-path="human_feedback/HF-02/v03/report.html">HF-02 v03</button>
+<button type="button" role="tab" aria-selected="true" data-path="research_guide.html">Contexto y guía</button>
+<button type="button" role="tab" aria-selected="false" data-path="research/visualization/atlas/index.html">Atlas · borrador</button>
+<button type="button" role="tab" aria-selected="false" data-path="research/visualization/pca/audit/index.html">PCA · auditoría no aprobada</button>
+<button type="button" role="tab" aria-selected="false" data-path="research/experiments/br07/index.html">BR-07 · Gramática (borrador)</button>
+<button type="button" role="tab" aria-selected="false" data-path="research/experiments/br09/annotation_audit/report.html">Auditoría de los ceros</button>
+</nav>
+</header>
+<main id="reader-panel" role="tabpanel" aria-labelledby="reader-tab-3"><iframe id="documento" title="Contexto y guía científica de Bob Ross" src="informes/research_guide.html"></iframe></main>
+<noscript><a href="informes/human_feedback/HF-01/v02/report.html">Hallazgos</a> · <a href="informes/human_feedback/HF-00/v02/report.html">Auditoría</a> · <a href="informes/human_feedback/HF-02/v03/report.html">HF-02 v03</a> · <a href="informes/research_guide.html">Guía completa</a> · <a href="informes/research/visualization/atlas/index.html">Atlas (borrador)</a> · <a href="informes/research/visualization/pca/audit/index.html">PCA (auditoría no aprobada)</a> · <a href="informes/research/experiments/br07/index.html">BR-07 · Gramática (borrador)</a> · <a href="informes/research/experiments/br09/annotation_audit/report.html">Auditoría de los ceros</a></noscript>
+<script>
+const tabs=[...document.querySelectorAll('[role="tab"]')],frame=document.getElementById('documento');
+tabs.forEach((t,i)=>{t.id="reader-tab-"+i;t.setAttribute("aria-controls","reader-panel")});
+function select(button,focus=false){tabs.forEach(t=>{const selected=t===button;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1});document.getElementById("reader-panel").setAttribute("aria-labelledby",button.id);frame.src='informes/'+button.dataset.path;frame.title=button.textContent+' · Bob Ross';if(focus)button.focus();button.scrollIntoView({block:'nearest',inline:'nearest'});history.replaceState(null,'','#'+tabs.indexOf(button))}
+tabs.forEach((button,i)=>{button.addEventListener('click',()=>select(button));button.addEventListener('keydown',event=>{let index;if(event.key==='ArrowRight')index=(i+1)%tabs.length;if(event.key==='ArrowLeft')index=(i+tabs.length-1)%tabs.length;if(event.key==='Home')index=0;if(event.key==='End')index=tabs.length-1;if(index!==undefined){event.preventDefault();select(tabs[index],true)}})});
+const index=location.hash?Number(location.hash.slice(1)):3;select(tabs[Number.isInteger(index)&&index>=0&&index<tabs.length?index:3]);
+</script>
+</body>
+</html>
