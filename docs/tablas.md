@@ -700,27 +700,27 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `metrobus` |
 | `_source_table` | `str` | Pendiente de documentar | `metrobus_vehicle_positions` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-17T17:57:08Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-17T22:10:09Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-17` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261217T175706Z` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261217T221005Z` |
 | `entity_id` | `str` | Identificador de entidad GTFS-Realtime. | `vehicle_123` |
 | `trip_id` | `float64` | Identificador del viaje GTFS asociado. | `trip_456` |
 | `route_id` | `float64` | Identificador de ruta GTFS. | `1` |
 | `direction_id` | `float64` | Pendiente de documentar | `1.0` |
-| `start_time` | `str` | Pendiente de documentar | `17:02:12` |
+| `start_time` | `str` | Pendiente de documentar | `21:40:25` |
 | `start_date` | `float64` | Pendiente de documentar | `20261217.0` |
 | `vehicle_id` | `int64` | Identificador de unidad. | `1234` |
 | `vehicle_label` | `int64` | Pendiente de documentar | `2306` |
 | `license_plate` | `str` | Pendiente de documentar | `1240002` |
 | `latitude` | `float64` | Latitud reportada por la unidad. | `19.4326` |
 | `longitude` | `float64` | Longitud reportada por la unidad. | `-99.1332` |
-| `bearing` | `float64` | Pendiente de documentar | `350.0` |
-| `speed_mps` | `float64` | Pendiente de documentar | `31.0` |
+| `bearing` | `float64` | Pendiente de documentar | `129.0` |
+| `speed_mps` | `float64` | Pendiente de documentar | `0.0` |
 | `speed_kmh` | `float64` | Velocidad estimada en kilometros por hora. | `24.5` |
 | `current_stop_sequence` | `float64` | Pendiente de documentar | `` |
 | `stop_id` | `float64` | Pendiente de documentar | `` |
 | `current_status` | `float64` | Pendiente de documentar | `` |
-| `timestamp_raw` | `int64` | Pendiente de documentar | `1797530217` |
+| `timestamp_raw` | `int64` | Pendiente de documentar | `1797545387` |
 | `timestamp_cdmx` | `str` | Hora del reporte convertida a America/Mexico_City. | `2026-06-04 08:15:00-06:00` |
 | `congestion_level` | `float64` | Pendiente de documentar | `` |
 | `occupancy_status` | `float64` | Pendiente de documentar | `` |
@@ -738,28 +738,28 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `metrobus` |
 | `_source_table` | `str` | Pendiente de documentar | `metrobus_vehicle_positions_enriched` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-17T17:57:08Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-17T22:10:09Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-17` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261217T175706Z` |
-| `entity_id` | `str` | Pendiente de documentar | `ad8f4996-c83b-4ecf-9076-3ab741338d38` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261217T221005Z` |
+| `entity_id` | `str` | Pendiente de documentar | `d87c694f-2d30-4da5-a8ac-3f14340f7403` |
 | `trip_id` | `float64` | Pendiente de documentar | `` |
 | `route_id` | `float64` | Pendiente de documentar | `19471.0` |
 | `direction_id` | `float64` | Pendiente de documentar | `1.0` |
-| `start_time` | `str` | Pendiente de documentar | `17:02:12` |
+| `start_time` | `str` | Pendiente de documentar | `21:40:25` |
 | `start_date` | `float64` | Pendiente de documentar | `20261217.0` |
 | `vehicle_id` | `int64` | Pendiente de documentar | `69379` |
 | `vehicle_label` | `int64` | Pendiente de documentar | `2306` |
 | `license_plate` | `str` | Pendiente de documentar | `1240002` |
-| `latitude` | `float64` | Pendiente de documentar | `19.46891975402832` |
-| `longitude` | `float64` | Pendiente de documentar | `-99.07170867919922` |
-| `bearing` | `float64` | Pendiente de documentar | `350.0` |
-| `speed_mps` | `float64` | Pendiente de documentar | `31.0` |
-| `speed_kmh` | `float64` | Pendiente de documentar | `111.60000000000001` |
+| `latitude` | `float64` | Pendiente de documentar | `19.48578453063965` |
+| `longitude` | `float64` | Pendiente de documentar | `-99.12242126464844` |
+| `bearing` | `float64` | Pendiente de documentar | `129.0` |
+| `speed_mps` | `float64` | Pendiente de documentar | `0.0` |
+| `speed_kmh` | `float64` | Pendiente de documentar | `0.0` |
 | `current_stop_sequence` | `float64` | Pendiente de documentar | `` |
 | `stop_id` | `float64` | Pendiente de documentar | `` |
 | `current_status` | `float64` | Pendiente de documentar | `` |
-| `timestamp_raw` | `int64` | Pendiente de documentar | `1797530217` |
-| `timestamp_cdmx` | `str` | Pendiente de documentar | `2026-12-17 11:56:57-06:00` |
+| `timestamp_raw` | `int64` | Pendiente de documentar | `1797545387` |
+| `timestamp_cdmx` | `str` | Pendiente de documentar | `2026-12-17 16:09:47-06:00` |
 | `congestion_level` | `float64` | Pendiente de documentar | `` |
 | `occupancy_status` | `float64` | Pendiente de documentar | `` |
 | `route_short_name` | `float64` | Nombre corto de ruta proveniente de routes.txt. | `L1` |
