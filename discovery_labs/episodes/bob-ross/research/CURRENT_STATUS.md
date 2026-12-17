@@ -10,7 +10,7 @@ Bob Ross tomó clases de pintura mientras estaba destinado en Alaska. Años desp
 
 ### 1. ¿Se puede visitar la montaña de Bob Ross?
 
-El título identifica un referente real en Alaska. La investigación de [paisajes y fuentes](experiments/br02/README.md) no identifica el punto exacto desde el cual se ve la escena. Ahí entra el juego para el espectador. Si buscara este episodio filtrando por lagos, el sistema lo dejaría fuera. La discrepancia entre descripción y etiquetas basta para demostrarlo. Determinar qué se ve en el lienzo requiere otra verificación.
+El título identifica un referente real en Alaska. La investigación de [paisajes y fuentes](experiments/br02/README.md) no identifica el punto exacto desde el cual se ve la escena. Ahí entra el juego para el espectador. Si buscara este episodio filtrando por lagos, el sistema lo dejaría fuera. La discrepancia entre descripción y etiquetas basta para demostrarlo. En la [reproducción de catálogo](REVISION_VISUAL_AGUA.md) se distingue agua entre las orillas. La palabra «lago» viene de la descripción oficial.
 
 ### 2. ¿Podrías distinguir cuatro paisajes con la misma descripción?
 
@@ -37,7 +37,9 @@ Con 29 motivos, una simulación que conserva cuántos motivos hay por episodio y
 
 En los mismos 381 registros, si las dos etiquetas se combinaran al azar respetando su frecuencia en cada temporada, esperaríamos unas 38 coincidencias. Aparecen tres. *Misty Waterfall*, *Splashes of Autumn* y *Mountain Lake Falls* comparten una tercera etiqueta, **cascada**.
 
-La guía televisiva atribuye el tercero a Steve Ross. Al apartarlo siguen siendo dos coincidencias frente a 36.91 esperadas en 380 registros. La cascada es una pista para revisar cómo se nombró el agua. Tres casos no establecen una regla de composición. [Casos y comparación](experiments/br07/README.md) · [Créditos y sensibilidad](PRIORITY_CLOSURE_2026-12-05.md).
+**¿Qué pasa si empezamos por los 131 registros con lago?** Ninguno de los 125 sin cascada lleva la etiqueta de río. Entre los seis con cascada la llevan tres. En las reproducciones de *Splashes of Autumn* y *Mountain Waterfall* se ve agua tranquila sobre una caída y espuma debajo. Solo la primera lleva la etiqueta de río. En *Mountain Lake Falls* la caída queda sin confirmar en el encuadre disponible. [Comparar los diez ejemplos y sus fuentes](REVISION_VISUAL_AGUA.md).
+
+La guía televisiva atribuye *Mountain Lake Falls* a Steve Ross. Al apartarlo siguen siendo dos coincidencias frente a 36.91 esperadas en 380 registros. La cascada es una pista para revisar cómo se nombró el agua. Tres casos no establecen una regla de composición. [Casos y comparación](experiments/br07/README.md) · [Créditos y sensibilidad](PRIORITY_CLOSURE_2026-12-05.md).
 
 ## Cierre recomendado para JC
 
