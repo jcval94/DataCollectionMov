@@ -1,0 +1,522 @@
+[
+ {
+  "id": "E001",
+  "text": "Para el ensayo supongamos que cambiar el orden de las canciones no afecta la duración del concierto."
+ },
+ {
+  "id": "E002",
+  "text": "El anuncio del molde decía «Pruébalo y olvídate de los bordes quemados»."
+ },
+ {
+  "id": "E003",
+  "text": "¿El cartel azul aleja a las familias?"
+ },
+ {
+  "id": "E004",
+  "text": "Acerca el micrófono y se oirá hasta el último suspiro."
+ },
+ {
+  "id": "E005",
+  "text": "Usar guantes no afecta el tiempo que tardas en cambiar una cámara."
+ },
+ {
+  "id": "E006",
+  "text": "Podríamos haber perdido esos diez minutos por el viento de frente."
+ },
+ {
+  "id": "E007",
+  "text": "Deja reposar la masa media hora más y tendrás una miga más ligera."
+ },
+ {
+  "id": "E008",
+  "text": "Cambiar la música del local no afecta en absoluto la venta de pasteles."
+ },
+ {
+  "id": "E009",
+  "text": "Llevar el celular en el manubrio no acorta la duración de la batería."
+ },
+ {
+  "id": "E010",
+  "text": "Da igual cuándo podes la lavanda, la fecha no influye en la floración."
+ },
+ {
+  "id": "E011",
+  "text": "Ni un boleto más vas a vender por invitar al director."
+ },
+ {
+  "id": "E012",
+  "text": "Añade un coro sencillo y el público se aprenderá la canción en una noche."
+ },
+ {
+  "id": "E013",
+  "text": "¿Qué relación hay entre pertenecer al cineclub y volver al cine?"
+ },
+ {
+  "id": "E014",
+  "text": "Abre con una cumbia y tendrás a todos bailando desde el primer minuto."
+ },
+ {
+  "id": "E015",
+  "text": "Ni siquiera sabemos si la rodada temática trajo participantes nuevos."
+ },
+ {
+  "id": "E016",
+  "text": "¿Cómo consigue el cineclub que vuelvan tantos espectadores?"
+ },
+ {
+  "id": "E017",
+  "text": "¿Influye el color de los letreros en cuántas personas encuentran la hemeroteca?"
+ },
+ {
+  "id": "E018",
+  "text": "Coloca las novelas junto a la puerta y saldrán más en préstamo."
+ },
+ {
+  "id": "E019",
+  "text": "Con esta báscula vas a desperdiciar menos masa en cada tanda."
+ },
+ {
+  "id": "E020",
+  "text": "Mi vecino dice que la malla nos salvó los jitomates del granizo."
+ },
+ {
+  "id": "E021",
+  "text": "Vamos a poner a prueba la hipótesis de que hornear dos charolas juntas no modifica el tiempo de cocción."
+ },
+ {
+  "id": "E022",
+  "text": "Quizá con media hora más de reposo la masa dé una miga más ligera."
+ },
+ {
+  "id": "E023",
+  "text": "Barnizar las trenzas no prolonga su frescura ni un día."
+ },
+ {
+  "id": "E024",
+  "text": "El viento de frente nos hizo perder diez minutos."
+ },
+ {
+  "id": "E025",
+  "text": "¿La versión acústica provoca más aplausos que la eléctrica?"
+ },
+ {
+  "id": "E026",
+  "text": "No me atrevo a descartar que la fecha de poda influya en la floración de la lavanda."
+ },
+ {
+  "id": "E027",
+  "text": "Pásate a nuestro mapa y nunca más te perderás en la ciclovía."
+ },
+ {
+  "id": "E028",
+  "text": "La hora de salida no cambia la cantidad de ciclistas que llegan al mirador."
+ },
+ {
+  "id": "E029",
+  "text": "Es pronto para decir que quitar las multas no tiene efecto en las devoluciones tardías."
+ },
+ {
+  "id": "E030",
+  "text": "La pendiente explica que avancemos más despacio en ese tramo."
+ },
+ {
+  "id": "E031",
+  "text": "Tras el cambio de harina, el bolillo nos supo igual."
+ },
+ {
+  "id": "E032",
+  "text": "El tamaño de la maceta no afecta el crecimiento del romero."
+ },
+ {
+  "id": "E033",
+  "text": "Partimos del supuesto de que cambiar de lugar el semillero no haría que germinaran más semillas."
+ },
+ {
+  "id": "E034",
+  "text": "El baterista comentó que la lluvia apagó el entusiasmo de las primeras filas."
+ },
+ {
+  "id": "E035",
+  "text": "Cambiar de lugar el semillero no hará que germinen más semillas."
+ },
+ {
+  "id": "E036",
+  "text": "El retraso de la banda no tuvo nada que ver con la salida de la gente."
+ },
+ {
+  "id": "E037",
+  "text": "Ofrecer café no cambia el tiempo que pasan los lectores aquí."
+ },
+ {
+  "id": "E038",
+  "text": "Cambiar el orden de las canciones no afecta la duración del concierto."
+ },
+ {
+  "id": "E039",
+  "text": "Desde que acortamos los anuncios, la gente entra antes gracias a ese recorte."
+ },
+ {
+  "id": "E040",
+  "text": "La lluvia apagó el entusiasmo de las primeras filas."
+ },
+ {
+  "id": "E041",
+  "text": "Me cuesta saber si las mesas grandes hicieron que los grupos se quedaran más tiempo."
+ },
+ {
+  "id": "E042",
+  "text": "No queda claro si el retraso de la banda tuvo algo que ver con la salida de la gente."
+ },
+ {
+  "id": "E043",
+  "text": "No está claro que la vitrina nueva haya disparado la venta de conchas."
+ },
+ {
+  "id": "E044",
+  "text": "¿Qué tanto aumentaron las visitas gracias al horario nocturno?"
+ },
+ {
+  "id": "E045",
+  "text": "¿Qué hizo que la vitrina nueva disparara la venta de conchas?"
+ },
+ {
+  "id": "E046",
+  "text": "No sé si perdimos público por quitar los subtítulos."
+ },
+ {
+  "id": "E047",
+  "text": "Imagina que con este buzón pudiéramos recuperar hasta los libros olvidados en casa."
+ },
+ {
+  "id": "E048",
+  "text": "Vendemos más cuernitos por el aroma que sale a la calle."
+ },
+ {
+  "id": "E049",
+  "text": "En los tramos con mayor pendiente solemos avanzar más despacio."
+ },
+ {
+  "id": "E050",
+  "text": "Hornear dos charolas juntas no modifica el tiempo de cocción."
+ },
+ {
+  "id": "E051",
+  "text": "La guía opina que llevar el celular en el manubrio no acorta la duración de la batería."
+ },
+ {
+  "id": "E052",
+  "text": "Pon el tráiler al inicio y tendrás más reservas."
+ },
+ {
+  "id": "E053",
+  "text": "Perdimos público por quitar los subtítulos."
+ },
+ {
+  "id": "E054",
+  "text": "Abre otra taquilla y se acabaron las filas."
+ },
+ {
+  "id": "E055",
+  "text": "La duración de la cinta no muestra una relación clara con la ocupación de la sala."
+ },
+ {
+  "id": "E056",
+  "text": "Las mesas grandes hicieron que los grupos se quedaran más tiempo."
+ },
+ {
+  "id": "E057",
+  "text": "La menta se secó una semana después del trasplante."
+ },
+ {
+  "id": "E058",
+  "text": "Desde que acortamos los anuncios, la gente entra antes."
+ },
+ {
+  "id": "E059",
+  "text": "Mover la función a las seis no cambia la venta de boletos."
+ },
+ {
+  "id": "E060",
+  "text": "Registramos temperaturas similares en la tierra de los cajones blancos y los de madera natural."
+ },
+ {
+  "id": "E061",
+  "text": "Los lectores pasan aquí casi el mismo tiempo en jornadas con café y sin él."
+ },
+ {
+  "id": "E062",
+  "text": "Juntar los estrenos en viernes no altera la asistencia semanal."
+ },
+ {
+  "id": "E063",
+  "text": "El color del cuadro no influye en la velocidad del recorrido."
+ },
+ {
+  "id": "E064",
+  "text": "Pintar el cajón de blanco no cambia la temperatura de la tierra."
+ },
+ {
+  "id": "E065",
+  "text": "Prueba mi molde y olvídate de los bordes quemados."
+ },
+ {
+  "id": "E066",
+  "text": "¿Por qué la versión acústica provoca tantos aplausos?"
+ },
+ {
+  "id": "E067",
+  "text": "Quiero probar la hipótesis de que con más espacio las calabazas darían piezas más grandes."
+ },
+ {
+  "id": "E068",
+  "text": "Ponle una canastilla y te cabrán todas las compras en un viaje."
+ },
+ {
+  "id": "E069",
+  "text": "Dales más espacio a tus calabazas y cosecharás piezas más grandes."
+ },
+ {
+  "id": "E070",
+  "text": "Primero proyectamos la letra y luego el público empezó a cantar."
+ },
+ {
+  "id": "E071",
+  "text": "¿Por qué se secó la menta a raíz del trasplante?"
+ },
+ {
+  "id": "E072",
+  "text": "Ofrecer un bis no cambia la hora a la que se vacía el foro."
+ },
+ {
+  "id": "E073",
+  "text": "El vendedor me dijo que con sus alforjas se acababa el traqueteo de las herramientas."
+ },
+ {
+  "id": "E074",
+  "text": "¿Se mantienen frescas un día más las trenzas si las barnizamos?"
+ },
+ {
+  "id": "E075",
+  "text": "El público empezó a cantar porque proyectamos la letra."
+ },
+ {
+  "id": "E076",
+  "text": "Con este buzón vas a recuperar hasta los libros olvidados en casa."
+ },
+ {
+  "id": "E077",
+  "text": "Cubre el suelo con hojas y conservará la humedad toda la tarde."
+ },
+ {
+  "id": "E078",
+  "text": "¿Cuántos participantes nuevos trajo la rodada temática?"
+ },
+ {
+  "id": "E079",
+  "text": "No sé si abrir con una cumbia bastará para que todos bailen desde el primer minuto."
+ },
+ {
+  "id": "E080",
+  "text": "¿Coinciden los sábados de lectura en voz alta con una mayor presencia de familias?"
+ },
+ {
+  "id": "E081",
+  "text": "¿Cómo logró el empaque de papel que las orejas siguieran crujientes?"
+ },
+ {
+  "id": "E082",
+  "text": "Según la encargada, ni un boleto más vas a vender por invitar al director."
+ },
+ {
+  "id": "E083",
+  "text": "¿Afecta el tamaño de la maceta al crecimiento del romero?"
+ },
+ {
+  "id": "E084",
+  "text": "¿Por qué el cartel azul aleja a las familias?"
+ },
+ {
+  "id": "E085",
+  "text": "Las novelas junto a la puerta suelen salir más en préstamo."
+ },
+ {
+  "id": "E086",
+  "text": "Con mis alforjas se acabó el traqueteo de las herramientas."
+ },
+ {
+  "id": "E087",
+  "text": "La bibliotecaria sostiene que acomodar las revistas por tema no facilita la búsqueda."
+ },
+ {
+  "id": "E088",
+  "text": "Una capa de composta y tus rábanos crecerán parejitos."
+ },
+ {
+  "id": "E089",
+  "text": "Una posible explicación del brote tardío de la albahaca sería la sombra del muro."
+ },
+ {
+  "id": "E090",
+  "text": "¿Cambia la hora a la que se vacía el foro cuando la banda ofrece un bis?"
+ },
+ {
+  "id": "E091",
+  "text": "Con nuestra cartelera nueva llenarás la última función."
+ },
+ {
+  "id": "E092",
+  "text": "Con esta báscula quizá desperdicies menos masa en cada tanda, aunque falta comprobarlo."
+ },
+ {
+  "id": "E093",
+  "text": "La venta de playeras fue similar en escenarios grandes y chicos."
+ },
+ {
+  "id": "E094",
+  "text": "¿Me cabrán todas las compras en un viaje si le pongo una canastilla?"
+ },
+ {
+  "id": "E095",
+  "text": "Desde el cambio de ruta el grupo hace menos paradas."
+ },
+ {
+  "id": "E096",
+  "text": "La duración de la cinta no influye en la ocupación de la sala."
+ },
+ {
+  "id": "E097",
+  "text": "¿Se acabarían las filas si abriéramos otra taquilla?"
+ },
+ {
+  "id": "E098",
+  "text": "Aún no podemos descartar que la hora de salida cambie la cantidad de ciclistas que llegan al mirador."
+ },
+ {
+  "id": "E099",
+  "text": "¿Por qué la lectura en voz alta atrae a más familias los sábados?"
+ },
+ {
+  "id": "E100",
+  "text": "Los días que más huele a pan en la calle vendemos más cuernitos."
+ },
+ {
+  "id": "E101",
+  "text": "Los separadores con recomendaciones despertaron el interés por la poesía."
+ },
+ {
+  "id": "E102",
+  "text": "El color de los letreros no influye en cuántas personas encuentran la hemeroteca."
+ },
+ {
+  "id": "E103",
+  "text": "¿Por qué el cambio de ruta redujo las paradas del grupo?"
+ },
+ {
+  "id": "E104",
+  "text": "¿Cuántos días adelantó la cosecha el nuevo riego?"
+ },
+ {
+  "id": "E105",
+  "text": "Tal vez los separadores con recomendaciones hayan despertado el interés por la poesía."
+ },
+ {
+  "id": "E106",
+  "text": "No tenemos elementos para afirmar que cambiar la música del local afecte la venta de pasteles."
+ },
+ {
+  "id": "E107",
+  "text": "Acomodar las revistas por tema no facilita la búsqueda."
+ },
+ {
+  "id": "E108",
+  "text": "En nuestras salidas no se aprecia relación entre el color del cuadro y la velocidad del recorrido."
+ },
+ {
+  "id": "E109",
+  "text": "Acercamos el micrófono y enseguida se oyó hasta el último suspiro."
+ },
+ {
+  "id": "E110",
+  "text": "La malla nos salvó los jitomates del granizo."
+ },
+ {
+  "id": "E111",
+  "text": "Mi hipótesis es que poner el tráiler al inicio aumentaría las reservas."
+ },
+ {
+  "id": "E112",
+  "text": "Cubrí el suelo con hojas y conservó la humedad toda la tarde."
+ },
+ {
+  "id": "E113",
+  "text": "¿Crecerán más parejitos los rábanos con una capa de composta?"
+ },
+ {
+  "id": "E114",
+  "text": "Nuestra albahaca brotó más tarde por la sombra del muro."
+ },
+ {
+  "id": "E115",
+  "text": "Dudo que mover la función a las seis cambie la venta de boletos."
+ },
+ {
+  "id": "E116",
+  "text": "El diseñador asegura que con su cartelera nueva llenarás la última función."
+ },
+ {
+  "id": "E117",
+  "text": "Mi teoría es que con un coro sencillo el público podría aprenderse la canción en una noche."
+ },
+ {
+  "id": "E118",
+  "text": "Quitar las multas no tiene ningún efecto en las devoluciones tardías."
+ },
+ {
+  "id": "E119",
+  "text": "¿Usar guantes afecta el tiempo que tardas en cambiar una cámara?"
+ },
+ {
+  "id": "E120",
+  "text": "El tamaño del escenario no influye en la venta de playeras."
+ },
+ {
+  "id": "E121",
+  "text": "La fila se hizo más corta después de que empezamos a cobrar por separado los pedidos."
+ },
+ {
+  "id": "E122",
+  "text": "Todavía no sabemos si el nuevo riego adelantó la cosecha."
+ },
+ {
+  "id": "E123",
+  "text": "El cambio de harina no alteró el sabor del bolillo."
+ },
+ {
+  "id": "E124",
+  "text": "¿Tuvo algo que ver el empaque de papel con que las orejas siguieran crujientes?"
+ },
+ {
+  "id": "E125",
+  "text": "Mándales un recordatorio y te devolverán los libros a tiempo."
+ },
+ {
+  "id": "E126",
+  "text": "Les mandé un recordatorio y al día siguiente devolvieron los libros a tiempo."
+ },
+ {
+  "id": "E127",
+  "text": "Nuestra apuesta por comprobar es que con el mapa habría menos extravíos en la ciclovía."
+ },
+ {
+  "id": "E128",
+  "text": "Supongamos que juntar los estrenos en viernes no altera la asistencia semanal."
+ },
+ {
+  "id": "E129",
+  "text": "¿El horario nocturno tuvo algún efecto en las visitas?"
+ },
+ {
+  "id": "E130",
+  "text": "La fila se hizo más corta porque empezamos a cobrar por separado los pedidos."
+ }
+]
