@@ -211,7 +211,7 @@
     "DESIGN.md": "adedb4116217f9644263b45554800a0d948cde3bbc66c6fae87b3a79e3bf9a9a",
     "README.md": "8f1afb33410a00fea424949c2e874b554d88d79a80df835b796666b61a72cd56",
     "analyze.py": "39121783e3703a7b5c8b0844ef10433f268b107ff60479540e11228cecb6c523",
-    "build.py": "781fb0d638106c03165011ab4a55348a6cdc4abbb6f08ac939bd8f27313d3895",
+    "build.py": "129c4e292d7e2a960272dccb59fe6de9450adc2c2a6a44843e1bfe6d1cb67794",
     "data/content_dictionary.csv": "ad7d6e54677e242886bdb6907b91b86ff438f44bb9fb542834fefb387378a791",
     "data/identical_profiles.json": "10c493babd6a33e39407f79ea8ce091a9cb294d8f3b74429f3e7e541ba528a90",
     "data/nearest_hamming.json": "836f20155b732cb912538e76db36eb70a2bc342ae195a0673f8d3ead0ce5218c",
@@ -229,14 +229,14 @@
     "data/unique_edges.csv": "3d13d2e0290086c30df1c34784575f728edea3dd536537c8df58dd727d1513d0",
     "design.json": "14695bd3583bd102c9a20571060161120b53583246456d616a1c4c3352405630",
     "freeze.sha256": "62366e43aba8f0803d13ba89e23807eb71c46230db7eb6310535d2376bdacbe4",
-    "index.html": "f60ac77cd1517ef3c6839d8d0ef905717b57182e2eac61b7cbdf09f1b776b3a2",
+    "index.html": "2dca44297be2dc1a82069701dbe508924d2191094725ac637976ec011fce7aff",
     "inspector.js": "2ba55cb807aa3eea653a6d2af357797f63b8a33f9e1bf6cbe4c9793c29addda7",
     "null.cpp": "6297f4b5086f5fb481fa07b582aa7a6d69dc2937715464f0d02d62fdf1d30717",
     "replay_secondary.py": "1833754b8ec1d37da35f16764c6cbc7baa0eb841cf2670b25325f1dceba98a4d",
     "template.html": "6eda38316c4e9c2bb5eb8fcd1d98749c8c977b45b29c89ed07525a8a4769dbd8",
     "tests/browser_qa.py": "c1ce09547c467badd0b0782e529d872ab27e67fdb6f53ef70833c901567e9993",
     "tests/test_br17.py": "a5453fefcd58049c43d50e6595b4859b337ea5d452f5464f23d8e8c2c661183f",
-    "tests/test_inspector.cjs": "0e93083d7ab86f2caa2aa333200ab1f049204533364b6f8c5b546e7a7b417160",
+    "tests/test_inspector.cjs": "0f9b6d95d2f3775e916428a8b1c93fb6ae40d33ad74c78b3197cb3b8374f5996",
     "validate.py": "79dfbeca981a9959f2183a879da75ab68503a1b5db78a5ba504d604e2aa5b3b0"
   }
 }

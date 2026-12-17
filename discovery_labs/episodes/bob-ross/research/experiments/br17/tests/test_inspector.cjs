@@ -29,3 +29,11 @@ test('seven scenarios, H1 H0, zero, Jaccard, graph and atlas links',()=>{
  assert.ok(e.pair.children[0].children[0].href.endsWith('#observation=S01E01'));assert.ok(e.pair.children[1].children[0].href.endsWith('#observation=S02E10'));
 });
 test('CSV contains only selected class and exact metrics',async()=>{const {e,set,getDownload}=setup();set('focus','S01E01');e.download.click();const text=await getDownload().text();assert.match(text,/"S01E01","S02E10","1","0.25"/);assert.equal(text.split('\n').length,data.scenarios.host_content.nodes.find(x=>x.id==='S01E01').degree+1);});
+
+test('Los tres gráficos cumplen el contrato compartido', () => {
+  const visual = require(path.resolve(root, '../../../../../shared/visualization/adl-visual.js'));
+  const configs = JSON.parse(html.split('id="adl-report-charts">')[1].split('</script>')[0]);
+  assert.deepEqual(configs.map(c => c.chart.chart_id),
+    ['br17-representation', 'br17-motifs', 'br17-seasons']);
+  for (const config of configs) visual.normalize(config);
+});

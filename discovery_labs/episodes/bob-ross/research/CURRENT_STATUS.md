@@ -1,16 +1,68 @@
-# Episodio Ross · estado de cierre y ruta de revisión
+# Bob Ross y el lago que desapareció de los datos
 
-**Corte verificado en GitHub: 3 de diciembre de 2026.** Bob Ross llevó a la televisión una técnica de pintura que permite hacer un paisaje en minutos. Este episodio de AI Discovery Labs usa el catálogo de 403 episodios de *The Joy of Painting* para preguntar qué patrones aparecen en sus motivos y cuánto dependen de las etiquetas con las que fueron registrados. El reto ya no es acumular modelos: es elegir qué contar sin confundir una etiqueta del catálogo con una observación de la pintura.
+**Propuesta para revisión interna · 17 de diciembre de 2026**
 
-**Resumen:** la guía V5 y el laboratorio base ya están en `main`; la auditoría visual de la siguiente versión y los estudios acotados existen en ramas de revisión. Ya hubo una prueba integrada de navegador y una sincronización autorizada del lector privado. No hay aprobación científica global: esta página **orienta la revisión** y no modifica el [registro canónico de ejecución](execution_registry.json), los resultados, las decisiones humanas ni el lector.
+Bob Ross tomó clases de pintura mientras estaba destinado en Alaska. Años después, en el segundo episodio de *The Joy of Painting*, pintó una montaña de ese estado. La [descripción oficial de *Mt. McKinley*](https://www.youtube.com/watch?v=RInDWhYceLU) menciona árboles y un lago. El [catálogo](../data/elements-by-episode.csv) registra árboles, una cabaña, nieve y montaña. Sus dos columnas para lagos valen cero.
 
-La [auditoría de las 18 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respuestas acotadas, límites y próximos pasos; incluye el origen del pendiente geográfico BR-02-GEO y del PCA.
+**¿Cuánto de la aparente repetición de Bob Ross viene de cómo describimos sus cuadros?** Podemos demostrar que la forma de contar cambia radicalmente la respuesta. Queda abierta la semejanza visual entre lienzos. El Smithsonian documenta incluso tres versiones físicas de *On a Clear Day* para un mismo episodio. [Contexto y fuentes](CONTEXT_BRIEF.md) · [Banco de 18 preguntas](../entry_pack/QUESTIONS_MASTER.md) · [Registro científico](execution_registry.json).
+
+## Tres preguntas para cerrar el episodio
+
+### 1. ¿Se puede visitar la montaña de Bob Ross?
+
+El título identifica un referente real en Alaska. La investigación de [paisajes y fuentes](experiments/br02/README.md) no identifica el punto exacto desde el cual se ve la escena. Ahí entra el juego para el espectador. Si buscara este episodio filtrando por lagos, el sistema lo dejaría fuera. La discrepancia entre descripción y etiquetas basta para demostrarlo. Determinar qué se ve en el lienzo requiere otra verificación.
+
+### 2. ¿Podrías distinguir cuatro paisajes con la misma descripción?
+
+**Reto.** Hay árboles, montañas y un lago. ¿Qué episodio es? Los cuatro de abajo encajan exactamente en esa descripción al agrupar las etiquetas en 29 motivos. Al recuperar el detalle original, cada combinación de la tabla identifica a uno distinto dentro del grupo.
+
+| Árbol anotado | Con marca de montaña nevada | Sin esa marca |
+|---|---|---|
+| De hoja caduca | *Autumn Mountains* · T1 E7 | *Quiet Inlet* · T3 E7 |
+| Conífera | *Valley View* · T21 E1 | *Reflections of Calm* · T31 E1 |
+
+Leer por fila permite cambiar solo la marca de nieve. Leer por columna cambia el tipo de árbol. La tabla describe anotaciones. El color, la disposición y el parecido visual quedan fuera de esa comparación.
+
+**¿Es un caso aislado?** Para cada uno de los 381 episodios que el archivo clasifica sin invitado buscamos otro que difiera en exactamente una casilla. Al cambiar el vocabulario varían tanto las casillas como los pares posibles.
+
+| Detalle que conserva el catálogo | Episodios con al menos un vecino a una diferencia | Proporción |
+|---|---:|---:|
+| 48 etiquetas de contenido originales | 186 de 381 | 48.8% |
+| 29 motivos agrupados | 340 de 381 | 89.2% |
+| 12 familias amplias | 380 de 381 | 99.7% |
+
+Con 29 motivos, una simulación que conserva cuántos motivos hay por episodio y sus frecuencias por temporada dio en promedio 238.5 episodios con vecino. Observamos 340. Hay estructura en el catálogo incluso frente a esa referencia. Con 12 familias, la ventaja sobre el azar baja a 3.13 puntos porcentuales. El 99.7% por sí solo sería un cierre engañoso. [Método, simulación y sensibilidades](experiments/br17/README.md).
+
+### 3. ¿Qué tienen en común los tres episodios con lago y río?
+
+En los mismos 381 registros, si las dos etiquetas se combinaran al azar respetando su frecuencia en cada temporada, esperaríamos unas 38 coincidencias. Aparecen tres. *Misty Waterfall*, *Splashes of Autumn* y *Mountain Lake Falls* comparten una tercera etiqueta, **cascada**.
+
+La guía televisiva atribuye el tercero a Steve Ross. Al apartarlo siguen siendo dos coincidencias frente a 36.91 esperadas en 380 registros. La cascada es una pista para revisar cómo se nombró el agua. Tres casos no establecen una regla de composición. [Casos y comparación](experiments/br07/README.md) · [Créditos y sensibilidad](PRIORITY_CLOSURE_2026-12-05.md).
+
+## Cierre recomendado para JC
+
+Volver a la montaña de Alaska. Ahora el espectador sabe por qué una búsqueda puede perder un lago y por qué cuatro registros pueden volverse indistinguibles. **El catálogo sí repite combinaciones. Cuánto se repiten depende de qué detalles decidimos conservar.** La intención de Ross y la similitud visual quedan abiertas.
+
+El ejemplo del arbusto pasa al material de apoyo. Mantendría los agrupamientos y el análisis de componentes principales como apéndice técnico. Las calificaciones y la comparación con otros artistas quedan fuera de esta propuesta por falta de datos comparables. No se abren investigaciones nuevas.
+
+**Decisión pendiente.** Elegir si esta secuencia sostiene el episodio. Los permisos de auditoría previos siguen vigentes con su alcance original. Esta propuesta no aprueba la investigación ni activa el guion o la producción.
+
+[Verificación independiente de los ejemplos](verify_editorial_examples.py) · Ejecutar `python3 discovery_labs/episodes/bob-ross/research/verify_editorial_examples.py` desde la raíz. Comprueba el registro de Alaska, las cuatro combinaciones, las coberturas con 48 y 29 variables y las dos comparaciones de agua. La simulación y la cobertura con 12 familias proceden del estudio archivado.
+
+## Qué cambió desde el 5 de diciembre
+
+- [#41](https://github.com/jcval94/DataCollectionMov/pull/41) archivó los módulos. Al cotejar los 93 archivos de #30, #33, #35, #36 y #37 contra [main](https://github.com/jcval94/DataCollectionMov/tree/65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7), todos coincidieron por SHA de blob. Se cerraron esos PR sin duplicar los cambios.
+- #20 incorporó siete archivos históricos. Se conservaron el banco y el registro vigentes. #31 y #32 integraron la auditoría de agrupamientos y las comprobaciones de fuentes de calificaciones, sin autorizar material privado ni entrenamiento con calificaciones reales.
+- [#34](https://github.com/jcval94/DataCollectionMov/pull/34) incorporó la auditoría visual y el [acta de las tres decisiones de JC](../human_feedback/HF-02/decisions/v03-2026-11-29.md). La [prueba integrada](https://github.com/jcval94/DataCollectionMov/actions/runs/49917218317) pasó. El acta conserva los límites de la auditoría, las búsquedas documentales y la sincronización privada.
+- [Prueba específica de #59](https://github.com/jcval94/DataCollectionMov/actions/runs/49922760091) sobre `20eb854` con el arnés aislado de #40. En [main antes del ajuste](https://github.com/jcval94/DataCollectionMov/actions/runs/49922213288) BR-17 mostraba las tablas de respaldo pero rechazaba tres gráficas por omitir el ID entre los campos permitidos. Además el arnés abría mal la pestaña del atlas. Tras corregir ambos problemas pasaron 22/22 verificaciones en Chromium a 360 y 1280 px, incluidas activación por teclado, tacto emulado a 360, descargas CSV (67 filas en BR-07 y 19 en la selección de BR-17) y selección efectiva de S07E06 y S01E01 en el atlas. Sin sincronización del lector ni cambios a los resultados.
 
 ## Actualización del 05-12-2026 · cierre de prioridades
 
 [Decisiones, resultados y sensibilidad de autoría](PRIORITY_CLOSURE_2026-12-05.md). BR-16/17: cerrar O1 para el relato actual, sin promover O2. BR-03: O1 descriptivo ejecutado. BR-07: evidencia descriptiva suficiente, interpretación artística condicionada; S29E06 se documenta como discrepancia de autoría y se analiza en sensibilidad. BR-02-GEO concluye su ronda documental; BR-09/PCA conserva auditoría provisional, BR-18/15 siguen bloqueadas. El mapa anterior de ramas y su corte del 03-12 se conserva como procedencia histórica. No se infiere HF-02 ni aprobación científica.
 
-## Mapa de evidencia: repositorio → revisión → aprobación
+## Archivo de revisión del 3 de diciembre
+
+La tabla refleja las ramas en esa fecha. Para el estado actual, consultar el corte de arriba.
 
 | Referencia | Estado verificado | Qué existe y qué no se debe concluir |
 | --- | --- | --- |
@@ -26,17 +78,9 @@ La [auditoría de las 18 preguntas](QUESTION_CLOSURE_AUDIT.md) distingue respues
 | [#37 · Cuadros hermanos BR-17](https://github.com/jcval94/DataCollectionMov/pull/37) | Borrador abierto; análisis inicial ejecutado | La magnitud cambia al cambiar la representación de motivos. Candidato didáctico para enseñar por qué una etiqueta no equivale a similitud visual. No inferir estilos. |
 | [#20 · Rama científica histórica](https://github.com/jcval94/DataCollectionMov/pull/20) | Borrador abierto; no fusionar por arrastre | Material auditado, no sustituto de artefactos faltantes ni de aprobación específica. Mantener separado. |
 
-Para compatibilidad, los handoffs fechados se conservan. Cuando describen al lector v3, piden ejecutar por primera vez la prueba integrada o llaman a BR-16/17 «solo protocolo», se refieren al estado de ese momento o de `main`, no al estado combinado con las ramas actuales. Los hallazgos de borrador no se convierten en contenido de `main` por estar enlazados aquí.
-
 ## Nueva pregunta del 03-12-2026
 
 BR-18 (propuesta por JC): ¿en qué categorías compositivas Bob Ross resulta atípico frente a pintores comparables? [Diseño canónico](../entry_pack/QUESTIONS_MASTER.md). Está bloqueada por falta de un corpus externo comparable y licenciado; no es un resultado ni una activación del checkpoint. Primero estudiar factibilidad; si no hay una cohorte defendible, conservarla como extensión futura y cerrar el episodio con la evidencia existente.
-
-## Qué haría primero
-
-1. **Cerrar la revisión técnica, sin repetirla por inercia.** Usar el [PR #34](https://github.com/jcval94/DataCollectionMov/pull/34) y su evidencia como referencia de la versión privada probada. Para cambios posteriores, probar solo los módulos/contratos afectados y sus enlaces a 360/1280. El lector privado no se mueve en esta actualización documental.
-2. **Preparar un borrador de cierre con dos arcos, no ocho.** Recomiendo «qué patrones de motivos parecen sorprendentes y cuándo se deshacen al cambiar de etiquetas»: contrastar BR-07 con BR-17; usar BR-16 como resultado negativo, BR-02 como contrapunto documental y BR-09/PCA solo según alcance y evidencia aprobados. Revisar los borradores por módulo con datos, códigos, derechos, límites y prueba de navegador donde falte; no fusionarlos todos para armar la historia.
-3. **Llevar al siguiente checkpoint solo decisiones que cambian el cierre.** Confirmar si BR-07/BR-17 sostienen el arco final; si BR-09/PCA va al cuerpo o a un apéndice privado; y si BR-15 se congela hasta obtener una fuente compatible con cobertura. La descripción de este punto no sustituye el acta ni marca respuestas.
 
 ## Límites explícitos
 
