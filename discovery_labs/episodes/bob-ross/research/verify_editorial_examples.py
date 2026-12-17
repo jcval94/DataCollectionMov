@@ -56,3 +56,21 @@ for omit, target in [(set(), 37.53), ({"S29E06"}, 36.91)]:
                      sum("RIVER" in t for t in group) / len(group))
     check(round(expected, 2) == target, "seasonal expectation")
     print("Lake and river", len(ids), sorted(matches), round(expected, 2))
+
+# Descriptive cross-tabulation only. No image classification.
+for omit, counts in [(set(), (125, 0, 6, 3)), ({"S29E06"}, (125, 0, 5, 2))]:
+    lakes = {k for k in set(host) - omit if host[k]["LAKE"] == "1"}
+    observed = []
+    for flag in ("0", "1"):
+        subset = {k for k in lakes if host[k]["WATERFALL"] == flag}
+        observed.extend([len(subset), sum(host[k]["RIVER"] == "1" for k in subset)])
+    check(tuple(observed) == counts, "river among lake records by waterfall")
+    print("Lake records (total, with river), without and with waterfall", observed)
+
+controls = {"S02E11": ("BLACK WATERFALL", "0", "1"),
+            "S02E12": ("MOUNTAIN WATERFALL", "1", "0")}
+for k, (title, lake, river) in controls.items():
+    row = host[k]
+    check(row["TITLE"].strip('"') == title and row["WATERFALL"] == "1"
+          and (row["LAKE"], row["RIVER"]) == (lake, river), k)
+print("Single-label comparisons", sorted(controls))
