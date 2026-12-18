@@ -1,0 +1,522 @@
+[
+ {
+  "id": "F001",
+  "text": "Gráfica: el ruido bajó cuando se cerró la calle. La interrupción de los sensores limita cualquier conclusión sobre el efecto."
+ },
+ {
+  "id": "F002",
+  "text": "Gráfica: los parques iluminados recibieron más visitas nocturnas. Los parques intervenidos también ofrecieron actividades nuevas."
+ },
+ {
+  "id": "F003",
+  "text": "Gráfica: los hogares con medidores visibles consumieron 9 % menos electricidad. La reducción se asoció con la visibilidad del consumo, sin probar el mecanismo."
+ },
+ {
+  "id": "F004",
+  "text": "Gráfica: el arroyo recuperó oxígeno después de cerrar el vertido. El cierre permitió la recuperación al detener la carga orgánica."
+ },
+ {
+  "id": "F005",
+  "text": "Gráfica: las parcelas con cobertura vegetal retuvieron más humedad. La cobertura evitó la evaporación y conservó agua en el suelo."
+ },
+ {
+  "id": "F006",
+  "text": "Guion: se sellaron puertas y ventanas antes del invierno. Si el clima y los precios se mantienen, el aislamiento podría reducir la factura."
+ },
+ {
+  "id": "F007",
+  "text": "Guion: el asistente de escritura se incorporó en enero. La herramienta acortó la redacción al proponer borradores reutilizables."
+ },
+ {
+  "id": "F008",
+  "text": "Gráfica: el dolor medio fue menor entre quienes usaron la aplicación. La aplicación no produjo esa mejora; ambos grupos siguieron el mismo tratamiento clínico."
+ },
+ {
+  "id": "F009",
+  "text": "Guion: el taller de respiración se impartió el lunes. La práctica disminuyó la ansiedad antes de la presentación del viernes."
+ },
+ {
+  "id": "F010",
+  "text": "Gráfica: los retrasos bajaron después del nuevo semáforo. La coincidencia con el fin de la obra impide aislar su contribución."
+ },
+ {
+  "id": "F011",
+  "text": "Subtítulo: las pérdidas poscosecha bajaron al estrenar cámaras frías. ¿Las cámaras preservaron más fruta o mejoró también el embalaje?"
+ },
+ {
+  "id": "F012",
+  "text": "Guion: el hongo apareció en abril y se aplicó el biocontrol. El tratamiento detuvo la propagación en las plantas jóvenes."
+ },
+ {
+  "id": "F013",
+  "text": "Subtítulo: los préstamos crecieron al eliminar multas de biblioteca. Quitar la sanción recuperó usuarios que temían volver."
+ },
+ {
+  "id": "F014",
+  "text": "Subtítulo: las fallas cayeron al activar la revisión automática. La caída coincide con un periodo de menor número de lanzamientos."
+ },
+ {
+  "id": "F015",
+  "text": "Subtítulo: el comercio peatonal creció tras ensanchar las aceras. El espacio adicional llevó más clientes a los locales."
+ },
+ {
+  "id": "F016",
+  "text": "Gráfica: la batería duró más tras cambiar el fondo de pantalla. El fondo oscuro no produjo el ahorro; las pantallas de prueba no eran OLED."
+ },
+ {
+  "id": "F017",
+  "text": "Guion: el asistente de escritura se incorporó en enero. Las tareas terminaron antes en los meses siguientes, aunque eran más breves."
+ },
+ {
+  "id": "F018",
+  "text": "Gráfica: el reciclaje aumentó junto con los nuevos contenedores. Con estos datos no se puede establecer si los contenedores influyeron."
+ },
+ {
+  "id": "F019",
+  "text": "Subtítulo: la playa acumuló menos plástico tras colocar barreras. ¿El cambio se debió a las barreras, a las mareas o a ambos factores?"
+ },
+ {
+  "id": "F020",
+  "text": "Subtítulo: la confianza aumentó tras las sesiones de mentoría. ¿La mentoría influyó o las personas ganaron experiencia por otras vías?"
+ },
+ {
+  "id": "F021",
+  "text": "Gráfica: quienes recibieron platos más pequeños sirvieron porciones menores. La diferencia apareció en un comedor donde también cambió el menú."
+ },
+ {
+  "id": "F022",
+  "text": "Subtítulo: las evacuaciones fueron más rápidas después de señalizar las rutas. ¿Cómo consiguió la señalización reducir el tiempo de salida?"
+ },
+ {
+  "id": "F023",
+  "text": "Subtítulo: las evacuaciones fueron más rápidas después de señalizar las rutas. ¿La señalización redujo el tiempo o influyó el menor número de ocupantes?"
+ },
+ {
+  "id": "F024",
+  "text": "Gráfica: las parcelas con cobertura vegetal retuvieron más humedad. La mayor retención se observó en terrenos que también tenían más materia orgánica."
+ },
+ {
+  "id": "F025",
+  "text": "Gráfica: la soledad bajó entre usuarios del club virtual. El club no produjo el cambio; nadie accedió a la plataforma durante el estudio."
+ },
+ {
+  "id": "F026",
+  "text": "Subtítulo: la repetición de curso cayó tras incorporar mentores. ¿Por qué los mentores consiguieron que más estudiantes avanzaran?"
+ },
+ {
+  "id": "F027",
+  "text": "Gráfica: la escucha de pódcast subió cerca del lanzamiento de transcripciones. Las fechas disponibles no bastan para atribuirles el aumento."
+ },
+ {
+  "id": "F028",
+  "text": "Subtítulo: las calles arboladas registraron menos calor. La sombra de los árboles redujo la temperatura del pavimento."
+ },
+ {
+  "id": "F029",
+  "text": "Gráfica: el dolor medio fue menor entre quienes usaron la aplicación. No sabemos si la aplicación aportó algo más allá del tratamiento clínico."
+ },
+ {
+  "id": "F030",
+  "text": "Gráfica: quienes recibieron tabletas entregaron más proyectos. Los datos disponibles no permiten saber si las tabletas causaron el aumento."
+ },
+ {
+  "id": "F031",
+  "text": "Gráfica: la velocidad media bajó al pintar el cruce de rojo. El color obligó a los conductores a frenar antes del paso peatonal."
+ },
+ {
+  "id": "F032",
+  "text": "Gráfica: la escucha de pódcast subió tras añadir transcripciones. Las transcripciones no causaron el aumento, porque se publicaron después de recopilar los datos."
+ },
+ {
+  "id": "F033",
+  "text": "Subtítulo: los cortes disminuyeron después de instalar baterías. ¿Influyeron las baterías, el mantenimiento de líneas o ambos cambios?"
+ },
+ {
+  "id": "F034",
+  "text": "Subtítulo: la cosecha subió después de adelantar la siembra. Adelantarla aumentó el rendimiento al aprovechar las lluvias tempranas."
+ },
+ {
+  "id": "F035",
+  "text": "Gráfica: los robos bajaron en calles con iluminación renovada. Esas calles también recibieron más patrullaje nocturno."
+ },
+ {
+  "id": "F036",
+  "text": "Subtítulo: el abandono del carrito cayó con la entrega gratuita. ¿Cómo consiguió la gratuidad cerrar más compras?"
+ },
+ {
+  "id": "F037",
+  "text": "Gráfica: la velocidad media bajó al pintar el cruce de rojo. La medición posterior coincidió con una semana de tráfico más denso."
+ },
+ {
+  "id": "F038",
+  "text": "Guion: el programa de capacitación terminó en agosto. En septiembre aumentó la productividad, aunque también se sustituyó maquinaria."
+ },
+ {
+  "id": "F039",
+  "text": "Gráfica: la batería duró más tras cambiar el fondo de pantalla. Harían falta pruebas controladas para atribuir el ahorro al color."
+ },
+ {
+  "id": "F040",
+  "text": "Gráfica: los accidentes bajaron alrededor del curso obligatorio. La cronología publicada no permite vincular ambos hechos con certeza."
+ },
+ {
+  "id": "F041",
+  "text": "Guion: el solar vacío se convirtió en plaza. La plaza fortaleció la convivencia al ofrecer un punto de encuentro diario."
+ },
+ {
+  "id": "F042",
+  "text": "Gráfica: las aulas con tutorías semanales mejoraron doce puntos. Las tutorías elevaron el desempeño al corregir dudas a tiempo."
+ },
+ {
+  "id": "F043",
+  "text": "Guion: se eliminó la tarea de los viernes. La medida redujo el estrés del fin de semana y mejoró el descanso."
+ },
+ {
+  "id": "F044",
+  "text": "Gráfica: las empresas con jornada flexible retuvieron más personal. La flexibilidad evitó renuncias al facilitar la conciliación."
+ },
+ {
+  "id": "F045",
+  "text": "Subtítulo: la lectura diaria pasó de 14 a 22 minutos. El aumento apareció durante el periodo en que se abrió el rincón de libros."
+ },
+ {
+  "id": "F046",
+  "text": "Gráfica: el ruido bajó cuando se cerró la calle. El cierre no produjo la caída; los sensores estuvieron apagados durante las horas de mayor tráfico."
+ },
+ {
+  "id": "F047",
+  "text": "Subtítulo: las pérdidas poscosecha bajaron al estrenar cámaras frías. ¿Cómo consiguieron las cámaras preservar más fruta durante el traslado?"
+ },
+ {
+  "id": "F048",
+  "text": "Guion: la campaña de vacunación comenzó en marzo. Desde entonces cayeron los ingresos, porque la inmunización frenó los contagios graves."
+ },
+ {
+  "id": "F049",
+  "text": "Guion: el programa de capacitación terminó en agosto. En septiembre aumentó la productividad porque las nuevas técnicas acortaron cada tarea."
+ },
+ {
+  "id": "F050",
+  "text": "Subtítulo: el uso del autobús creció tras ampliar la frecuencia. La ampliación ocurrió al mismo tiempo que subió el precio del estacionamiento."
+ },
+ {
+  "id": "F051",
+  "text": "Guion: la ciclovía se abrió en junio. Desde julio hay menos choques, porque la separación física protege a quienes pedalean."
+ },
+ {
+  "id": "F052",
+  "text": "Gráfica: la soledad bajó entre usuarios asignados al club virtual. Sin registros de acceso, no puede estimarse el efecto del club."
+ },
+ {
+  "id": "F053",
+  "text": "Gráfica: los parques iluminados recibieron más visitas nocturnas. La iluminación atrajo usuarios al aumentar la sensación de seguridad."
+ },
+ {
+  "id": "F054",
+  "text": "Subtítulo: la participación creció con funciones subtituladas. ¿Los subtítulos incorporaron nuevas audiencias o regresaron asistentes habituales?"
+ },
+ {
+  "id": "F055",
+  "text": "Subtítulo: el consumo de agua subió al instalar fuentes visibles. El aumento podría estar relacionado con una semana especialmente calurosa."
+ },
+ {
+  "id": "F056",
+  "text": "Gráfica: el museo recibió más visitas después de abrir los domingos. El nuevo horario permitió asistir a quienes trabajaban entre semana."
+ },
+ {
+  "id": "F057",
+  "text": "Guion: se instalaron alarmas de humo en enero. En los meses siguientes hubo menos lesiones, pero también menos incendios residenciales."
+ },
+ {
+  "id": "F058",
+  "text": "Gráfica: el peso medio bajó durante el reto de cocina. El reto no causó la pérdida; la medición final excluyó a quienes abandonaron."
+ },
+ {
+  "id": "F059",
+  "text": "Subtítulo: aumentó la elección de fruta al moverla junto a la caja. ¿Por qué la nueva ubicación hizo más atractiva la opción saludable?"
+ },
+ {
+  "id": "F060",
+  "text": "Subtítulo: el uso del autobús creció tras ampliar la frecuencia. Más salidas hicieron que los viajeros dejaran el coche."
+ },
+ {
+  "id": "F061",
+  "text": "Subtítulo: el consumo de agua subió al instalar fuentes visibles. La visibilidad recordó a las personas beber con más frecuencia."
+ },
+ {
+  "id": "F062",
+  "text": "Subtítulo: la lectura diaria pasó de 14 a 22 minutos. El rincón de libros hizo que el alumnado leyera más."
+ },
+ {
+  "id": "F063",
+  "text": "Gráfica: las aulas con tutorías semanales mejoraron doce puntos. La diferencia podría reflejar también la selección de aulas con más apoyo familiar."
+ },
+ {
+  "id": "F064",
+  "text": "Subtítulo: las ventas crecieron al simplificar el formulario. El cambio eliminó fricción y convirtió más visitas en compras."
+ },
+ {
+  "id": "F065",
+  "text": "Guion: la campaña de vacunación comenzó en marzo. Desde entonces cayeron los ingresos; aún debe estimarse cuánto influyeron la inmunización y otros cambios."
+ },
+ {
+  "id": "F066",
+  "text": "Subtítulo: el grupo que recibió recordatorios acudió más a sus citas. Los mensajes evitaron ausencias al mantener la fecha presente."
+ },
+ {
+  "id": "F067",
+  "text": "Gráfica: el peso medio bajó durante el reto de cocina. La pérdida observada debe interpretarse con cautela por los abandonos."
+ },
+ {
+  "id": "F068",
+  "text": "Subtítulo: el comercio peatonal creció tras ensanchar las aceras. La obra terminó justo antes de la temporada turística."
+ },
+ {
+  "id": "F069",
+  "text": "Guion: la prohibición de quemas entró en vigor en mayo. La contaminación bajó después, pero también cambió la dirección del viento."
+ },
+ {
+  "id": "F070",
+  "text": "Guion: el festival trasladó sus actos a plazas abiertas. La audiencia creció después, en un año con mayor presupuesto publicitario."
+ },
+ {
+  "id": "F071",
+  "text": "Gráfica: el museo recibió más visitas después de abrir los domingos. La apertura coincidió con una exposición de gran cobertura mediática."
+ },
+ {
+  "id": "F072",
+  "text": "Gráfica: el arroyo recuperó oxígeno después de cerrar el vertido. La recuperación también siguió a varias semanas de mayor caudal."
+ },
+ {
+  "id": "F073",
+  "text": "Subtítulo: las fallas cayeron al activar la revisión automática. La revisión impidió que código defectuoso llegara a producción."
+ },
+ {
+  "id": "F074",
+  "text": "Gráfica: tras instalar filtros HEPA, las crisis asmáticas bajaron un 18 %. Los filtros redujeron las crisis al retirar partículas del aire."
+ },
+ {
+  "id": "F075",
+  "text": "Gráfica: el reciclaje aumentó junto con los nuevos contenedores. Los contenedores no provocaron el aumento, pues permanecieron cerrados durante todo el periodo medido."
+ },
+ {
+  "id": "F076",
+  "text": "Subtítulo: los cortes disminuyeron después de instalar baterías. ¿Cómo lograron las baterías estabilizar la red durante los picos?"
+ },
+ {
+  "id": "F077",
+  "text": "Subtítulo: la basura disminuyó tras instalar bancos y papeleras. ¿Cómo consiguió el nuevo mobiliario mejorar el cuidado de la plaza?"
+ },
+ {
+  "id": "F078",
+  "text": "Subtítulo: la ocupación de bicicletas compartidas subió con las estaciones nuevas. ¿Las estaciones impulsaron viajes nuevos o redistribuyeron los existentes?"
+ },
+ {
+  "id": "F079",
+  "text": "Gráfica: los servidores actualizados respondieron 30 % más rápido. La actualización incluyó caché, más memoria y cambios de red."
+ },
+ {
+  "id": "F080",
+  "text": "Subtítulo: los préstamos crecieron al eliminar multas de biblioteca. También se amplió el catálogo digital durante ese trimestre."
+ },
+ {
+  "id": "F081",
+  "text": "Gráfica: las fincas con sensores usaron menos fertilizante. Los sensores no generaron el ahorro, porque las dosis ya se habían reducido antes de activarlos."
+ },
+ {
+  "id": "F082",
+  "text": "Guion: el taller de respiración se impartió el lunes. La ansiedad fue menor el viernes, aunque también hubo un ensayo general."
+ },
+ {
+  "id": "F083",
+  "text": "Guion: el festival trasladó sus actos a plazas abiertas. Ese cambio amplió la audiencia al eliminar barreras de entrada."
+ },
+ {
+  "id": "F084",
+  "text": "Guion: el hongo apareció en abril y se aplicó el biocontrol. La propagación se frenó después, sin una parcela comparable que aísle el efecto."
+ },
+ {
+  "id": "F085",
+  "text": "Gráfica: las empresas con jornada flexible retuvieron más personal. Esas empresas también pagaban salarios más altos en promedio."
+ },
+ {
+  "id": "F086",
+  "text": "Subtítulo: el ánimo mejoró después de una semana sin notificaciones. La semana coincidió con vacaciones para parte de la muestra."
+ },
+ {
+  "id": "F087",
+  "text": "Gráfica: los robos bajaron en calles con iluminación renovada. La luz disuadió a los infractores al aumentar su visibilidad."
+ },
+ {
+  "id": "F088",
+  "text": "Subtítulo: el ánimo mejoró después de una semana sin notificaciones. Silenciarlas devolvió control sobre la atención."
+ },
+ {
+  "id": "F089",
+  "text": "Subtítulo: la ocupación de bicicletas compartidas subió con las estaciones nuevas. ¿Por qué las estaciones impulsaron tantos viajes cortos?"
+ },
+ {
+  "id": "F090",
+  "text": "Gráfica: la producción solar aumentó junto con las horas de sol. No es posible separar aquí el efecto de la orientación del efecto meteorológico."
+ },
+ {
+  "id": "F091",
+  "text": "Gráfica: las fincas con sensores usaron menos fertilizante. La comparación no aclara cuánto del ahorro corresponde a los sensores."
+ },
+ {
+  "id": "F092",
+  "text": "Subtítulo: la demanda máxima cayó tras introducir tarifas por horario. Las tarifas desplazaron el uso de aparatos fuera de las horas punta."
+ },
+ {
+  "id": "F093",
+  "text": "Gráfica: los hogares con medidores visibles consumieron 9 % menos electricidad. Ver el consumo provocó el ahorro al facilitar ajustes diarios."
+ },
+ {
+  "id": "F094",
+  "text": "Gráfica: quienes recibieron tabletas entregaron más proyectos. Las tabletas no causaron el aumento; la plataforma estuvo inactiva durante la mitad del curso."
+ },
+ {
+  "id": "F095",
+  "text": "Gráfica: los servidores actualizados respondieron 30 % más rápido. La nueva caché aceleró las consultas al reutilizar resultados frecuentes."
+ },
+ {
+  "id": "F096",
+  "text": "Guion: el solar vacío se convirtió en plaza. Las encuestas posteriores registraron más convivencia, sin grupo de comparación."
+ },
+ {
+  "id": "F097",
+  "text": "Subtítulo: las calles arboladas registraron menos calor. Su orientación y anchura también diferían de las calles de comparación."
+ },
+ {
+  "id": "F098",
+  "text": "Gráfica: el bono se pagó en el mes de mayor producción. El bono no elevó la producción; se calculó y anunció después de cerrar el mes."
+ },
+ {
+  "id": "F099",
+  "text": "Subtítulo: aumentó la elección de fruta al moverla junto a la caja. ¿Influyó la ubicación o la promoción de precio de esa semana?"
+ },
+ {
+  "id": "F100",
+  "text": "Gráfica: las personas que hicieron pausas guiadas reportaron menos tensión. Las pausas redujeron el estrés al interrumpir la rumiación."
+ },
+ {
+  "id": "F101",
+  "text": "Guion: el etiquetado frontal apareció en septiembre. Después se vendieron menos bebidas azucaradas, mientras varias marcas subieron precios."
+ },
+ {
+  "id": "F102",
+  "text": "Subtítulo: las quejas bajaron después del filtro antispam. ¿El filtro mejoró la experiencia o cambió la forma de registrar quejas?"
+ },
+ {
+  "id": "F103",
+  "text": "Guion: el etiquetado frontal apareció en septiembre. Las advertencias redujeron la compra de bebidas azucaradas al hacer visible su contenido."
+ },
+ {
+  "id": "F104",
+  "text": "Subtítulo: el abandono del carrito cayó con la entrega gratuita. ¿Cuánto influyeron la gratuidad y el rediseño lanzado el mismo día?"
+ },
+ {
+  "id": "F105",
+  "text": "Subtítulo: la confianza aumentó tras las sesiones de mentoría. ¿Cómo consiguieron las sesiones reforzar la seguridad personal?"
+ },
+ {
+  "id": "F106",
+  "text": "Gráfica: los accidentes bajaron tras el curso obligatorio. El curso no produjo el descenso; comenzó después de que terminara el periodo analizado."
+ },
+ {
+  "id": "F107",
+  "text": "Guion: se sellaron puertas y ventanas antes del invierno. El aislamiento reducirá la factura al impedir fugas de calor."
+ },
+ {
+  "id": "F108",
+  "text": "Subtítulo: la basura disminuyó tras instalar bancos y papeleras. ¿Contribuyó el mobiliario o la vigilancia iniciada esa semana?"
+ },
+ {
+  "id": "F109",
+  "text": "Gráfica: los retrasos bajaron después del nuevo semáforo. El semáforo no redujo los retrasos; la obra vial terminó esa misma semana."
+ },
+ {
+  "id": "F110",
+  "text": "Subtítulo: la cosecha subió después de adelantar la siembra. El patrón es compatible con un beneficio, pero ese año las lluvias fueron excepcionales."
+ },
+ {
+  "id": "F111",
+  "text": "Subtítulo: la espera en urgencias se acortó después del nuevo triaje. ¿Cómo logró el triaje acelerar la atención sin aumentar el personal?"
+ },
+ {
+  "id": "F112",
+  "text": "Gráfica: quienes recibieron platos más pequeños sirvieron porciones menores. El tamaño del plato redujo la cantidad elegida."
+ },
+ {
+  "id": "F113",
+  "text": "Subtítulo: la participación creció con funciones subtituladas. ¿Cómo lograron los subtítulos incorporar a nuevas audiencias?"
+ },
+ {
+  "id": "F114",
+  "text": "Subtítulo: el grupo que recibió recordatorios acudió más a sus citas. La relación entre mensajes y asistencia no descarta diferencias previas entre pacientes."
+ },
+ {
+  "id": "F115",
+  "text": "Subtítulo: las llamadas de emergencia se atendieron antes tras centralizar la recepción. La centralización acortó la respuesta al eliminar transferencias."
+ },
+ {
+  "id": "F116",
+  "text": "Subtítulo: las ventas crecieron al simplificar el formulario. El crecimiento coincidió con una campaña de descuentos nacionales."
+ },
+ {
+  "id": "F117",
+  "text": "Guion: la prohibición de quemas entró en vigor en mayo. La medida limpió el aire al eliminar una fuente directa de humo."
+ },
+ {
+  "id": "F118",
+  "text": "Subtítulo: las llamadas de emergencia se atendieron antes tras centralizar la recepción. El periodo posterior tuvo menos llamadas simultáneas."
+ },
+ {
+  "id": "F119",
+  "text": "Guion: la ciclovía se abrió en junio. Desde julio hay menos choques; la serie todavía es corta para atribuir el descenso."
+ },
+ {
+  "id": "F120",
+  "text": "Subtítulo: la playa acumuló menos plástico tras colocar barreras. ¿Cómo lograron las barreras impedir que los residuos llegaran a la costa?"
+ },
+ {
+  "id": "F121",
+  "text": "Gráfica: tras instalar filtros HEPA, las crisis asmáticas bajaron un 18 %. El descenso coincidió con la instalación y también con una temporada de menor contaminación."
+ },
+ {
+  "id": "F122",
+  "text": "Gráfica: el bono se pagó en el mes de mayor producción. La secuencia temporal hace dudoso que explique todo el aumento."
+ },
+ {
+  "id": "F123",
+  "text": "Gráfica: la producción solar aumentó junto con las horas de sol. La nueva orientación no tuvo ningún efecto en la producción."
+ },
+ {
+  "id": "F124",
+  "text": "Guion: se instalaron alarmas de humo en enero. Las alarmas evitaron lesiones al despertar a los residentes durante los incendios."
+ },
+ {
+  "id": "F125",
+  "text": "Subtítulo: la repetición de curso cayó tras incorporar mentores. ¿Qué papel tuvieron los mentores frente a los cambios de evaluación?"
+ },
+ {
+  "id": "F126",
+  "text": "Subtítulo: las quejas bajaron después del filtro antispam. ¿Cómo consiguió el filtro mejorar la experiencia de la comunidad?"
+ },
+ {
+  "id": "F127",
+  "text": "Subtítulo: la demanda máxima cayó tras introducir tarifas por horario. En el mismo periodo, varias fábricas redujeron turnos."
+ },
+ {
+  "id": "F128",
+  "text": "Gráfica: las personas que hicieron pausas guiadas reportaron menos tensión. Quienes eligieron participar ya mostraban menor carga de trabajo."
+ },
+ {
+  "id": "F129",
+  "text": "Subtítulo: la espera en urgencias se acortó después del nuevo triaje. ¿El triaje aceleró la atención o cambió también la mezcla de casos?"
+ },
+ {
+  "id": "F130",
+  "text": "Guion: se eliminó la tarea de los viernes. En las encuestas posteriores hubo menos estrés, aunque el calendario de exámenes también cambió."
+ }
+]
