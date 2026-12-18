@@ -1,4 +1,4 @@
-# P03 · Lotes D–E de transferencia
+# P03 · Lotes D–F de transferencia
 
 16 de diciembre de 2026 · [Plan de continuidad](../NEXT.md) · [Resultados por ID](D-results.json) · [Manifiesto](D-manifest.json)
 
@@ -36,4 +36,24 @@ La unión conservadora alcanzó 100% de sensibilidad y 95.59% de precisión. Sup
 
 Las tres falsas alarmas de la unión fueron exclusivas de reglas. E020 atribuye a un vecino la afirmación sobre una malla. E029 expresa cautela ante una negación de efecto. E041 declara duda sobre mesas y permanencia. Los lectores discreparon en el subtipo de E086 —indecisión frente a promesa— pero ambos lo enviaron a revisión, sin alterar la puntuación binaria. Los 130 casos siguen pendientes de revisión humana.
 
-Siguiente lote pendiente F. No modificar el motor congelado al repetir esta medición. El éxito de E no revierte el fallo de precisión de D ni certifica rendimiento sobre guiones reales.
+Al cierre de E, el siguiente lote pendiente era F. No modificar el motor congelado al repetir esta medición. El éxito de E no revierte el fallo de precisión de D ni certifica rendimiento sobre guiones reales.
+
+## Lote F · gráficas, subtítulos y guiones
+
+El 18 de diciembre se reservaron 65 pares antes de puntuar. Un agente autor distinto escribió bloques inéditos de dos o tres frases para gráficas, subtítulos y guiones. Los 130 textos se mezclaron por SHA-256. Dos lectores agentes distintos del autor y entre sí recibieron únicamente el paquete, el criterio y su huella; no recibieron clave ni predicciones. El banco acumula 870 frases únicas.
+
+|Método|Detectadas de 65|Falsas alarmas de 65|Pares correctos de 65|
+|---|---:|---:|---:|
+|Reglas iniciales|30|2|28|
+|Reglas ampliadas|40|7|33|
+|Lector 1|65|0|65|
+|Lector 2|65|1|64|
+|Unión de lectores|65|1|64|
+|Unión conservadora|65|8|57|
+
+La unión conservadora alcanzó 100% de sensibilidad y 89.04% de precisión. Cumplió sensibilidad, pero incumplió por poco el mínimo de 90% de precisión; el lote F no supera la meta conjunta. Las reglas ampliadas alcanzaron 61.54% de sensibilidad y 85.11% de precisión, por debajo de su objetivo secundario. No se modificaron las reglas ni los textos después de puntuar.
+
+Siete falsas alarmas fueron exclusivas de reglas: F038, F039, F091, F096, F099, F129 y F130. Comparten lenguaje de sucesión, comparación o pregunta explícitamente limitada por confusión o falta de control. F078 fue la única falsa alarma de lectores: pregunta si las estaciones generaron viajes o redistribuyeron los existentes, sin afirmar una de las explicaciones. Los 130 casos siguen pendientes de revisión humana. La separación por sesiones y entradas demuestra el procedimiento empleado, no autentica identidad ni certifica independencia humana.
+
+Siguiente lote pendiente G. Los fallos de precisión de D y F se conservan; no ajustar umbrales con estos mismos datos.
+

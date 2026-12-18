@@ -18,7 +18,8 @@ reviews[0].answers[0].label='unsure'
 const [s]=combine(items,reviews)
 assert(s.queue==='reader_concern'&&s.escalate&&!s.publish&&s.priority)
 console.log(JSON.stringify({sentences:480,primary:main.primary,secondary:main.secondary,priorityTrial:next.replication.pass,publish:false}))
-for(const lot of ['D','E']){
+for(const lot of ['D','E','F']){
  const transfer=JSON.parse(execFileSync(process.execPath,[require.resolve('./transfer/run.cjs'),lot,'check'],{encoding:'utf8'}))
  console.log(JSON.stringify({lot,unique:transfer.unique,meets:transfer.union.meets,pending:transfer.pending}))
 }
+
