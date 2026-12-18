@@ -953,10 +953,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `tomtom` |
 | `_source_table` | `str` | Pendiente de documentar | `tomtom_cdmx_flow` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-18T17:47:06Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-18T22:15:19Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-18` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261218T174702Z` |
-| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-18T17:47:02.930291` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261218T221515Z` |
+| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-18T22:15:16.352708` |
 | `point_name` | `str` | Punto estrategico consultado. | `Universidad - CU` |
 | `input_lat` | `float64` | Pendiente de documentar | `19.432608` |
 | `input_lon` | `float64` | Pendiente de documentar | `-99.133209` |
@@ -967,15 +967,15 @@ No existe snapshot actual para esta tabla.
 | `free_flow_speed_kmph` | `int64` | Velocidad esperada sin trafico. | `45` |
 | `speed_ratio` | `float64` | current_speed_kmph / free_flow_speed_kmph. | `0.53` |
 | `congestion_index` | `float64` | Indice heuristico 1 - speed_ratio. | `0.47` |
-| `current_travel_time_seconds` | `int64` | Pendiente de documentar | `976` |
-| `free_flow_travel_time_seconds` | `int64` | Pendiente de documentar | `542` |
+| `current_travel_time_seconds` | `int64` | Pendiente de documentar | `1085` |
+| `free_flow_travel_time_seconds` | `int64` | Pendiente de documentar | `488` |
 | `delay_seconds` | `int64` | Diferencia entre tiempo actual y tiempo libre. | `120` |
-| `delay_ratio` | `float64` | Pendiente de documentar | `1.8007380073800738` |
-| `confidence` | `float64` | Pendiente de documentar | `0.989786` |
+| `delay_ratio` | `float64` | Pendiente de documentar | `2.223360655737705` |
+| `confidence` | `float64` | Pendiente de documentar | `0.996037` |
 | `road_closure` | `bool` | Pendiente de documentar | `False` |
 | `status_code` | `int64` | Pendiente de documentar | `200` |
 | `error` | `float64` | Pendiente de documentar | `` |
-| `raw_response` | `str` | Pendiente de documentar | `{"flowSegmentData": {"frc": "FRC5", "currentSpeed": 10, "freeFlowSpeed": 18, "currentTravelTime": 976, "freeFlowTravelTi` |
+| `raw_response` | `str` | Pendiente de documentar | `{"flowSegmentData": {"frc": "FRC5", "currentSpeed": 9, "freeFlowSpeed": 20, "currentTravelTime": 1085, "freeFlowTravelTi` |
 | `traffic_status` | `str` | Clasificacion heuristica de congestion. | `Congestion media` |
 
 ## `tomtom_cdmx_incidents`
@@ -991,30 +991,30 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `tomtom` |
 | `_source_table` | `str` | Pendiente de documentar | `tomtom_cdmx_incidents` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-18T17:47:06Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2026-12-18T22:15:19Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2026-12-18` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20261218T174702Z` |
-| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-18T17:47:02.854347` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20261218T221515Z` |
+| `extraction_timestamp` | `str` | Pendiente de documentar | `2026-12-18T22:15:16.261647` |
 | `incident_id` | `str` | Identificador de incidente reportado por TomTom. | `123456` |
 | `incident_type` | `str` | Pendiente de documentar | `Feature` |
 | `geometry_type` | `str` | Pendiente de documentar | `LineString` |
-| `lat` | `float64` | Pendiente de documentar | `19.3601471378` |
-| `lon` | `float64` | Pendiente de documentar | `-99.351477539` |
-| `icon_category` | `int64` | Pendiente de documentar | `8` |
+| `lat` | `float64` | Pendiente de documentar | `19.3604247852` |
+| `lon` | `float64` | Pendiente de documentar | `-99.353620624` |
+| `icon_category` | `int64` | Pendiente de documentar | `6` |
 | `icon_category_desc` | `str` | Categoria legible del incidente. | `Jam` |
-| `magnitude_of_delay` | `int64` | Pendiente de documentar | `4` |
+| `magnitude_of_delay` | `int64` | Pendiente de documentar | `2` |
 | `delay_seconds` | `float64` | Retraso estimado en segundos. | `420` |
 | `length_meters` | `float64` | Longitud vial afectada. | `850` |
 | `from` | `str` | Inicio textual del tramo afectado. | `Av. Insurgentes` |
 | `to` | `str` | Fin textual del tramo afectado. | `Eje 5 Sur` |
-| `road_numbers` | `str` | Pendiente de documentar | `MEX-134D` |
+| `road_numbers` | `str` | Pendiente de documentar | `MEX-15` |
 | `time_validity` | `str` | Pendiente de documentar | `present` |
-| `probability` | `str` | Pendiente de documentar | `probable` |
+| `probability` | `str` | Pendiente de documentar | `certain` |
 | `number_of_reports` | `float64` | Pendiente de documentar | `` |
-| `start_time` | `str` | Pendiente de documentar | `2026-11-25T10:46:45Z` |
-| `end_time` | `str` | Pendiente de documentar | `2026-12-18T18:06:45Z` |
+| `start_time` | `str` | Pendiente de documentar | `2026-12-18T20:04:45Z` |
+| `end_time` | `str` | Pendiente de documentar | `2026-12-18T22:34:15Z` |
 | `last_report_time` | `float64` | Ultimo reporte del incidente segun TomTom. | `2026-06-04T13:30:00Z` |
-| `event_descriptions` | `str` | Pendiente de documentar | `Cerrado` |
-| `event_codes` | `str` | Pendiente de documentar | `401` |
-| `raw_geometry` | `str` | Pendiente de documentar | `{"type": "LineString", "coordinates": [[-99.3519965465, 19.3598842778], [-99.351477539, 19.3601471378]]}` |
-| `raw_properties` | `str` | Pendiente de documentar | `{"id": "TTI-69e9d527-8718-4364-b6b7-4c7d051778c4-TTR24441700920014000", "iconCategory": 8, "magnitudeOfDelay": 4, "start` |
+| `event_descriptions` | `str` | Pendiente de documentar | `Tráfico en cola` |
+| `event_codes` | `str` | Pendiente de documentar | `108` |
+| `raw_geometry` | `str` | Pendiente de documentar | `{"type": "LineString", "coordinates": [[-99.3551535065, 19.3591292251], [-99.355134731, 19.3591440131], [-99.3550180549,` |
+| `raw_properties` | `str` | Pendiente de documentar | `{"id": "TTI-69e9d527-8718-4364-b6b7-4c7d051778c4-TTL24441700928003000", "iconCategory": 6, "magnitudeOfDelay": 2, "start` |
