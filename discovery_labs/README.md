@@ -1,5 +1,7 @@
 # AI Discovery Labs: de una idea a dos guiones
 
+**Para reconstruir en otra máquina o continuar con otra IA:** [arranque local, nube y traspaso](PORTABILIDAD.md) · [evidencia de auditoría](PORTABILITY_AUDIT.md).
+
 **Empieza aquí si todavía no hay dataset, análisis ni guion.** Esta es la receta actual para convertir una pregunta en una **guía científica reproducible** y, después de aprobarla, en un **guion hablado para video con storyboard**. El video renderizado es una fase posterior y no forma parte de este recorrido.
 
 > **Ruta:** tema → aprendizaje del presentador → E1: puntuar preguntas → investigación y guía científica → E2: puntuar hallazgos y contexto → elegir trama y escribir → E3: retención y ojos frescos → guion/storyboard aprobado → clips al final. [Qué se evalúa y cuándo repetirlo](shared/EVALUATION_GATES.md).
