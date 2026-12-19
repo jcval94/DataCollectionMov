@@ -1,0 +1,98 @@
+{
+  "id": "Ross",
+  "title": "El lago que no sale\nen el buscador",
+  "eyebrow": "AI DISCOVERY LABS  /  APRENDIZAJE 01",
+  "intro": "Antes de decidir qué contar: aprende a distinguir lo que vemos en un cuadro de lo que quedó escrito en el catálogo.",
+  "audio": [
+    {
+      "title": "El lago perdido",
+      "text": "JC, imagina que alguien te pide encontrar la pintura de Bob Ros que tiene un lago al pie de una montaña. Abres el catálogo, marcas la casilla de lago y empiezas a buscar. Hay una que no vas a encontrar así. Es la del monte Mac Kinli, en Alaska. Lo raro es que la descripción del canal oficial sí habla de un lago. Y en la reproducción se ve agua entre dos orillas, aunque la imagen sola no nos obliga a llamarla lago. La pista está en otro lado: en el archivo, las dos casillas para lagos están en cero. El cuadro no desapareció. Desapareció de tu búsqueda. ¿Te ha pasado con fotos del teléfono? Buscas «playa», no sale una foto de tus vacaciones, y ahí sigue, en el mismo carrete. El buscador no es el mundo. Solo sabe trabajar con lo que alguien, o algo, dejó anotado."
+    },
+    {
+      "title": "Qué nos dejaron medir",
+      "text": "Ahora sí, ¿qué tenemos? Cuatrocientos tres episodios de El placer de pintar, una fila por episodio. Hay columnas para montañas, árboles y cascadas. Cada casilla responde una pregunta: ¿aparece o no aparece? No te dicen cuánto espacio ocupa un árbol, de qué color es el agua, cuánto tardó Bob en pintarla ni cómo movió el pincel. Eso no vuelve malo al archivo. Dice para qué sirve. Por ejemplo, puedes construir un buscador de episodios por ingredientes. O puedes probar cómo cambia el mapa de sus paisajes si juntas detalles finos, como varias clases de árboles, en una sola familia. Dos cuadros pueden quedar pegaditos en ese mapa y, si los pones juntos en una pared, verse muy distintos. Y al revés: un pequeño cambio en cómo los nombraste puede alejarlos en el archivo aunque el ojo casi no lo note. Ese contraste es algo que sí podemos mostrar, sin venderlo como una lectura de la mente de Ross."
+    },
+    {
+      "title": "El chismecito del museo",
+      "text": "Aquí va el chismecito. Para un solo episodio, el del día despejado, el museo Smithsonian conserva tres pinturas, no una. Hay una versión de estudio, otra que se pintó al aire y otra para el libro. Las tres tienen sus propias fichas de museo. Imagínate que la que tú conoces es la que salió en la tele y un coleccionista te pone al lado la del libro. ¿Cuál sería el original? Más que escoger un ganador, importa que estamos hablando de tres objetos distintos que se pueden asociar con el mismo episodio. Nuestra tabla solo tiene un renglón. Si le pides a una máquina que reproduzca «el cuadro de ese episodio», la primera pregunta ni siquiera es técnica. Es: ¿cuál de los tres? Y si la máquina entrega una imagen, ¿te interesa más que se parezca al cuadro final o que te enseñe a tomar las decisiones que lo hicieron posible?"
+    },
+    {
+      "title": "Dos cascadas y una etiqueta",
+      "text": "Hay una forma rápida de ver esto. En la ficha te dejo dos reproducciones. En ambas puedes seguir el recorrido del agua: arriba se ve tranquila, luego cae, abajo aparece espuma. En el archivo, una lleva a la vez «lago» y «río». La otra no lleva «río». Entre los episodios marcados sin invitado que tienen lago, hay seis con etiqueta de cascada. De esos seis, la mitad también lleva la etiqueta de río. La mitad significa tres episodios. Entre los otros ciento veinticinco, ninguno dice río. Al quitar un episodio que la guía atribuye a Estiv Ros, son dos de cinco en el primer grupo y cero de ciento veinticinco en el segundo. La cuenta es del catálogo, no un dictamen sobre el agua. Y la pista de la cascada apareció después de mirar esos casos. Es una buena escena para que el público compare lo que ve con lo que quedó guardado. No alcanza para decir que Bob seguía una regla."
+    },
+    {
+      "title": "Lo que la IA no resuelve sola",
+      "text": "Con la inteligencia artificial, esa distancia entre resultado y proceso se vuelve más visible. En California, desde enero de dos mil veintiséis se exige a los desarrolladores cubiertos publicar un resumen de los datos de entrenamiento. Es un paso hacia saber de dónde salió el material. No te dice, por sí solo, si una obra específica estuvo ahí, ni resuelve el debate sobre consentimiento o licencias. Y para nosotros hay otra discusión. Una persona puede usar un generador para imaginar su primer paisaje sin tener una sola brocha. Otra puede sentir que lo que le importaba era mezclar el cielo, arruinar una nube y descubrir cómo rescatarla. Ninguna de esas dos experiencias se mide viendo solo el resultado. Cuando una imagen tarda segundos, quizá parte del valor que buscamos está en hacerla, no en tenerla. Eso no es un dato de precios. Es la pregunta humana con la que podemos salir del ejemplo de Ross."
+    },
+    {
+      "title": "Abre la ficha",
+      "text": "Quédate con esta distinción: una descripción no es el cuadro, y el cuadro terminado no es la experiencia de pintarlo. Ahora sí, abre la ficha. Mira primero los dos ejemplos sin preocuparte por la estadística. Luego elige una sola cosa: ¿el lago que desaparece del buscador te hace querer seguir viendo? Si sí, puede abrir el episodio. Si solo te parece un buen ejemplo, reservémoslo para la sección Datos. No tienes que aprobar el estudio ni elegir los modelos para contestar eso."
+    }
+  ],
+  "dataset": "403 filas · 1 por episodio · casillas sí/no. Sirve para buscar motivos y comparar combinaciones; no mide pinceladas, colores, posiciones ni versiones físicas.",
+  "preview": [
+    {
+      "title": "Splashes of Autumn",
+      "note": "Agua quieta, caída y espuma.",
+      "tag": "Catálogo: lago + río",
+      "url": "https://twoinchbrush.com/images/painting324.webp"
+    },
+    {
+      "title": "Mountain Waterfall",
+      "note": "Caída central y espuma abajo.",
+      "tag": "Catálogo: lago, sin río",
+      "url": "https://twoinchbrush.com/images/painting280.webp"
+    }
+  ],
+  "chart": {
+    "title": "Con etiqueta de lago, ¿cuántos dicen «río»?",
+    "groups": [
+      {
+        "label": "Con cascada",
+        "positive": 3,
+        "total": 6
+      },
+      {
+        "label": "Sin cascada",
+        "positive": 0,
+        "total": 125
+      }
+    ],
+    "limit": "Selección descriptiva, no regla de pintura. Sin el episodio atribuido a Steve Ross: 2 de 5 frente a 0 de 125."
+  },
+  "chisme": "3 pinturas de On a Clear Day: estudio, emisión y libro. Las conserva el Smithsonian; una fila no distingue las tres.",
+  "debate": "California pide resúmenes de entrenamiento desde 2026. Saber de dónde salen los datos no resuelve qué se autoriza ni el valor de aprender haciendo.",
+  "decision": "¿El lago perdido abre el episodio o queda en «Datos»?",
+  "sources": [
+    {
+      "label": "Catálogo y verificación",
+      "url": "https://github.com/jcval94/DataCollectionMov/blob/403a2e2a890ced69b9d9a34382ae9b64b9806505/discovery_labs/episodes/bob-ross/research/REVISION_VISUAL_AGUA.md"
+    },
+    {
+      "label": "Descripción oficial",
+      "url": "https://www.youtube.com/watch?v=RInDWhYceLU"
+    },
+    {
+      "label": "Estudio",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1934706"
+    },
+    {
+      "label": "Emisión",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1934709"
+    },
+    {
+      "label": "Libro",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1934712"
+    },
+    {
+      "label": "Ley AB 2013",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2013"
+    },
+    {
+      "label": "Informe de EE. UU.",
+      "url": "https://www.copyright.gov/ai/"
+    }
+  ],
+  "status": "Aprendizaje y revisión editorial. HF-02 pendiente; no es aprobación científica.",
+  "cutoff": "2026-12-17"
+}
