@@ -1,4 +1,4 @@
-# P03 · Lotes D–F de transferencia
+# P03 · Lotes D–G de transferencia
 
 16 de diciembre de 2026 · [Plan de continuidad](../NEXT.md) · [Resultados por ID](D-results.json) · [Manifiesto](D-manifest.json)
 
@@ -55,5 +55,24 @@ La unión conservadora alcanzó 100% de sensibilidad y 89.04% de precisión. Cum
 
 Siete falsas alarmas fueron exclusivas de reglas: F038, F039, F091, F096, F099, F129 y F130. Comparten lenguaje de sucesión, comparación o pregunta explícitamente limitada por confusión o falta de control. F078 fue la única falsa alarma de lectores: pregunta si las estaciones generaron viajes o redistribuyeron los existentes, sin afirmar una de las explicaciones. Los 130 casos siguen pendientes de revisión humana. La separación por sesiones y entradas demuestra el procedimiento empleado, no autentica identidad ni certifica independencia humana.
 
-Siguiente lote pendiente G. Los fallos de precisión de D y F se conservan; no ajustar umbrales con estos mismos datos.
+## Lote G · dominios independientes y español de México
+
+El 19 de diciembre se reservaron 65 pares antes de puntuar. Un agente autor distinto escribió 130 textos sintéticos en 19 dominios con contrastes de asociación frente a causalidad y lenguaje coloquial moderado de México. Dos lectores agentes distintos del autor y entre sí recibieron únicamente el paquete mezclado, el criterio y la huella; no recibieron clave ni predicciones. El banco llegó a 1,000 frases únicas.
+
+|Método|Detectadas de 65|Falsas alarmas de 65|Pares correctos de 65|
+|---|---:|---:|---:|
+|Reglas iniciales|32|0|32|
+|Reglas ampliadas|38|2|36|
+|Lector 1|65|0|65|
+|Lector 2|65|0|65|
+|Unión de lectores|65|0|65|
+|Unión conservadora|65|2|63|
+
+La unión conservadora alcanzó 100% de sensibilidad y 97.01% de precisión; G superó las dos metas del lote. Las reglas ampliadas alcanzaron 58.46% de sensibilidad y 95% de precisión, por lo que incumplieron su objetivo secundario de sensibilidad. G073 describe asociación entre tutorías y fracciones; G086 describe un cambio pequeño posterior a una barrera de flores. Ambas fueron alertas exclusivas de reglas. No hubo errores binarios de los lectores.
+
+La separación por sesiones y entradas documenta el procedimiento empleado, pero no autentica identidad ni certifica independencia humana. Los 130 casos de G, como los demás lotes de transferencia, quedan pendientes de revisión humana. No se ajustaron reglas, umbrales ni textos después de puntuar.
+
+## Cierre de transferencia
+
+La [auditoría final](../FINAL_AUDIT.md) conserva los fallos de D y F. En D–G, la unión detectó 260/260 positivos y produjo 29 falsas alarmas: 100% de sensibilidad y 89.965% de precisión. No alcanza la meta global de 90%, aunque el redondeo a una decimal pudiera ocultarlo. E y G superaron ambas metas; D y F no.
 
