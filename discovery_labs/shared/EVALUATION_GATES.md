@@ -17,6 +17,8 @@ Orden: contexto para quien presenta → **E1. Potencial de pregunta** → invest
 | Cambió la trama, público, guion o visual, con evidencia idéntica | Volver a E3 y revisar tramos tocados y sus transiciones. Si cambia la promesa, revisar también apertura y desenlace. | E1 y E2. Una pieza que no cabe no se vuelve menos sólida. No reabrir investigación por un cambio editorial. |
 | No cambió nada comprobable | No volver a puntuar ni pedir otra revisión. | Última versión y sus decisiones. |
 
+**Ayuda local:** [informe de impacto por versión](methodology/change-review/README.md). Prioriza revisiones a partir de dependencias declaradas; no recalifica, reabre ni aprueba nada.
+
 **Registro mínimo (una fila por cambio):** fecha · etapa · ID · versión anterior → nueva · qué cambió y enlace · decisión/revisión necesaria · qué se mantuvo · responsable. Conservar versiones anteriores y no modificar resultados retroactivamente.
 
 **Caso Ross:** interpretar las direcciones del PCA: 90/100 como pregunta en E1 y 67/100 provisional como hallazgo en E2. Son dos medidas diferentes. E3 puede decidir «fuera por ahora» o pedir un visual, pero no puede convertir la auditoría archivística en confirmación ni aprobar una escena científicamente. Las preguntas y hallazgos altos alimentan variantes; no eligen la trama en automático.

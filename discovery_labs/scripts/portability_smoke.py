@@ -60,6 +60,7 @@ def exercise(doctor, cache):
     run(PYTHON, "-m", "unittest", "discover", "-s", f"{LAB}/tests")
     run("node", f"{LAB}/tests/dashboard_logic.cjs")
     run("node", "validate.cjs", "--self-test", cwd=ROOT / LAB / "shared" / "methodology")
+    run("node", "--test", "change-review/test.cjs", cwd=ROOT / LAB / "shared" / "methodology")
     run("git", "diff", "--exit-code", "HEAD", "--", f"{LAB}/catalog")
 
 if __name__ == "__main__":
