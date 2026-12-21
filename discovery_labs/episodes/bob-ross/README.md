@@ -1,20 +1,31 @@
-# AI Discovery Labs · Episodio Bob Ross — investigación científica y Paquete de Entrada
+# AI Discovery Labs · Episodio Bob Ross
 
-> **Estado de código:** infraestructura común, episodio base y Paquete de Entrada fusionados en `main` mediante PR #11, PR #5 y PR #10. **Estado científico:** Fase 1 NO aprobada; Fases 2/3 bloqueadas. No se ha entrenado ningún modelo de las 14 preguntas.
+Una búsqueda por lagos puede dejar fuera *Mt. McKinley*: la descripción oficial menciona un lago, pero el catálogo no lo marca. Es una forma de entender qué miden las etiquetas, no una prueba de que las pinturas se parezcan. [Contexto de Ross y fuentes](research/CONTEXT_BRIEF.md).
 
-## Punto de entrada CANÓNICO (leer primero)
+## Empieza aquí
 
-- [START_HERE_NEW_CHAT.md](entry_pack/START_HERE_NEW_CHAT.md): inicio autocontenido para cualquier conversación nueva.
-- [Paquete de Entrada](entry_pack/README.md): fuentes, metadatos, muestra, Deep Research y planificación.
-- [QUESTIONS_MASTER.md](entry_pack/QUESTIONS_MASTER.md) + [questions_master.json](entry_pack/questions_master.json): **un solo banco editorial de 14 investigaciones**, cada una con O1→O2→O3, modelo + ejercicio estadístico propuestos, sin entrenar.
-- [Guía Científica HTML V3](research_guide.html): una única sección de preguntas, con investigación de cambios hacia el final de su vida y límites de causalidad; **pendiente de tu aprobación**.
-- [MODEL_FIT_BOB_ROSS.md](entry_pack/MODEL_FIT_BOB_ROSS.md): pertinencia específica de modelos para Bob Ross.
+**Corte de navegación: 21 de diciembre de 2026.** No es un nuevo corte científico.
 
-**Infraestructura reutilizable:** [Question Forge V2.1](../../shared/skills/question-forge/SKILL.md), [catálogo único de 24 modelos](../../shared/model_catalog/MODEL_SET.md), [plantilla de entrada](../../shared/templates/ENTRY_PACK_TEMPLATE.md) y [validador compartido](../../shared/validators/validate_entry_pack.py). Las skills, plantillas y el catálogo general **NO se duplican dentro del episodio**.
+| Si buscas… | Abre… | Cómo leerlo |
+|---|---|---|
+| **Fase, bloqueo y próxima decisión** | [Estado actual](research/CURRENT_STATUS.md) | Fase 1 (guía científica) no aprobada. Falta la decisión global de HF-02, la revisión humana que prioriza qué profundizar. Las fases 2 (guion audiovisual) y 3 (producción) siguen bloqueadas. |
+| **Evidencia y preguntas** | [Guía científica V5](research_guide.html), [banco legible](entry_pack/QUESTIONS_MASTER.md) y [JSON canónico](entry_pack/questions_master.json) | El banco contiene **18 investigaciones (BR-01 a BR-18)**. El diseño de una pregunta, su ejecución y su aprobación son estados distintos. |
+| **Ejecución y permisos** | [Registro científico](research/execution_registry.json), [cierre de prioridades del 5 de diciembre](research/PRIORITY_CLOSURE_2026-12-05.md) y [acta de HF-02 v03](human_feedback/HF-02/decisions/v03-2026-11-29.md) | El registro conserva un corte del 19 de noviembre, no un inventario completo de resultados posteriores. El acta da permisos puntuales; no aprueba O2/O3 ni el episodio. |
+| **Propuesta del lago** | [Ficha de decisión T18](research/FICHA_DECISION_T18.md) · [Propuesta original del 17 de diciembre](research/CURRENT_STATUS.md#propuesta-del-lago-17-de-diciembre-de-2026) | Comparar el lago y la repetición antes de elegir una entrada. La decisión editorial no reemplaza HF-02 ni aprueba un guion, grabación o publicación. |
+| **Storyboard y clase anteriores** | [Storyboard histórico](STORYBOARD.md) y [prototipo original de seis rutas](#referencia-histórica-prototipo-original-de-seis-rutas) | Material de aula y trazabilidad. No es el storyboard de la propuesta del lago ni un segundo banco. |
+| **Retomar el trabajo** | [Paquete de Entrada](entry_pack/README.md) y [handoff histórico](entry_pack/START_HERE_NEW_CHAT.md) | Fuentes, métodos y decisiones fechadas. Si un corte antiguo discrepa, seguir el estado actual y las fuentes canónicas anteriores. |
 
-El antiguo `intake/`, `entry_pack/QUESTION_BANK.md`, `entry_pack/question_graph.json` y `questions.json` son materiales históricos/de compatibilidad; **no deben mostrarse como un segundo banco científico**. La interfaz `episode.html` conserva seis rutas didácticas originales para un prototipo anterior; su presencia no implica que estén aprobadas como temario definitivo.
+**Cómo se reconcilian los números:** 14 corresponde al banco de noviembre antes de añadir BR-15/16/17 el 29 de noviembre y BR-18 el 3 de diciembre. Las seis rutas de `episode.html` y `questions.json` son del prototipo de aula. Ninguno de esos recuentos sustituye al banco actual. Tampoco se debe leer `PLAN_ONLY` como «nada se ejecutó»: describe el diseño original, no las ejecuciones parciales y auditorías posteriores. El PCA de BR-09 sigue provisional.
 
-**Gates:** Paquete de Entrada → Guía Científica HTML (**aprobación humana explícita**) → Storytelling Audiovisual HTML (**aprobación explícita**) → Video. Una fusión GitHub no equivale a aprobación de resultados científicos.
+`intake/`, `entry_pack/QUESTION_BANK.md` y `entry_pack/question_graph.json` son históricos o de compatibilidad. Se reutilizan [Question Forge](../../shared/skills/question-forge/SKILL.md), el [catálogo compartido](../../shared/model_catalog/MODEL_SET.md), la [plantilla de entrada](../../shared/templates/ENTRY_PACK_TEMPLATE.md) y el [mapa de métodos del episodio](entry_pack/MODEL_FIT_BOB_ROSS.md).
+
+**Puertas de aprobación:** el Paquete de Entrada da paso a la guía científica. Solo una aprobación humana explícita de esa versión permite pasar al guion audiovisual; el guion requiere su propia aprobación antes de producir. Un merge, una prueba exitosa o una revisión editorial no abren esas puertas.
+
+Verificación de los ejemplos archivados, sin entrenar ni escribir resultados, desde esta carpeta:
+
+```bash
+python3 research/verify_editorial_examples.py
+```
 
 ## Comprobaciones de integración sin entrenamiento
 
@@ -29,7 +40,7 @@ python -m unittest discover -s discovery_labs/episodes/bob-ross/tests -v
 
 ## Referencia histórica: prototipo original de seis rutas
 
-Las secciones siguientes describen el prototipo anterior, que permanece disponible para trazabilidad y desarrollo. El **banco editorial canónico** es siempre `entry_pack/QUESTIONS_MASTER.md`.
+Las secciones siguientes describen el prototipo anterior, que permanece disponible para trazabilidad y desarrollo. El [JSON canónico](entry_pack/questions_master.json) y su [vista legible](entry_pack/QUESTIONS_MASTER.md) son el mismo banco actual.
 
 ## Abrir en un minuto
 
@@ -153,7 +164,7 @@ Instalación, descarga y prerrequisitos ocurren antes de clase. Si hay problemas
 Se reutilizan ideas y evidencia verificadas de:
 
 - [Cuatro salas para Bob Ross](../../../examples/bob_ross_clustering/README.md): doce motivos, k=4, medoids reales, experimento de ID contaminante.
-- [Piloto V2](https://github.com/jcval94/DataCollectionMov/blob/feat/ai-discovery-labs-v2/discovery_labs/pilots/bob-ross-elementos/README.md), aún en PR #2: árbol, nieve/montaña, invitados y dependencia de distancia.
+- [Piloto V2](https://github.com/jcval94/DataCollectionMov/blob/feat/ai-discovery-labs-v2/discovery_labs/pilots/bob-ross-elementos/README.md), referenciado en el corte original como PR #2: árbol, nieve/montaña, invitados y dependencia de distancia.
 
 **No se modifica ninguna carpeta anterior, ningún workflow de GitHub Actions, ningún archivo de datos histórico, ni el portal de `mvp-ds-course`.**
 

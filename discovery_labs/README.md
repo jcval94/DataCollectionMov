@@ -95,6 +95,8 @@ Cada script de video tiene un bloque identificado como **Datos**, dentro del act
 
 **Entrega de Fase 2:** locución completa que se pueda leer de corrido; storyboard con tiempos aproximados, imagen/acción y enlace visual junto a cada momento decisivo; fuentes, activos y permisos en anexo separado. Como rutas de trabajo se pueden usar `storytelling/video_script.md`, `storytelling/storyboard.md` y `storytelling/evidence.md`; son nombres sugeridos, no archivos ya existentes ni un nuevo estándar de validación.
 
+**Exportación tras la aprobación del guion:** [T10 exporta la locución y el storyboard al contrato audiovisual](shared/methodology/story/VIDEO_EXPORT.md). El ejemplo es ficticio y el exportador no busca clips ni autoriza producción.
+
 **E3. Doble pase obligatorio antes de entregar un script al presentador (solo video):** registra por pieza «entra», «ajustar» o «fuera» con motivo y enlace a su tarjeta. Cambiar la trama no cambia las notas de pregunta o hallazgo. Si cambió la evidencia o la pregunta, aplica la [reevaluación acotada](shared/EVALUATION_GATES.md#cambió-algo-revisa-solo-lo-afectado).
 
 1. Jake aplica [Revisión de retención](shared/skills/video-retention-review/SKILL.md) a la versión completa: gancho, ritmo, fricciones, momentos memorables reales, visuales y CTA comprobable.
