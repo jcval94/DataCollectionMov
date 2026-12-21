@@ -1,4 +1,12 @@
-# Bob Ross y el lago que desapareció de los datos
+# Estado actual del Episodio Ross
+
+Lee primero el [punto de entrada del episodio](../README.md). El corte de navegación del **21 de diciembre de 2026** distingue el estado científico, la propuesta editorial del 17 de diciembre y los cortes históricos de abajo. No registra decisiones ni experimentos nuevos.
+
+- **Fase 1 no aprobada.** La decisión global de [HF-02](../human_feedback/README.md) sigue pendiente; el [acta del 29 de noviembre](../human_feedback/HF-02/decisions/v03-2026-11-29.md) contiene permisos acotados, no una aprobación global. HF-03 (robustez) y HF-04 (aprobación de la guía) no se han iniciado. No se habilitan nuevas profundizaciones O2/O3, guion audiovisual ni producción.
+- **Fuentes y fechas.** El [banco canónico de 18 preguntas](../entry_pack/questions_master.json) contiene diseños. El [registro del 19 de noviembre](execution_registry.json) documenta ejecuciones tempranas y el bloqueo de futuras O2; no enumera todos los resultados posteriores. Para ellos sigue el [corte del 5 de diciembre](PRIORITY_CLOSURE_2026-12-05.md) y la evidencia enlazada abajo. Las versiones antiguas de 14 preguntas y el [storyboard didáctico](../STORYBOARD.md) quedan como historial.
+- **Próxima decisión editorial de JC.** Determinar si el recorrido del lago de abajo sirve como punto de partida. No equivale a decidir qué profundizar en HF-02 ni autoriza avanzar de fase.
+
+## Propuesta del lago (17 de diciembre de 2026)
 
 **Propuesta para revisión interna · 17 de diciembre de 2026**
 
@@ -6,13 +14,13 @@ Bob Ross tomó clases de pintura mientras estaba destinado en Alaska. Años desp
 
 **¿Cuánto de la aparente repetición de Bob Ross viene de cómo describimos sus cuadros?** Podemos demostrar que la forma de contar cambia radicalmente la respuesta. Queda abierta la semejanza visual entre lienzos. El Smithsonian documenta incluso tres versiones físicas de *On a Clear Day* para un mismo episodio. [Contexto y fuentes](CONTEXT_BRIEF.md) · [Banco de 18 preguntas](../entry_pack/QUESTIONS_MASTER.md) · [Registro científico](execution_registry.json).
 
-## Tres preguntas para cerrar el episodio
+### Tres preguntas de la propuesta
 
-### 1. ¿Se puede visitar la montaña de Bob Ross?
+#### 1. ¿Se puede visitar la montaña de Bob Ross?
 
 El título identifica un referente real en Alaska. La investigación de [paisajes y fuentes](experiments/br02/README.md) no identifica el punto exacto desde el cual se ve la escena. Ahí entra el juego para el espectador. Si buscara este episodio filtrando por lagos, el sistema lo dejaría fuera. La discrepancia entre descripción y etiquetas basta para demostrarlo. En la [reproducción de catálogo](REVISION_VISUAL_AGUA.md) se distingue agua entre las orillas. La palabra «lago» viene de la descripción oficial.
 
-### 2. ¿Podrías distinguir cuatro paisajes con la misma descripción?
+#### 2. ¿Podrías distinguir cuatro paisajes con la misma descripción?
 
 **Reto.** Hay árboles, montañas y un lago. ¿Qué episodio es? Los cuatro de abajo encajan exactamente en esa descripción al agrupar las etiquetas en 29 motivos. Al recuperar el detalle original, cada combinación de la tabla identifica a uno distinto dentro del grupo.
 
@@ -33,7 +41,7 @@ Leer por fila permite cambiar solo la marca de nieve. Leer por columna cambia el
 
 Con 29 motivos, una simulación que conserva cuántos motivos hay por episodio y sus frecuencias por temporada dio en promedio 238.5 episodios con vecino. Observamos 340. Hay estructura en el catálogo incluso frente a esa referencia. Con 12 familias, la ventaja sobre el azar baja a 3.13 puntos porcentuales. El 99.7% por sí solo sería un cierre engañoso. [Método, simulación y sensibilidades](experiments/br17/README.md).
 
-### 3. ¿Qué tienen en común los tres episodios con lago y río?
+#### 3. ¿Qué tienen en común los tres episodios con lago y río?
 
 En los mismos 381 registros, si las dos etiquetas se combinaran al azar respetando su frecuencia en cada temporada, esperaríamos unas 38 coincidencias. Aparecen tres. *Misty Waterfall*, *Splashes of Autumn* y *Mountain Lake Falls* comparten una tercera etiqueta, **cascada**.
 
@@ -41,7 +49,7 @@ En los mismos 381 registros, si las dos etiquetas se combinaran al azar respetan
 
 La guía televisiva atribuye *Mountain Lake Falls* a Steve Ross. Al apartarlo siguen siendo dos coincidencias frente a 36.91 esperadas en 380 registros. La cascada es una pista para revisar cómo se nombró el agua. Tres casos no establecen una regla de composición. [Casos y comparación](experiments/br07/README.md) · [Créditos y sensibilidad](PRIORITY_CLOSURE_2026-12-05.md).
 
-## Cierre recomendado para JC
+### Cierre recomendado para JC
 
 Volver a la montaña de Alaska. Ahora el espectador sabe por qué una búsqueda puede perder un lago y por qué cuatro registros pueden volverse indistinguibles. **El catálogo sí repite combinaciones. Cuánto se repiten depende de qué detalles decidimos conservar.** La intención de Ross y la similitud visual quedan abiertas.
 
@@ -49,9 +57,9 @@ El ejemplo del arbusto pasa al material de apoyo. Mantendría los agrupamientos 
 
 **Decisión pendiente.** Elegir si esta secuencia sostiene el episodio. Los permisos de auditoría previos siguen vigentes con su alcance original. Esta propuesta no aprueba la investigación ni activa el guion o la producción.
 
-[Verificación independiente de los ejemplos](verify_editorial_examples.py) · Ejecutar `python3 discovery_labs/episodes/bob-ross/research/verify_editorial_examples.py` desde la raíz. Comprueba el registro de Alaska, las cuatro combinaciones, las coberturas con 48 y 29 variables y las dos comparaciones de agua. La simulación y la cobertura con 12 familias proceden del estudio archivado.
+[Verificación independiente de los ejemplos](verify_editorial_examples.py) · Ejecutar `python3 research/verify_editorial_examples.py` desde la carpeta del episodio. Comprueba el registro de Alaska, las cuatro combinaciones, las coberturas con 48 y 29 variables y las dos comparaciones de agua. La simulación y la cobertura con 12 familias proceden del estudio archivado.
 
-## Qué cambió desde el 5 de diciembre
+## Historial de integración posterior al 5 de diciembre
 
 - [#41](https://github.com/jcval94/DataCollectionMov/pull/41) archivó los módulos. Al cotejar los 93 archivos de #30, #33, #35, #36 y #37 contra [main](https://github.com/jcval94/DataCollectionMov/tree/65a0a839cbaaf0c030adbd4bd3e0c98ee44980e7), todos coincidieron por SHA de blob. Se cerraron esos PR sin duplicar los cambios.
 - #20 incorporó siete archivos históricos. Se conservaron el banco y el registro vigentes. #31 y #32 integraron la auditoría de agrupamientos y las comprobaciones de fuentes de calificaciones, sin autorizar material privado ni entrenamiento con calificaciones reales.
@@ -64,7 +72,7 @@ El ejemplo del arbusto pasa al material de apoyo. Mantendría los agrupamientos 
 
 ## Archivo de revisión del 3 de diciembre
 
-La tabla refleja las ramas en esa fecha. Para el estado actual, consultar el corte de arriba.
+La tabla refleja las ramas en esa fecha. Para el estado actual, consultar el resumen inicial; los estados de PR de esta tabla no se actualizaron.
 
 | Referencia | Estado verificado | Qué existe y qué no se debe concluir |
 | --- | --- | --- |

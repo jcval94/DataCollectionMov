@@ -37,3 +37,7 @@ pack('early', items) exige preguntas. pack('final', items, scenes, authorized) c
 ## Criterios y límites
 
 Detener ante cualquier bloqueo de derechos, evidencia, CTA o pago. Rúbrica humana 0 ausente, 1 parcial, 2 claro para curiosidad, legibilidad, precisión, recuerdo, coherencia, voz y utilidad. Exigir ≥85% y todos los críticos. Dos rondas máximo antes de reformular. Sin revisión independiente mantener pendiente. Test local de desarrollo sobre presencia de texto e imagen frente a reglas en siete casos derivados. Primera ejecución 6/7 por límite de palabra tras vocal acentuada, corregido y repetido 7/7 contra 1/7. No mide creatividad, audiencia ni mejora sobre prompts. Faltan casos reservados, lectura independiente y prueba experimental de títulos. Versionar catálogo, regenerar hashes solo tras inspeccionar cambios y volver a evaluar escenas afectadas.
+
+## Después del visto bueno de la revisión
+
+Usar el [exportador local T10](VIDEO_EXPORT.md) para derivar locución, storyboard y contrato T13 de la misma versión aprobada. No usarlo para promover un borrador.

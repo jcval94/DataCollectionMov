@@ -14,3 +14,10 @@ Leer explícitamente al elegir modalidad, revisar avances y antes de cada cambio
 4. Copiar al tablero ID y revisión, etapa, signal, decision, totals (original, consumido, restante, proyectado y desviación), excess, unknown, critical, responsable, comprobantes, riesgo y próxima revisión. Revisar **todos** los bloqueos aunque solo aparezca una decisión principal. La ruta crítica supone recursos disponibles, es una cota inferior. Limitar trabajo simultáneo a tres paquetes independientes y serializar si comparten archivos o requieren la misma persona. Reutilizar registros verificados. Pedir a JC solo decisiones materiales, gasto o gates.
 
 `node test.cjs` exige ocho recomendaciones correctas y rechazo de entradas inválidas. Regla simple que solicita O2 ante señal prometedora y reporta nulo en otro caso acierta 2/8 en escenarios deliberadamente adversariales. Es un control de lógica, no evidencia de ahorro real. Antes de cambiar defaults versionar, contrastar contra telemetría independiente y repetir pruebas. El demo no representa consumo real.
+
+## T11 · Consumo observado y bloqueo previo
+
+[P11: estimación y bitácora T11](BUDGET_LEDGER.md). Usa la estimación para decidir alcance;
+usa la bitácora para medir intentos reales y aplicar límites antes de invocar una herramienta.
+No sumes ambos artefactos ni interpretes un dato desconocido como 0. En edición el modo es
+`offline`; ningún resultado de P11 concede permiso, cambia gates ni inicia una llamada por sí solo.

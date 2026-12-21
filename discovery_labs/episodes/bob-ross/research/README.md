@@ -1,5 +1,7 @@
 # Bob Ross · investigación científica ejecutable · 19-11-2026
 
+> **Archivo de ejecución del 19-11-2026, con notas fechadas posteriores.** El [README del episodio](../README.md) es el punto de entrada. Consulta el [estado actual](CURRENT_STATUS.md) para resultados posteriores, bloqueos y decisiones pendientes.
+
 > **Metodologías propuestas BR-15–17:** [protocolos detallados](PROTOCOL_BR15_BR17.md) (recepción IMDb con regresión supervisada, paisaje típico, cuadros hermanos). Solo diseño, sin resultados nuevos ni modificación de gates.
 
 > **Propuesta V5 (28-11-2026):** [guía integrada](../research_guide.html) · [integración y QA](visualization/integration/README.md) · [HF v02](../human_feedback/README.md). DRAFT/PENDING, sin nuevas ejecuciones ni promoción O2. Historia y resultados previos conservados.

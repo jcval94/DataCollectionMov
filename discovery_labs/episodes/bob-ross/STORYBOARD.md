@@ -1,4 +1,6 @@
-# Storyboard científico · Los árboles que faltaban
+# Storyboard histórico de aula · Los árboles que faltaban
+
+> Prototipo didáctico de seis rutas, conservado como referencia. No es el storyboard de la [propuesta del lago](research/CURRENT_STATUS.md#propuesta-del-lago-17-de-diciembre-de-2026), un guion aprobado ni una autorización de producción. Para fase, evidencia y decisiones vigentes, empieza en el [README del episodio](README.md).
 
 **Formato:** sesión guiada de 45 minutos o screencast largo de 55–60 minutos. **Tono:** curiosidad, humor moderado, rigor; no revelar la respuesta en el título. **Protagonista:** la decisión del grupo, no el algoritmo.
 
