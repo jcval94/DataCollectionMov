@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "bikes-synthetic",
+  "revision": 1,
+  "language": "es-MX",
+  "synthetic": true,
+  "kind": "media",
+  "script_sha256": "6c92a2daffef73916215aa2d248a0145ce1876190c3a66f74d2f8e58b3286ba4",
+  "assets": [
+    {
+      "cue_id": "bikes:table",
+      "scene_id": "bikes:s2",
+      "role": "evidence",
+      "status": "ready",
+      "path": "stations.csv",
+      "sha256": "26165a946d948b55feabeff005b97aa42aa3b7f67ddcabbaacbede9d12dee057",
+      "kind": "data",
+      "provenance_kind": "original",
+      "duration_s": null,
+      "source_offset_s": 0,
+      "source": "example/stations.csv",
+      "credit": "AI Discovery Labs, datos ficticios creados para prueba",
+      "license": "Original synthetic fixture",
+      "permission": "own",
+      "audio_use": "not_applicable",
+      "claims": [
+        {
+          "id": "bikes:c1",
+          "revision": 1
+        }
+      ]
+    }
+  ]
+}
