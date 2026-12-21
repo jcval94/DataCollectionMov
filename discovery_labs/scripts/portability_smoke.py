@@ -61,6 +61,7 @@ def exercise(doctor, cache):
     run("node", f"{LAB}/tests/dashboard_logic.cjs")
     run("node", "validate.cjs", "--self-test", cwd=ROOT / LAB / "shared" / "methodology")
     run("node", "--test", "change-review/test.cjs", cwd=ROOT / LAB / "shared" / "methodology")
+    run(PYTHON, "-m", "unittest", "test_video_export", cwd=ROOT / LAB / "shared/methodology/story")
     run("git", "diff", "--exit-code", "HEAD", "--", f"{LAB}/catalog")
 
 if __name__ == "__main__":
