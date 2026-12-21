@@ -1,4 +1,6 @@
 "use strict";
+const {isDeepStrictEqual}=require("node:util");
+const {summarize}=require("./optimizer/ledger.cjs");
 // P00 boundary validation; zero external dependencies.
 function validate(bundle, registry) {
  const nonblank=v=>typeof v==="string"&&!!v.trim();
@@ -50,6 +52,13 @@ function validate(bundle, registry) {
   if(x.artifact_type==="beat"&&(!(p.start_s>=0&&p.end_s>p.start_s)||!["estimated","recorded"].includes(p.timing)))err("invalid beat timing");
   if(x.artifact_type==="metric"&&!(p.denominator>0))err("invalid denominator");
   if(x.artifact_type==="metric"&&x.synthetic&&p.observed)err("synthetic metric marked observed");
+  if(x.artifact_type==="budget_usage"){
+   try{
+    if(p.ledger_version!=="1.0.0"||p.policy.episode_id!==x.episode_id||
+      !isDeepStrictEqual(JSON.parse(JSON.stringify(summarize(p.policy,p.events))),p.totals))
+      err("invalid budget usage binding or totals");
+   }catch{err("invalid budget usage ledger");}
+  }
   if(x.artifact_type==="budget"&&(!(p.max_attempts>0)||(p.cost_actual!==null&&p.cost_actual<0)))err("invalid budget");
   if(x.artifact_type==="episode_candidate"&&!(p.potential_score>=0&&p.potential_score<=100))err("invalid score");
  }

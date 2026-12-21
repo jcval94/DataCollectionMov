@@ -1,6 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict');
 const {schema_version}=require('../contracts.json');
+const {summarize,runAttempt}=require('./ledger.cjs');
 const modes={
   Express:{questions:[1,1],minutes:[3,5],goal:'Una comparación reproducible'},
   Discovery:{questions:[2,3],minutes:[8,12],goal:'Contrastar explicaciones'},
@@ -65,6 +66,14 @@ function plan(x){
       totals,critical,unknown,excess,phases}};
 }
 function demo(){return require('./examples.json').map(plan);}
-module.exports={demo,plan};
+function usageBudget({policy,events,revision,synthetic}){
+  assert(Number.isSafeInteger(revision)&&revision>0&&typeof synthetic==='boolean','invalid budget metadata');
+  const totals=summarize(policy,events);
+  return {schema_version,episode_id:policy.episode_id,artifact_type:'budget_usage',
+    artifact_id:policy.episode_id+':budget-usage',revision,status:'draft',synthetic,owner:'P11',
+    payload:{ledger_version:'1.0.0',policy:structuredClone(policy),events:structuredClone(events),
+      totals:structuredClone(totals)}};
+}
+module.exports={demo,plan,runAttempt,usageBudget};
 if(require.main===module) console.log(JSON.stringify(process.argv[2]?
   plan(JSON.parse(require('node:fs').readFileSync(process.argv[2],'utf8'))):demo(),null,2));

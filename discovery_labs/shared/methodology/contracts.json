@@ -130,6 +130,15 @@
         "stop_rule": "string"
       }
     },
+    "budget_usage": {
+      "owner": "P11",
+      "required": {
+        "ledger_version": "string",
+        "policy": "object",
+        "events": "array",
+        "totals": "object"
+      }
+    },
     "metric": {
       "owner": "P12",
       "required": {
