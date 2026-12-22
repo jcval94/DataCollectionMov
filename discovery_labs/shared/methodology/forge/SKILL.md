@@ -6,7 +6,7 @@ version: 0.1.0
 
 ## Activación explícita
 
-Leer [Question Forge](../../skills/question-forge/SKILL.md), [E1](../../EVALUATION_GATES.md) y [Model Set](../../model_catalog/MODEL_SET.md). Invocar tras aprendizaje y contexto, antes de medir. No activar para analizar resultados, editar bancos reales, aprobar o reabrir. No requiere red, modelo, permisos de escritura o librerías externas. Solo perfiles autorizados sin datos identificables. El JSON de salida incluye la muestra de entrada, mantenerlo local.
+Para nuevas primeras rondas, seleccionar directamente desde `catalog.json` (ALG, no familias M) después del aprendizaje, sin agregar otra etapa. Leer [Question Forge](../../skills/question-forge/SKILL.md), [E1](../../EVALUATION_GATES.md) y [Model Set](../../model_catalog/MODEL_SET.md). Invocar tras aprendizaje y contexto, antes de medir. No activar para analizar resultados, editar bancos reales, aprobar o reabrir. No requiere red, modelo, permisos de escritura o librerías externas. Solo perfiles autorizados sin datos identificables. El JSON de salida incluye la muestra de entrada, mantenerlo local.
 
 Desde este directorio, con Node 20+:
 
@@ -30,7 +30,12 @@ Sin archivo se usa una población **hipotética** de postales. El archivo es un 
 
 ## Reconciliación y límites
 
-catalog.json normaliza las cinco columnas de CATALOGO_ALGORITMOS_DISCOVERY_LABS_v03.md (SHA256 ccdb50cf07c4029c8098a221c35c83c91b6b23349314aa539382eec0dc7527c2), 104 herramientas y 8 resultados. direct indica familia aplicable (24 filas), related afinidad parcial sin equivalencia (31), none sin equivalente (57). M19 permanece independiente, beta-binomial jerárquico ya tiene familia M04. PCA no es MCA. El diseño axes usa PCA como disparador y compara con M09, sin renumerar nada. Extender solo con nuevo puente revisado y tests. Para dominios fuera del motor binario y temporal consultar needs y prompt por etiqueta, diseñar un puente manual y bloquear si falta modelo pertinente.
+catalog.json normaliza las cinco columnas de CATALOGO_ALGORITMOS_DISCOVERY_LABS_v03.md (SHA256 ccdb50cf07c4029c8098a221c35c83c91b6b23349314aa539382eec0dc7527c2), 104 herramientas y 8 resultados. direct indica familia aplicable (24 filas del repertorio original), related afinidad parcial sin equivalencia (31), none sin equivalente (57). M19 permanece independiente, beta-binomial jerárquico ya tiene familia M04. PCA no es MCA. El diseño axes usa PCA como disparador y compara con M09, sin renumerar nada. Extender solo con nuevo puente revisado y tests. Para dominios fuera del motor binario y temporal consultar needs y prompt por etiqueta, diseñar un puente manual y bloquear si falta modelo pertinente.
+
+### Revisión 3 · uso editorial y corpus
+El repertorio original de 112 entradas se preserva por ID (104 herramientas + 8 resultados); se añaden ALG-113–120, con puentes a M25–M29, para 120 entradas. ALG-40 sigue siendo un disparador de extracción LLM: no equivale automáticamente a M27 sin diseño de evaluación. ALG-42 es multimodal, no embedding textual genérico. En primera ronda, cruzar needs contra la cobertura y los insumos, escoger mayoritariamente algoritmos naturales, y reservar 2–3 orígenes libres con al menos un contrafactual o especulación acotable. Registrar método, razón, insumos y rival; aplicar [contrato de ronda v2](../../skills/primer-espectador/CONTRATO_RONDA_V2.md). No ejecutar la ideación otra vez si ya existe una ronda fijada.
+
+El CLI de esta skill continúa siendo una demostración de dominios binario, temporal, red y geográfico: **no es un motor de NLP** ni se amplía automáticamente al agregar filas. Para corpus consultar las entradas ALG directamente, usar diseños manuales de planeación, no simular resultados. La incorporación de algoritmos no autoriza modelos ni red de pago. El paso formal posterior exige familia M y ejercicio independiente; si falta equivalencia, revisión y bloqueo hasta resolver. Preservar los tests de hash y planes existentes al extender catálogo.
 
 QA de desarrollo: 12 diseños hipotéticos, votación, repetición, serie irregular, metadatos insuficientes y permisos. Baseline propuesto: pedir las mismas cinco opciones sin catálogo, misma configuración, tres repeticiones y evaluación ciega externa en dominios retenidos. Rechazar cualquier conclusión, fuga, uso sin derechos o ejercicio ausente. Exigir ≥85% en pertinencia, originalidad, precisión y fuerza narrativa (0–2 cada una) y mejora frente al control. Pendientes comparación generativa, evaluación ciega y validación de dominio. No declarar generalización.
 

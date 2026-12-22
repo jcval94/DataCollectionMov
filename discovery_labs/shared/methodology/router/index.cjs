@@ -8,7 +8,7 @@ const steps={
  P00:['validar el intercambio','lote y versión','errores por artefacto','QA.md','SKILL_STANDARD.md','contracts.json'],
  P01:['comparar oportunidades','fuente, unidad, derechos, promesa y audiencia','ranking con viabilidad separada de E1'],
  context:['preparar aprendizaje para JC','tema provisional y fuentes primarias verificadas','contexto, muestra, anécdota y debate documentados antes de E1','../../README.md'],
- P02:['formular preguntas sin medir efectos','contexto presentado, perfil, banco y versión','cinco opciones o abstención, E1 provisional, HF-00 antes de congelar','../skills/question-forge/SKILL.md','../model_catalog/MODEL_SET.md','forge/committee/protocol.md'],
+ P02:['formular preguntas sin medir efectos','contexto presentado, perfil, banco y versión','ronda inicial según contexto: 6–8 si procede, ALG mayoritarios + 2–3 libres; E1 provisional y gates vigentes para el banco formal','../skills/primer-espectador/INICIO_EPISODIO.md','../skills/question-forge/SKILL.md','forge/catalog.json','../model_catalog/MODEL_SET.md','forge/committee/protocol.md'],
  P03:['refutar una afirmación','plan congelado, fuente, afirmación, diseño, denominadores y límites','objeciones y evidencia por versión, sin promoción','../RESEARCH_FINDING_SCORE.md','../RESEARCH_REOPEN_POLICY.md'],
  P04:['diseñar evidencia visual','estado científico, unidad y propósito','visual etiquetado y contraste adversarial, solo diseño si no hay evidencia','../skills/scientific-visual-storytelling/SKILL.md','../templates/VISUAL_DESIGN_TEMPLATE.md'],
  P05:['explorar rutas de historia','HF-04 al SHA y cartera E2 revisada','hasta tres rutas y promesas con evidencia','../skills/video-opening/SKILL.md','../skills/video-ending/SKILL.md'],
