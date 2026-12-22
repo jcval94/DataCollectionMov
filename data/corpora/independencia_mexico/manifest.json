@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0",
+  "id": "mexico-independencia-documentos-1810-1821",
+  "title": "Corpus documental de la Independencia de México (1810–1821)",
+  "period": {
+    "start": "1810-01-01",
+    "end": "1821-12-31"
+  },
+  "selection": "Muestra intencional, no exhaustiva; incorpora al menos un documento de cada año. Prioriza construcción constitucional y política, planes, actas, normas, cartas y contraste realista/internacional.",
+  "checked_on": "2026-12-21",
+  "content_status": "indexed_sources_only",
+  "raw_documents_downloaded": 0,
+  "rights": "No se redistribuyen ediciones, imágenes ni transcripciones completas. Los resúmenes son propios. Consultar derechos de cada reproducción antes de descargar o redistribuir.",
+  "catalogues": [
+    {
+      "publisher": "INEHRM",
+      "url": "https://constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/"
+    },
+    {
+      "publisher": "Memoria Política de México",
+      "url": "https://www.memoriapoliticademexico.org/Textos/1ind.html"
+    }
+  ],
+  "documents": [
+    {
+      "id": "plan-gobierno-americano",
+      "date": "1810-11-16",
+      "date_precision": "day",
+      "title": "Plan del Gobierno Americano",
+      "author": "Miguel Hidalgo / José María Morelos",
+      "genre": "plan",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1810-P-GA-MH-M.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "puntos 1–5",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Propone un congreso criollo, conserva la referencia a Fernando VII y plantea reducir gravámenes."
+    },
+    {
+      "id": "bando-hidalgo-noviembre",
+      "date": "1810-11-29",
+      "date_precision": "day",
+      "title": "Bando de Hidalgo sobre abolición de la esclavitud",
+      "author": "Miguel Hidalgo y Costilla",
+      "genre": "bando",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.constitucion1917.gob.mx/work/models/inehrm/Resource/777/1/images/Documento_4_Hidalgo_Constituyente.pdf",
+        "publisher": "INEHRM",
+        "format": "pdf",
+        "locator": "pp. 1–2",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Dispone libertad de personas esclavizadas, eliminación de tributos de castas y reformas fiscales."
+    },
+    {
+      "id": "bando-hidalgo-diciembre",
+      "date": "1810-12-06",
+      "date_precision": "day",
+      "title": "Bando de Hidalgo declarando la libertad de los esclavos",
+      "author": "Miguel Hidalgo y Costilla",
+      "genre": "bando",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1810-BH-LE.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "bando fechado al final",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Reitera la abolición de la esclavitud y del tributo; es un documento distinto del de noviembre."
+    },
+    {
+      "id": "junta-zitacuaro",
+      "date": "1811-08-21",
+      "date_precision": "day",
+      "title": "Bandos de erección e instalación de la Primera Junta Nacional de Zitácuaro",
+      "author": "Suprema Junta Nacional Americana / Ignacio López Rayón",
+      "genre": "bando",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://mail.memoriapoliticademexico.org/Textos/1Independencia/1811BJZ.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "acta de instalación",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Establece una junta que coordine el gobierno insurgente; la fuente agrupa bandos, por lo que se deben separar antes de analizar artículos."
+    },
+    {
+      "id": "plan-paz-cos",
+      "date": "1812-03-16",
+      "date_precision": "day",
+      "title": "Manifiesto de la nación americana y Plan de Paz de José María Cos",
+      "author": "José María Cos",
+      "genre": "manifiesto y plan",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1812MMC.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "sección Plan de Paz",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://bagn.archivos.gob.mx/index.php/legajos/article/download/241/226/",
+          "publisher": "Archivo General de la Nación",
+          "role": "contexto archivístico, no sustituto del texto"
+        }
+      ],
+      "editorial_summary": "Propone una relación de igualdad política entre América y España y argumenta los fundamentos de la soberanía."
+    },
+    {
+      "id": "constitucion-cadiz",
+      "date": "1812-03-19",
+      "date_precision": "day",
+      "title": "Constitución Política de la Monarquía Española (Cádiz)",
+      "author": "Cortes de Cádiz",
+      "genre": "constitución",
+      "perspective": "contexto peninsular",
+      "language": "es",
+      "source": {
+        "url": "https://www.congreso.es/constitucion/ficheros/historicas/cons_1812.pdf",
+        "publisher": "Congreso de los Diputados (España)",
+        "format": "pdf",
+        "locator": "p. 1; título I, arts. 1–4",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://www.congreso.es/es/web/guest/cem/const1812",
+          "publisher": "Congreso de los Diputados (España)",
+          "role": "ficha institucional y fecha de promulgación"
+        }
+      ],
+      "editorial_summary": "Marco constitucional español de contraste: nación, soberanía y ciudadanía. Fecha de promulgación del Congreso de España; otras compilaciones encabezan el texto el 18 de marzo."
+    },
+    {
+      "id": "elementos-constitucionales",
+      "date": "1812-04-30",
+      "date_precision": "day",
+      "title": "Elementos Constitucionales de Ignacio López Rayón",
+      "author": "Ignacio López Rayón",
+      "genre": "proyecto constitucional",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812ECR.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "puntos 1–5",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Combina la independencia americana con una concepción de soberanía que todavía menciona al monarca español."
+    },
+    {
+      "id": "advertencias-morelos-rayon",
+      "date": "1812-11-07",
+      "date_precision": "day",
+      "title": "Advertencias de Morelos a los Elementos Constitucionales de Rayón",
+      "author": "José María Morelos",
+      "genre": "carta",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812AME.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "carta de Tehuacán",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Discute el proyecto de Rayón, sus antecedentes y la organización de la Junta."
+    },
+    {
+      "id": "reglamento-congreso",
+      "date": "1813-09-11",
+      "date_precision": "day",
+      "title": "Reglamento para la instalación, funcionamiento y atribuciones del Congreso",
+      "author": "José María Morelos",
+      "genre": "reglamento",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.diputados.gob.mx/biblioteca/bibdig/Regla_Hist/1813_2.pdf",
+        "publisher": "Cámara de Diputados (México)",
+        "format": "pdf",
+        "locator": "pp. 1–2 y siguientes",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Regula el establecimiento del Congreso; la declaración de independencia debía ser una prioridad institucional."
+    },
+    {
+      "id": "sentimientos-nacion",
+      "date": "1813-09-14",
+      "date_precision": "day",
+      "title": "Sentimientos de la Nación",
+      "author": "José María Morelos",
+      "genre": "proyecto político",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1813SDN.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "puntos 1, 2, 5, 6, 12, 15, 18, 22–23",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://es.wikisource.org/wiki/Sentimientos_de_la_Naci%C3%B3n",
+          "publisher": "Wikisource",
+          "role": "transcripción alternativa"
+        },
+        {
+          "url": "https://www.constitucion1917.gob.mx/sitios/proceres/index.php?p=morelos",
+          "publisher": "INEHRM",
+          "role": "ficha de Morelos y extractos"
+        }
+      ],
+      "editorial_summary": "Plantea independencia, soberanía popular, división de poderes, igualdad, abolición de esclavitud y castas y reforma de las contribuciones."
+    },
+    {
+      "id": "bando-morelos",
+      "date": "1813-10-05",
+      "date_precision": "day",
+      "title": "Abolición de la esclavitud por José María Morelos",
+      "author": "José María Morelos",
+      "genre": "bando",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia14.pdf",
+        "publisher": "INEHRM",
+        "format": "pdf",
+        "locator": "p. 1",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Ordena liberar a las personas aún esclavizadas y abolir distinciones de castas."
+    },
+    {
+      "id": "acta-1813",
+      "date": "1813-11-06",
+      "date_precision": "day",
+      "title": "Acta solemne de la Declaración de Independencia de la América Septentrional",
+      "author": "Congreso de Anáhuac",
+      "genre": "acta",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia15.pdf",
+        "publisher": "INEHRM",
+        "format": "pdf",
+        "locator": "p. 1",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Declara la ruptura con el trono español y la facultad de establecer leyes y relaciones exteriores propias."
+    },
+    {
+      "id": "constitucion-apatzingan",
+      "date": "1814-10-22",
+      "date_precision": "day",
+      "title": "Decreto Constitucional para la Libertad de la América Mexicana (Constitución de Apatzingán)",
+      "author": "Supremo Congreso Mexicano",
+      "genre": "constitución",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://es.wikisource.org/wiki/Constituci%C3%B3n_mexicana_de_1814",
+        "publisher": "Wikisource",
+        "format": "html",
+        "locator": "preámbulo; título I, arts. 2–5, 19",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://mail.memoriapoliticademexico.org/Textos/1Independencia/1814CDA.html",
+          "publisher": "Memoria Política de México",
+          "role": "transcripción alternativa"
+        }
+      ],
+      "editorial_summary": "Articula representación, soberanía, igualdad ante la ley y organización institucional; no equivale a una constitución del México contemporáneo."
+    },
+    {
+      "id": "manifiesto-soberania",
+      "date": "1815-06-28",
+      "date_precision": "day",
+      "title": "Manifiesto del Supremo Congreso sobre el derecho a la soberanía del pueblo mexicano",
+      "author": "Supremo Congreso Mexicano",
+      "genre": "manifiesto",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1815-M-SC-DSPM.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "manifiesto fechado el 28 de junio",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Argumenta la legitimidad de la soberanía americana a partir de la crisis política de la monarquía."
+    },
+    {
+      "id": "guerrero-disolucion-congreso",
+      "date": "1816-04-21",
+      "date_precision": "day",
+      "title": "Notificación de Guerrero a la Junta Subalterna de Taretan sobre la disolución del Congreso",
+      "author": "Vicente Guerrero (comunicación expedida en su nombre)",
+      "genre": "oficio",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1816-VG-JST-DC-T.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "oficio fechado el 21 de abril",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Documenta una ruptura institucional en la insurgencia después de la disolución del Congreso."
+    },
+    {
+      "id": "mina-proclama",
+      "date": "1817-04-25",
+      "date_precision": "day",
+      "title": "Proclama de Mina a los españoles y americanos",
+      "author": "Francisco Xavier Mina",
+      "genre": "proclama",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1817MEA.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "proclama fechada; cotejar edición",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Amplía el contraste del vocabulario de libertad y legitimidad entre insurgentes de diferentes orígenes."
+    },
+    {
+      "id": "parte-jaujilla",
+      "date": "1818-03-06",
+      "date_precision": "day",
+      "title": "Parte realista sobre la rendición de Jaujilla",
+      "author": "Matías Martín y Aguirre (firma según edición: Ailuirre)",
+      "genre": "parte oficial",
+      "perspective": "realista",
+      "language": "es",
+      "source": {
+        "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1818RFJ.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "firma y fecha del parte",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Testimonio del campo realista para contrastar su lenguaje de autoridad e indulto con el de la insurgencia."
+    },
+    {
+      "id": "tratado-adams-onis",
+      "date": "1819-02-22",
+      "date_precision": "day",
+      "title": "Tratado de Adams-Onís",
+      "author": "Luis de Onís / John Quincy Adams",
+      "genre": "tratado",
+      "perspective": "contexto internacional",
+      "language": "es",
+      "source": {
+        "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1819TAO.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "tratado firmado en Washington; separar anexos",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Acuerdo entre España y Estados Unidos sobre límites y reclamaciones; contexto de la futura frontera, no un tratado de independencia mexicana."
+    },
+    {
+      "id": "mier-nueva-espana",
+      "date": "1820-12",
+      "date_precision": "month",
+      "title": "¿Puede ser libre la Nueva España?",
+      "author": "Fray Servando Teresa de Mier",
+      "genre": "ensayo político",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1820PLN.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "texto de diciembre de 1820",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://exhibits.lib.utexas.edu/spotlight/a-new-spain/catalog/53-2208",
+          "publisher": "University of Texas Libraries",
+          "role": "facsímil, página 1"
+        }
+      ],
+      "editorial_summary": "Discusión política sobre la posibilidad de autonomía o libertad novohispana; contrastar con el impreso conservado por University of Texas."
+    },
+    {
+      "id": "carta-guerrero-iturbide",
+      "date": "1821-01-20",
+      "date_precision": "day",
+      "title": "Carta de Vicente Guerrero a Agustín de Iturbide",
+      "author": "Vicente Guerrero",
+      "genre": "carta",
+      "perspective": "insurgente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1821CGI.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "encabezado y texto fechado el 20 de enero",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Expone los agravios y razones que sustentaban su posición favorable a la independencia."
+    },
+    {
+      "id": "plan-iguala",
+      "date": "1821-02-24",
+      "date_precision": "day",
+      "title": "Plan de Iguala",
+      "author": "Agustín de Iturbide",
+      "genre": "plan",
+      "perspective": "trigarante",
+      "language": "es",
+      "source": {
+        "url": "https://tile.loc.gov/storage-services/service/lawlib/law0001/2010/201086181148/01.pdf",
+        "publisher": "Library of Congress",
+        "format": "pdf",
+        "locator": "p. 1, artículos 1–14; edición impresa",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/independence-sp.html",
+          "publisher": "Library of Congress",
+          "role": "ficha y acceso a secciones"
+        },
+        {
+          "url": "https://es.wikisource.org/wiki/Plan_de_Iguala",
+          "publisher": "Wikisource",
+          "role": "transcripción alternativa"
+        }
+      ],
+      "editorial_summary": "Establece independencia, religión católica, monarquía moderada y garantías de unión; existen variantes textuales del plan."
+    },
+    {
+      "id": "tratados-cordoba",
+      "date": "1821-08-24",
+      "date_precision": "day",
+      "title": "Tratados de Córdoba",
+      "author": "Agustín de Iturbide / Juan O’Donojú",
+      "genre": "tratado",
+      "perspective": "trigarante",
+      "language": "es",
+      "source": {
+        "url": "https://es.wikisource.org/wiki/Tratados_de_C%C3%B3rdoba",
+        "publisher": "Wikisource",
+        "format": "html",
+        "locator": "arts. I–III y VI–XII",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Concreta bases del Imperio y sucesión/vía para designar al monarca; no equivale al reconocimiento español de 1836."
+    },
+    {
+      "id": "acta-1821",
+      "date": "1821-09-28",
+      "date_precision": "day",
+      "title": "Acta de Independencia del Imperio Mexicano",
+      "author": "Junta Provisional Gubernativa",
+      "genre": "acta",
+      "perspective": "trigarante",
+      "language": "es",
+      "source": {
+        "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia19_2.pdf",
+        "publisher": "INEHRM",
+        "format": "pdf",
+        "locator": "p. 1; cotejar las firmas y el facsímil",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [
+        {
+          "url": "https://es.wikisource.org/wiki/Acta_de_independencia_del_Imperio_Mexicano",
+          "publisher": "Wikisource",
+          "role": "transcripción alternativa"
+        }
+      ],
+      "editorial_summary": "Formaliza la independencia y remite a las bases del Plan de Iguala y los Tratados de Córdoba."
+    },
+    {
+      "id": "decreto-autoridades",
+      "date": "1821-10-05",
+      "date_precision": "day",
+      "title": "Decreto de habilitación y confirmación de autoridades",
+      "author": "Junta Provisional Gubernativa",
+      "genre": "decreto",
+      "perspective": "gobierno independiente",
+      "language": "es",
+      "source": {
+        "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1821DHC.html",
+        "publisher": "Memoria Política de México",
+        "format": "html",
+        "locator": "decreto inicial de 5 de octubre; separar los documentos anexos",
+        "edition": "reproducción/edición digital; cotejo editorial pendiente",
+        "verification": "indexed_content",
+        "checked_on": "2026-12-21",
+        "raw_path": null,
+        "sha256": null,
+        "hash_scope": null,
+        "rights_status": "Texto histórico en dominio público por antigüedad; condiciones de la edición digital y reproducción pendientes de revisión individual."
+      },
+      "alternative_sources": [],
+      "editorial_summary": "Confirma provisionalmente las autoridades y muestra cómo se intentó convertir la independencia en administración efectiva."
+    }
+  ]
+}

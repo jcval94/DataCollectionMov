@@ -1,6 +1,6 @@
 # De las fuentes a preguntas, herramientas y pruebas
 
-Propuesta revisada el **2026-11-07**, America/Mexico_City. **78 fuentes · 234 preguntas · 17 temáticas.**
+Propuesta revisada el **2026-12-21**, America/Mexico_City. **79 fuentes · 238 preguntas · 18 temáticas.**
 
 El objetivo es descubrir relaciones inesperadas usando IA y comprobarlas con datos. Esta propuesta conecta cada fuente con preguntas específicas, skills reutilizables, herramientas/MCP y un arnés de evaluación. Las preguntas siguen abiertas salvo los alcances ejecutados del piloto retail Q1 y la [demo acotada de clustering de Bob Ross](../../examples/bob_ross_clustering/README.md), que no verifica estilos ni otra medida de distancia. Ver [avance de implementación](IMPLEMENTACION.md) y [resultado retail](../../examples/retail_discovery/README.md).
 
@@ -454,6 +454,7 @@ En cada ficha, la fecha y estado de acceso proceden de las pruebas guardadas; no
 | [nba-elo](#nba-elo) | BASE/INGEST | [E1](#execution-e1) | TAB | `DATA_SAMPLE` |
 | [jolpica-f1](#jolpica-f1) | BASE/INGEST | [E1](#execution-e1) | TAB | `DATA_SAMPLE` |
 | [opendota-partidas](#opendota-partidas) | GRAPH | [E1](#execution-e1) | TAB, GRAPH | `DATA_SAMPLE` |
+| [mexico-independencia-documentos-1810-1821](#mexico-independencia-documentos-1810-1821) | CORPUS, VERSION | [E2](#execution-e2) | TEXT, LAW | `NETWORK_ERROR` |
 
 ## Rifa del avión
 
@@ -2525,12 +2526,42 @@ En cada ficha, la fecha y estado de acceso proceden de las pruebas guardadas; no
 
 **Primer resultado revisable:** Tasa Radiant por torneo y periodo con intervalos, conteos y porcentaje de datos de parche disponibles.
 
+
+## Historia de México: Independencia (1810–1821)
+
+### mexico-independencia-documentos-1810-1821
+
+**Corpus documental de la Independencia de México (1810–1821)**. Unidad: Documento histórico + edición; unidad analítica: artículo, punto, párrafo o pasaje localizado.
+
+**Skills:** [BASE](#skill-base), [INGEST](#skill-ingest), [CORPUS](#skill-corpus), [VERSION](#skill-version) · **Herramientas/MCP:** [REPO](#tool-repo), [FILES](#tool-files), [HTTP](#tool-http), [DOC](#tool-doc), [SEARCH](#tool-search).
+
+**Arnés de ejecución:** [E2](#execution-e2) · **Perfiles de validación:** [H0](#harness-h0), [TEXT](#harness-text), [LAW](#harness-law).
+
+**Acceso registrado:** `NETWORK_ERROR`. [Test y ejemplos](../../source_tests/README.md#mexico-independencia-documentos-1810-1821). Fuentes indexadas; obtener y verificar originales, versión y derechos antes de realizar el análisis textual.
+
+**Preguntas:**
+
+1. ¿Qué cambió en la idea de soberanía y en la forma de gobierno desde Rayón hasta el Plan de Iguala? (`mexico-independencia-documentos-1810-1821.q1`)
+2. ¿Cuáles propuestas de igualdad, esclavitud, castas y tributos reaparecen, cambian o desaparecen entre los bandos, Sentimientos y Apatzingán? (`mexico-independencia-documentos-1810-1821.q2`)
+3. ¿Qué artículos del Plan de Iguala se mantienen o se modifican en Córdoba y cómo quedan incorporados en el Acta de 1821? (`mexico-independencia-documentos-1810-1821.q3`)
+4. ¿Cómo cambia el vocabulario de legitimidad política al comparar documentos insurgentes, realistas y trigarantes sin confundir género ni autoría? (`mexico-independencia-documentos-1810-1821.q4`)
+
+**Insumos pendientes o que deben fijarse:** Recuperar originales autorizados; manifiesto versionado y transcripción por artículo con hash, fecha/edición y localizador. Taxonomía soberanía, régimen, derechos, religión, tributos y ciudadanía; muestra de anotación manual.
+
+**Controles específicos:**
+
+- Cotejar texto de cada edición y distinguir citas, preámbulos, notas, anexos y fechas de promulgación.
+- Reportar ausencias y ambigüedad; comparar género y perspectiva, no contar reediciones como documentos independientes.
+- Cotejar correspondencias semánticas con pasajes originales y revisar contradicciones; no atribuir aplicación efectiva a una norma.
+
+**Primer resultado revisable:** Línea temporal de ideas y matriz comparativa documento × tema, con citas a artículos y cambios entre proyectos; informe de errores.
+
 ## Validación estructural de esta propuesta
 
 | Comprobación | Resultado |
 | --- | --- |
-| Cobertura exacta del catálogo, sin IDs repetidos | PASS — 78 fuentes |
-| Tres preguntas como mínimo por fuente; IDs/textos únicos | PASS — 234 preguntas |
+| Cobertura exacta del catálogo, sin IDs repetidos | PASS — 79 fuentes |
+| Tres preguntas como mínimo por fuente; IDs/textos únicos | PASS — 238 preguntas |
 | Referencias a skills, herramientas y perfiles existentes en el plan | PASS |
 | Dependencias de otras fuentes pertenecen al catálogo | PASS |
 | Todas las fichas conservan estado propuesto o parcial, insumos, controles y salida | PASS |

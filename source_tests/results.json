@@ -18,7 +18,8 @@
     "DOC_ONLY": 22,
     "CACHED_SAMPLE": 2,
     "DATA_SAMPLE": 28,
-    "METADATA_SAMPLE": 5
+    "METADATA_SAMPLE": 5,
+    "NETWORK_ERROR": 1
   },
   "results": [
     {
@@ -3731,6 +3732,86 @@
       ],
       "captured_with_script_sha256": "479263873c78760e3d100117b4a40f8ac72ce38fdc532d9d77961e9c761e0aee",
       "captured_with_definitions_sha256": "7ddbcd5d53d5bd6e15b04768c2907f4ecf1f7b2b5c4948a12ce3fa515d4a0f6e"
+    },
+    {
+      "id": "mexico-independencia-documentos-1810-1821",
+      "name": "Corpus documental de la Independencia de México (1810–1821)",
+      "status": "NETWORK_ERROR",
+      "note": "Prueba acotada de siete documentos fundacionales. El manifiesto conserva el resto de enlaces y su alcance: un HTML no equivale a texto íntegro, ni la búsqueda a una descarga PDF.",
+      "checks": [
+        {
+          "checked_at_utc": "2026-12-22T04:41:25+00:00",
+          "kind": "pdf",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://www.constitucion1917.gob.mx/work/models/inehrm/Resource/777/1/images/Documento_4_Hidalgo_Constituyente.pdf",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.017
+        },
+        {
+          "checked_at_utc": "2026-12-22T04:41:27+00:00",
+          "kind": "html",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812ECR.html",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.003
+        },
+        {
+          "checked_at_utc": "2026-12-22T04:41:29+00:00",
+          "kind": "html",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1813SDN.html",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.006
+        },
+        {
+          "checked_at_utc": "2026-12-22T04:41:31+00:00",
+          "kind": "html",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://es.wikisource.org/wiki/Constituci%C3%B3n_mexicana_de_1814",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.006
+        },
+        {
+          "checked_at_utc": "2026-12-22T04:41:33+00:00",
+          "kind": "pdf",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://tile.loc.gov/storage-services/service/lawlib/law0001/2010/201086181148/01.pdf",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.005
+        },
+        {
+          "checked_at_utc": "2026-12-22T04:41:35+00:00",
+          "kind": "html",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://es.wikisource.org/wiki/Tratados_de_C%C3%B3rdoba",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.005
+        },
+        {
+          "checked_at_utc": "2026-12-22T04:41:37+00:00",
+          "kind": "pdf",
+          "scope": "live_public",
+          "sample": [],
+          "requested_url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia19_2.pdf",
+          "status": "NETWORK_ERROR",
+          "detail": "<urlopen error timed out>",
+          "elapsed_seconds": 2.005
+        }
+      ],
+      "captured_with_script_sha256": "479263873c78760e3d100117b4a40f8ac72ce38fdc532d9d77961e9c761e0aee",
+      "captured_with_definitions_sha256": "b6e64d7e7887de2d354fd195d3ae1f271f4dce5a5990a7efc9a39c67e0ea3458"
     }
   ],
   "rechecks": [
@@ -3936,7 +4017,7 @@
       }
     }
   ],
-  "report_generated_at_utc": "2026-11-07T06:04:02+00:00",
+  "report_generated_at_utc": "2026-12-22T04:41:39+00:00",
   "extensions": [
     {
       "run": {
@@ -4070,6 +4151,23 @@
         "opendota-partidas"
       ],
       "reason": "Seis fuentes de deportes y juegos; sin volver a fechar las 72 fuentes anteriores."
+    },
+    {
+      "run": {
+        "started_at_utc": "2026-12-22T04:41:25+00:00",
+        "started_at_local": "2026-12-21T22:41:25-06:00",
+        "timeout_seconds": 2,
+        "workers": 4,
+        "max_bytes": 8388608,
+        "python_version": "3.12.16",
+        "probe_script_sha256": "479263873c78760e3d100117b4a40f8ac72ce38fdc532d9d77961e9c761e0aee",
+        "probe_definitions_sha256": "b6e64d7e7887de2d354fd195d3ae1f271f4dce5a5990a7efc9a39c67e0ea3458",
+        "finished_at_utc": "2026-12-22T04:41:39+00:00"
+      },
+      "source_ids": [
+        "mexico-independencia-documentos-1810-1821"
+      ],
+      "scope": "Prueba acotada de siete recursos históricos; conservar evidencia anterior. Las fuentes están indexadas pero no se recuperaron bytes originales."
     }
   ]
 }
