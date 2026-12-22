@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "ronda": "ronda02.json",
+  "escala": [
+    1,
+    5
+  ],
+  "votos": [
+    [
+      "05",
+      "Si Bob Ross nos hubiera regalado una temporada más, ¿qué habría pintado en sus 13 lienzos?",
+      4.8,
+      ""
+    ],
+    [
+      "06",
+      "¿Quién encendió la fogata en un mundo donde casi nunca vemos a nadie?",
+      5,
+      "me dejaste super intrigado"
+    ],
+    [
+      "07",
+      "Si pudieras caminar de un cuadro de Bob Ross a otro, ¿cuántos pasos te separarían del mar?",
+      3.8,
+      ""
+    ],
+    [
+      "08",
+      "¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes?",
+      4.5,
+      ""
+    ],
+    [
+      "09",
+      "¿En qué momento exacto una mancha se convierte en una montaña?",
+      4.5,
+      ""
+    ],
+    [
+      "10",
+      "Si borramos el nombre de Bob Ross, ¿podrías reconocerlo por una sola frase?",
+      4.6,
+      "el único detalle es que entendería más la investigación, pero aún así me encanta"
+    ],
+    [
+      "11",
+      "¿Cuál de sus cuadros habría sido el más difícil de adivinar después de ver los otros 402?",
+      4.4,
+      ""
+    ]
+  ]
+}
