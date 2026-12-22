@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PLAN_ONLY_PENDING_HUMAN_SCOPE",
+  "source_commit": "292c46eaf5ca62ae61eabf1b57b47408a5a5be22",
+  "files_sha256": {
+    "data/elements-by-episode.csv": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+    "data/manifest.json": "417dfff5d07ffef8615cdd4ad1712e7ecf17ecc2bfbdae6ef9d142d617378a7a",
+    "storytelling/votos_r02.json": "7eab37da14851d8f0bef0fc961705eb702298a101b6f6ad10a6b8e2933b1ad34",
+    "storytelling/ronda02.json": "29257f93067904e67578c84923b29dcb555766ad0560d9fffe673b46399cc2d6",
+    "storytelling/APRENDIZAJE_03_DECISION.md": "ec76769181d2c3179a651f2dadb53716a611ab9143fc921495f1758c8fe06add",
+    "storytelling/direcciones.svg": "b8363bdaebcc46b1db43b2bda08659948076b2c628919ac150e1c2f872bc069a",
+    "entry_pack/questions_master.json": "ff196f9d0c1f52a1e6fb682dd9275db49edfdc6c0f742770bce055194255a307",
+    "research/experiments/br17/data/content_dictionary.csv": "ad7d6e54677e242886bdb6907b91b86ff438f44bb9fb542834fefb387378a791",
+    "research/experiments/br09/recovery_inventory.json": "81ad387e7f8d944b3065101df25dc7c1d62dd38c491322f24b6d9ce6113a414f",
+    "research/visualization/pca/audit/redundancy_plan.json": "521d5c1a0249655d534b724269dd0fa90c9c8c84468c6fdf450941307aca520e",
+    "research/visualization/pca/audit/PROTOCOL.md": "f4d3aacb01b76671a8dce350ea931b3d5383a79b56ac172dd3d5c1d29fb60c4c"
+  },
+  "dataset": {
+    "rows": 403,
+    "columns": 69,
+    "seasons": 31,
+    "episodes_per_season": 13,
+    "guest_flag": 22,
+    "no_guest_flag": 381,
+    "person": 1,
+    "portrait": 3,
+    "person_no_guest": 1,
+    "portrait_no_guest": 0,
+    "known_guest_discrepancy": "S29E06",
+    "zero_record_sensitivity": [
+      "S09E10",
+      "S15E04",
+      "S26E10"
+    ]
+  },
+  "records": [
+    {
+      "episode_id": "S03E10",
+      "title_raw": "\"CAMPFIRE\"",
+      "positive_tags": [
+        "BUSHES",
+        "DECIDUOUS",
+        "FIRE",
+        "LAKE",
+        "PERSON",
+        "TREE",
+        "TREES"
+      ],
+      "person": 1,
+      "portrait": 0,
+      "guest": 0,
+      "video_reference": "https://www.youtube.com/watch?v=L5bXkI0-pEg",
+      "timestamp_s": null,
+      "observed_frame": false,
+      "documentary_report": "https://www.wral.com/archive/18506890/"
+    },
+    {
+      "episode_id": "S05E12",
+      "title_raw": "\"INDIAN GIRL\"",
+      "positive_tags": [
+        "GUEST",
+        "PORTRAIT"
+      ],
+      "person": 0,
+      "portrait": 1,
+      "guest": 1,
+      "video_reference": "https://www.youtube.com/watch?v=2uXMx8Kjs8I",
+      "timestamp_s": null,
+      "observed_frame": false,
+      "documentary_report": null
+    },
+    {
+      "episode_id": "S07E05",
+      "title_raw": "\"PORTRAIT OF SALLY\"",
+      "positive_tags": [
+        "GUEST",
+        "PORTRAIT"
+      ],
+      "person": 0,
+      "portrait": 1,
+      "guest": 1,
+      "video_reference": "https://www.youtube.com/watch?v=MHJB0IBnuD4",
+      "timestamp_s": null,
+      "observed_frame": false,
+      "documentary_report": null
+    },
+    {
+      "episode_id": "S16E06",
+      "title_raw": "\"CONTEMPLATIVE LADY\"",
+      "positive_tags": [
+        "GUEST",
+        "PORTRAIT"
+      ],
+      "person": 0,
+      "portrait": 1,
+      "guest": 1,
+      "video_reference": "https://www.youtube.com/watch?v=gnp6WE7Ql-s",
+      "timestamp_s": null,
+      "observed_frame": false,
+      "documentary_report": null
+    },
+    {
+      "episode_id": "S17E11",
+      "title_raw": "\"MORNING WALK\"",
+      "positive_tags": [
+        "DECIDUOUS",
+        "FOG",
+        "PATH",
+        "TREE",
+        "TREES"
+      ],
+      "person": 0,
+      "portrait": 0,
+      "guest": 0,
+      "video_reference": "https://www.youtube.com/watch?v=pSvgNkQdR2Y",
+      "timestamp_s": null,
+      "observed_frame": false,
+      "documentary_report": "https://www.wral.com/archive/18506890/"
+    }
+  ],
+  "votes": {
+    "03": 4.5,
+    "05": 4.8,
+    "06": 5,
+    "10": 4.6
+  },
+  "temporal": {
+    "extends": [
+      "BR-14",
+      "BR-03"
+    ],
+    "motif_dictionary": "research/experiments/br17/data/content_dictionary.csv",
+    "motif_count": 29,
+    "model": "M04",
+    "exercise": "M17",
+    "prior_strength": 13,
+    "recent_seasons": 5,
+    "backtest_origins": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "holdout_season": 31,
+    "future_scenario": 32,
+    "baselines": [
+      "previous_season",
+      "historical_pooled"
+    ],
+    "primary_population": "all_episode_records",
+    "metric": "mean_absolute_count_error_over_motifs_and_origins",
+    "min_relative_improvement": 0.1,
+    "bootstrap_block": 3,
+    "bootstrap_replicates": 2000,
+    "seed": 20261222,
+    "model_has_run": false
+  },
+  "pca": {
+    "extends": [
+      "BR-09"
+    ],
+    "historical_commit": "5b9af7aec4df4bc7802a95d07dcf9f9dd7b658cb",
+    "reported_missing_original_files": 43,
+    "historical_score_precision_decimals": 4,
+    "status": "PROVISIONAL",
+    "model_has_run": false
+  },
+  "season32_context": {
+    "source_apt": "https://www.youtube.com/watch?v=Aoxot0CxTYQ",
+    "source_pbs": "https://www.pbs.org/show/the-joy-of-painting-with-nicholas-hankins-bob-ross-unfinished-season/",
+    "source_ap": "https://apnews.com/article/cd50203eb6b3cf4f1893364cfae472be",
+    "source_distributor": "https://s202.q4cdn.com/484194886/files/doc_news/The-Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross-Unfinished-Season-Comes-to-Cineverses-The-Bob-Ross-Channel-on-February-3-2025.pdf",
+    "external_validation": "NOT_AUTHORIZED_NOT_USED"
+  },
+  "permissions": {
+    "new_models": false,
+    "research_approved": false,
+    "story_approved": false,
+    "media_downloaded": false
+  }
+}
