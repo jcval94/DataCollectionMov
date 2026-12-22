@@ -1,0 +1,188 @@
+{
+  "predict_sha256_before_holdout": "4cdd882d04b59158b3aed5072ad8f3e74fe0694e7639e62f3ddda6df75f6c2ed",
+  "results": {
+    "all": {
+      "n_motifs": 29,
+      "backtest_mae": {
+        "beta_binomial": 0.6834796704738931,
+        "previous": 0.7844827586206897,
+        "historical": 0.7266633780090135
+      },
+      "relative_improvement": {
+        "previous": 0.1287511892860264,
+        "historical": 0.05942738941026515
+      },
+      "diff_ci": {
+        "previous": [
+          0.06246036490008757,
+          0.13953157476393016
+        ],
+        "historical": [
+          0.01616673572868954,
+          0.07078668797661837
+        ]
+      },
+      "wins": {
+        "previous": 16,
+        "historical": 15
+      },
+      "holdout_mae": {
+        "beta_binomial": 0.5906230167125027,
+        "previous": 0.6896551724137931,
+        "historical": 0.5954022988505748
+      },
+      "holdout_exposure": 13,
+      "coverage_31": 1.0,
+      "rule_pass": false,
+      "backtest_coverage": 0.9844827586206897,
+      "backtest_mean_interval_width": 3.7724137931034485
+    },
+    "host_flag": {
+      "n_motifs": 29,
+      "backtest_mae": {
+        "beta_binomial": 0.688022508614387,
+        "previous": 0.795637408568443,
+        "historical": 0.7349055434139637
+      },
+      "relative_improvement": {
+        "previous": 0.13525620941790936,
+        "historical": 0.06379464030409158
+      },
+      "diff_ci": {
+        "previous": [
+          0.05974317623217017,
+          0.1552725101736511
+        ],
+        "historical": [
+          0.018465283482320943,
+          0.07829857999701374
+        ]
+      },
+      "wins": {
+        "previous": 16,
+        "historical": 13
+      },
+      "holdout_mae": {
+        "beta_binomial": 0.6648940140319449,
+        "previous": 0.7844827586206896,
+        "historical": 0.6317166619942062
+      },
+      "holdout_exposure": 12,
+      "coverage_31": 1.0,
+      "rule_pass": false,
+      "backtest_coverage": 0.9810344827586207,
+      "backtest_mean_interval_width": 3.7551724137931033
+    },
+    "host_without_disputed": {
+      "n_motifs": 29,
+      "backtest_mae": {
+        "beta_binomial": 0.6962160735520688,
+        "previous": 0.805694879832811,
+        "historical": 0.7423101367649652
+      },
+      "relative_improvement": {
+        "previous": 0.13588122379958525,
+        "historical": 0.06209542471530457
+      },
+      "diff_ci": {
+        "previous": [
+          0.05608554845238449,
+          0.16211456865509652
+        ],
+        "historical": [
+          0.017869339901857545,
+          0.07688685698002111
+        ]
+      },
+      "wins": {
+        "previous": 16,
+        "historical": 13
+      },
+      "holdout_mae": {
+        "beta_binomial": 0.6531160863057414,
+        "previous": 0.7844827586206896,
+        "historical": 0.6293728135932034
+      },
+      "holdout_exposure": 12,
+      "coverage_31": 1.0,
+      "rule_pass": false,
+      "backtest_coverage": 0.9793103448275862,
+      "backtest_mean_interval_width": 3.7551724137931033
+    },
+    "host_without_zero": {
+      "n_motifs": 29,
+      "backtest_mae": {
+        "beta_binomial": 0.6895539464280274,
+        "previous": 0.7962643678160919,
+        "historical": 0.7401317559574431
+      },
+      "relative_improvement": {
+        "previous": 0.13401380961041667,
+        "historical": 0.06833622408754461
+      },
+      "diff_ci": {
+        "previous": [
+          0.05666506698155435,
+          0.15509013628762813
+        ],
+        "historical": [
+          0.020672107635805747,
+          0.08303369442852361
+        ]
+      },
+      "wins": {
+        "previous": 16,
+        "historical": 14
+      },
+      "holdout_mae": {
+        "beta_binomial": 0.665257295835389,
+        "previous": 0.7844827586206896,
+        "historical": 0.6319954776710005
+      },
+      "holdout_exposure": 12,
+      "coverage_31": 1.0,
+      "rule_pass": false,
+      "backtest_coverage": 0.9793103448275862,
+      "backtest_mean_interval_width": 3.7655172413793103
+    },
+    "all_without_person_portrait": {
+      "n_motifs": 27,
+      "backtest_mae": {
+        "beta_binomial": 0.7281467715814312,
+        "previous": 0.8388888888888889,
+        "historical": 0.7716480453271852
+      },
+      "relative_improvement": {
+        "previous": 0.13201047096253243,
+        "historical": 0.0563745013146624
+      },
+      "diff_ci": {
+        "previous": [
+          0.067554306475044,
+          0.153181989651275
+        ],
+        "historical": [
+          0.014173822616929312,
+          0.07341015859964863
+        ]
+      },
+      "wins": {
+        "previous": 16,
+        "historical": 15
+      },
+      "holdout_mae": {
+        "beta_binomial": 0.6331420889191852,
+        "previous": 0.7407407407407407,
+        "historical": 0.634567901234568
+      },
+      "holdout_exposure": 13,
+      "coverage_31": 1.0,
+      "rule_pass": false,
+      "backtest_coverage": 0.9833333333333333,
+      "backtest_mean_interval_width": 4.003703703703704
+    }
+  },
+  "rule": "all and both baselines: >=10% backtest, positive lower CI, strictly smaller S31 MAE",
+  "primary_pass": false,
+  "seed": 20261222
+}

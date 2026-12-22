@@ -1,0 +1,12 @@
+{
+  "scope": "T25 A then B",
+  "decision_text": "A e inmediatamente B después, sobre el PR 79, todavía hay problemas",
+  "decision_date_cdmx": "2026-12-22",
+  "decision_context": "Jake preguntó qué alcance se autorizaba al iniciar T25: A prueba temporal de temporada 32, B PCA con estabilidad. JC solicitó A seguido de B. Continúa avanzando lo más posible en conversación de Astra.",
+  "t23_protocol_ref": "482f464e70ebbe46e528afec594bb1fdabf75645",
+  "t23_protocol_sha256": "adedb53726e95dae349d26681a66ba7ea94ce2a45cc48b70fd264b4707cbe848",
+  "temporal_code_sha256": "05f50cc563d619c60bb50ff33a4489164610cdfd87f0a2e06006ecb11ecbcaeb",
+  "pca_protocol_sha256": "f4d3aacb01b76671a8dce350ea931b3d5383a79b56ac172dd3d5c1d29fb60c4c",
+  "approval_of_results": false,
+  "pca_code_sha256": "8ce797ee33057cc342a34da0d3790687f375e9aa2d117021784a354b1b08bc14"
+}
