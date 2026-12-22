@@ -1,12 +1,12 @@
 # Estado actual del Episodio Ross
 
-Lee primero el [punto de entrada del episodio](../README.md). El corte de navegación del **21 de diciembre de 2026** distingue el estado científico, la propuesta editorial del 17 de diciembre y los cortes históricos de abajo. No registra decisiones ni experimentos nuevos.
+Lee primero el [punto de entrada del episodio](../README.md). El corte de navegación del **22 de diciembre de 2026** distingue el estado científico, las propuestas históricas y la nueva dirección de montaje. No registra experimentos nuevos ni aprobación científica.
 
 - **Fase 1 no aprobada.** La decisión global de [HF-02](../human_feedback/README.md) sigue pendiente; el [acta del 29 de noviembre](../human_feedback/HF-02/decisions/v03-2026-11-29.md) contiene permisos acotados, no una aprobación global. HF-03 (robustez) y HF-04 (aprobación de la guía) no se han iniciado. No se habilitan nuevas profundizaciones O2/O3, guion audiovisual ni producción.
 - **Fuentes y fechas.** El [banco canónico de 18 preguntas](../entry_pack/questions_master.json) contiene diseños. El [registro del 19 de noviembre](execution_registry.json) documenta ejecuciones tempranas y el bloqueo de futuras O2; no enumera todos los resultados posteriores. Para ellos sigue el [corte del 5 de diciembre](PRIORITY_CLOSURE_2026-12-05.md) y la evidencia enlazada abajo. Las versiones antiguas de 14 preguntas y el [storyboard didáctico](../STORYBOARD.md) quedan como historial.
-- **Próxima decisión editorial de JC.** Determinar si el recorrido del lago de abajo sirve como punto de partida. No equivale a decidir qué profundizar en HF-02 ni autoriza avanzar de fase.
+- **Dirección editorial actual.** La propuesta del lago fue descartada. La segunda ronda registró los votos de JC: fogata 5/5, temporada 32 4.8/5, PCA previo 4.5/5. Consultar [montaje propuesto de 12 minutos](../storytelling/APRENDIZAJE_03_MONTAJE_R02.md) y [plan de agentes](../../../video-plan/PLAN_ROSS_12_MIN.md). T23 documenta las pistas y prepara el alcance, T25 valida cuando corresponda; las decisiones humanas siguen separadas.
 
-## Propuesta del lago (17 de diciembre de 2026)
+## Propuesta del lago (17 de diciembre de 2026) · archivo histórico descartado
 
 **Propuesta para revisión interna · 17 de diciembre de 2026**
 
