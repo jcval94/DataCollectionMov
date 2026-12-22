@@ -24,3 +24,19 @@ Un Markdown breve por etapa entregada. El nombre sin extensión abre el título.
 - Comprobar que cada escena tiene una explicación en la decisión y que una limitación de evidencia no borra una promesa creativa. Si todas se rechazan, conservar el material y volver a las preguntas, sin avanzar a guion ni reabrir análisis.
 
 **Ejercicio manual.** Leer [las escenas de Ross](../../../episodes/bob-ross/storytelling/APRENDIZAJE_02_PREGUNTAS.md) sin la tercera. Deben sobrevivir el cambio de pintor, el retrato imaginado y el proceso humano. Abrir la decisión y localizar por qué 90 y 67 pueden coexistir. Rechazar una ficha que solo diga «PCA, 67».
+
+## Rondas reproducibles y presupuesto
+
+1. Antes de idear, aplicar [Lenguaje de los datos](../lenguaje-de-los-datos/SKILL.md). Fijar versión del banco y fuentes, esquema, lenguaje y votos anteriores. El orden de presentación queda congelado. Mantener separadas las ideas de JC sin nota.
+2. Si la ronda ya existe y las entradas coinciden, ejecutar solo la verificación local. Cero llamadas. Para una ronda nueva reutilizar lo aprobado, preparar en una pasada alternativas de mecanismos distintos (futuro posible, misterio, recorrido, reto, percepción, voz, anomalía). Eliminar candidatas intercambiables. No imponer siete ni regenerar todo por una mala frase.
+3. Puntuar interés del 1 al 5 con medios puntos permitidos. Como criterio de trabajo, 4 o más inspira variantes, 3 se conserva en reserva y menos de 3 se retira de esta ronda. Una objeción de comprensión pide aclaración y se conserva literalmente. No confundir interés con aprobación. El orden y las ideas creativas se revisan antes de congelar, el programa no elige por JC.
+4. Fijar textos, origen, prueba rival y límites en un JSON por ronda. Registrar cambios en otra versión de Git. El ejemplo usa una ronda anterior con encabezados de nivel tres y un CSV binario con título e identificador. Usar un directorio separado por ronda al adaptar el ejemplo, pues el generador escribe tres nombres fijos. Preservar la fuente previa. El programa valida, cuenta y compone, no crea ideas nuevas. Para otra estructura adaptar el lector antes de generar.
+5. Validar localmente. Reservar revisión avanzada para una contradicción concreta o la finalista. No ejecutar experimentos ni escribir guion por deducción de los votos. Medir llamadas y coste en cada nueva ejecución. La reproducción local utiliza cero solicitudes de IA. El ahorro de la ideación aún no está medido.
+
+Desde la raíz, Python 3.10 o posterior, solo biblioteca estándar. La comprobación no modifica archivos.
+
+```sh
+python discovery_labs/shared/skills/primer-espectador/replay.py discovery_labs/episodes/bob-ross/storytelling/ronda02.json --check
+```
+
+Sin --check se regeneran los tres Markdown en la carpeta del JSON. Usar en una copia de trabajo. Para repetir exactamente, fijar el mismo commit con su programa, CSV, textos y decisiones. El hash del CSV se calcula en UTF-8 sin BOM con saltos LF. Cambiar los datos o desalinear votos debe interrumpir la ejecución. Generar ideas de cero con los mismos votos no garantiza las mismas palabras.
