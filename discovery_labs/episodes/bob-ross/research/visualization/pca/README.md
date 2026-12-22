@@ -50,3 +50,24 @@ Fixture aislado, IDs FIX-XX, no datos reales. Browser test opcional con Playwrig
 [Auditoría independiente del PR #20](audit/README.md) · [HTML de revisión documental](audit/index.html) · [protocolo condicionado](audit/PROTOCOL.md). No es una ejecución ni un bundle revisado. Conserva los ocho diseños archivados y diagnostica sus derivados contra el atlas, sin modificar este visor PLAN_ONLY ni HF-02.
 
 **Handoff de cierre:** [auditoría de recuperación, preflight y protocolo reducido](audit/HANDOFF.md). El diccionario [redundancy_plan.json](audit/redundancy_plan.json) se congela como propuesta sin ejecución; ningún score nuevo ni decisión humana.
+
+## T29 · Vista privada de revisión de T25
+
+El análisis aislado T25 ya existe en el repositorio, pero **no está revisado**; el índice oficial anterior permanece PLAN_ONLY. Este adaptador reproduce los ajustes congelados, regenera sus scores y verifica el espectro, los pesos y casos registrados de PC1–4, y las 30 comparaciones originales. No vuelve a muestrear, elegir parámetros, hacer llamadas a IA o activar el registro. Se incorporan 16 variantes (4 representaciones × 2 escalas × 2 poblaciones) y comparaciones matemáticas contra la referencia preregistrada. Estas últimas no se declaran equivalencias semánticas.
+
+Desde la raíz del módulo:
+
+```sh
+OPENBLAS_NUM_THREADS=1 python review.py --output /tmp/ROSS_PCA_REVISION.html
+```
+
+Abrir el archivo local, sin servidor. Requiere las dependencias numéricas de T25. El índice oficial no se puede sobrescribir desde este comando. El HTML exporta un bundle `MEASURED_PENDING_REVIEW`, no aceptado por el cargador oficial. No publicar en el lector general; decisiones científicas y multimedia siguen independientes.
+
+### Recorrido del primer espectador
+
+1. Empieza en doce familias estandarizadas y 381 episodios: desplázate de lago y montaña nevada a mar y roca (PC1, 20.91% de varianza de esa representación). Compara los polos reales registrados en el catálogo, no un nombre de estilo. 
+2. Gira la dirección entre dos PCs con un deslizador. La proyección varía de forma continua; la varianza se calcula como la suma de autovalores ponderados por cos² y sin². Los centros de temporadas resumen la proyección, no una cronología biográfica.
+3. Cambia escala, representación y tratamiento de los registros con cero etiquetas; comprueba qué permanece. T28 usa un contraste multidimensional separado.
+4. El lector enseña cifras, pero nunca permite presentar un componente pendiente como interpretación revisada.
+
+**QA:** contrato y reproducción numérica (15 tests aprobados; 1 omitido por Chromium no instalado), harness DOM para fixture, PLAN_ONLY y datos reales pendientes, con pruebas de giro, inspector y selección. Falta validar el layout en navegador real antes de publicar. Los pesos y scores son datos tabulares, no imágenes de cuadros.
