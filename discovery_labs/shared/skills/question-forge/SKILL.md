@@ -5,6 +5,8 @@ version: 2.1.0
 ---
 # Question Forge — habilidad reusable de preguntas científicas y narrativas
 
+Antes de proponer una trama, aplicar [Primer espectador](../primer-espectador/SKILL.md) para presentar alternativas independientes y separar la elección humana de los puntajes.
+
 ## Misión: descubrir insights extraordinarios, nuevos y verificables
 
 **Objetivo central de AI Discovery Labs:** descubrir en **cada dataset** insights sorprendentes, útiles e innovadores que una lectura superficial no revelaría. Innovar significa formular una hipótesis no obvia, contrastarla y explicar sus implicaciones; **no** exagerar, prometer un hallazgo espectacular o inventar patrones cuando los datos no lo sostienen. También son descubrimientos valiosos refutar una intuición popular, reconocer un sesgo, demostrar ausencia de evidencia o encontrar una variable/fuente que cambie la interpretación.

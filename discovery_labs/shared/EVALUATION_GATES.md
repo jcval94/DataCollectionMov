@@ -1,5 +1,7 @@
 # Tres evaluaciones y cuándo volver a ellas
 
+Aplicar [Primer espectador](skills/primer-espectador/SKILL.md) al presentar las preguntas y de nuevo antes de elegir trama. Separar en Markdown numerados el aprendizaje, las escenas sin notas y la decisión explicada.
+
 Orden: contexto para quien presenta → **E1. Potencial de pregunta** → investigación y revisión científica → **E2. Valor del hallazgo** → elegir trama, storyboard y guion → **E3. Revisión editorial del corte** → aprobación, luego clips.
 
 | Momento | Qué se evalúa | Entrega y decisión |
