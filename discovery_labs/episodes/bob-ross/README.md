@@ -1,5 +1,7 @@
 # AI Discovery Labs · Episodio Bob Ross
 
+**Después de votar** · [La fogata y la temporada 32 · propuesta de 12 minutos](storytelling/APRENDIZAJE_03_MONTAJE_R02.md)
+
 **Ronda 2** · [Lenguaje para el guion](storytelling/APRENDIZAJE_01_LENGUAJE.md) · [Siete preguntas nuevas](storytelling/APRENDIZAJE_02_PREGUNTAS_R02.md) · [Votos, pruebas y límites](storytelling/APRENDIZAJE_03_DECISION_R02.md) · [Cómo repetir la ronda](../../shared/skills/primer-espectador/SKILL.md)
 
 **Ronda 1**
