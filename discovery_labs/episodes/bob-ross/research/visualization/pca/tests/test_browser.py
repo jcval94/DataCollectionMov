@@ -40,3 +40,37 @@ class Browser(unittest.TestCase):
             with page.expect_download() as d: page.click("#download")
             self.assertEqual(json.loads(d.value.path().read_text())["status"],"TEST_FIXTURE")
             self.assertEqual(errors,[]);browser.close()
+
+class ReviewBrowser(unittest.TestCase):
+    @unittest.skipUnless(sync_playwright,"Playwright required")
+    def test_review_preview(self):
+        import importlib.util
+        if not (importlib.util.find_spec("numpy") and importlib.util.find_spec("scipy")):
+            self.skipTest("Scientific dependencies required")
+        with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
+            override=os.environ.get("PCA_CHROMIUM")
+            system=Path("/usr/lib/chromium/chromium").exists()
+            if not (override or system or Path(p.chromium.executable_path).exists()):
+                self.skipTest("Chromium unavailable")
+            from review import assemble
+            opts={"args":["--no-sandbox"]}
+            if override or system: opts["executable_path"]=override or "/usr/bin/chromium"
+            browser=p.chromium.launch(**opts)
+            file=Path(tmp)/"review.html";file.write_text(build.render(assemble(),preview=True))
+            ctx=browser.new_context(offline=True);page=ctx.new_page();errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
+            for width in (360,1280):
+                page.set_viewport_size({"width":width,"height":900});page.goto(file.as_uri())
+                self.assertIn("SIN APROBACIÓN",page.locator("#status").inner_text())
+                self.assertEqual(page.locator("#variant option").count(),16)
+                self.assertEqual(page.locator("#journey circle").count(),381)
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"Overflow at {width}")
+                page.locator("#angle").evaluate("(el)=>{el.value=90;el.dispatchEvent(new Event('input'))}")
+                self.assertIn("PC2 × 1",page.locator("#direction-meta").inner_text())
+                page.locator("#journey circle").first.focus()
+                self.assertIn("score proyectado",page.locator("#journey-inspector").inner_text())
+                page.select_option("#variant","reduced_without_frame_centrado_378")
+                self.assertEqual(page.locator("#journey circle").count(),378)
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"Overflow at {width}, reduced")
+                page.click("#reset")
+                self.assertEqual(page.locator("#variant").input_value(),"familias_estandarizado_381")
+            self.assertEqual(errors,[]);browser.close()

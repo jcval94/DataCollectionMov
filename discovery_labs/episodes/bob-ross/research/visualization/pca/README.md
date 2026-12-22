@@ -70,4 +70,4 @@ Abrir el archivo local, sin servidor. Requiere las dependencias numéricas de T2
 3. Cambia escala, representación y tratamiento de los registros con cero etiquetas; comprueba qué permanece. T28 usa un contraste multidimensional separado.
 4. El lector enseña cifras, pero nunca permite presentar un componente pendiente como interpretación revisada.
 
-**QA:** contrato y reproducción numérica (15 tests aprobados; 1 omitido por Chromium no instalado), harness DOM para fixture, PLAN_ONLY y datos reales pendientes, con pruebas de giro, inspector y selección. Falta validar el layout en navegador real antes de publicar. Los pesos y scores son datos tabulares, no imágenes de cuadros.
+**QA:** contrato y reproducción numérica (15 tests aprobados; 2 omitidos por Chromium no instalado: fixture y preview real), harness DOM para fixture, PLAN_ONLY y datos reales pendientes, con pruebas de giro, inspector y selección. Falta validar el layout en navegador real antes de publicar. Los pesos y scores son datos tabulares, no imágenes de cuadros.
