@@ -30,3 +30,13 @@ write_csv(out/'key.csv',['episode','stratum','N','inclusion_probability'],key)
 result={'program':report(rows),'guest_zero':report([r for r in rows if r['GUEST']=='0']),'known_in_sample':'S17E11' in sample}
 (out/'counts.json').write_text(json.dumps(result,indent=2)+'\n')
 print(result)
+
+# Resolver primero la pregunta de identidad sobre el catálogo completo.
+person=[r for r in rows if int(r['PERSON'])]
+portraits=[r for r in rows if int(r['PORTRAIT'])]
+assert len(person)==1 and person[0]['EPISODE']=='S03E10'
+r=person[0]
+assert r['FIRE']=='1' and r['GUEST']=='0' and r['PORTRAIT']=='0'
+assert len(portraits)==3 and all(p['GUEST']=='1' for p in portraits)
+a={'scope':'catalogue_episode_labels','n_program':len(rows),'n_guest_zero':sum(r['GUEST']=='0' for r in rows),'person_count':len(person),'episode':r['EPISODE'],'title':r['TITLE'].strip('"'),'fire':int(r['FIRE']),'person':int(r['PERSON']),'guest':int(r['GUEST']),'portrait':int(r['PORTRAIT']),'portrait_in_guest_episodes':len(portraits),'morning_walk_person':int(next(r for r in rows if r['EPISODE']=='S17E11')['PERSON'])}
+(out/'answer.json').write_text(json.dumps(a,indent=2)+'\n')

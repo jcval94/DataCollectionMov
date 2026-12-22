@@ -16,6 +16,12 @@ Un Markdown breve por etapa entregada. El nombre sin extensión abre el título.
 3. **APRENDIZAJE_03_DECISION.md**. Repetir cada pregunta completa. Explicar la prueba con un ejemplo, resultado o dato faltante, significado, límite y uso concreto con razón. Separar potencial de la pregunta, nota del hallazgo y voto del espectador. Citar la versión evaluada. No heredar una nota para una pregunta nueva. Mostrar las notas sobre 100 y dejar la suma explicada en un desplegable. Sin evidencia, escribir «sin nota». Un veto del espectador descarta la propuesta aunque la evidencia tenga nota alta.
 4. En etapas posteriores usar APRENDIZAJE_04_ROBUSTEZ.md para qué cambia al variar supuestos y APRENDIZAJE_05_GUIA.md para qué se puede afirmar. Solo tras las revisiones correspondientes. Son resúmenes para el presentador, sin sustituir informes ni aprobaciones.
 
+## Resolver la promesa antes de abrir otra investigación
+
+- Identificar la respuesta mínima que resolvería la pregunta humana. Buscar primero en el material ya calculado y en los casos de soporte (p. ej. un único registro que cumple una condición, con ID y denominador). Si existe, presentar pregunta → comprobación → respuesta concreta → alcance → uso narrativo. La primera recompensa debe seguir siendo reconocible al quitar anexos y métricas secundarias.
+- Una discrepancia de medición acota lo que se afirma. No convierte automáticamente una pregunta de identidad, frecuencia o predicción ya contestada dentro del dataset en una auditoría de otro fenómeno. Abrir esa ampliación sólo si aporta una recompensa nueva o hace falta para la afirmación que se pretende contar. Registrar qué se puede cerrar ya y qué pregunta nueva quedaría abierta.
+- Al retomar una pregunta aprobada, comparar la respuesta final con el texto y voto originales. Si el documento responde a otra pregunta, corregir la jerarquía antes de dedicar recursos. Ejemplo de Ross: PERSON=1 identifica Campfire entre 403 fichas. Responder con ese episodio y denominador, acotar a etiquetas, y relegar la auditoría visual a un anexo; no afirmar ausencia de personas en toda la obra.
+
 ## Prueba de lectura antes de entregar
 
 - Ocultar todo excepto las preguntas y sus escenas. ¿Se entiende cada una sin siglas, notas ni contexto de la anterior? ¿Puede el lector apostar algo y visualizar la revelación? Explicar qué cambia con dos desenlaces. Si basta un titular informativo, retirar o rehacer.
