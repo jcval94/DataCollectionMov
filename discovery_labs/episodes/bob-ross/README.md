@@ -1,5 +1,7 @@
 # AI Discovery Labs · Episodio Bob Ross
 
+**Siguiente trabajo · 22 de diciembre** · [Plan de agentes y entregas hasta el primer corte](../../video-plan/PLAN_ROSS_12_MIN.md). La fogata, la temporada 32 y el espacio multidimensional son la dirección propuesta a partir de los votos; las aprobaciones científicas permanecen separadas.
+
 **Después de votar** · [La fogata y la temporada 32 · propuesta de 12 minutos](storytelling/APRENDIZAJE_03_MONTAJE_R02.md)
 
 **Ronda 2** · [Lenguaje para el guion](storytelling/APRENDIZAJE_01_LENGUAJE.md) · [Siete preguntas nuevas](storytelling/APRENDIZAJE_02_PREGUNTAS_R02.md) · [Votos, pruebas y límites](storytelling/APRENDIZAJE_03_DECISION_R02.md) · [Cómo repetir la ronda](../../shared/skills/primer-espectador/SKILL.md)
@@ -10,7 +12,7 @@
 
 ## Empieza aquí
 
-**Corte de navegación: 21 de diciembre de 2026.** No es un nuevo corte científico.
+**Corte de navegación: 22 de diciembre de 2026.** No es un nuevo corte científico.
 
 | Si buscas… | Abre… | Cómo leerlo |
 |---|---|---|
