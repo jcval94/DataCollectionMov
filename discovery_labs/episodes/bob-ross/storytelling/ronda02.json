@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "gancho": "¿Dónde va a vivir la montaña?",
+  "ejemplo": "En vez de pedir que dibujes un segundo árbol, puedes proponer que el primero tenga compañía. Esa pequeña decisión convierte una instrucción en una relación.",
+  "lectura": "La mayor curiosidad fue el viaje por el espacio de los cuadros. La última escena preguntaba si disfrutarías viendo el proceso aun conociendo el final. Queda fuera por falta de claridad. La temporada adicional es una idea de JC, pendiente de calificación. Estas propuestas se vinculan al [banco único](../entry_pack/QUESTIONS_MASTER.md) como posibles extensiones, sin activar experimentos.",
+  "dataset": "../data/elements-by-episode.csv",
+  "sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+  "id": "EPISODE",
+  "titulo": "TITLE",
+  "anterior": "APRENDIZAJE_02_PREGUNTAS.md",
+  "votos": [
+    ["01", "¿Reconocerías el instante en que Bob Ross deja de pintar?", 3, ""],
+    ["02", "Si cerraras los ojos e imaginaras un Bob Ross, ¿existiría ese cuadro?", 3, ""],
+    ["03", "¿Qué hay al otro extremo del universo de Bob Ross?", 4.5, ""],
+    ["04", "¿Seguirías viendo pintar a Bob Ross si ya tuvieras el cuadro terminado?", 2, "No la entendí"]
+  ],
+  "idea_JC": "cómo sería la siguente temporada si Bob nos hubiera regalado una más",
+  "escenas": [
+    ["05", "Si Bob Ross nos hubiera regalado una temporada más, ¿qué habría pintado en sus 13 lienzos?", "En el archivo, después de Wilderness Day, se acaba la cinta. Imagina que aparece una caja con trece espacios vacíos. Antes de llenar el primero tenemos que demostrar que sabemos hacer algo difícil. Borrar la temporada 31 de nuestra vista e intentar reconstruirla.", "BR-14 y BR-03 · Extensión de JC", "Proponer una temporada plausible. Fijar por adelantado motivos y error absoluto de sus recuentos por temporada. Comparar contra repetir la anterior y el promedio histórico en cortes temporales previos. Reservar la 31 para una prueba retrospectiva sin ajustar después. Si no mejora, mostrar varias temporadas compatibles. No predice cuadros exactos ni intenciones."],
+    ["06", "¿Quién encendió la fogata en un mundo donde casi nunca vemos a nadie?", "Hay caminos, puentes y barcos. Sigues las huellas hasta un episodio llamado Campfire. De 403 fichas, una sola tiene marcada la casilla de persona. ¿Encontramos al habitante de ese mundo o acabamos de descubrir lo mal que sabemos buscarlo?", "BR-02 y BR-07 · Exploratoria", "Contrastar Campfire con retratos y una muestra sin la marca usando referencias autorizadas. Si aparecen más personas, cambia la historia. Una etiqueta no es un censo visual."],
+    ["07", "Si pudieras caminar de un cuadro de Bob Ross a otro, ¿cuántos pasos te separarían del mar?", "Partes bajo una aurora boreal. En cada salto puedes cambiar un solo ingrediente del paisaje. Todos los destinos deben ser episodios reales. ¿Llegas a la playa o te quedas atrapado en el norte?", "BR-17 · Extensión exploratoria", "Fijar Northern Lights como origen, BEACH como destino y una representación antes de buscar el camino más corto. Si no hay ruta, mostrar el salto imposible. Repetir con otro vocabulario. La distancia es entre fichas."],
+    ["08", "¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes?", "Te doy dos cuadros separados por diez años. Sin fecha, sin firma. Elige el primero. Ahora cambiamos la pareja. Si empiezas a acertar, ¿qué aprendiste a ver que antes te pasaba de largo?", "BR-03 · Evolución", "Acotar a la etapa televisiva. Separar temporadas, controlar invitados y comparar aciertos con azar en pares inéditos. Si falla, explicar qué pistas no sobrevivieron. Fecha de emisión y fecha de pintura pueden diferir."],
+    ["09", "¿En qué momento exacto una mancha se convierte en una montaña?", "Congelamos el episodio antes de que la espátula toque el lienzo. Avanzas un segundo. Otro. En algún punto ya puedes señalar por dónde bajarías caminando. ¿Viste aparecer la montaña al mismo tiempo que los demás?", "BR-06 · Extensión perceptiva", "Requiere secuencias autorizadas y observadores independientes. Comparar el primer reconocimiento sin sugerir la respuesta. Si discrepan, mostrar las distintas lecturas. El CSV no contiene tiempos."],
+    ["10", "Si borramos el nombre de Bob Ross, ¿podrías reconocerlo por una sola frase?", "Dos personas explican el mismo gesto. Una dice que añadas un segundo árbol. La otra se preocupa por que el primero tenga compañía. ¿Cuántas palabras hacen falta para que empieces a oír su voz?", "BR-18 · Extensión verbal", "Las frases son paráfrasis. Para probar reconocimiento hacen falta otros instructores, fragmentos comparables y respuestas a ciegas. Sin ellos es un juego de escucha, no evidencia de una firma exclusiva."],
+    ["11", "¿Cuál de sus cuadros habría sido el más difícil de adivinar después de ver los otros 402?", "Dejamos un hueco en la galería. Te cuento qué suele aparecer junto y tú intentas completar lo que falta. Al destaparlo, ¿te sorprende una combinación insólita o descubres que hoy pintaba un invitado?", "BR-04 · Rareza", "Ocultar cada fila por turno, fijar una medida de sorpresa con suavizado y contrastar con frecuencias simples. Revisar créditos, ceros y etiquetas redundantes antes de nombrar un caso. Un dato raro no mide originalidad artística."]
+  ],
+  "fuentes": {
+    "A": "[PBS · Autumn Palette](https://www.pbs.org/video/autumn-palette-errWgQ/)",
+    "B": "[PBS · Autumn Fantasy](https://www.pbs.org/video/autumn-fantasy-ErSxgA/)",
+    "C": "[Catálogo de episodios](../data/elements-by-episode.csv)"
+  },
+  "lenguaje": [
+    ["A","Accidentes felices","Rescatar un resultado inesperado sin ocultar un error de cálculo."],
+    ["A","Equivocarse y aprovechar la marca","Abrir una segunda interpretación de una pista."],
+    ["A","Un claro detrás del árbol","Dejar una pequeña abertura antes de revelar el fondo."],
+    ["A","Otra versión del mismo paisaje","Explicar por qué una recreación puede diferir del original."],
+    ["B","Un arbolito feliz","Presentar el primer punto de una nube de datos."],
+    ["B","Darle un amigo","Revelar el vecino más cercano."],
+    ["B","Dónde va a vivir la montaña","Introducir coordenadas como decisiones de ubicación."],
+    ["B","Tu propio mundo","Invitar al espectador a elegir un camino."],
+    ["B","Una nubecita que flota","Dar movimiento a una transición."],
+    ["B","Un arbusto feliz","Llevar la mirada al primer plano."],
+    ["B","Decidir cuántos árboles poner","Distinguir presencia y cantidad."],
+    ["B","Un toque de color","Añadir una sola variable."],
+    ["B","Pinceladas cruzadas","Mostrar dos direcciones con la mano."],
+    ["B","Dar toquecitos","Construir una textura punto a punto."],
+    ["B","Difuminar","Contar qué detalle se pierde al agrupar."],
+    ["B","Presionar con firmeza","Marcar la silueta de una montaña."],
+    ["B","Arrastrar hacia abajo","Iniciar el reflejo en el agua."],
+    ["B","Pasar suavemente de lado","Completar la ilusión del reflejo."],
+    ["B","Brocha de dos pulgadas","Dar escala a un gesto."],
+    ["B","Espátula","Hacer visible el borde que separa dos planos."],
+    ["B","Pincel limpio","Introducir un reinicio."],
+    ["B","Blanco líquido","Explicar por qué la pintura se puede desplazar."],
+    ["B","Blanco de titanio","Situar un punto de luz."],
+    ["B","Marrón Van Dyke","Nombrar un tono concreto."],
+    ["B","Siena oscuro","Contrastar dos tierras."],
+    ["B","Resplandor rosado","Describir luz cálida sobre nieve."],
+    ["B","Luces y sombras","Mostrar dos extremos de una dirección."]
+  ],
+  "motivos": {"AURORA_BOREALIS":"aurora boreal","BRIDGE":"puente","PATH":"sendero","BOAT":"barco","PERSON":"persona","PORTRAIT":"retrato","MOON":"luna","LIGHTHOUSE":"faro","FOG":"niebla","WINDMILL":"molino de viento","WATERFALL":"cascada","SNOWY_MOUNTAIN":"montaña nevada","WAVES":"olas","BEACH":"playa","NIGHT":"noche","CIRRUS":"cirros","CUMULUS":"cúmulos","CONIFER":"conífera","OCEAN":"océano","SUN":"sol","CLIFF":"acantilado","DOCK":"muelle","FENCE":"cerca","FIRE":"fuego"},
+  "puentes": [
+    ["Vecindad","A este árbol le buscamos compañía. ¿Qué cuadro vive más cerca del suyo?"],
+    ["Proyección","Gira el cielo hasta que las sombras de estos puntos se separen."],
+    ["Predicción","Nos quedan trece lienzos en blanco y treinta y una temporadas para imaginar el primero."],
+    ["Incertidumbre","Hasta aquí llega el sendero que conocemos. Lo que sigue lo vamos a imaginar."],
+    ["Validación","Antes de inventar el futuro, tapemos una temporada que sí ocurrió."]
+  ]
+}

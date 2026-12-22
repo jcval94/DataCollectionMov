@@ -1,5 +1,9 @@
 # AI Discovery Labs · Episodio Bob Ross
 
+**Ronda 2** · [Lenguaje para el guion](storytelling/APRENDIZAJE_01_LENGUAJE.md) · [Siete preguntas nuevas](storytelling/APRENDIZAJE_02_PREGUNTAS_R02.md) · [Votos, pruebas y límites](storytelling/APRENDIZAJE_03_DECISION_R02.md) · [Cómo repetir la ronda](../../shared/skills/primer-espectador/SKILL.md)
+
+**Ronda 1**
+
 ¿Reconocerías el instante en que el pincel pasa de Bob a Steve? Empieza por [el contexto](storytelling/APRENDIZAJE_01_CONTEXTO.md), elige entre [cuatro escenas](storytelling/APRENDIZAJE_02_PREGUNTAS.md) y después consulta [la decisión y sus pruebas](storytelling/APRENDIZAJE_03_DECISION.md).
 
 ## Empieza aquí
