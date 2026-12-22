@@ -1309,6 +1309,44 @@
         }
       ],
       "note": "Ampliación de deportes y juegos: pruebas acotadas de notación o registros reales; las tres preguntas son propuestas de investigación, sin hallazgos calculados."
+    },
+    {
+      "id": "mexico-independencia-documentos-1810-1821",
+      "name": "Corpus documental de la Independencia de México (1810–1821)",
+      "checks": [
+        {
+          "url": "https://www.constitucion1917.gob.mx/work/models/inehrm/Resource/777/1/images/Documento_4_Hidalgo_Constituyente.pdf",
+          "kind": "pdf",
+          "pdf_page": 0
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812ECR.html",
+          "kind": "html"
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1813SDN.html",
+          "kind": "html"
+        },
+        {
+          "url": "https://es.wikisource.org/wiki/Constituci%C3%B3n_mexicana_de_1814",
+          "kind": "html"
+        },
+        {
+          "url": "https://tile.loc.gov/storage-services/service/lawlib/law0001/2010/201086181148/01.pdf",
+          "kind": "pdf",
+          "pdf_page": 0
+        },
+        {
+          "url": "https://es.wikisource.org/wiki/Tratados_de_C%C3%B3rdoba",
+          "kind": "html"
+        },
+        {
+          "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia19_2.pdf",
+          "kind": "pdf",
+          "pdf_page": 0
+        }
+      ],
+      "note": "Prueba acotada de siete documentos fundacionales. El manifiesto conserva el resto de enlaces y su alcance: un HTML no equivale a texto íntegro, ni la búsqueda a una descarga PDF."
     }
   ]
 }

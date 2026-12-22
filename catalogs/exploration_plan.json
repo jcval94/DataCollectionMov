@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "title": "Plan de exploración con skills, MCP/herramientas y arneses",
-  "reviewed_on": "2026-11-07",
+  "reviewed_on": "2026-12-21",
   "timezone": "America/Mexico_City",
-  "scope": "Plan para 78 fuentes: cuatro skills instaladas y primer adaptador retail ejecutado; las otras preguntas y perfiles especializados siguen pendientes.",
+  "scope": "Plan para 79 fuentes: cuatro skills instaladas y primer adaptador retail ejecutado; las otras preguntas y perfiles especializados siguen pendientes.",
   "terminology": {
     "MCC": "Se interpreta como MCP (Model Context Protocol). Si el autor se refería a otra sigla, revisar sólo la capa de herramientas.",
     "skill": "Procedimiento reutilizable y criterios de trabajo.",
@@ -4485,6 +4485,71 @@
       "access_gate": "Registros de muestra recuperados. Adquirir y validar el corpus completo y los insumos adicionales de cada pregunta antes de calcular conclusiones.",
       "first_question_id": "opendota-partidas.q1",
       "execution_harness": "E1"
+    },
+    {
+      "id": "mexico-independencia-documentos-1810-1821",
+      "skills": [
+        "BASE",
+        "INGEST",
+        "CORPUS",
+        "VERSION"
+      ],
+      "harnesses": [
+        "H0",
+        "TEXT",
+        "LAW"
+      ],
+      "tools": [
+        "REPO",
+        "FILES",
+        "HTTP",
+        "DOC",
+        "SEARCH"
+      ],
+      "questions": [
+        {
+          "id": "mexico-independencia-documentos-1810-1821.q1",
+          "text": "¿Qué cambió en la idea de soberanía y en la forma de gobierno desde Rayón hasta el Plan de Iguala?"
+        },
+        {
+          "id": "mexico-independencia-documentos-1810-1821.q2",
+          "text": "¿Cuáles propuestas de igualdad, esclavitud, castas y tributos reaparecen, cambian o desaparecen entre los bandos, Sentimientos y Apatzingán?"
+        },
+        {
+          "id": "mexico-independencia-documentos-1810-1821.q3",
+          "text": "¿Qué artículos del Plan de Iguala se mantienen o se modifican en Córdoba y cómo quedan incorporados en el Acta de 1821?"
+        },
+        {
+          "id": "mexico-independencia-documentos-1810-1821.q4",
+          "text": "¿Cómo cambia el vocabulario de legitimidad política al comparar documentos insurgentes, realistas y trigarantes sin confundir género ni autoría?"
+        }
+      ],
+      "additional_source_ids": [],
+      "needed_inputs": "Recuperar originales autorizados; manifiesto versionado y transcripción por artículo con hash, fecha/edición y localizador. Taxonomía soberanía, régimen, derechos, religión, tributos y ciudadanía; muestra de anotación manual.",
+      "specific_checks": [
+        "Cotejar texto de cada edición y distinguir citas, preámbulos, notas, anexos y fechas de promulgación.",
+        "Reportar ausencias y ambigüedad; comparar género y perspectiva, no contar reediciones como documentos independientes.",
+        "Cotejar correspondencias semánticas con pasajes originales y revisar contradicciones; no atribuir aplicación efectiva a una norma."
+      ],
+      "first_output": "Línea temporal de ideas y matriz comparativa documento × tema, con citas a artículos y cambios entre proyectos; informe de errores.",
+      "name": "Corpus documental de la Independencia de México (1810–1821)",
+      "category": "Historia de México: Independencia (1810–1821)",
+      "grain": "Documento histórico + edición; unidad analítica: artículo, punto, párrafo o pasaje localizado",
+      "latest_source_test_status": "NETWORK_ERROR",
+      "source_test_at_utc": [
+        "2026-12-22T04:41:25+00:00",
+        "2026-12-22T04:41:27+00:00",
+        "2026-12-22T04:41:29+00:00",
+        "2026-12-22T04:41:31+00:00",
+        "2026-12-22T04:41:33+00:00",
+        "2026-12-22T04:41:35+00:00",
+        "2026-12-22T04:41:37+00:00"
+      ],
+      "source_test_link": "source_tests/README.md#mexico-independencia-documentos-1810-1821",
+      "plan_status": "proposed_not_executed",
+      "access_gate": "Fuentes indexadas; obtener y verificar originales, versión y derechos antes de realizar el análisis textual.",
+      "first_question_id": "mexico-independencia-documentos-1810-1821.q1",
+      "execution_harness": "E2"
     }
   ],
   "based_on": {
@@ -4539,6 +4604,16 @@
       "catalog_sha256": "7e17341c21a058ce8d38ca742e90f901bdf3718d30791597f44f8141057599da",
       "source_tests_sha256": "8c4aa7e3bfb3f1f0fd0c7bf254ac7d485f301f3397ff88cb615367c8167cb3fd",
       "scope": "18 preguntas propuestas de deportes y juegos; no se ejecutaron análisis ni se instalaron perfiles especializados."
+    },
+    {
+      "added_on": "2026-12-21",
+      "source_ids": [
+        "mexico-independencia-documentos-1810-1821"
+      ],
+      "based_on_commit": "ec664261060469467221570d2f6b30fae3a5c2c6",
+      "catalog_sha256": "f62c44608c9a895e49e7cfb1b0f4c696cdca453105b6db693c04a796c98a6f63",
+      "source_tests_sha256": "99c4094ddab277038d75ac0a8db4253fda9e75202b6ada998a4f7e3c768baf8e",
+      "scope": "Cuatro preguntas propuestas sobre un corpus documental histórico; no se realizó análisis textual."
     }
   ]
 }

@@ -1,12 +1,12 @@
 # Catálogo de datasets reales de México y fuentes globales sorprendentes
 
-Revisión: **4 de noviembre de 2026**, zona `America/Mexico_City`. Repositorio: `jcval94/DataCollectionMov`.
+Revisión inicial: **4 de noviembre de 2026**; ampliación histórica: **21 de diciembre de 2026**, zona `America/Mexico_City`. Repositorio: `jcval94/DataCollectionMov`.
 
-78 fichas de datasets, productos y fuentes documentales reales. La selección busca preguntas sorprendentes y verificables sobre vida cotidiana, historia, cultura, ciencia, educación, comercio y territorio. Incluye fuentes del sorteo alusivo al avión presidencial.
+79 fichas de datasets, productos y fuentes documentales reales. La selección busca preguntas sorprendentes y verificables sobre vida cotidiana, historia, cultura, ciencia, educación, comercio y territorio. Incluye fuentes del sorteo alusivo al avión presidencial.
 
 **Alcance:** catálogo con enlaces y propuestas; las nuevas fuentes todavía no están ingeridas. Sólo se identifican como existentes las integraciones comprobadas en el código y el árbol del repo. La ampliación incorpora pruebas públicas acotadas, sin credenciales personales; no es una ingesta masiva ni una evaluación de la salud de los workflows.
 
-- [Versión estructurada JSON](../catalogs/datasets_reales_mexico.json): mismos 78 registros, fuentes, acceso, periodicidad, variables, llaves de cruce y limitaciones.
+- [Versión estructurada JSON](../catalogs/datasets_reales_mexico.json): mismos 79 registros, fuentes, acceso, periodicidad, variables, llaves de cruce y limitaciones.
 - [Tablas operativas existentes](tablas.md) y [configuración de recolección](../configs/tables.yml): describen las extracciones ya implementadas; este catálogo no las modifica.
 
 ## Prioridades del núcleo territorial original
@@ -2005,6 +2005,29 @@ Seis fuentes añadidas el **2026-11-07**. Las consultas de muestra fueron públi
 **Primer resultado propuesto:** Tasa Radiant por torneo y periodo con intervalos, conteos y porcentaje de datos de parche disponibles.
 
 **Estado:** `hypothesis_not_tested`.
+
+## Historia de México: Independencia (1810–1821)
+
+### Corpus documental de la Independencia de México (1810–1821)
+
+- **ID:** `mexico-independencia-documentos-1810-1821`.
+- **Cobertura:** 24 documentos históricos, al menos uno por año de 1810 a 1821; selección intencional, no exhaustiva.
+- **Documentos:** [cronología, fuentes por documento y recuperación](../data/corpora/independencia_mexico/README.md) · [manifiesto JSON](../data/corpora/independencia_mexico/manifest.json).
+- **Productores/proveedores:** INEHRM, Cámara de Diputados, Congreso de España, Library of Congress, Memoria Política de México y Wikisource.
+- **Unidad:** documento + edición; artículo, punto o pasaje como nivel de análisis.
+- **Modalidad:** textos históricos en HTML/PDF y metadatos estructurados. Prioridad P1; esfuerzo Medio.
+- **Acceso:** fuentes primarias identificadas por reproducción digital y contraste de ediciones; originales descargados: 0. La prueba acotada de siete URL tuvo `NETWORK_ERROR`; no se infiere caída del proveedor.
+- **Uso:** texto histórico en dominio público por antigüedad; las reproducciones modernas requieren revisión individual. No se programaron colectores.
+- **Test:** [evidencia de acceso](../source_tests/README.md#mexico-independencia-documentos-1810-1821).
+
+**Preguntas para investigar (no hallazgos):**
+
+1. ¿Qué cambió en la idea de soberanía y en la forma de gobierno desde Rayón hasta el Plan de Iguala?
+2. ¿Cuáles propuestas de igualdad, esclavitud, castas y tributos reaparecen, cambian o desaparecen entre los bandos, Sentimientos y Apatzingán?
+3. ¿Qué artículos del Plan de Iguala se mantienen o se modifican en Córdoba y cómo quedan incorporados en el Acta de 1821?
+4. ¿Cómo cambia el vocabulario de legitimidad política al comparar documentos insurgentes, realistas y trigarantes sin confundir género ni autoría?
+
+**Controles:** H0, TEXT y LAW; atribución, edición, original/normalización, artículos localizables, cotejo manual, derechos, errores OCR y ausencia de años/documentos fuera de la selección. Una norma no prueba que se aplicara ni una semejanza textual demuestra influencia. La Constitución de Cádiz es contexto peninsular, y las actas de 1813 y 1821 son documentos diferentes.
 
 ## Incorporación posterior y mantenimiento
 

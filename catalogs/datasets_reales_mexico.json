@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "title": "Catálogo de datasets reales de México y fuentes globales sorprendentes",
-  "reviewed_on": "2026-11-04",
+  "reviewed_on": "2026-12-21",
   "timezone": "America/Mexico_City",
   "repository": "jcval94/DataCollectionMov",
   "scope": "Fuentes para descubrir patrones con IA y datos: acceso, evidencia, preguntas, modalidades y límites. Nuevas fuentes no activan recolección programada.",
@@ -5010,6 +5010,340 @@
           "Snapshot y paginación con less_than_match_id: la ventana reciente cambia; deduplicar match_id y convertir start_time desde Unix UTC.",
           "proMatches no contiene drafts, parche ni series de oro: adquirir /matches/{match_id} y verificar presencia de campos antes de esas preguntas.",
           "Separar evaluación por fecha/parche/equipo y excluir marcador final o radiant_win como predictores; equipos y torneos pueden cambiar de nombre."
+        ],
+        "status": "hypothesis_not_tested"
+      }
+    },
+    {
+      "id": "mexico-independencia-documentos-1810-1821",
+      "category": "Historia de México: Independencia (1810–1821)",
+      "name": "Corpus documental de la Independencia de México (1810–1821)",
+      "publisher": "INEHRM / Cámara de Diputados / Congreso de España / Library of Congress / Memoria Política de México / Wikisource",
+      "sources": [
+        {
+          "url": "https://constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/",
+          "resource_url": null,
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Índice de documentos constitucionales del INEHRM; apertura del directorio en buscador, recursos separados en el manifiesto.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1ind.html",
+          "resource_url": null,
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Índice y transcripciones históricas localizadas; no se copiaron ediciones modernas.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1810-P-GA-MH-M.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1810-P-GA-MH-M.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; puntos 1–5. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.constitucion1917.gob.mx/work/models/inehrm/Resource/777/1/images/Documento_4_Hidalgo_Constituyente.pdf",
+          "resource_url": "https://www.constitucion1917.gob.mx/work/models/inehrm/Resource/777/1/images/Documento_4_Hidalgo_Constituyente.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; pp. 1–2. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1810-BH-LE.html",
+          "resource_url": "https://memoriapoliticademexico.org/Textos/1Independencia/1810-BH-LE.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; bando fechado al final. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://mail.memoriapoliticademexico.org/Textos/1Independencia/1811BJZ.html",
+          "resource_url": "https://mail.memoriapoliticademexico.org/Textos/1Independencia/1811BJZ.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; acta de instalación. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1812MMC.html",
+          "resource_url": "https://memoriapoliticademexico.org/Textos/1Independencia/1812MMC.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; sección Plan de Paz. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.congreso.es/constitucion/ficheros/historicas/cons_1812.pdf",
+          "resource_url": "https://www.congreso.es/constitucion/ficheros/historicas/cons_1812.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; p. 1; título I, arts. 1–4. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812ECR.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812ECR.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; puntos 1–5. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812AME.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1812AME.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; carta de Tehuacán. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.diputados.gob.mx/biblioteca/bibdig/Regla_Hist/1813_2.pdf",
+          "resource_url": "https://www.diputados.gob.mx/biblioteca/bibdig/Regla_Hist/1813_2.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; pp. 1–2 y siguientes. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1813SDN.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1813SDN.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; puntos 1, 2, 5, 6, 12, 15, 18, 22–23. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia14.pdf",
+          "resource_url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia14.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; p. 1. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia15.pdf",
+          "resource_url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia15.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; p. 1. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://es.wikisource.org/wiki/Constituci%C3%B3n_mexicana_de_1814",
+          "resource_url": "https://es.wikisource.org/wiki/Constituci%C3%B3n_mexicana_de_1814",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; preámbulo; título I, arts. 2–5, 19. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1815-M-SC-DSPM.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1815-M-SC-DSPM.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; manifiesto fechado el 28 de junio. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1816-VG-JST-DC-T.html",
+          "resource_url": "https://memoriapoliticademexico.org/Textos/1Independencia/1816-VG-JST-DC-T.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; oficio fechado el 21 de abril. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1817MEA.html",
+          "resource_url": "https://memoriapoliticademexico.org/Textos/1Independencia/1817MEA.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; proclama fechada; cotejar edición. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1818RFJ.html",
+          "resource_url": "https://memoriapoliticademexico.org/Textos/1Independencia/1818RFJ.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; firma y fecha del parte. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1819TAO.html",
+          "resource_url": "https://memoriapoliticademexico.org/Textos/1Independencia/1819TAO.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; tratado firmado en Washington; separar anexos. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1820PLN.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1820PLN.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; texto de diciembre de 1820. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1821CGI.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1821CGI.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; encabezado y texto fechado el 20 de enero. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://tile.loc.gov/storage-services/service/lawlib/law0001/2010/201086181148/01.pdf",
+          "resource_url": "https://tile.loc.gov/storage-services/service/lawlib/law0001/2010/201086181148/01.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; p. 1, artículos 1–14; edición impresa. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://es.wikisource.org/wiki/Tratados_de_C%C3%B3rdoba",
+          "resource_url": "https://es.wikisource.org/wiki/Tratados_de_C%C3%B3rdoba",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; arts. I–III y VI–XII. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia19_2.pdf",
+          "resource_url": "https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia19_2.pdf",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; p. 1; cotejar las firmas y el facsímil. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        },
+        {
+          "url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1821DHC.html",
+          "resource_url": "https://www.memoriapoliticademexico.org/Textos/1Independencia/1821DHC.html",
+          "verification": {
+            "checked_on": "2026-12-21",
+            "method": "indexed_primary",
+            "detail": "Texto histórico en reproducción digital localizado mediante búsqueda; decreto inicial de 5 de octubre; separar los documentos anexos. Sin descarga binaria confirmada.",
+            "bulk_download_tested": false
+          }
+        }
+      ],
+      "coverage": "Nueva España, insurgencia y construcción del Estado mexicano; contexto peninsular e internacional marcado por separado",
+      "grain": "Documento histórico + edición; unidad analítica: artículo, punto, párrafo o pasaje localizado",
+      "reference_period": "1810–1821 (fechas históricas; digitalización posterior)",
+      "source_frequency": "Corpus histórico estático; recuperación bajo demanda",
+      "formats": [
+        "PDF",
+        "HTML",
+        "JSON (manifiesto del repo)"
+      ],
+      "access": "Fuentes públicas indexadas por documento; enlace y localizador en el manifiesto; descarga original y derechos de la edición pendientes",
+      "postal_code_relation": "none",
+      "priority": "P1",
+      "effort": "Media",
+      "repository": {
+        "integration": "not_ingested",
+        "paths": [
+          "data/corpora/independencia_mexico/manifest.json",
+          "data/corpora/independencia_mexico/README.md",
+          "scripts/download_independencia_corpus.py"
+        ]
+      },
+      "variables": [
+        "ID de documento",
+        "Fecha histórica y precisión",
+        "Autor/institución",
+        "Género",
+        "Perspectiva política",
+        "Edición y URL",
+        "Localizador",
+        "Texto original y normalizado (pendientes)",
+        "Temas y proposiciones (pendientes)",
+        "Hash/licencia de reproducción (pendientes)"
+      ],
+      "join_keys": [
+        "document_id + edition_id/hash + artículo/página/offset",
+        "No unir sólo por título o fecha"
+      ],
+      "analysis_ideas": [
+        "¿Qué cambió en la idea de soberanía y en la forma de gobierno desde Rayón hasta el Plan de Iguala?",
+        "¿Cuáles propuestas de igualdad, esclavitud, castas y tributos reaparecen, cambian o desaparecen entre los bandos, Sentimientos y Apatzingán?",
+        "¿Qué artículos del Plan de Iguala se mantienen o se modifican en Córdoba y cómo quedan incorporados en el Acta de 1821?",
+        "¿Cómo cambia el vocabulario de legitimidad política al comparar documentos insurgentes, realistas y trigarantes sin confundir género ni autoría?"
+      ],
+      "caveats": [
+        "Muestra intencional de 24 documentos; no es el universo de textos ni representa a toda la población.",
+        "El 6-11-1813 y el 28-09-1821 corresponden a actas diferentes; la Constitución de Cádiz es contexto y la de Apatzingán es insurgente.",
+        "Distinguir el texto original de versiones modernas, firmas, anexos, OCR y comentarios. No atribuir vigencia efectiva ni causalidad por coincidencia textual.",
+        "Las fuentes se localizaron mediante búsqueda; consulta de bytes originales y cotejo íntegro pendientes."
+      ],
+      "usage_terms": "No se redistribuyen ediciones, imágenes ni transcripciones completas. Los resúmenes son propios. Consultar derechos de cada reproducción antes de descargar o redistribuir.",
+      "data_structure": "mixto",
+      "data_modalities": [
+        "text",
+        "tabular",
+        "image"
+      ],
+      "smoke_test": "source_tests/README.md#mexico-independencia-documentos-1810-1821",
+      "discovery": {
+        "question": "¿Qué cambió en la idea de soberanía y en la forma de gobierno desde Rayón hasta el Plan de Iguala?",
+        "ai_role": "Localizar proposiciones comparables con citas; comparar entidades, artículos y cambios de significado sin confundir versiones.",
+        "minimum_validation": [
+          "H0 + TEXT + VERSION: fijar edición y hash, cotejar original y transcripción, separar anexos y notas, etiquetar pasajes positivos/negativos/ambiguos.",
+          "Validar a mano correspondencias y contraejemplos; citar artículo/página; no inferir identidad ideológica o vigencia por similitud."
         ],
         "status": "hypothesis_not_tested"
       }

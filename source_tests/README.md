@@ -1,6 +1,6 @@
 # Tests de fuentes: resultados, registros e imágenes
 
-**78 fuentes comprobadas.** Fechas de las peticiones conservadas en este informe: `2026-11-05T00:07:41+00:00` a `2026-11-07T06:03:58+00:00` (UTC).
+**79 fuentes comprobadas.** Fechas de las peticiones conservadas en este informe: `2026-11-05T00:07:41+00:00` a `2026-12-22T04:41:37+00:00` (UTC).
 
 Este README contiene las pruebas y sus ejemplos. Las tablas proceden de respuestas reales; los errores quedan visibles. Las imágenes tienen una prueba adicional de descarga completa y decodificación. Cada capa conserva su propia fecha: añadir una imagen no equivale a volver a probar toda la fuente.
 
@@ -13,6 +13,7 @@ Este README contiene las pruebas y sus ejemplos. Las tablas proceden de respuest
 | `DOC_ONLY` — Sólo portal o documentación | 22 |
 | `HTTP_ERROR` — Error HTTP | 10 |
 | `METADATA_SAMPLE` — Sólo catálogo o manifiesto | 5 |
+| `NETWORK_ERROR` — Error de red | 1 |
 
 Una página `DOC_ONLY` no acredita registros descargados. `METADATA_SAMPLE` sólo acredita metadatos. `CACHED_SAMPLE` usa archivos del repo. Una muestra por prefijo no es aleatoria ni prueba calidad global; su hash no identifica el archivo completo.
 
@@ -39,6 +40,7 @@ Los errores/bloqueos describen estas peticiones desde este entorno, sin afirmar 
 | [Arte, pintura y Bob Ross](by_topic/arte-pintura-y-bob-ross/README.md) | 3 | 1 |
 | [Comercio y medicina](by_topic/comercio-y-medicina/README.md) | 3 | 1 |
 | [Deportes y juegos](by_topic/deportes-y-juegos/README.md) | 6 | 0 |
+| [Historia de México: Independencia (1810–1821)](by_topic/historia-de-mexico-independencia-1810-1821/README.md) | 1 | 0 |
 
 ## Índice de tests
 
@@ -122,6 +124,7 @@ Los errores/bloqueos describen estas peticiones desde este entorno, sin afirmar 
 | [nba-elo](#nba-elo) | `DATA_SAMPLE` |
 | [jolpica-f1](#jolpica-f1) | `DATA_SAMPLE` |
 | [opendota-partidas](#opendota-partidas) | `DATA_SAMPLE` |
+| [mexico-independencia-documentos-1810-1821](#mexico-independencia-documentos-1810-1821) | `NETWORK_ERROR` |
 
 ## Reproducir
 
@@ -3782,6 +3785,68 @@ Contenido: `application/json; charset=utf-8`; 31,144 bytes leídos; alcance del 
 ```
 
 </details>
+
+### mexico-independencia-documentos-1810-1821
+
+**Corpus documental de la Independencia de México (1810–1821)** — `NETWORK_ERROR`.
+
+Prueba acotada de siete documentos fundacionales. El manifiesto conserva el resto de enlaces y su alcance: un HTML no equivale a texto íntegro, ni la búsqueda a una descarga PDF.
+
+**Prueba 1: `NETWORK_ERROR`** · [pdf](https://www.constitucion1917.gob.mx/work/models/inehrm/Resource/777/1/images/Documento_4_Hidalgo_Constituyente.pdf) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:25+00:00`; duración: 2.017 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
+
+**Prueba 2: `NETWORK_ERROR`** · [html](https://www.memoriapoliticademexico.org/Textos/1Independencia/1812ECR.html) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:27+00:00`; duración: 2.003 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
+
+**Prueba 3: `NETWORK_ERROR`** · [html](https://www.memoriapoliticademexico.org/Textos/1Independencia/1813SDN.html) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:29+00:00`; duración: 2.006 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
+
+**Prueba 4: `NETWORK_ERROR`** · [html](https://es.wikisource.org/wiki/Constituci%C3%B3n_mexicana_de_1814) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:31+00:00`; duración: 2.006 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
+
+**Prueba 5: `NETWORK_ERROR`** · [pdf](https://tile.loc.gov/storage-services/service/lawlib/law0001/2010/201086181148/01.pdf) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:33+00:00`; duración: 2.005 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
+
+**Prueba 6: `NETWORK_ERROR`** · [html](https://es.wikisource.org/wiki/Tratados_de_C%C3%B3rdoba) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:35+00:00`; duración: 2.005 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
+
+**Prueba 7: `NETWORK_ERROR`** · [pdf](https://www.constitucion1917.gob.mx/work/models/Constitucion1917/Resource/263/1/images/Independencia19_2.pdf) · HTTP `sin respuesta`.
+
+Captura UTC: `2026-12-22T04:41:37+00:00`; duración: 2.005 s.
+
+<urlopen error timed out>
+
+Sin registros o ejemplos recuperados para esta prueba.
 
 ## Evidencia y alcance
 

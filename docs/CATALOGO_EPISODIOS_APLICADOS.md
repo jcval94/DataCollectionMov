@@ -1,6 +1,6 @@
 # Episodios aplicados: negocio y México
 
-Clasificación del **10 de diciembre de 2026** sobre las **78 fichas** del [catálogo de datasets](../catalogs/datasets_reales_mexico.json), en el corte `c3b63aef437c246ec7aa4547f769f25f5f9437e6`. Las preguntas son propuestas de episodios, **no hallazgos**. La clasificación evalúa el caso que puede contarse, no el país del productor, ni un derecho de uso, ni el estado de ingesta.
+Clasificación del **10 de diciembre de 2026** sobre las **79 fichas** del [catálogo de datasets](../catalogs/datasets_reales_mexico.json), en el corte inicial `c3b63aef437c246ec7aa4547f769f25f5f9437e6`, con ampliación histórica del 21 de diciembre de 2026. Las preguntas son propuestas de episodios, **no hallazgos**. La clasificación evalúa el caso que puede contarse, no el país del productor, ni un derecho de uso, ni el estado de ingesta.
 
 ## Resumen
 
@@ -9,7 +9,7 @@ Clasificación del **10 de diciembre de 2026** sobre las **78 fichas** del [cat�
 | Business Case | 17 | 12 | 0 |
 | Ayudar a México | 25 | 3 | 3 |
 | Ambos | 16 | 6 | 0 |
-| Otro / divulgación | 20 | 9 | 2 |
+| Otro / divulgación | 21 | 9 | 2 |
 
 Hay **33** fichas para negocio y **41** para ayudar a México; comparten 16. Además, hay **10 fuentes candidatas** al final. Se leyeron muestras en **6**; las otras **4** tienen documentación o metadatos, no filas comprobadas. Todavía no se suman a las fichas canónicas.
 
@@ -102,7 +102,7 @@ Hay **33** fichas para negocio y **41** para ayudar a México; comparten 16. Ade
 | [Alojamiento turístico: Inside Airbnb CDMX](../source_tests/README.md#insideairbnb-cdmx) | ¿Qué zonas crecen como mercado de estancias y cuáles merecen revisar presión habitacional? | Muestra de datos |
 | [OpenStreetMap / Overpass: lugares y mapas vivos](../source_tests/README.md#osm-mapas-restaurantes) | ¿Dónde abrir un restaurante o servicio de barrio sin confundir ausencia del mapa con ausencia real? | Error HTTP |
 
-### Otro / divulgación (20)
+### Otro / divulgación (21)
 
 | Fuente | Pregunta de episodio | Evidencia de acceso histórica |
 | --- | --- | --- |
@@ -126,6 +126,7 @@ Hay **33** fichas para negocio y **41** para ayudar a México; comparten 16. Ade
 | [Cuadros, paletas y episodios de Bob Ross](../source_tests/README.md#bob-ross-paletas) | ¿Los colores declarados cambian la lectura de paisajes que parecían iguales? | Muestra de datos |
 | [Ajedrez: grandes maestros, campeonatos y aperturas en PGN](../source_tests/README.md#pgnmentor-ajedrez) | ¿Qué apertura cambia de sentido cuando el rival responde distinto? | Muestra de datos |
 | [Scrabble: partidas anotadas y turnos en GCG](../source_tests/README.md#cross-tables-scrabble) | ¿Cuándo sacrificar puntos abre una jugada mejor en el turno siguiente? | Muestra de datos |
+| [Corpus documental de la Independencia de México (1810–1821)](../source_tests/README.md#mexico-independencia-documentos-1810-1821) | ¿Qué cambió en la idea de soberanía y en la forma de gobierno desde Rayón hasta el Plan de Iguala? | Fuentes indexadas, error de red al recuperar originales |
 
 ## Fuentes nuevas para ampliar la cartera
 
@@ -148,7 +149,7 @@ Hay **33** fichas para negocio y **41** para ayudar a México; comparten 16. Ade
 
 ## Fuentes operativas del repositorio
 
-El [índice de tablas operativas](README_LECTURA_TABLAS.md) no es un segundo catálogo de episodios. Metrobús, ECOBICI y DENUE ya aparecen como familias dentro de las 78 fichas: sus tablas son insumos o transformaciones, no casos adicionales. TomTom y Google Routes quedan como **insumos complementarios**, fuera del conteo, sujetos a condiciones, cuotas y permisos del proveedor. La clasificación de episodios no requiere lanzar sus flujos.
+El [índice de tablas operativas](README_LECTURA_TABLAS.md) no es un segundo catálogo de episodios. Metrobús, ECOBICI y DENUE ya aparecen como familias dentro de las 79 fichas: sus tablas son insumos o transformaciones, no casos adicionales. TomTom y Google Routes quedan como **insumos complementarios**, fuera del conteo, sujetos a condiciones, cuotas y permisos del proveedor. La clasificación de episodios no requiere lanzar sus flujos.
 
 ## Cómo mantenerlo
 
