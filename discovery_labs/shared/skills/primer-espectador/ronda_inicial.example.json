@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "episodio": "ejemplo-ficticio",
+  "dataset_id": "ejemplo-ficticio",
+  "revision": "commit de ejemplo",
+  "fuentes": [
+    {
+      "id": "F1",
+      "url": "https://example.org/catalogo",
+      "estado": "metadatos",
+      "localizador": "Registro de ejemplo"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "01",
+      "pregunta": "¿Qué pasó con la estación que dejó de aparecer en el mapa?",
+      "escena": "Seguimos sus huellas en dos fechas distintas. Puede haber desaparecido o cambiado de nombre.",
+      "respuesta_a": "La estación cerró.",
+      "respuesta_b": "El catálogo cambió el nombre.",
+      "fuentes": [
+        "F1"
+      ],
+      "viabilidad": "condicional",
+      "prueba": "Contrastar identificadores de estaciones y publicaciones en ambas fechas.",
+      "limite": "El catálogo por sí solo no acredita el cierre.",
+      "visual": "Dos mapas esquemáticos con un marcador por estación.",
+      "alcance": "mixto"
+    }
+  ]
+}

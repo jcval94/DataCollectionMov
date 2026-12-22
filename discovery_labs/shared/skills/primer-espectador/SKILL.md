@@ -7,6 +7,8 @@ description: Presentar preguntas rivales antes de elegir trama y explicar su evi
 
 Usar al generar preguntas y al recuperar un episodio para elegir trama. Leer las [tres evaluaciones](../../EVALUATION_GATES.md) y respetar el banco único, la investigación y las autorizaciones locales. Trabajar con material existente. No requiere servicios, imágenes generadas ni ejecuciones de modelos.
 
+Para una conversación nueva que solo debe llegar a preguntas, seguir [Inicio de un episodio](INICIO_EPISODIO.md). Su contrato y reproductor sirven para corpus, series y tablas; el reproductor de Ross continúa disponible para rondas del CSV de Ross.
+
 ## Entrega por etapa
 
 Un Markdown breve por etapa entregada. El nombre sin extensión abre el título. Incluir una ilustración o escena concreta cuando aclare la idea. Enlazar fuentes y anexos en vez de repetir informes.

@@ -7,6 +7,8 @@ version: 2.1.0
 
 Antes de proponer una trama, aplicar [Primer espectador](../primer-espectador/SKILL.md) para presentar alternativas independientes y separar la elección humana de los puntajes.
 
+Para la primera ronda de preguntas de un episodio nuevo, usar [Inicio de un episodio](../primer-espectador/INICIO_EPISODIO.md). Esa exploración editorial preliminar se detiene antes del banco científico formal; el contrato completo de esta habilidad sigue siendo necesario antes de investigar. En corpus documentales, una muestra real consiste en documentos o pasajes localizados, no en filas inventadas. Los metadatos solos permiten preguntas condicionales sobre el contenido, o preguntas acotadas al catálogo, sin resultados sobre el cuerpo documental.
+
 ## Misión: descubrir insights extraordinarios, nuevos y verificables
 
 **Objetivo central de AI Discovery Labs:** descubrir en **cada dataset** insights sorprendentes, útiles e innovadores que una lectura superficial no revelaría. Innovar significa formular una hipótesis no obvia, contrastarla y explicar sus implicaciones; **no** exagerar, prometer un hallazgo espectacular o inventar patrones cuando los datos no lo sostienen. También son descubrimientos valiosos refutar una intuición popular, reconocer un sesgo, demostrar ausencia de evidencia o encontrar una variable/fuente que cambie la interpretación.
