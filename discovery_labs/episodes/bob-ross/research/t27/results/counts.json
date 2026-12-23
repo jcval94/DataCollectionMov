@@ -1,0 +1,51 @@
+{
+  "program": {
+    "n": 403,
+    "counts": {
+      "BOAT": 2,
+      "BUILDING": 1,
+      "STRUCTURE": 85,
+      "BRIDGE": 7,
+      "DOCK": 1,
+      "FENCE": 24,
+      "FARM": 1,
+      "CABIN": 69,
+      "BARN": 17,
+      "MILL": 2,
+      "WINDMILL": 1,
+      "LIGHTHOUSE": 1,
+      "PATH": 49,
+      "FIRE": 1,
+      "PERSON": 1,
+      "PORTRAIT": 3
+    },
+    "traces": 103,
+    "traces_without_figures": 103,
+    "inclusive": 128
+  },
+  "guest_zero": {
+    "n": 381,
+    "counts": {
+      "BOAT": 2,
+      "BUILDING": 1,
+      "STRUCTURE": 84,
+      "BRIDGE": 7,
+      "DOCK": 1,
+      "FENCE": 24,
+      "FARM": 1,
+      "CABIN": 68,
+      "BARN": 17,
+      "MILL": 2,
+      "WINDMILL": 1,
+      "LIGHTHOUSE": 1,
+      "PATH": 49,
+      "FIRE": 1,
+      "PERSON": 1,
+      "PORTRAIT": 0
+    },
+    "traces": 102,
+    "traces_without_figures": 102,
+    "inclusive": 127
+  },
+  "known_in_sample": false
+}

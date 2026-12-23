@@ -1,0 +1,14 @@
+{
+  "scope": "catalogue_episode_labels",
+  "n_program": 403,
+  "n_guest_zero": 381,
+  "person_count": 1,
+  "episode": "S03E10",
+  "title": "CAMPFIRE",
+  "fire": 1,
+  "person": 1,
+  "guest": 0,
+  "portrait": 0,
+  "portrait_in_guest_episodes": 3,
+  "morning_walk_person": 0
+}
