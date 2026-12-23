@@ -4,7 +4,7 @@
 const fs = require('node:fs')
 const path = require('node:path')
 
-const VERSION = '0.1.0'
+const VERSION = '0.2.0'
 const ESTADOS = ['comprobado', 'provisional', 'pendiente', 'bloqueado']
 const SIGNOS = ['positivo', 'negativo', 'nulo', 'mixto', 'pendiente']
 const TIPOS_ARISTA = ['por_eso', 'pero']
@@ -19,6 +19,9 @@ const PESOS = { registrada: 3, inferida: 1.5, editorial: 0, voto: 2, interes_baj
 const UMBRALES = { conexion: 0.75, pregunta_palabras: 22, resultado_palabras: 35, apertura_max: 60, cap_min: 40,
   cap_max: 150, primer_giro: 0.35, sin_giro_max: 3, duracion_tol: 0.10, caps_10min: [3, 8], visual_existe: 0.6,
   seg_por_visual: 90, no_criticos: 0.85 }
+// Tres relojes por capítulo (0.2.0): voz, visual sin voz para mirar el resultado y pausas. Valores provisionales que
+// la entrada puede cambiar en «tiempos»; no salen de audiencia medida. El tiempo para mirar no se rellena con texto.
+const TIEMPOS = { observar_s: 8, pausa_s: 2 }
 
 const palabras = t => (String(t || '').match(/[\p{L}\p{N}][\p{L}\p{N}.,%'’-]*/gu) || []).length
 const norm = t => String(t || '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`>|#]/g, ' ')
@@ -197,16 +200,19 @@ function armar(e, opciones = {}) {
   const capitulos = cadena.map((c, k) => {
     const prev = k ? arista(ix, cadena[k - 1].r.id, c.q.id) : null
     const vis = [c.r.visual].filter(x => x && x.estado !== 'ninguno').map(x => ({ estado: x.estado, descripcion: x.descripcion, ref: x.ref || null }))
-    const cap = { n: k + 1, pregunta: { id: c.q.id, texto: c.q.texto }, resultado: { id: c.r.id, texto: c.r.texto,
+    const cap = { id: c.q.id, n: k + 1, pregunta: { id: c.q.id, texto: c.q.texto }, resultado: { id: c.r.id, texto: c.r.texto,
       cifras: c.r.cifras || [], signo: c.r.signo, estado: c.r.estado, limite: c.r.limite, fuente: c.r.fuente, tarjeta_e2: c.r.tarjeta_e2?.id || null },
     funcion: funcionDe(c, k, n, k === datosK), inicio_s: t, segundos: seg[k], visuales: vis,
     cambios_visuales_sugeridos: Math.ceil(seg[k] / 30) }
     if (c.r.estado === 'provisional') cap.rotulo = 'provisional: no se presenta como resultado confirmado'
     if (c.r.ramas) cap.ramas = c.r.ramas
     if (prev) cap.transicion = { tipo: prev.tipo, fuerza: fuerzaDe(prev), motivo: prev.motivo, bitacora: prev.bitacora || null, cita: prev.cita || null }
+    cap.tiempos = relojes(e, c.r, seg[k])
     t += seg[k]
     return cap
   })
+  const deps = dependencias(e, capitulos, ix)
+  for (const cap of capitulos) cap.depende = deps.get(cap.id) || []
   const usados = new Set(cadena.flatMap(c => [c.q.id, c.r.id]))
   const laterales = e.nodos.filter(x => x.tipo === 'resultado' && !usados.has(x.id)).map(x => {
     const qs = lista(x.responde)
@@ -253,6 +259,92 @@ function armar(e, opciones = {}) {
       posicion: (opciones.alternativa || 0) + 1,
       alternativas: todas.filter(x => x !== elegida).slice(0, 3).map(x => ({ preguntas: x.cadena.map(c => c.q.id), puntaje: x.total, desglose: x.desglose })) },
     avisos: v.avisos } }
+}
+
+// ---------- Orden (0.2.0). Jake barajó capítulos y escenas y la revisión no lo notó: la medición solo miraba
+// transiciones vecinas. Aquí cada capítulo dice de qué resultado hereda su pregunta. «documentada» (arista registrada o
+// inferida, con bitácora y cita) obliga al orden; «editorial» (nadie la registró) se puede mover con aviso. Dos
+// capítulos sin camino entre ellos son independientes y se pueden intercambiar sin castigo.
+function relojes(e, r, segundos) {
+  const conf = { ...TIEMPOS, ...(e.tiempos || {}) }
+  const mira = r.estado === 'pendiente' || !r.visual || r.visual.estado === 'ninguno' ? 0
+    : Number(r.visual.observar_s ?? conf.observar_s)
+  const pausa = Number(conf.pausa_s)
+  return { voz_s: Math.max(0, segundos - mira - pausa), visual_sin_voz_s: mira, pausa_s: pausa }
+}
+
+function dependencias(e, caps, ix = indice(e)) {
+  const porPregunta = new Map(caps.filter(c => c.pregunta?.id).map(c => [c.pregunta.id, c]))
+  const deps = new Map()
+  for (const c of caps) {
+    const r = c.resultado?.id
+    if (!r || !c.pregunta?.id) continue
+    for (const a of ix.salen.get(r) || []) {
+      const hijo = porPregunta.get(a.a)
+      if (!hijo || hijo === c) continue
+      const f = fuerzaDe(a)
+      const id = hijo.id || hijo.pregunta.id
+      deps.set(id, [...(deps.get(id) || []), { capitulo: c.id || c.pregunta.id, relacion: f === 'editorial' ? 'editorial' : 'documentada',
+        fuerza: f, tipo: a.tipo, bitacora: a.bitacora || null }])
+    }
+  }
+  return deps
+}
+
+const idDe = c => c.id || c.pregunta?.id || `cap-${c.n}`
+function violaciones(e, caps, ix = indice(e)) {
+  const deps = dependencias(e, caps, ix), pos = new Map(caps.map((c, k) => [idDe(c), k]))
+  const duras = [], blandas = []
+  caps.forEach((c, k) => {
+    for (const d of deps.get(idDe(c)) || []) {
+      if (!pos.has(d.capitulo) || pos.get(d.capitulo) < k) continue
+      ;(d.relacion === 'documentada' ? duras : blandas).push(`${idDe(c)} va antes de ${d.capitulo}, de cuyo resultado hereda su pregunta (${d.relacion})`)
+    }
+  })
+  return { duras, blandas }
+}
+
+function permutaciones(arr) {
+  if (arr.length <= 1) return [arr]
+  return arr.flatMap((x, i) => permutaciones([...arr.slice(0, i), ...arr.slice(i + 1)]).map(p => [x, ...p]))
+}
+
+// Baraja los capítulos: cuántos órdenes respetan las dependencias documentadas y qué pares son independientes.
+function permutar(e, arq, tope = 8) {
+  const caps = arq.payload.capitulos, n = caps.length, ix = indice(e)
+  const idx = [...Array(n).keys()]
+  const exhaustivo = n <= tope
+  const ordenes = exhaustivo ? permutaciones(idx) : [idx, ...idx.flatMap(i => idx.filter(j => j > i).map(j => {
+    const q = [...idx]; [q[i], q[j]] = [q[j], q[i]]; return q }))]
+  const valido = q => !violaciones(e, q.map(k => caps[k]), ix).duras.length
+  const validos = ordenes.filter(valido)
+  const intercambiables = []
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+    const q = [...idx]; [q[i], q[j]] = [q[j], q[i]]
+    if (valido(q)) intercambiables.push([idDe(caps[i]), idDe(caps[j])])
+  }
+  const rechazado = ordenes.find(q => !valido(q))
+  return { capitulos: n, ordenes_probados: ordenes.length, ordenes_validos: validos.length, exhaustivo,
+    original_valido: valido(idx), intercambiables,
+    ejemplo_rechazado: rechazado ? { orden: rechazado.map(k => idDe(caps[k])), por_que: violaciones(e, rechazado.map(k => caps[k]), ix).duras[0] } : null }
+}
+
+// Quita cada capítulo y dice qué pregunta, respuesta o cierre se queda sin sustento.
+function ablacion(e, arq) {
+  const p = arq.payload, caps = p.capitulos, ix = indice(e)
+  const deps = dependencias(e, caps, ix)
+  const hijos = new Map()
+  for (const [id, ds] of deps) for (const d of ds) if (d.relacion === 'documentada') hijos.set(d.capitulo, [...(hijos.get(d.capitulo) || []), id])
+  return caps.map(c => {
+    const id = idDe(c), pierde = []
+    const cola = [...(hijos.get(id) || [])], vistos = new Set()
+    while (cola.length) { const h = cola.shift(); if (vistos.has(h)) continue; vistos.add(h); cola.push(...(hijos.get(h) || [])) }
+    for (const h of vistos) pierde.push(`${h} se queda sin la pregunta que hereda (directa o en cadena)`)
+    if (p.cierre?.responde && c.resultado?.id === p.cierre.responde) pierde.push('el cierre se queda sin la respuesta que da')
+    if (e.apertura?.pregunta && c.pregunta?.id === e.apertura.pregunta) pierde.push('nadie investiga lo que la apertura dejó abierto')
+    const blandos = [...deps].filter(([, ds]) => ds.some(d => d.capitulo === id && d.relacion === 'editorial')).map(([h]) => h)
+    return { id, pierde, puentes_editoriales: blandos, prescindible: !pierde.length }
+  })
 }
 
 // ---------- Medición: la misma para la salida de la skill y para cualquier arquitectura hecha de otra forma.
@@ -389,6 +481,9 @@ function medir(e, arq, opciones = {}) {
   const desc = caps.filter(c => ix.descartadas.has(c.pregunta?.id))
   add('A5', 'aprobaciones', 'No reintroduce una línea descartada por decisión editorial', true, desc.length, '= 0', !desc.length,
     desc.map(c => c.pregunta.id).join(', '))
+  const viol = violaciones(e, caps, ix)
+  add('O1', 'orden', 'El orden respeta las dependencias documentadas en bitácora (barajar capítulos lo rompe)', true,
+    viol.duras.length, '= 0', !viol.duras.length, [...viol.duras, ...viol.blandas.map(x => `aviso: ${x}`)].join(' | '))
   const noCrit = crit.filter(c => !c.critico && c.pasa !== null)
   const pasan = noCrit.filter(c => c.pasa).length
   const criticosOk = crit.filter(c => c.critico).every(c => c.pasa)
@@ -396,7 +491,7 @@ function medir(e, arq, opciones = {}) {
   const aprobada = e.aprobaciones?.fase1 === 'APPROVED'
   return { arquitectura: arq.artifact_id, criterios: crit, resumen: {
     no_criticos: `${pasan}/${noCrit.length}`, porcentaje: Math.round(pct * 100), criticos_ok: criticosOk,
-    por_grupo: Object.fromEntries(['conexión', 'claridad', 'ritmo', 'tiempo visual', 'aprobaciones'].map(g => {
+    por_grupo: Object.fromEntries(['conexión', 'claridad', 'ritmo', 'tiempo visual', 'orden', 'aprobaciones'].map(g => {
       const cs = crit.filter(c => c.grupo === g && c.pasa !== null); return [g, `${cs.filter(c => c.pasa).length}/${cs.length}`] })),
     veredicto: !criticosOk ? 'no pasa: falla un criterio crítico' : pct < UMBRALES.no_criticos ? 'revisar: menos del 85 % de los criterios'
       : aprobada ? 'lista para escribir el guion' : 'válida como borrador privado; no abre la Fase 2' } }
@@ -422,6 +517,24 @@ function aMarkdown(e, arq, med) {
   const ci = p.cierre
   const finCaps = p.capitulos.reduce((s, c) => s + c.segundos, p.apertura?.segundos || 0)
   L.push(`| ${mmss(finCaps)}–${mmss(finCaps + ci.segundos)} | Cierre (${ci.tipo}) | ${p.pregunta_central} | ${ci.tipo === 'condicional' ? `Si la prueba sale bien: ${ci.si_positivo} Si no: ${ci.si_negativo}` : ci.texto} *Límite:* ${ci.limite} | — | — | ${ci.rotulo || ''} |`, '')
+  L.push('## Tiempo de cada capítulo: voz, mirar y pausa', '',
+    'El tiempo para mirar es visual sin voz: el resultado en pantalla antes de explicarlo. No se rellena con más texto. Valores provisionales (`TIEMPOS` en `index.cjs` o `tiempos` en la entrada).', '',
+    '| Capítulo | Hereda su pregunta de | Voz | Mirar sin voz | Pausa | Total |', '|---|---|---|---|---|---|')
+  const tot = { voz_s: 0, visual_sin_voz_s: 0, pausa_s: 0 }
+  for (const c of p.capitulos) {
+    const t = c.tiempos || {}
+    for (const k of Object.keys(tot)) tot[k] += t[k] || 0
+    L.push(`| ${c.n} · ${c.id} | ${(c.depende || []).map(d => `${d.capitulo} (${d.relacion})`).join(', ') || '—'} | ${t.voz_s ?? '—'} s | ${t.visual_sin_voz_s ?? '—'} s | ${t.pausa_s ?? '—'} s | ${c.segundos} s |`)
+  }
+  L.push(`| Capítulos | | ${tot.voz_s} s | ${tot.visual_sin_voz_s} s | ${tot.pausa_s} s | ${tot.voz_s + tot.visual_sin_voz_s + tot.pausa_s} s |`, '')
+  const perm = permutar(e, arq), abl = ablacion(e, arq)
+  L.push('## Orden: barajar y quitar capítulos', '',
+    `Barajé los ${perm.capitulos} capítulos (${perm.exhaustivo ? 'todos los órdenes' : 'el original y cada intercambio de dos'}): ${perm.ordenes_validos} de ${perm.ordenes_probados} respetan las dependencias documentadas en bitácora${perm.original_valido ? '' : '; el orden elegido no'}.` +
+    (perm.intercambiables.length ? ` Se pueden intercambiar sin romper nada: ${perm.intercambiables.map(x => x.join(' ↔ ')).join(', ')}.` : ' Ningún par se puede intercambiar.') +
+    (perm.ejemplo_rechazado ? ` Ejemplo rechazado: ${perm.ejemplo_rechazado.orden.join(' → ')} (${perm.ejemplo_rechazado.por_que}).` : ''), '',
+    '| Si quito | Queda sin sustento | Puentes editoriales que se mueven |', '|---|---|---|')
+  for (const a of abl) L.push(`| ${a.id} | ${a.pierde.join('; ') || 'nada: se puede quitar sin que otra pregunta se caiga'} | ${a.puentes_editoriales.join(', ') || '—'} |`)
+  L.push('')
   L.push('## Qué quedó fuera y por qué', '')
   if (!p.laterales.length) L.push('Nada.')
   for (const l of p.laterales) L.push(`- **${l.id}**${l.voto ? ` (voto ${l.voto}/5)` : ''}: ${l.razon}.`)
@@ -453,7 +566,9 @@ function aEscaleta(e, arq) {
   p.capitulos.forEach(c => {
     const cid = `c${c.n}`
     const int = intencion(c)
-    L.push(`## [${int}] ${c.pregunta.texto}`, `> visual: ${(c.visuales[0] || {}).descripcion || 'pendiente'}`)
+    L.push(`## [${int}] ${c.pregunta.texto}`, `> visual: ${(c.visuales[0] || {}).descripcion || 'pendiente'}`, `> capitulo: ${c.id}`)
+    if (c.tiempos?.visual_sin_voz_s) L.push(`> observar: ${c.tiempos.visual_sin_voz_s}`)
+    if (c.tiempos?.pausa_s) L.push(`> pausa: ${c.tiempos.pausa_s}`)
     if (c.resultado.estado !== 'pendiente') { L.push(`> claims: ${cid}`); claims.push(
       `- ${cid}: ${c.resultado.texto} | fuente: ${c.resultado.fuente} | estado: ${aprobada && c.resultado.estado === 'comprobado' ? 'verificado' : 'borrador'} | limites: ${c.resultado.limite}`) }
     if (int === 'revelacion') L.push(`> frase: ${c.resultado.texto}`)
@@ -462,7 +577,16 @@ function aEscaleta(e, arq) {
   })
   L.push(`## [cierre] ${p.pregunta_central}`, '> visual: La imagen de la apertura', '> paga: p1', '',
     `(Volver a ${(p.apertura?.personas || []).join(', ') || 'la apertura'} y resolver su historia. ${p.cierre.tipo === 'condicional' ? `Si la prueba sale bien: ${p.cierre.si_positivo} Si no: ${p.cierre.si_negativo}` : p.cierre.texto} Límite: ${p.cierre.limite})`, '')
-  L.push('## Afirmaciones', ...claims, '')
+  L.push('## Mapa de capítulos', `> fuente: ${arq.artifact_id} · capitulos ${VERSION} · no lo edites a mano: vuelve a armarlo`)
+  const limpio = x => String(x ?? '').replace(/\|/g, '/')
+  for (const c of p.capitulos) {
+    const d = c.depende || [], t = c.tiempos || {}
+    const ids = rel => d.filter(x => (x.relacion === 'documentada') === rel).map(x => x.capitulo).join(', ') || '—'
+    L.push(`- ${c.id}: ${limpio(c.pregunta.texto)} | resultado: ${c.resultado.id} | estado: ${c.resultado.estado} | signo: ${c.resultado.signo}` +
+      ` | cifras: ${(c.resultado.cifras || []).map(x => limpio(x?.valor ?? x)).join('; ') || '—'} | depende: ${ids(true)} | editorial: ${ids(false)}` +
+      ` | observar: ${t.visual_sin_voz_s ?? 0} | voz: ${t.voz_s ?? c.segundos} | pausa: ${t.pausa_s ?? 0}`)
+  }
+  L.push('', '## Afirmaciones', ...claims, '')
   return L.join('\n')
 }
 
@@ -480,7 +604,8 @@ function comparar(e, arqs, opciones = {}) {
   return { tabla: L.join('\n'), mediciones: meds }
 }
 
-module.exports = { VERSION, PESOS, UMBRALES, JERGA, validarEntrada, caminos, armar, medir, verificarCitas, aMarkdown, aEscaleta, comparar, indice }
+module.exports = { VERSION, PESOS, UMBRALES, TIEMPOS, JERGA, validarEntrada, caminos, armar, medir, verificarCitas, aMarkdown, aEscaleta, comparar, indice,
+  dependencias, violaciones, permutar, ablacion }
 
 if (require.main === module) {
   const [orden, ...args] = process.argv.slice(2)
@@ -507,6 +632,10 @@ if (require.main === module) {
     } else if (orden === 'comparar' && args[2]) {
       const e = leer(args[0])
       console.log(comparar(e, args.slice(1).filter(a => a.endsWith('.json')).map(leer), { raiz }).tabla)
+    } else if (orden === 'orden' && args[1]) {
+      const e = leer(args[0]), arq = leer(args[1])
+      const r = { permutaciones: permutar(e, arq), ablacion: ablacion(e, arq), violaciones: violaciones(e, arq.payload.capitulos) }
+      console.log(JSON.stringify(r, null, 1)); process.exit(r.violaciones.duras.length ? 2 : 0)
     } else if (orden === 'citas' && args[0]) {
       console.log(JSON.stringify(verificarCitas(leer(args[0]), raiz), null, 1))
     } else if (orden === 'validar' && args[0]) {
@@ -517,6 +646,7 @@ if (require.main === module) {
         '  node capitulos/index.cjs armar ENTRADA.json [--salida DIR] [--raiz CARPETA_DEL_EPISODIO] [--alternativa N]\n' +
         '  node capitulos/index.cjs medir ENTRADA.json ARQUITECTURA.json [--raiz ...]\n' +
         '  node capitulos/index.cjs comparar ENTRADA.json A.json B.json [--raiz ...]\n' +
+        '  node capitulos/index.cjs orden ENTRADA.json ARQUITECTURA.json   (barajar y quitar capítulos)\n' +
         '  node capitulos/index.cjs citas ENTRADA.json --raiz CARPETA_DEL_EPISODIO')
     }
   } catch (err) { console.error(err.message); process.exit(1) }

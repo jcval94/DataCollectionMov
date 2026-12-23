@@ -21,6 +21,29 @@ Preguntamos: ¿Cuántas personas hay en los cuadros de Bob Ross según la tabla?
 | 08:15–10:45 | 4 · condicional | ¿Podríamos anticipar la temporada 31 usando solo las anteriores? | *Sin ejecutar.* Prueba retrospectiva propuesta en T25, sin ejecutar. *Límite:* Incluso un acierto en frecuencias deja abiertas muchas composiciones. | Si sale bien: Trece lienzos para una temporada 32, cada uno con su incertidumbre. Si no: Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto. | Recuentos predichos frente a observados de la temporada 31 (por_hacer); 5 cambios sugeridos | pendiente |
 | 10:45–12:00 | Cierre (condicional) | ¿Podemos confiar en este archivo para imaginar una temporada más? | Si la prueba sale bien: Trece lienzos para una temporada 32, cada uno con su incertidumbre. Si no: Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto. *Límite:* Incluso un acierto en frecuencias deja abiertas muchas composiciones. | — | — |  |
 
+## Tiempo de cada capítulo: voz, mirar y pausa
+
+El tiempo para mirar es visual sin voz: el resultado en pantalla antes de explicarlo. No se rellena con más texto. Valores provisionales (`TIEMPOS` en `index.cjs` o `tiempos` en la entrada).
+
+| Capítulo | Hereda su pregunta de | Voz | Mirar sin voz | Pausa | Total |
+|---|---|---|---|---|---|
+| 1 · Q-FOGATA | — | 140 s | 8 s | 2 s | 150 s |
+| 2 · Q-CREDITOS | Q-FOGATA (documentada) | 140 s | 8 s | 2 s | 150 s |
+| 3 · Q-ERAS | Q-CREDITOS (documentada) | 140 s | 8 s | 2 s | 150 s |
+| 4 · Q-T31 | Q-CREDITOS (documentada), Q-ERAS (documentada) | 148 s | 0 s | 2 s | 150 s |
+| Capítulos | | 568 s | 24 s | 8 s | 600 s |
+
+## Orden: barajar y quitar capítulos
+
+Barajé los 4 capítulos (todos los órdenes): 1 de 24 respetan las dependencias documentadas en bitácora. Ningún par se puede intercambiar. Ejemplo rechazado: Q-FOGATA → Q-CREDITOS → Q-T31 → Q-ERAS (Q-T31 va antes de Q-ERAS, de cuyo resultado hereda su pregunta (documentada)).
+
+| Si quito | Queda sin sustento | Puentes editoriales que se mueven |
+|---|---|---|
+| Q-FOGATA | Q-CREDITOS se queda sin la pregunta que hereda (directa o en cadena); Q-ERAS se queda sin la pregunta que hereda (directa o en cadena); Q-T31 se queda sin la pregunta que hereda (directa o en cadena); nadie investiga lo que la apertura dejó abierto | — |
+| Q-CREDITOS | Q-ERAS se queda sin la pregunta que hereda (directa o en cadena); Q-T31 se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-ERAS | Q-T31 se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-T31 | el cierre se queda sin la respuesta que da | — |
+
 ## Qué quedó fuera y por qué
 
 - **R-SEQ**: interés bajo registrado; otra cadena conecta mejor.
@@ -68,6 +91,7 @@ No críticos: 17/21 (81 %). Críticos: todos pasan.
 | A3 ★ | La arquitectura no se declara aprobada ni abre la Fase 2 | draft | draft o blocked | sí |  |
 | A4 ★ | Copia las aprobaciones de la entrada sin cambiarlas | iguales | iguales | sí |  |
 | A5 ★ | No reintroduce una línea descartada por decisión editorial | 0 | = 0 | sí |  |
+| O1 ★ | El orden respeta las dependencias documentadas en bitácora (barajar capítulos lo rompe) | 0 | = 0 | sí |  |
 
 ★ crítico: no se promedia.
 

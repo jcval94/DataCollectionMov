@@ -1,7 +1,7 @@
 ---
 name: capitulos
 description: Armar la arquitectura por capítulos de un video de AI Discovery Labs a partir de preguntas, resultados y bitácoras de investigación, antes de escribir el guion. Cada capítulo responde una pregunta y su resultado, aunque sea negativo, motiva la siguiente. Mide conexión, claridad, ritmo, tiempo visual y respeto a las aprobaciones.
-version: 0.1.0
+version: 0.2.0
 ---
 
 # P05a · Arquitectura narrativa por capítulos (experimental)
@@ -34,6 +34,7 @@ Un JSON por episodio, escrito por quien lee las bitácoras. Ejemplos completos e
 | `aristas[]` | De un resultado a la pregunta que motivó: `tipo` `por_eso` o `pero`, `motivo`, `fuerza`, `bitacora`, `cita` | Ver abajo |
 | `decisiones_editoriales[]` | Votos (`voto`), descartes (`descarte`) e interés bajo (`interes_bajo`) que ya tomó JC, con su fuente | No se reabren |
 | `apertura` | Nodo de contexto, `pregunta` que deja abierta y `mismo_problema` | La escena es del mismo problema del video |
+| `tiempos` (opcional) | `observar_s` (visual sin voz para mirar cada resultado) y `pausa_s` por capítulo | Por defecto 8 s y 2 s (`TIEMPOS`); un resultado puede fijar `visual.observar_s` |
 
 **Fuerza de una arista.** `registrada`: la bitácora dice explícitamente que ese resultado llevó a esa pregunta (cita literal). `inferida`: la bitácora muestra la relación pero no la declara como motivo (cita literal que la sostiene). `editorial`: nadie la registró; es una idea de quien arma. Las dos primeras exigen bitácora y cita; `node capitulos/index.cjs citas` comprueba que cada cita aparezca en su archivo. Un resultado pendiente no motiva nada todavía: lo que sigue se escribe en sus `ramas.si_positivo` y `ramas.si_negativo`.
 
@@ -45,7 +46,8 @@ Un JSON por episodio, escrito por quien lee las bitácoras. Ejemplos completos e
 4. **Marca lo que JC ya decidió**: votos, descartes e interés bajo, con su fuente. La skill no reintroduce un descarte y lo explica en «qué quedó fuera».
 5. **Arma y mide:** `node capitulos/index.cjs armar ENTRADA --raiz CARPETA_DEL_EPISODIO --salida DIR`. La regla de elección está a la vista en `PESOS` (aristas registradas valen 3, inferidas 1.5, editoriales 0; votos, giros, cierre, apertura y notas E2 suman; interés bajo, provisionales y densidad fuera de rango restan). Revisa también las alternativas que imprime, con `--alternativa N`.
 6. **Lleva la decisión a JC** cuando la cadena con mejor conexión y la que respeta sus votos no coinciden. La skill no decide por él: muestra las dos con su medición.
-7. **Entrega la escaleta** (`escaleta.md`) a la skill `guion`. Ya trae pregunta, tesis, promesa, una escena por capítulo con su intención, las promesas por pagar, las afirmaciones en borrador y el cierre que vuelve a la apertura. Lo que falta (locución, gancho, `> cta:`) es trabajo del guion.
+7. **Baraja y quita capítulos:** `node capitulos/index.cjs orden ENTRADA ARQUITECTURA`. Dice cuántos órdenes respetan las dependencias documentadas, qué pares de capítulos son independientes (se pueden intercambiar sin castigo), y qué pregunta, respuesta o cierre se queda sin sustento si quitas cada capítulo. Un capítulo «prescindible» no sostiene nada: es candidato a recortarse o a volverse lateral, y esa decisión es de JC.
+8. **Entrega la escaleta** (`escaleta.md`) a la skill `guion`. Ya trae pregunta, tesis, promesa, una escena por capítulo con su intención y `> capitulo:`, el tiempo para mirar cada resultado (`> observar:`), las promesas por pagar, las afirmaciones en borrador, el cierre que vuelve a la apertura y el **«## Mapa de capítulos»** con sus dependencias. Para un episodio de datos, la skill `guion` no deja pasar un guion sin ese mapa, y `guion.py mapa guion.md --mapa arquitectura.json` es el control después de redactar. Lo que falta (locución, gancho, `> cta:`) es trabajo del guion.
 
 **Detenerse** si `validar` devuelve errores, si una cita no aparece en su bitácora, si falla cualquier criterio crítico o si hace falta un resultado que no está ejecutado y no tiene sus dos ramas. No ejecutar análisis nuevos para «completar» una cadena: eso es una reapertura y sigue `RESEARCH_REOPEN_POLICY.md`.
 
@@ -53,10 +55,10 @@ Un JSON por episodio, escrito por quien lee las bitácoras. Ejemplos completos e
 
 | Archivo | Para quién | Contenido |
 |---|---|---|
-| `arquitectura.json` | Agentes y skill `guion` | Sobre `capitulos-0.1` (schema_version, artifact_type, artifact_id, episode_id, revision, owner, status draft/blocked, synthetic, payload) |
+| `arquitectura.json` | Agentes y skill `guion` | Sobre `capitulos-0.1` (schema_version, artifact_type, artifact_id, episode_id, revision, owner, status draft/blocked, synthetic, payload). Desde 0.2.0 cada capítulo trae `id` (el de su pregunta, no cambia al reordenar), `depende` (capítulo, `documentada` o `editorial`, fuerza, tipo, bitácora) y `tiempos` (`voz_s`, `visual_sin_voz_s`, `pausa_s`, que suman `segundos`) |
 | `ARQUITECTURA.md` | JC | La cadena en un párrafo, tabla de capítulos con tiempos, transiciones y visuales, lo que quedó fuera y por qué, cómo se eligió y la medición |
 | `medicion.json` | Revisión | Cada criterio con valor, umbral, si pasa y detalle |
-| `escaleta.md` | Skill `guion` | Formato `guion.md`; todas las afirmaciones quedan en `borrador` salvo que la Fase 1 esté aprobada |
+| `escaleta.md` | Skill `guion` | Formato `guion.md` con «## Mapa de capítulos»; todas las afirmaciones quedan en `borrador` salvo que la Fase 1 esté aprobada |
 
 ## Criterios medibles
 
@@ -90,6 +92,9 @@ Los mismos criterios se aplican a cualquier arquitectura, la haya hecho esta ski
 | A3 ★ | Aprobaciones | La arquitectura no se declara aprobada ni abre la Fase 2 | draft o blocked |
 | A4 ★ | Aprobaciones | Las aprobaciones de la salida son idénticas a las de la entrada | iguales |
 | A5 ★ | Aprobaciones | No reintroduce una línea descartada por decisión editorial | 0 |
+| O1 ★ | Orden | Ningún capítulo va antes del resultado del que hereda su pregunta según la bitácora (dependencia documentada). Un puente editorial que se mueve solo avisa | 0 |
+
+**Dependencias (0.2.0).** Un capítulo depende de otro si una arista sale del resultado del otro y llega a su pregunta, sean vecinos o no. Registrada o inferida = `documentada` (obliga al orden). Editorial = nadie la registró (se puede mover, con aviso). Dos capítulos sin camino entre ellos son independientes. Antes de 0.2.0 la medición solo miraba transiciones vecinas y promediaba: en Ross, poner la prueba de la temporada 31 antes que todo sacaba el mismo 80 % que el orden elegido.
 
 Veredicto: todos los críticos y al menos 85 % de los no críticos (como en `SKILL_STANDARD.md`). Con la Fase 1 sin aprobar, el mejor veredicto posible es «válida como borrador privado; no abre la Fase 2». Los umbrales de ritmo y tiempo visual son provisionales: salen de la receta (gancho de 30–60 s, siete actos, 12 min con margen) y de la revisión de retención, no de audiencia medida. Ajustarlos exige versionar la skill y volver a medir los ejemplos.
 
@@ -107,6 +112,8 @@ node discovery_labs/shared/methodology/capitulos/test.cjs
 cd discovery_labs/shared/methodology
 node capitulos/index.cjs armar capitulos/ejemplos/ross/entrada.json --raiz ../../episodes/bob-ross --salida /tmp/ross
 node capitulos/index.cjs comparar capitulos/ejemplos/ross/entrada.json capitulos/ejemplos/ross/actual_r02.json capitulos/ejemplos/ross/salida/arquitectura.json --raiz ../../episodes/bob-ross
+node capitulos/index.cjs orden capitulos/ejemplos/ross/entrada.json capitulos/ejemplos/ross/salida/arquitectura.json
+python ../../../.claude/skills/guion/scripts/guion.py mapa capitulos/ejemplos/ross/salida/escaleta.md --mapa capitulos/ejemplos/ross/salida/arquitectura.json
 ```
 
 - `ejemplos/sintetico/`: ciudad inventada con un nulo, un descarte, un bloqueado y un provisional; base de las pruebas negativas.
@@ -114,7 +121,7 @@ node capitulos/index.cjs comparar capitulos/ejemplos/ross/entrada.json capitulos
 - `ejemplos/mano-caliente/`: tema ajeno (la mano caliente del básquetbol) con publicaciones como bitácoras, un cálculo propio reproducible (`sesgo_rachas.py`) y una línea base de siete actos escrita antes de programar la skill.
 - Resultados y límites de la comparación: [COMPARACION.md](COMPARACION.md). Registro por intento: [registro_ejecucion.json](registro_ejecucion.json).
 
-**Lo que estas pruebas no demuestran:** que un espectador entienda o se quede más (eso es E3 y audiencia), que los pesos de elección sean los mejores, ni que las aristas inferidas sean las que JC habría trazado. La medición la escribí yo y también la arquitectura que mide; hace falta un revisor distinto. Los criterios son reglas de forma y trazabilidad, no de calidad creativa.
+**Lo que estas pruebas no demuestran:** que un espectador entienda o se quede más (eso es E3 y audiencia), que los pesos de elección sean los mejores, ni que las aristas inferidas sean las que JC habría trazado. Que un orden respete las dependencias no dice que el puente se entienda al oírlo; los segundos para mirar un resultado son supuestos, no medidos. La medición la escribí yo y también la arquitectura que mide; hace falta un revisor distinto. Los criterios son reglas de forma y trazabilidad, no de calidad creativa.
 
 ## Pendiente para promoverla
 

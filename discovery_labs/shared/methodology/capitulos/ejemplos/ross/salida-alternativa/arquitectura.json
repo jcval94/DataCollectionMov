@@ -6,7 +6,7 @@
  "revision": 1,
  "owner": "capitulos-skill",
  "synthetic": false,
- "skill_version": "0.1.0",
+ "skill_version": "0.2.0",
  "status": "draft",
  "payload": {
   "pregunta_central": "¿Podemos confiar en este archivo para imaginar una temporada más?",
@@ -41,6 +41,7 @@
   },
   "capitulos": [
    {
+    "id": "Q-BR14",
     "n": 1,
     "pregunta": {
      "id": "Q-BR14",
@@ -66,9 +67,16 @@
       "ref": null
      }
     ],
-    "cambios_visuales_sugeridos": 4
+    "cambios_visuales_sugeridos": 4,
+    "tiempos": {
+     "voz_s": 100,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": []
    },
    {
+    "id": "Q-BR07",
     "n": 2,
     "pregunta": {
      "id": "Q-BR07",
@@ -106,9 +114,24 @@
      "motivo": "Sin señal de memoria entre episodios, el trabajo pasó a buscar qué motivos van juntos.",
      "bitacora": "REFOCUS",
      "cita": "Profundizar y generalizar más allá de cabañas–invierno."
-    }
+    },
+    "tiempos": {
+     "voz_s": 140,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-BR14",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "pero",
+      "bitacora": "REFOCUS"
+     }
+    ]
    },
    {
+    "id": "Q-CREDITOS",
     "n": 3,
     "pregunta": {
      "id": "Q-CREDITOS",
@@ -141,9 +164,24 @@
      "motivo": "Al revisar los tres casos de lago y río apareció la pregunta de quién pintó uno de ellos.",
      "bitacora": "PRIORITY",
      "cita": "Hallazgo adversarial nuevo: ¿quién pintó Mountain Lake Falls?"
-    }
+    },
+    "tiempos": {
+     "voz_s": 125,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-BR07",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "por_eso",
+      "bitacora": "PRIORITY"
+     }
+    ]
    },
    {
+    "id": "Q-ERAS",
     "n": 4,
     "pregunta": {
      "id": "Q-ERAS",
@@ -189,9 +227,24 @@
      "motivo": "Con un cuadro mal acreditado había que comprobar si el cambio por eras seguía en pie sin él.",
      "bitacora": "PRIORITY",
      "cita": "Script y JSON también demuestran que BR-03 permanece: en la última era 37/136 nubes y Jaccard .698."
-    }
+    },
+    "tiempos": {
+     "voz_s": 120,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-CREDITOS",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "por_eso",
+      "bitacora": "PRIORITY"
+     }
+    ]
    },
    {
+    "id": "Q-T31",
     "n": 5,
     "pregunta": {
      "id": "Q-T31",
@@ -236,7 +289,28 @@
      "motivo": "Si el repertorio cambia por era, repetir la última temporada y usar el promedio histórico dan predicciones distintas: justo las dos referencias de la prueba.",
      "bitacora": "R02",
      "cita": "Contrastar recuentos de motivos con repetir la última temporada y con el promedio histórico."
-    }
+    },
+    "tiempos": {
+     "voz_s": 88,
+     "visual_sin_voz_s": 0,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-CREDITOS",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "por_eso",
+      "bitacora": "R02"
+     },
+     {
+      "capitulo": "Q-ERAS",
+      "relacion": "documentada",
+      "fuerza": "inferida",
+      "tipo": "por_eso",
+      "bitacora": "R02"
+     }
+    ]
    }
   ],
   "cierre": {

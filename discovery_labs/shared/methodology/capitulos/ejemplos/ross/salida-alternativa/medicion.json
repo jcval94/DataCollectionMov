@@ -245,6 +245,16 @@
    "umbral": "= 0",
    "pasa": true,
    "detalle": ""
+  },
+  {
+   "id": "O1",
+   "grupo": "orden",
+   "nombre": "El orden respeta las dependencias documentadas en bitácora (barajar capítulos lo rompe)",
+   "critico": true,
+   "valor": 0,
+   "umbral": "= 0",
+   "pasa": true,
+   "detalle": ""
   }
  ],
  "resumen": {
@@ -256,6 +266,7 @@
    "claridad": "4/4",
    "ritmo": "6/6",
    "tiempo visual": "2/4",
+   "orden": "1/1",
    "aprobaciones": "5/5"
   },
   "veredicto": "válida como borrador privado; no abre la Fase 2"
