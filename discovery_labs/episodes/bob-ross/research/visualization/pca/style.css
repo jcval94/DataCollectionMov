@@ -3,3 +3,6 @@
 @media(max-width:760px){.grid,.facts{grid-template-columns:1fr}header{padding-top:28px!important}#selectors,label{width:100%}}
 
 .badge{display:inline-block;max-width:100%;overflow-wrap:anywhere}#angle{width:100%;max-width:440px}#journey-inspector{overflow-wrap:anywhere;margin-bottom:12px}
+
+.wrap,.sectionhead>*,#selectors label,.grid>*,details{min-width:0;max-width:100%}
+.wrap{overflow-wrap:anywhere}#selectors select{width:100%;min-width:0}.tablewrap{max-width:100%}.plot{min-width:0}#journey-cases button{white-space:normal}
