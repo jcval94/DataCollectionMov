@@ -1,0 +1,911 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "cde111a70882de79d141e91f4d753c3a74115a0b",
+  "scientific_approval": "PENDING",
+  "t19": "BLOCKED",
+  "media_acquired": false,
+  "source_access_date": "2026-12-23",
+  "claims": [
+    {
+      "id": "J32-01",
+      "topic": "Alaska",
+      "wording": "Ross sirvió veinte años en la Fuerza Aérea estadounidense; durante un destino en Alaska tomó clases de pintura y retrató paisajes de ese entorno.",
+      "refs": [
+        "VA",
+        "BRI"
+      ],
+      "scope": "Servicio total y biografía, no toda su obra.",
+      "counterexample_or_limit": "Veinte años no son veinte años en Alaska; VA retiró una foto mal identificada.",
+      "certainty": "DOCUMENTED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Cronología textual, mapa genérico creado por el equipo.",
+      "exclude": "No usar foto militar no autenticada ni atribuir cada montaña a Denali.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-02",
+      "topic": "Técnica",
+      "wording": "Popularizó el óleo húmedo sobre húmedo, aprendido de William Alexander; aplicaba pintura sobre capas aún húmedas.",
+      "refs": [
+        "BRI",
+        "BRI-STORY",
+        "FRIEND"
+      ],
+      "scope": "Método de pintura; no inventor ni fecha exacta de aprendizaje.",
+      "counterexample_or_limit": "Ambas páginas BRI sitúan aprendizaje de Alexander después de su vuelta a Florida. No atribuirlo al destino en Alaska ni fechar el aprendizaje con exactitud.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Demostración original de JC, sin imitar una obra.",
+      "exclude": "Inventó alla prima; aprendió exactamente en Alaska; siempre terminó cada lienzo en 30 min.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-03",
+      "topic": "Peapod",
+      "wording": "Ross contaba que cuidaba una ardilla llamada Peapod, que liberó y seguía regresando; defendía devolver los animales silvestres a su medio.",
+      "refs": [
+        "PEAPOD",
+        "PEAPOD-JR"
+      ],
+      "scope": "Relato en programa, no conducta verificada fuera de cámara.",
+      "counterexample_or_limit": "Junior era otra ardilla; no confundir ni afirmar especie o fecha exacta de liberación.",
+      "certainty": "DOCUMENTED",
+      "decision": "REVIEW_EDITORIAL",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Texto breve con icono genérico de ardilla.",
+      "exclude": "Mascota enjaulada de por vida; Peapod y Junior eran la misma.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-04",
+      "topic": "Lenguaje",
+      "wording": "En Autumn Fantasy añade compañía a un árbol y describe cómo difuminar reflejos; es un ejemplo de su forma de enseñar.",
+      "refs": [
+        "FRIEND",
+        "ACCIDENT",
+        "R02"
+      ],
+      "scope": "Paráfrasis en español, no cita textual ni resultado estadístico.",
+      "counterexample_or_limit": "No hay corpus comparativo validado; una frase característica no demuestra autoría.",
+      "certainty": "DOCUMENTED",
+      "decision": "REVIEW_EDITORIAL",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "JC explica un gesto propio; rótulo paráfrasis.",
+      "exclude": "Una frase basta para reconocer a Bob, o una voz por texto.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-05",
+      "topic": "Fogata",
+      "wording": "En 403 fichas, una tiene PERSON=1: Campfire S03E10 (también FIRE=1). APT describe un vaquero junto al fuego.",
+      "refs": [
+        "CSV",
+        "T27",
+        "T23",
+        "APT",
+        "CAMP-YT",
+        "DATA-LICENSE"
+      ],
+      "scope": "Fichas, 1/403 total y 1/381 sin GUEST marcado; descripción oficial.",
+      "counterexample_or_limit": "No identifica al vaquero ni prueba quién encendió el fuego; minuto no verificado.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Mosaico textual de IDs con una casilla iluminada.",
+      "exclude": "Única persona pintada en toda la obra; encendió él el fuego.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-06",
+      "topic": "Caminantes",
+      "wording": "Morning Walk S17E11 registra PERSON=0, pero un reportaje de 2019 describe dos personas caminando.",
+      "refs": [
+        "CSV",
+        "T23",
+        "T27",
+        "WRAL",
+        "WALK-YT"
+      ],
+      "scope": "Contraste de etiqueta con relato periodístico, no inspección visual.",
+      "counterexample_or_limit": "Descripción oficial no cuantifica personas; falta verificar versión y minuto. No afirmar ausencia visual ni error confirmado del anotador.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Dos fichas PERSON 1/0 más texto «reportaje describe dos».",
+      "exclude": "Vimos y recodificamos los dos caminantes; tasa de error total.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-07",
+      "topic": "Autoría",
+      "wording": "De 403 fichas, 381 tienen GUEST=0 y 22 GUEST=1. S29E06 Mountain Lake Falls tiene GUEST=0 y STEVE_ROSS=0, pero APT atribuye la lección a Steve Ross.",
+      "refs": [
+        "CSV",
+        "APT",
+        "APPLE",
+        "CREDIT"
+      ],
+      "scope": "Crédito documental contradice clasificación binaria; sensibilidad 380 existente.",
+      "counterexample_or_limit": "No sabemos si es la única discrepancia; ausencia de flag no acredita autoría individual.",
+      "certainty": "DOCUMENTED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Tabla ID/flag/crédito; texto 381 sin marca.",
+      "exclude": "381 obras verificadas de Bob; reparar CSV o recalcular aquí.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-08",
+      "topic": "Versiones",
+      "wording": "Smithsonian cataloga tres versiones de On a Clear Day, estudio, on-air S14E08 y libro.",
+      "refs": [
+        "SMITH-STUDY",
+        "SMITH-TV",
+        "SMITH-BOOK"
+      ],
+      "scope": "Tres registros museísticos distintos, no tres imágenes de libre uso.",
+      "counterexample_or_limit": "No implica que cada episodio tenga tres obras conservadas; fechas de emisión, creación y propiedad son distintas.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_EDITORIAL",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Esquema de tres rectángulos con IDs del museo.",
+      "exclude": "El museo posee la mayoría, está todo expuesto o se puede descargar/libremente usar.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-09",
+      "topic": "Subasta",
+      "wording": "Según BR24, Mountain Splendor se remató el 5 dic en Múnich por 320 mil EUR antes de comisiones, alrededor de 413 mil EUR en total. El índice del lote identifica segunda toma.",
+      "refs": [
+        "KETTERER",
+        "BR24"
+      ],
+      "scope": "Uno solo, lote 250 de S7E8, no Mt. McKinley; precio total distinto del martillo.",
+      "counterexample_or_limit": "Ficha primaria no abrió; el precio está corroborado por el reportaje in situ, motivo del reinicio no revalidado. No prueba efecto IA ni propiedad intelectual.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_EDITORIAL",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Fecha, título y cifra en tarjeta tipográfica.",
+      "exclude": "AI depreció pinturas; segunda toma porque faltó tiempo como hecho sin revalidación; compra equivale a licencia.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-10",
+      "topic": "PCA mapa",
+      "wording": "En el mapa de 12 familias estandarizadas de 381 fichas sin marca de invitado, PC1 explica 20.91% de la varianza; Winter Moon y Crimson Tide son extremos de esa representación.",
+      "refs": [
+        "PCA-MAP",
+        "CSV",
+        "T23"
+      ],
+      "scope": "Resultado geométrico provisional; pesos de mar y árboles opuestos.",
+      "counterexample_or_limit": "Otras escalas cambian eje dominante; unidades son fichas, no semejanza o estilos artísticos.",
+      "certainty": "REPO_RESULT_NOT_APPROVED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Gráfico de puntos ya calculado o ejes esquemáticos debidamente rotulados.",
+      "exclude": "PC1 explica 21% de cada cuadro o prueba dos estilos universales.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-11",
+      "topic": "PCA utilidad",
+      "wording": "En otro ensayo, PCA estandarizado de rango 3 redujo el error de reconstrucción de fichas posteriores 28.2% frente a subespacios aleatorios comparables.",
+      "refs": [
+        "PCA-OOS",
+        "T26-DOC"
+      ],
+      "scope": "20 orígenes S11–30; error normalizado, control geométrico, no precisión de predicción.",
+      "counterexample_or_limit": "No recupera colores ni pinceladas; no mezclar 20.91% de varianza de otro mapa.",
+      "certainty": "REPO_RESULT_NOT_APPROVED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Barras propias de error PCA .537 / azar .749.",
+      "exclude": "28% mejor pintor o reconstrucción visual exacta.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-12",
+      "topic": "Orden",
+      "wording": "En 225 fichas centrales de los bloques retenidos, modelo Ridge acierta 50.24% de pares de temporadas de emisión; azar 50%, objetivo 60%.",
+      "refs": [
+        "T28",
+        "T28-DOC"
+      ],
+      "scope": "Pares internos de temporadas distintas; 381 sin GUEST como universo.",
+      "counterexample_or_limit": "Intervalo 42.85–60.46%, sólo tres bloques; no mide creación; no generalizar a todos los modelos.",
+      "certainty": "REPO_RESULT_NOT_APPROVED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Dos fichas y tabla 50.24 vs 50.",
+      "exclude": "IA no puede ordenar ningún cuadro; vida de Ross inferida de fechas de pintura.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-13",
+      "topic": "Red profunda",
+      "wording": "Reservar fuera de ruta principal el 51.40% del PR #89 hasta revisión A33.",
+      "refs": [
+        "PR89",
+        "T28-DOC"
+      ],
+      "scope": "Extensión exploratoria en PR separado; no es resultado integrado al corte.",
+      "counterexample_or_limit": "CI pendiente y responsable distinto; 51.40% es reporte de PR, no nuevo cálculo J32.",
+      "certainty": "PENDING",
+      "decision": "HOLD",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Usar únicamente T28 ya integrado si se aprueba ciencia.",
+      "exclude": "Promoción de #89 o aprobación por mejora marginal.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-14",
+      "topic": "Rareza",
+      "wording": "En 378 fichas sin GUEST y sin todas las marcas en cero, Night Light S03E08 lidera árbol de coocurrencia y Jaccard a cinco vecinos; Rowboat on the Beach S24E10 lidera frecuencia independiente.",
+      "refs": [
+        "CSV",
+        "APT",
+        "T30",
+        "T30-DOC"
+      ],
+      "scope": "26 motivos reducidos; LIGHTHOUSE=1 en una sola ficha del dataset total.",
+      "counterexample_or_limit": "Cambiar 64 etiquetas cambia vencedores; todos 403 cambia Jaccard a Pot 'O Posies; no promoción de árbol ni Jaccard.",
+      "certainty": "REPO_RESULT_NOT_APPROVED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Tabla de tres métodos y títulos, sin imágenes.",
+      "exclude": "Cuadro más original, más Bob o menos Bob universal.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-15",
+      "topic": "Pronóstico",
+      "wording": "En el ensayo T25 el error medio absoluto de recuentos de 29 motivos cae 12.9% frente a repetir la temporada anterior y 5.9% frente al histórico; no alcanza 10% exigido frente a ambos. Tampoco T26 cumple sus puertas.",
+      "refs": [
+        "T25",
+        "T26-DOC"
+      ],
+      "scope": "Backtest S11–30, S31 retenida retrospectiva; temporada son 13 fichas.",
+      "counterexample_or_limit": "Combinado 0.710 frente a estacional 0.687; no vender como predicción fiable.",
+      "certainty": "REPO_RESULT_NOT_APPROVED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Barras de errores con rivales y objetivo.",
+      "exclude": "Predijo con precisión una temporada 32 real.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-16",
+      "topic": "Tarjetas",
+      "wording": "Las 13 tarjetas T25 son referencias históricas seleccionadas: aurora, faro y cactus son ejemplos, no predicción ni originales nuevos.",
+      "refs": [
+        "CARDS",
+        "CSV",
+        "S93",
+        "S93-LOG"
+      ],
+      "scope": "Selección T25 distinta de 13 prompts editoriales #93.",
+      "counterexample_or_limit": "#93 redondea aurora y cactus a cero; faro no es cuota propia. No presentar esas tres como imágenes de #93.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_EDITORIAL",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Tres tarjetas textuales rotuladas T25, separadas de #93.",
+      "exclude": "Combinar tarjetas históricas y prompts como mismo producto.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-17",
+      "topic": "Temporada imaginada #93",
+      "wording": "El montaje #93 reparte 62 apariciones de 21 motivos en 13 propuestas editoriales para cumplir las 29 cuotas redondeadas de T26.",
+      "refs": [
+        "T26-SCENARIO",
+        "S93",
+        "S93-LOG"
+      ],
+      "scope": "Cuotas por construcción; no imágenes producidas ni validación externa.",
+      "counterexample_or_limit": "Distancia .765, consecutiva .783 y 3–6 motivos; 07,10,11 coinciden con perfiles históricos; redondeo omite motivos raros.",
+      "certainty": "REPO_RESULT_NOT_APPROVED",
+      "decision": "REVIEW_EDITORIAL",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Tabla de cuotas y títulos, sin material generado.",
+      "exclude": "29/29 de precisión, trece pinturas perdidas, predicción acertada.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-18",
+      "topic": "2024",
+      "wording": "En 2024 Nicholas Hankins presentó una continuación: siete diseños previamente preparados por Ross, pintados de nuevo por Hankins, y seis composiciones de Hankins según entrevista AP.",
+      "refs": [
+        "AP-KQED",
+        "PBS-101",
+        "PBS-102",
+        "PBS-103",
+        "PBS-104",
+        "PBS-105",
+        "PBS-106",
+        "PBS-107",
+        "T31"
+      ],
+      "scope": "Atribución documental a nivel serie y prólogos 101–107; no imágenes u originales comparados.",
+      "counterexample_or_limit": "No prueba orden original, fechas exactas de creación, propiedad o licencia; las emisiones modernas no son footage de Ross.",
+      "certainty": "DOCUMENTED",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Línea de tiempo textual y siete títulos con crédito doble.",
+      "exclude": "Trece originales de Ross emitidos en 2024.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-19",
+      "topic": "Hankins individual",
+      "wording": "Además de Independence Day (113), en Galaxy Grandeur (109) Hankins recuerda una pintura que realizó años antes y eligió repetir. Los otros cuatro restantes se mantienen como complemento inferido.",
+      "refs": [
+        "PBS-108",
+        "PBS-109",
+        "PBS-110",
+        "PBS-111",
+        "PBS-112",
+        "PBS-113",
+        "AP-KQED",
+        "T31"
+      ],
+      "scope": "J32 propone 7 directas Ross / 2 testimonios individuales Hankins / 4 por complemento; T31 conserva 7/1/5.",
+      "counterexample_or_limit": "109 documenta versión previa propia, no certificado legal de titularidad. Búsquedas parciales no descartan otras atribuciones explícitas.",
+      "certainty": "DOCUMENTED_WITH_LIMIT",
+      "decision": "REVIEW_SCIENCE",
+      "visual_permission": "PENDING_RIGHTS",
+      "alternative_without_artwork": "Dos títulos y tipo de evidencia, sin imágenes.",
+      "exclude": "Modificar inventario congelado sin revisión; asegurar el autor de todas las versiones físicas.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-20",
+      "topic": "Contraste externo",
+      "wording": "Las 203 anotaciones originales previstas de 7 × 29 siguen vacías; no hay puntuación de acierto del contrafactual.",
+      "refs": [
+        "T31",
+        "T31-TEMPLATE",
+        "T25",
+        "T26-DOC"
+      ],
+      "scope": "Inventario estructural, no inspección de pintura.",
+      "counterexample_or_limit": "T31 distingue original y recreación; no inferir motivo por título ni calcular acierto por posición.",
+      "certainty": "DOCUMENTED",
+      "decision": "HOLD",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Mostrar la plantilla como pendiente, no rellenarla.",
+      "exclude": "Predicción validada por PBS; 7 de 13 acertaron.",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "J32-21",
+      "topic": "Frase / gesto",
+      "wording": "Dejar la pregunta sobre reconocer a Ross por una frase como posibilidad futura, sin presentar un resultado.",
+      "refs": [
+        "R02",
+        "VOTES",
+        "GATE"
+      ],
+      "scope": "Diseño R02 pregunta 10, voto 4.6/5; no corpus comparativo adjudicado.",
+      "counterexample_or_limit": "Ni audio ni texto prueban identificación exclusiva; prueba perceptiva de montaña también pendiente.",
+      "certainty": "PENDING",
+      "decision": "HOLD",
+      "visual_permission": "NO_THIRD_PARTY_ART_REQUIRED",
+      "alternative_without_artwork": "Omitir o formular sólo como pregunta explícitamente abierta.",
+      "exclude": "Reconocemos su voz por texto o tenemos accuracy; montañas detectadas en segundo exacto.",
+      "consulted": "2026-12-23"
+    }
+  ],
+  "sources": [
+    {
+      "id": "VA",
+      "url": "https://news.va.gov/29031/air-force-veteran-bob-ross/",
+      "kind": "INSTITUTIONAL",
+      "locator": "2016-07-14, cuerpo y fe de erratas",
+      "observation": "20 años servicio total; Eielson, clase Anchorage USO, paisajes Alaska. VA retiró imagen incorrectamente identificada como Bob en uniforme.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "BRI",
+      "url": "https://www.bobross.com/about-bob-ross/",
+      "kind": "PARTY_PRIMARY",
+      "locator": "Biografía, Alaska y wet-on-wet",
+      "observation": "Relato empresarial: influencia natural de Alaska, aprendizaje de William Alexander, pintura húmeda sobre húmeda; 1982–1994 difiere de Smithsonian.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "BRI-STORY",
+      "url": "https://www.bobross.com/the-bob-ross-story/",
+      "kind": "PARTY_PRIMARY",
+      "locator": "Párrafo tras salida de Air Force; alla prima",
+      "observation": "Ambas páginas de BRI sitúan descubrimiento de la técnica de Alexander después del regreso a Florida; relato de empresa, antiguo método, no invención Ross.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PEAPOD",
+      "url": "https://www.pbs.org/video/evergreen-valley-mm1vdw/",
+      "kind": "FIRST_PERSON",
+      "locator": "Transcripción Evergreen Valley, sección Peapod, líneas 775–816",
+      "observation": "Ross habla de Peapod ya liberado y que regresa a comer; desaconseja hacer mascotas a animales silvestres.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PEAPOD-JR",
+      "url": "https://www.pbs.org/video/babbling-brook-sYJqG6/",
+      "kind": "FIRST_PERSON",
+      "locator": "Transcripción Babbling Brook, sección Peapod Junior",
+      "observation": "Explica que llama Junior a otro porque Peapod vivía en su bolsillo.",
+      "access": "INDEXED_TEXT",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "FRIEND",
+      "url": "https://www.pbs.org/video/autumn-fantasy-ErSxgA/",
+      "kind": "FIRST_PERSON",
+      "locator": "Transcripción, sección fan brush y árbol, líneas 466–523",
+      "observation": "Da compañía a un árbol y explica reflejos con tirón vertical y pasada horizontal.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "ACCIDENT",
+      "url": "https://www.pbs.org/video/autumn-palette-errWgQ/",
+      "kind": "FIRST_PERSON",
+      "locator": "Transcripción, buscar happy accident, línea 611",
+      "observation": "Expresión encontrada; glosario R02 es paráfrasis no cita literal.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "APT",
+      "url": "https://cdn.aptonline.org/Sites/APTWW/LIVE/Joy_of_Painting_with_Bob_Ross_The/The_Joy_of_Painting_with_Bob_Ross_-_Episode_Descriptions_-_Seasons_2_-_31_20241209100000.pdf",
+      "kind": "DISTRIBUTOR_PRIMARY",
+      "locator": "Entradas 308 Night Light, 310 Campfire, 2906 Mountain Lake Falls",
+      "observation": "Faro y oleaje en 308; vaquero junto al fuego en 310; Steve Ross como invitado en 2906.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "WRAL",
+      "url": "https://www.wral.com/archive/18506890/",
+      "kind": "SECONDARY_REPORT",
+      "locator": "Apartado sobre personas en cuadros, líneas 53–57",
+      "observation": "Reportaje NYT sindicado 2019 describe dos caminantes en S17E11 y figura con sombrero en S03E10; no cotejamos lienzos.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "CAMP-YT",
+      "url": "https://www.youtube.com/watch?v=L5bXkI0-pEg",
+      "kind": "DISTRIBUTOR_PRIMARY",
+      "locator": "Vídeo referenciado en T23",
+      "observation": "Apertura no accesible; APT 310 sustituye descripción, no minuto.",
+      "access": "INACCESSIBLE",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "WALK-YT",
+      "url": "https://www.youtube.com/watch?v=pSvgNkQdR2Y",
+      "kind": "DISTRIBUTOR_PRIMARY",
+      "locator": "Vídeo S17E11, descripción indexada",
+      "observation": "Apertura no accesible; descripción indexada invita a caminar, no cuenta figuras.",
+      "access": "INDEXED_ONLY_OPEN_FAILED",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "APPLE",
+      "url": "https://tv.apple.com/us/episode/mountain-lake-falls/umc.cmc.loveq0ir87sysdu2gs6qt5gf?showId=umc.cmc.6r09qysnkfamx9w6jpuotamkt",
+      "kind": "DISTRIBUTOR_SECONDARY",
+      "locator": "Ficha S29E6",
+      "observation": "Crédito a Steve coincide con APT.",
+      "access": "INDEXED_TEXT",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "SMITH-STUDY",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1934706",
+      "kind": "INSTITUTIONAL",
+      "locator": "Ficha de estudio, 2019.0078.04",
+      "observation": "Estudio para S14E08; no es versión emitida.",
+      "access": "INDEXED_TEXT",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "SMITH-TV",
+      "url": "https://www.americanhistory.si.edu/collections/object/nmah_1934709",
+      "kind": "INSTITUTIONAL",
+      "locator": "Ficha on-air, 2019.0078.05",
+      "observation": "Versión realizada en S14E08; programa 1983–1994.",
+      "access": "INDEXED_TEXT",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "SMITH-BOOK",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1934712",
+      "kind": "INSTITUTIONAL",
+      "locator": "Ficha book, 2019.0078.06",
+      "observation": "Versión para libro, distinta de estudio y televisión.",
+      "access": "INDEXED_TEXT",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "KETTERER",
+      "url": "https://www.kettererkunst.de/kunst/kd/details.php?anummer=611&ebene=2&ext=&obnr=126000846",
+      "kind": "AUCTION_PRIMARY",
+      "locator": "Lote 250, anverso/reverso y procedencia",
+      "observation": "Índice confirma Take 2, 17 julio 1986, VII #8; página directa no accesible, motivo de segunda toma no revalidado.",
+      "access": "INDEXED_ONLY_OPEN_FAILED",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "BR24",
+      "url": "https://www.br.de/nachrichten/kultur/413-000-euro-niederbayer-ersteigert-bob-ross-gemaelde,VcwyNV7",
+      "kind": "SECONDARY_REPORT",
+      "locator": "Reportaje de subasta actualizado 6 dic, precio",
+      "observation": "Reportaje in situ, apartado 413.000 Euro für ein Bergidyll, línea 111: martillo 320 mil EUR y total redondeado 413 mil EUR; no evidencia de mercado general.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "AP-KQED",
+      "url": "https://www.kqed.org/arts/13957624/bob-ross-joy-of-painting-nicholas-hankins-new-series-pbs-streaming",
+      "kind": "INTERVIEW_REPORT",
+      "locator": "10 mayo 2024, párrafos 94–101",
+      "observation": "AP entrevista a Joan Kowalski y Hankins; siete pinturas preparadas por Ross y seis propias de Hankins, recreadas en cámara en 2024.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-101",
+      "url": "https://www.pbs.org/video/misty-mountain-morning-aE7o4B/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 163–184",
+      "observation": "Hankins identifica el diseño actual entre los preparados para la serie 32 y refiere un original fuera de cuadro.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-102",
+      "url": "https://www.pbs.org/video/storms-arrival-vMDcqc/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 163–166",
+      "observation": "Atribuye la puesta de sol a Ross para serie 32.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-103",
+      "url": "https://www.pbs.org/video/moonlit-serenade-A4I3Qv/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 164–167",
+      "observation": "Presenta otro paisaje dejado por Ross para serie 32.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-104",
+      "url": "https://www.pbs.org/video/trappers-retreat-E2EleJ/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 164–167",
+      "observation": "Atribuye el paisaje nocturno a Ross para serie 32.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-105",
+      "url": "https://www.pbs.org/video/september-song-tcKDxH/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 168–173",
+      "observation": "Atribuye el cuadro a Ross para serie 32.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-106",
+      "url": "https://www.pbs.org/video/midnight-breaker-LC52jS/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 163–166",
+      "observation": "Atribuye la marina a Ross para serie 32.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-107",
+      "url": "https://www.pbs.org/video/woodland-peace-vUqZIv/",
+      "kind": "FIRST_PERSON",
+      "locator": "Apertura 164–168",
+      "observation": "Atribuye el paisaje a Ross para serie 32.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-108",
+      "url": "https://www.pbs.org/video/alpine-meadow-xAfZFH/",
+      "kind": "FIRST_PERSON",
+      "locator": "Ficha y búsqueda en transcripción I painted / original painting / painting that I / my students",
+      "observation": "No localicé declaración individual inequívoca en estas búsquedas; complemento de 7/6.",
+      "access": "TEXT_PARTIAL",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-109",
+      "url": "https://www.pbs.org/video/galaxy-grandeur-uixEtP/",
+      "kind": "FIRST_PERSON",
+      "locator": "Transcripción 254–269, después del reflejo",
+      "observation": "Hankins dice que pintó ese paisaje ocho o diez años antes, que fue popular en clases y lo seleccionó para repetirlo; atribución narrativa individual distinta de sólo diseño inferido.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-110",
+      "url": "https://www.pbs.org/video/silver-falls-59BeEF/",
+      "kind": "FIRST_PERSON",
+      "locator": "Ficha y búsqueda en transcripción I painted / original painting / painting that I / my students",
+      "observation": "Sin atribución individual inequívoca localizada en estas búsquedas.",
+      "access": "TEXT_PARTIAL",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-111",
+      "url": "https://www.pbs.org/video/lakeside-sunset-0kvJNg/",
+      "kind": "FIRST_PERSON",
+      "locator": "Ficha y búsqueda en transcripción I painted / original painting / painting that I / my students",
+      "observation": "Sin atribución individual inequívoca localizada en estas búsquedas.",
+      "access": "TEXT_PARTIAL",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-112",
+      "url": "https://www.pbs.org/video/pacific-coastline-Ayb6Uy/",
+      "kind": "FIRST_PERSON",
+      "locator": "Ficha y búsqueda en transcripción I painted / original painting / painting that I / my students",
+      "observation": "Sin atribución individual inequívoca localizada en estas búsquedas.",
+      "access": "TEXT_PARTIAL",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "PBS-113",
+      "url": "https://www.pbs.org/video/independence-day-nQDdxU/",
+      "kind": "FIRST_PERSON",
+      "locator": "Transcripción 276–283 y 319–330",
+      "observation": "Hankins relata que pintó versión original el 4 julio 1995 y vuelve a pintarla para el cierre.",
+      "access": "TEXT_READ",
+      "consulted": "2026-12-23"
+    },
+    {
+      "id": "CSV",
+      "path": "data/elements-by-episode.csv",
+      "kind": "REPO_PRIMARY",
+      "locator": "Columnas EPISODE,TITLE,GUEST,PERSON,PORTRAIT,STEVE_ROSS,LIGHTHOUSE,FIRE",
+      "observation": "Catálogo fijo, no censo visual.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf"
+    },
+    {
+      "id": "DATA-LICENSE",
+      "path": "data/manifest.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "Procedencia y licencia",
+      "observation": "Licencia tabular no cubre cuadros.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "417dfff5d07ffef8615cdd4ad1712e7ecf17ecc2bfbdae6ef9d142d617378a7a"
+    },
+    {
+      "id": "T23",
+      "path": "research/t23/manifest.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "records, votes, permissions",
+      "observation": "Fotos/minutos no comprobados; diseño y permisos congelados.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "842e9dfc90be20194b3a3948eef9d3187727f4608afcc73d70ff62e504ab7e80"
+    },
+    {
+      "id": "T27",
+      "path": "research/t27/results/answer.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "n_program, n_guest_zero, person_count, morning_walk_person",
+      "observation": "Respuesta exacta del catálogo.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "e3f71a7059a8561d4b1c18bc5e8f20ba5ff466cba9a6337ee7ab8ebd894c24d5"
+    },
+    {
+      "id": "CREDIT",
+      "path": "research/PRIORITY_CLOSURE_2026-12-05.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "Hallazgo adversarial Mountain Lake Falls",
+      "observation": "Sensibilidad existente; no cambiar población retrospectivamente.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "5de0bc33803a0365d8b233073802822c3a5ae6091e4e5c8c5a8d5ca3d4a23de4"
+    },
+    {
+      "id": "R02",
+      "path": "storytelling/ronda02.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "votos, escenas 05–11, lenguaje",
+      "observation": "No afirma clasificación de frases ni percepción temporal.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "29257f93067904e67578c84923b29dcb555766ad0560d9fffe673b46399cc2d6"
+    },
+    {
+      "id": "VOTES",
+      "path": "storytelling/votos_r02.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "votos 05–11",
+      "observation": "Interés JC preservado, no aprobación científica.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "7eab37da14851d8f0bef0fc961705eb702298a101b6f6ad10a6b8e2933b1ad34"
+    },
+    {
+      "id": "PCA-MAP",
+      "path": "storytelling/APRENDIZAJE_09_MAPA_ROSS.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "PC1 estandarizado 12 familias y extremos",
+      "observation": "20.91%, 381 fichas; resultado depende de escala.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "af03053ae29d588cce9f180b56ea10c2f0c9ac0899a87d18f859d951672c14e2"
+    },
+    {
+      "id": "PCA-OOS",
+      "path": "research/t26/results/pca_oos.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "records, aggregate: standardized=true, rank=3",
+      "observation": "Reconstrucción 3D estandarizada fuera de muestra frente a 100 subespacios aleatorios por origen; no varianza explicada.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "1e722f2a2118157a0db6981f9178c708b812bc9db0ff0c19a7660e205379c87a"
+    },
+    {
+      "id": "T28",
+      "path": "research/t28/results/report.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "host, folds y resultado conjunto",
+      "observation": "Orden de emisiones, no creación; modelo no alcanza regla conjunta.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "15a7134c6d6924610137ee9f8f1a0bd12a2e6ac4001c29fc9bd8b37b6d73e1aa"
+    },
+    {
+      "id": "T28-DOC",
+      "path": "research/t28/README.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "La prueba, control adicional",
+      "observation": "225 fichas centrales, 50.24%, meta 60%; control media 5.527 vs 5.515 temporadas.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "24597b23301ed166cf38818eb7b08e3cde2a574a78e8a857631e96d4d4cb0a9e"
+    },
+    {
+      "id": "T30",
+      "path": "research/t30/results/report.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "variants.clean_reduced",
+      "observation": "378 fichas sin GUEST ni todas-en-cero; ranking dependiente de método.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "dc2166e3fd30c824a920e581898739adf02d117b34534a7ce33ac53cda0e7994"
+    },
+    {
+      "id": "T30-DOC",
+      "path": "research/t30/README.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "Resultado, robustez",
+      "observation": "Otros vencedores al cambiar representaciones; gate no superado.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "99ef5ac35184e5ad2aeff829703d3d27851e1822cb9ad86c34a88c30ee19ce4e"
+    },
+    {
+      "id": "T25",
+      "path": "research/t25/results/temporal_summary.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "results.all",
+      "observation": "Comparación retrospectiva 29 motivos, mejora 12.875% y 5.943%, regla false.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "5c8eba9a24a671588a14a2a1b1930058ad05af1c6dd7ef5aa117fd698eaffaf2"
+    },
+    {
+      "id": "T26-DOC",
+      "path": "research/t26/README.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "Tabla Resultados congelados",
+      "observation": "Combinado 0.709795 vs 0.687450 estacional; pierde gate.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "cd9a6b25a62cb654904ae95ed04d93c16e387eb8de213064fa8ebbaac95f6582"
+    },
+    {
+      "id": "T26-SCENARIO",
+      "path": "research/t26/results/scenario32.json",
+      "kind": "REPO_PRIMARY",
+      "locator": "Metas, perfil ilustrativo",
+      "observation": "Escenario no validado; base de cuotas #93.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "e84303b69961fa4bb3a78e25c923e0bc9e53913339d1eaa67db6e15e8a53869b"
+    },
+    {
+      "id": "CARDS",
+      "path": "research/t25/figures/curatorial_cards.csv",
+      "kind": "REPO_PRIMARY",
+      "locator": "cards 1, 2, 7",
+      "observation": "Trece referencias históricas, aurora/faro/cactus presentes.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "055e335bfe82785b1ca5a14f683a800cd05d28e73bee190cd0f03d743241482d"
+    },
+    {
+      "id": "S93",
+      "path": "research/season32/Temporada_32_Bob_Ross.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "Tabla motivos y 13 prompts",
+      "observation": "Trece nuevos paisajes editoriales; cuotas aurora/cactus/persona/barca/fuego/luna cero; faro no dimensión separada.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "9220542a2a8285bbeff89fbb7578d95d5e9ddcedc273c0271ca6979113c34708"
+    },
+    {
+      "id": "S93-LOG",
+      "path": "research/season32/BITACORA.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "Tabla comparativa e historial",
+      "observation": "29/29 cuotas por construcción, 62 apariciones, 21 motivos; repetición etiquetas en 07/10/11.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "39e6c7fee9e77c1537a12a39e61a7cba6aeb257189200b97fa3e9c4843f3130f"
+    },
+    {
+      "id": "T31",
+      "path": "research/t31/sources.csv",
+      "kind": "REPO_PRIMARY",
+      "locator": "101–113, underlying_design_attribution",
+      "observation": "Corte original 7/1/5, anotación y medios no autorizados; J32 no modifica.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "a59f73ad25f35e0e36d43da2c099533e62cbf9bdba761c642dfad1536a27f32e"
+    },
+    {
+      "id": "T31-TEMPLATE",
+      "path": "research/t31/annotation_template.csv",
+      "kind": "REPO_PRIMARY",
+      "locator": "203 celdas",
+      "observation": "Vacías; no evaluación externa.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "6c8c665cdc30ec4c2a6ec8efd27e86c262bcc4fbd3343e8fc64c48298cefc62f"
+    },
+    {
+      "id": "GATE",
+      "path": "research/CURRENT_STATUS.md",
+      "kind": "REPO_PRIMARY",
+      "locator": "Fase 1 no aprobada y límites",
+      "observation": "HF02 pendiente HF03/04 no iniciadas; T19 bloqueada.",
+      "access": "PINNED_LOCAL",
+      "consulted": "2026-12-23",
+      "sha256": "56035a90b04a52bfbe48da7521dc337e90476e9026dae36c73f6029c4a9c44a1"
+    },
+    {
+      "id": "PR89",
+      "url": "https://github.com/jcval94/DataCollectionMov/pull/89",
+      "kind": "REPO_PR",
+      "locator": "PR abierto a corte consultado; tablero issue #65",
+      "observation": "51.40% reportado por Astra, fuera de ruta principal hasta validación/integración; A33 a cargo de Astra.",
+      "access": "CONNECTOR_READ",
+      "consulted": "2026-12-23"
+    }
+  ]
+}
