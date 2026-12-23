@@ -71,6 +71,10 @@ description: "Diseñar, crear y auditar gráficas científicas durante las inves
 - Inspector cuando aporte evidencia: mostrar ID estable, valores exactos, población/filtro, fuente, comparación y limitación; hover, foco de teclado y tap equivalentes. Un filtro actualiza marcas, denominador, baseline, totales y texto o se declara fijo. Mostrar explícitamente vacío/sin datos y restablecimiento. Ofrecer tabla/CSV de los datos mostrados y alternativa SVG/PNG si la interacción no está disponible.
 - Lectura por capas: figura principal de un vistazo, explicación en lenguaje natural, metodología y coeficientes en detalle. En la guía seleccionada para ~45 minutos priorizar 3–5 hallazgos defendibles y una progresión de preguntas; sin cuota inventada de descubrimientos.
 
+### Continuidad de los reportes
+
+En cada informe interactivo guardar comentarios y calificaciones por usuario y gráfico con identificadores estables, historial, confirmación del servidor y exportación. Verificar recarga y actualización sin perder notas. Si falta persistencia, advertir antes de escribir. Dejar estáticas las barras sencillas. Animar únicamente cuando el cambio explica tiempo, mecanismo o una comparación identificable.
+
 ## 6. Evidencia y QA (obligatorio para cada figura publicada)
 
 - Usar el `chart_id` y `question_id` existentes o asignar IDs estables; enlazar dato derivado, código, evidencia, commit/hash, población, n, denominador, unidad, baseline, incertidumbre, derechos y texto alternativo. En checkpoints completar `charts[]` y los campos de QA del [schema oficial](../../templates/HUMAN_FEEDBACK_CHECKPOINT_SCHEMA.json); no crear un segundo schema.
