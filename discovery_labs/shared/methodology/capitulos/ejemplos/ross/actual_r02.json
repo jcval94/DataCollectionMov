@@ -1,0 +1,35 @@
+{
+ "schema_version": "capitulos-0.1",
+ "artifact_type": "chapter_architecture",
+ "artifact_id": "bob-ross:actual-r02",
+ "episode_id": "bob-ross",
+ "revision": 1,
+ "owner": "linea-base",
+ "status": "draft",
+ "synthetic": false,
+ "metodo": "Método actual: montaje propuesto de 12 minutos (storytelling/APRENDIZAJE_03_MONTAJE_R02.md), armado con los votos de interés de la segunda ronda. Aquí solo se traduce su tabla de ocho bloques a la forma que mide la skill; tiempos, orden y funciones son los del documento.",
+ "payload": {
+  "pregunta_central": "¿Podemos confiar en este archivo para imaginar una temporada más?",
+  "promesa": "Mostrar qué ve y qué no ve la tabla de 403 episodios antes de usarla para imaginar trece cuadros, sin prometer que acierta.",
+  "uso": "Propuesta editorial; no es un guion.",
+  "aprobaciones": {
+   "fase1": "PENDING",
+   "referencia": "research/CURRENT_STATUS.md (corte 22 dic 2026): Fase 1 no aprobada; HF-02 pendiente; HF-03 y HF-04 sin iniciar",
+   "hf02": "PENDING",
+   "hf04": "NOT_STARTED",
+   "registro": "research/execution_registry.json: approval PENDING, audiovisual BLOCKED, O2_future_activation BLOCKED_PENDING_HF02",
+   "audiovisual": "BLOCKED"
+  },
+  "apertura": {"nodo": "CTX-FOGATA", "texto": "00:00–00:45 · El vaquero. Apostamos si volveremos a encontrar a alguien.", "segundos": 45},
+  "capitulos": [
+   {"n": 1, "funcion": "00:45–02:00 · búsqueda del espectador", "pregunta": {"texto": "Ross le da compañía a un árbol: ¿ves señales de vida?"}, "resultado": null, "segundos": 75, "visuales": []},
+   {"n": 2, "funcion": "02:00–03:15 · aparecen los caminantes", "pregunta": {"id": "Q-FOGATA"}, "resultado": {"id": "R-FOGATA"}, "segundos": 75, "visuales": ["Las dos fichas"]},
+   {"n": 3, "funcion": "03:15–04:15 · trece marcos imaginarios", "pregunta": {"texto": "Después del último episodio quedan trece marcos: ¿qué pondrías en el primero?"}, "resultado": null, "segundos": 60, "visuales": []},
+   {"n": 4, "funcion": "04:15–06:45 · espacio multidimensional y PCA didáctico", "pregunta": {"id": "Q-PCA"}, "resultado": {"id": "R-PCA"}, "segundos": 150, "visuales": ["Nube que gira", "Ejemplo didáctico"]},
+   {"n": 5, "funcion": "06:45–09:30 · anticipar la temporada 31", "pregunta": {"id": "Q-T31"}, "resultado": {"id": "R-T31"}, "segundos": 165, "visuales": ["Recuentos frente a dos referencias"]},
+   {"n": 6, "funcion": "09:30–11:15 · trece lugares", "pregunta": {"texto": "¿Qué trece lugares tendría una temporada imaginada?"}, "resultado": null, "segundos": 105, "visuales": ["Tres decisiones", "El conjunto"]}
+  ],
+  "cierre": {"texto": "11:15–12:00 · Regresamos al fuego. Si pudieras entrar en ese cuadro, ¿a quién sentarías a tu lado?", "responde": null, "segundos": 45},
+  "laterales": []
+ }
+}

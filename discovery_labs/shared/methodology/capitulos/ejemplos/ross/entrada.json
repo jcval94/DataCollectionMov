@@ -1,0 +1,545 @@
+{
+ "schema_version": "capitulos-entrada-0.1",
+ "episode_id": "bob-ross",
+ "revision": 1,
+ "synthetic": false,
+ "titulo": "Bob Ross: lo que la tabla ve y lo que no",
+ "nota": "Vista de trabajo armada el 23 dic 2026 desde main (51837a9) para probar la skill. Copia textos, cifras y estados de las bitácoras enlazadas; no agrega resultados ni cambia notas E2, estados o aprobaciones. Las rutas son relativas a discovery_labs/episodes/bob-ross/.",
+ "pregunta_central": "¿Podemos confiar en este archivo para imaginar una temporada más?",
+ "promesa": "Mostrar qué ve y qué no ve la tabla de 403 episodios antes de usarla para imaginar trece cuadros, sin prometer que acierta.",
+ "duracion_objetivo_s": 720,
+ "aprobaciones": {
+  "fase1": "PENDING",
+  "referencia": "research/CURRENT_STATUS.md (corte 22 dic 2026): Fase 1 no aprobada; HF-02 pendiente; HF-03 y HF-04 sin iniciar",
+  "hf02": "PENDING",
+  "hf04": "NOT_STARTED",
+  "registro": "research/execution_registry.json: approval PENDING, audiovisual BLOCKED, O2_future_activation BLOCKED_PENDING_HF02",
+  "audiovisual": "BLOCKED"
+ },
+ "bitacoras": [
+  {
+   "id": "REFOCUS",
+   "fecha": "2026-11-25",
+   "ruta": "research/REFOCUS_2026-11-25.md",
+   "descripcion": "Reenfoque tras el feedback de JC: cerrar repetición consecutiva, generalizar asociaciones."
+  },
+  {
+   "id": "QCA",
+   "fecha": "2026-12-03",
+   "ruta": "research/QUESTION_CLOSURE_AUDIT.md",
+   "descripcion": "Auditoría de las 18 preguntas y qué falta en cada una."
+  },
+  {
+   "id": "PRIORITY",
+   "fecha": "2026-12-05",
+   "ruta": "research/PRIORITY_CLOSURE_2026-12-05.md",
+   "descripcion": "Cierre de prioridades, hallazgo adversarial de autoría y sensibilidades."
+  },
+  {
+   "id": "E2",
+   "fecha": "2026-12-10",
+   "ruta": "storytelling/research_candidates_v2.json",
+   "descripcion": "Cartera E2: 34 tarjetas con nota intrínseca, antes de trama."
+  },
+  {
+   "id": "STATUS",
+   "fecha": "2026-12-17",
+   "ruta": "research/CURRENT_STATUS.md",
+   "descripcion": "Propuesta del lago (descartada) y estado actual."
+  },
+  {
+   "id": "AGUA",
+   "fecha": "2026-12-17",
+   "ruta": "research/REVISION_VISUAL_AGUA.md",
+   "descripcion": "Revisión visual del agua y la pista de las cascadas."
+  },
+  {
+   "id": "R02",
+   "fecha": "2026-12",
+   "ruta": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md",
+   "descripcion": "Montaje propuesto de 12 minutos con los votos de la segunda ronda."
+  },
+  {
+   "id": "ALCANCE",
+   "fecha": "2026-12",
+   "ruta": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+   "descripcion": "Alcance de la fogata, los retratos y las pruebas para T25."
+  }
+ ],
+ "decisiones_editoriales": [
+  {
+   "id": "D-VOTO-FOGATA",
+   "tipo": "voto",
+   "objeto": "Q-FOGATA",
+   "valor": 5,
+   "fuente": "storytelling/votos_r02.json"
+  },
+  {
+   "id": "D-VOTO-T32",
+   "tipo": "voto",
+   "objeto": "Q-T31",
+   "valor": 4.8,
+   "fuente": "storytelling/votos_r02.json"
+  },
+  {
+   "id": "D-VOTO-PCA",
+   "tipo": "voto",
+   "objeto": "Q-PCA",
+   "valor": 4.5,
+   "fuente": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md"
+  },
+  {
+   "id": "D-REPETICION",
+   "tipo": "interes_bajo",
+   "objeto": "Q-BR14",
+   "valor": null,
+   "fuente": "research/REFOCUS_2026-11-25.md: JC considera poco atractiva la pregunta sobre repeticiones consecutivas"
+  },
+  {
+   "id": "D-LAGO",
+   "tipo": "descarte",
+   "objeto": [
+    "Q-AGUA",
+    "Q-DESCRIBIR"
+   ],
+   "valor": null,
+   "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md: No retomamos el relato descartado del lago; video-plan/T23.md: ni reabrir la tesis descartada del lago"
+  }
+ ],
+ "nodos": [
+  {
+   "id": "CTX-FOGATA",
+   "tipo": "contexto",
+   "texto": "Un vaquero descansa junto a una fogata en Campfire (temporada 3). Años después, en Morning Walk (temporada 17), dos personas caminan entre los árboles; Annette Kowalski recuerda las dos escenas en la entrevista de FiveThirtyEight de 2014.",
+   "personas": [
+    "Bob Ross",
+    "Annette Kowalski"
+   ],
+   "decision": "Quien llenó la tabla tuvo que decidir, cuadro por cuadro, si había una persona: marcó al vaquero y no a los caminantes.",
+   "estado": "comprobado",
+   "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+   "tarjeta_e2": null,
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Fotogramas de las dos escenas: minuto y permiso pendientes (T23)"
+   }
+  },
+  {
+   "id": "Q-FOGATA",
+   "tipo": "pregunta",
+   "texto": "¿Cuántas personas hay en los cuadros de Bob Ross según la tabla?",
+   "fuente": "storytelling/APRENDIZAJE_02_PREGUNTAS_R02.md#06"
+  },
+  {
+   "id": "R-FOGATA",
+   "tipo": "resultado",
+   "responde": "Q-FOGATA",
+   "texto": "La tabla marca persona en 1 de 403 fichas, Campfire; Morning Walk tiene 0 aunque dos fuentes describen a dos caminantes.",
+   "cifras": [
+    {
+     "valor": 1,
+     "de": 403,
+     "unidad": "fichas con PERSON=1"
+    }
+   ],
+   "signo": "negativo",
+   "estado": "comprobado",
+   "tarjeta_e2": null,
+   "limite": "Una etiqueta no es un censo: falta el minuto exacto y el permiso de cada reproducción.",
+   "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+   "bitacora": "ALCANCE",
+   "visual": {
+    "estado": "existe",
+    "ref": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+    "descripcion": "Tabla con las fichas de Campfire y Morning Walk"
+   }
+  },
+  {
+   "id": "Q-CREDITOS",
+   "tipo": "pregunta",
+   "texto": "¿Sabe la tabla quién pintó cada cuadro?",
+   "fuente": "research/PRIORITY_CLOSURE_2026-12-05.md"
+  },
+  {
+   "id": "R-STE",
+   "tipo": "resultado",
+   "responde": "Q-CREDITOS",
+   "texto": "La guía de la televisión pública atribuye Mountain Lake Falls a Steve Ross; la tabla lo cuenta como episodio sin invitado.",
+   "signo": "negativo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "STE",
+    "nota": 84,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 2,
+     "A": 0,
+     "B": 2
+    }
+   },
+   "limite": "Corrige un episodio; no es una auditoría de toda la autoría.",
+   "fuente": "research/PRIORITY_CLOSURE_2026-12-05.md",
+   "bitacora": "PRIORITY",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/PRIORITY_CLOSURE_2026-12-05.md",
+    "descripcion": "Las dos fuentes lado a lado: crédito APT y fila del CSV"
+   }
+  },
+  {
+   "id": "Q-ERAS",
+   "tipo": "pregunta",
+   "texto": "¿Pintaba lo mismo en las primeras temporadas que en las últimas?",
+   "fuente": "entry_pack/questions_master.json#BR-03"
+  },
+  {
+   "id": "R-REE",
+   "tipo": "resultado",
+   "responde": "Q-ERAS",
+   "texto": "Las nubes bajan de 64 de 119 episodios (53.8 %) en las temporadas 1 a 10 a 38 de 137 (27.7 %) en las 21 a 31, y sin Mountain Lake Falls quedan 37 de 136.",
+   "cifras": [
+    {
+     "valor": 64,
+     "de": 119
+    },
+    {
+     "valor": 38,
+     "de": 137
+    },
+    {
+     "valor": 37,
+     "de": 136
+    }
+   ],
+   "signo": "positivo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "REE",
+    "nota": 85,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 1,
+     "A": 2,
+     "B": 1
+    }
+   },
+   "limite": "Describe el catálogo por era; no prueba una evolución artística ni un quiebre.",
+   "fuente": "research/experiments/br03/README.md",
+   "bitacora": "PRIORITY",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Barras de nubes por era; la visual de este corte requiere comprobación (E2)"
+   }
+  },
+  {
+   "id": "Q-T31",
+   "tipo": "pregunta",
+   "texto": "¿Podríamos anticipar la temporada 31 usando solo las anteriores?",
+   "fuente": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md"
+  },
+  {
+   "id": "R-T31",
+   "tipo": "resultado",
+   "responde": "Q-T31",
+   "texto": "Prueba retrospectiva propuesta en T25, sin ejecutar.",
+   "signo": "pendiente",
+   "estado": "pendiente",
+   "tarjeta_e2": null,
+   "limite": "Incluso un acierto en frecuencias deja abiertas muchas composiciones.",
+   "fuente": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md",
+   "bitacora": "R02",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Recuentos predichos frente a observados de la temporada 31"
+   },
+   "ramas": {
+    "si_positivo": {
+     "lleva_a": "Trece lienzos para una temporada 32, cada uno con su incertidumbre.",
+     "motivo": "La meta del episodio según los votos de la segunda ronda.",
+     "bitacora": "R02"
+    },
+    "si_negativo": {
+     "lleva_a": "Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto.",
+     "motivo": "Si falla, hacer visible el límite y ofrecer una selección curatorial.",
+     "bitacora": "R02"
+    }
+   }
+  },
+  {
+   "id": "Q-BR14",
+   "tipo": "pregunta",
+   "texto": "¿Evitaba Bob Ross repetir lo que pintó en el episodio anterior?",
+   "fuente": "entry_pack/questions_master.json#BR-14"
+  },
+  {
+   "id": "R-SEQ",
+   "tipo": "resultado",
+   "responde": "Q-BR14",
+   "texto": "En 12 combinaciones de prueba y población, ninguna de las cuatro repeticiones mostró evidencia ajustada de que las evitara.",
+   "signo": "nulo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "SEQ",
+    "nota": 77,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 1,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "limite": "No prueba ausencia de memoria ni resuelve el orden de grabación.",
+   "fuente": "research/QUESTION_CLOSURE_AUDIT.md",
+   "bitacora": "QCA",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Traducir qué se probó y qué sería memoria"
+   }
+  },
+  {
+   "id": "Q-BR07",
+   "tipo": "pregunta",
+   "texto": "¿Qué combinaciones de paisajes sorprenden más de lo que sugieren las frecuencias?",
+   "fuente": "entry_pack/questions_master.json#BR-07"
+  },
+  {
+   "id": "R-LAGO",
+   "tipo": "resultado",
+   "responde": "Q-BR07",
+   "texto": "Lago y río aparecen juntos en 3 episodios cuando se esperaban 37.53, y los tres llevan cascada.",
+   "cifras": [
+    {
+     "valor": 3,
+     "frente_a": 37.53
+    }
+   ],
+   "signo": "positivo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "LAG",
+    "nota": 95,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 2,
+     "A": 2,
+     "B": 1
+    }
+   },
+   "limite": "Posible frontera de anotación, no imposibilidad ni regla de composición.",
+   "fuente": "research/experiments/br07/README.md",
+   "bitacora": "PRIORITY",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/experiments/br07/README.md",
+    "descripcion": "Dos barras: observado y esperado"
+   }
+  },
+  {
+   "id": "Q-AGUA",
+   "tipo": "pregunta",
+   "texto": "¿Dónde termina el lago y empieza el río?",
+   "fuente": "research/REVISION_VISUAL_AGUA.md"
+  },
+  {
+   "id": "R-WAT",
+   "tipo": "resultado",
+   "responde": "Q-AGUA",
+   "texto": "Dos catálogos nombran de forma distinta el agua del mismo cuadro.",
+   "signo": "negativo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "WAT",
+    "nota": 84,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 2,
+     "A": 0,
+     "B": 2
+    }
+   },
+   "limite": "Ejemplo de un episodio, no la frecuencia del desacuerdo.",
+   "fuente": "research/REVISION_VISUAL_AGUA.md",
+   "bitacora": "AGUA",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/REVISION_VISUAL_AGUA.md",
+    "descripcion": "Fichas lado a lado"
+   }
+  },
+  {
+   "id": "Q-DESCRIBIR",
+   "tipo": "pregunta",
+   "texto": "¿Cuánto de la repetición de Bob Ross viene de cómo describimos sus cuadros?",
+   "fuente": "research/CURRENT_STATUS.md#propuesta-del-lago"
+  },
+  {
+   "id": "R-HER",
+   "tipo": "resultado",
+   "responde": "Q-DESCRIBIR",
+   "texto": "Con 48 etiquetas, 186 de 381 episodios tienen un vecino a una diferencia; con 12 familias, 380 de 381.",
+   "cifras": [
+    {
+     "valor": 186,
+     "de": 381
+    },
+    {
+     "valor": 380,
+     "de": 381
+    }
+   ],
+   "signo": "positivo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "HER",
+    "nota": 95,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 2,
+     "A": 2,
+     "B": 1
+    }
+   },
+   "limite": "Vecindad numérica no es parecido visual.",
+   "fuente": "research/experiments/br17/README.md",
+   "bitacora": "PRIORITY",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/experiments/br17/README.md",
+    "descripcion": "Comparativo de cobertura por vocabulario"
+   }
+  },
+  {
+   "id": "Q-PCA",
+   "tipo": "pregunta",
+   "texto": "¿Qué hay al otro extremo del universo de Bob Ross?",
+   "fuente": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md"
+  },
+  {
+   "id": "R-PCA",
+   "tipo": "resultado",
+   "responde": "Q-PCA",
+   "texto": "La primera dirección separa costa de bosque, montaña y nieve y resume el 20.9 % de la variación de 12 familias.",
+   "cifras": [
+    {
+     "valor": 20.9,
+     "unidad": "% de varianza, PC1 de familias estandarizadas"
+    }
+   ],
+   "signo": "positivo",
+   "estado": "provisional",
+   "tarjeta_e2": {
+    "id": "PCA",
+    "nota": 67,
+    "criterios": {
+     "E": 1,
+     "N": 2,
+     "V": 1,
+     "A": 1,
+     "B": 2
+    }
+   },
+   "limite": "Las direcciones salen de la codificación, no son estilos; faltan 43 artefactos originales.",
+   "fuente": "research/visualization/pca/audit/README.md",
+   "bitacora": "PRIORITY",
+   "visual": {
+    "estado": "existe",
+    "ref": "storytelling/direcciones.svg",
+    "descripcion": "Direcciones del espacio de familias (ilustrativo)"
+   }
+  }
+ ],
+ "aristas": [
+  {
+   "de": "R-FOGATA",
+   "a": "Q-CREDITOS",
+   "tipo": "pero",
+   "fuerza": "inferida",
+   "motivo": "Si la tabla no ve a dos caminantes, tampoco es una auditoría de autores: la revisión de personas desemboca en la excepción de autoría.",
+   "bitacora": "ALCANCE",
+   "cita": "No son un censo de seres humanos ni una auditoría completa de autores; S29E06 ya es una excepción de autoría documentada."
+  },
+  {
+   "de": "R-STE",
+   "a": "Q-ERAS",
+   "tipo": "por_eso",
+   "fuerza": "registrada",
+   "motivo": "Con un cuadro mal acreditado había que comprobar si el cambio por eras seguía en pie sin él.",
+   "bitacora": "PRIORITY",
+   "cita": "Script y JSON también demuestran que BR-03 permanece: en la última era 37/136 nubes y Jaccard .698."
+  },
+  {
+   "de": "R-STE",
+   "a": "Q-T31",
+   "tipo": "por_eso",
+   "fuerza": "registrada",
+   "motivo": "Antes de la prueba temporal hay que separar créditos de invitados.",
+   "bitacora": "R02",
+   "cita": "Revisar si cambia el etiquetado y separar créditos de invitados."
+  },
+  {
+   "de": "R-REE",
+   "a": "Q-T31",
+   "tipo": "por_eso",
+   "fuerza": "inferida",
+   "motivo": "Si el repertorio cambia por era, repetir la última temporada y usar el promedio histórico dan predicciones distintas: justo las dos referencias de la prueba.",
+   "bitacora": "R02",
+   "cita": "Contrastar recuentos de motivos con repetir la última temporada y con el promedio histórico."
+  },
+  {
+   "de": "R-SEQ",
+   "a": "Q-BR07",
+   "tipo": "pero",
+   "fuerza": "registrada",
+   "motivo": "Sin señal de memoria entre episodios, el trabajo pasó a buscar qué motivos van juntos.",
+   "bitacora": "REFOCUS",
+   "cita": "Profundizar y generalizar más allá de cabañas–invierno."
+  },
+  {
+   "de": "R-LAGO",
+   "a": "Q-CREDITOS",
+   "tipo": "por_eso",
+   "fuerza": "registrada",
+   "motivo": "Al revisar los tres casos de lago y río apareció la pregunta de quién pintó uno de ellos.",
+   "bitacora": "PRIORITY",
+   "cita": "Hallazgo adversarial nuevo: ¿quién pintó Mountain Lake Falls?"
+  },
+  {
+   "de": "R-LAGO",
+   "a": "Q-AGUA",
+   "tipo": "por_eso",
+   "fuerza": "registrada",
+   "motivo": "Antes de leer el déficit como regla había que auditar qué significan lago y río.",
+   "bitacora": "QCA",
+   "cita": "Auditar primero el significado de lago/río y los casos"
+  },
+  {
+   "de": "R-WAT",
+   "a": "Q-DESCRIBIR",
+   "tipo": "por_eso",
+   "fuerza": "registrada",
+   "motivo": "Si el mismo cuadro recibe nombres distintos, la repetición medida depende del vocabulario.",
+   "bitacora": "STATUS",
+   "cita": "¿Cuánto de la aparente repetición de Bob Ross viene de cómo describimos sus cuadros?"
+  },
+  {
+   "de": "R-PCA",
+   "a": "Q-T31",
+   "tipo": "por_eso",
+   "fuerza": "editorial",
+   "motivo": "El mapa sirve para aprender a recorrer los paisajes antes de elegir los trece.",
+   "bitacora": "R02",
+   "cita": "El mapa sirve para aprender a recorrer los paisajes antes de elegir los trece."
+  }
+ ],
+ "apertura": {
+  "nodo": "CTX-FOGATA",
+  "mismo_problema": "Un vaquero marcado y dos caminantes sin marcar: la misma tabla que usaríamos para imaginar una temporada más no vio a dos personas.",
+  "segundos": 45
+ }
+}

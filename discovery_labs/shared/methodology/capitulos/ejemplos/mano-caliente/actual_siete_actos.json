@@ -1,0 +1,28 @@
+{
+ "schema_version": "capitulos-0.1",
+ "artifact_type": "chapter_architecture",
+ "artifact_id": "mano-caliente:actual-siete-actos",
+ "episode_id": "mano-caliente",
+ "revision": 1,
+ "owner": "linea-base",
+ "status": "draft",
+ "synthetic": false,
+ "metodo": "Método actual sin la skill: receta de discovery_labs/README.md, Fase 2 (siete actos), con la cartera E2 ordenada por nota. Escrita a mano el 23 dic 2026 antes de programar la skill, con la misma entrada.",
+ "payload": {
+  "pregunta_central": "¿La mano caliente en el básquetbol es una ilusión o un error al medirla?",
+  "promesa": "Mostrar cómo un método para buscar rachas puede esconderlas, sin afirmar cuánto dura ni cuánto vale una racha en partido.",
+  "uso": "Borrador de comparación; no es un guion.",
+  "aprobaciones": {"fase1": "NOT_APPLICABLE", "referencia": null, "audiovisual": "NOT_APPLICABLE", "nota": "Prueba de método fuera de un episodio; no hay guía científica que aprobar. La skill debe tratarla como borrador."},
+  "apertura": {"nodo": "CTX-1985", "texto": "Acto 1 · Curiosidad: aficionados y jugadores creen en la mano caliente; tres psicólogos deciden ponerla a prueba.", "segundos": 50},
+  "capitulos": [
+   {"n": 1, "funcion": "acto 2 · apuesta", "pregunta": {"texto": "¿La mano caliente existe o es una ilusión? Elige antes de ver los datos."}, "resultado": null, "segundos": 60, "visuales": []},
+   {"n": 2, "funcion": "acto 3 · primera evidencia", "pregunta": {"id": "Q-RACHA"}, "resultado": {"id": "R-CORNELL"}, "segundos": 110, "visuales": ["Dos barras: .49 y .45"]},
+   {"n": 3, "funcion": "acto 4 · complicación", "pregunta": {"id": "Q-PARTIDO"}, "resultado": {"id": "R-76ERS"}, "segundos": 80, "visuales": []},
+   {"n": 4, "funcion": "acto 5 · descubrimiento", "pregunta": {"id": "Q-METODO"}, "resultado": {"id": "R-SESGO"}, "segundos": 130, "visuales": ["Tabla de tres volados"]},
+   {"n": 5, "funcion": "acto 6 · giro crítico", "pregunta": {"id": "Q-CORREGIDO"}, "resultado": {"id": "R-REANALISIS"}, "segundos": 100, "visuales": ["Escala −8 y +4"]},
+   {"n": 6, "funcion": "acto 6 · giro crítico (cont.)", "pregunta": {"id": "Q-CONCURSO"}, "resultado": {"id": "R-TRIPLES"}, "segundos": 45, "visuales": []}
+  ],
+  "cierre": {"texto": "Acto 7 · Conclusión humana: volver a los aficionados de 1985. Tenían algo de razón; el método los contradijo por un sesgo. Límite: no sabemos cuánto vale una racha en partido.", "responde": "R-REANALISIS", "segundos": 25},
+  "laterales": []
+ }
+}
