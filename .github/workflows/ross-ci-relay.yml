@@ -1,0 +1,96 @@
+name: Bob Ross CI relay
+on:
+  workflow_run:
+    workflows:
+      - AI Discovery Labs · integridad y pilotos
+      - AI Discovery Labs — shared and Bob Ross contracts
+      - Bob Ross — integrated visual acceptance
+      - Validar demo de clustering Bob Ross
+      - Test Bob Ross MCP service
+      - Ross BR-15 TVmaze source audit
+    types: [completed]
+  pull_request:
+    paths: ['.github/workflows/ross-ci-relay.yml']
+    types: [opened, synchronize, reopened]
+
+permissions: {}
+jobs:
+  notify:
+    if: >-
+      github.repository == 'jcval94/DataCollectionMov' &&
+      ((github.event_name == 'workflow_run' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        (github.event.workflow_run.event == 'pull_request' || github.event.workflow_run.event == 'workflow_dispatch')) ||
+       (github.event_name == 'pull_request' &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.head.ref == 'astra/ross-actions-relay'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      pull-requests: write
+      actions: read
+    concurrency:
+      group: ross-notice-${{ github.event.workflow_run.id || github.run_id }}
+      cancel-in-progress: false
+    steps:
+      # Never check out PR contents, read artifacts or evaluate event text.
+      - name: Verify current head and report one result per attempt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request, urllib.parse
+          env = os.environ
+          repo = env["GITHUB_REPOSITORY"]
+          with open(env["GITHUB_EVENT_PATH"]) as f:
+              event = json.load(f)
+
+          def api(path, data=None):
+              req = urllib.request.Request(
+                  env["GITHUB_API_URL"] + "/repos/" + repo + "/" + path,
+                  data=json.dumps(data).encode() if data else None,
+                  headers={"Authorization": "Bearer " + env["GH_TOKEN"],
+                           "Content-Type": "application/json"})
+              with urllib.request.urlopen(req, timeout=20) as res:
+                  return json.load(res)
+
+          run = event.get("workflow_run")
+          if run:
+              branch, sha = run["head_branch"], run["head_sha"]
+              rid, attempt = int(run["id"]), int(run["run_attempt"])
+              status = run["conclusion"]
+              if not status or run["status"] != "completed":
+                  raise SystemExit(0)
+              query = urllib.parse.urlencode({"head": repo.split("/")[0] + ":" + branch,
+                                               "state": "open", "base": "main"})
+              pulls = api("pulls?" + query)
+          else:
+              # One transport check for this PR. Never claim the running CI has passed.
+              pr = event["pull_request"]
+              branch, sha = pr["head"]["ref"], pr["head"]["sha"]
+              rid, attempt = int(env["GITHUB_RUN_ID"]), int(env["GITHUB_RUN_ATTEMPT"])
+              status = "transport-test"
+              pulls = [pr]
+
+          for candidate in pulls:
+              n = int(candidate["number"])
+              pr = api(f"pulls/{n}")
+              head = pr["head"]
+              if (pr["state"] != "open" or pr["base"]["ref"] != "main" or
+                  head["repo"]["full_name"] != repo or head["ref"] != branch or
+                  head["sha"] != sha or not (n == 94 or re.search("bob ross", pr["title"], re.I))):
+                  continue
+              marker = f"ADL-CI/v1 run={rid} attempt={attempt} "
+              path = f"issues/{n}/comments"
+              for page in range(1, 11):
+                  comments = api(f"{path}?per_page=100&page={page}")
+                  if any(c["user"]["login"] == "github-actions[bot]" and
+                         c["body"].startswith(marker) for c in comments):
+                      break
+                  if len(comments) < 100:
+                      link = f"https://github.com/{repo}/actions/runs/{rid}/attempts/{attempt}"
+                      api(path, {"body": marker + f"sha={sha} result={status}\n\n[GitHub Actions]({link})"})
+                      break
+              else:
+                  raise RuntimeError("Comment history too large for safe deduplication")
+          PY
