@@ -1,0 +1,352 @@
+{
+ "schema_version": "capitulos-0.1",
+ "artifact_type": "chapter_architecture",
+ "artifact_id": "bob-ross:arquitectura",
+ "episode_id": "bob-ross",
+ "revision": 1,
+ "owner": "capitulos-skill",
+ "synthetic": false,
+ "skill_version": "0.1.0",
+ "status": "draft",
+ "payload": {
+  "pregunta_central": "¿Podemos confiar en este archivo para imaginar una temporada más?",
+  "promesa": "Mostrar qué ve y qué no ve la tabla de 403 episodios antes de usarla para imaginar trece cuadros, sin prometer que acierta.",
+  "uso": "Borrador privado. No abre la Fase 2 ni autoriza guion, grabación o publicación.",
+  "fase2_abierta": false,
+  "aprobaciones": {
+   "fase1": "PENDING",
+   "referencia": "research/CURRENT_STATUS.md (corte 22 dic 2026): Fase 1 no aprobada; HF-02 pendiente; HF-03 y HF-04 sin iniciar",
+   "hf02": "PENDING",
+   "hf04": "NOT_STARTED",
+   "registro": "research/execution_registry.json: approval PENDING, audiovisual BLOCKED, O2_future_activation BLOCKED_PENDING_HF02",
+   "audiovisual": "BLOCKED"
+  },
+  "apertura": {
+   "nodo": "CTX-FOGATA",
+   "texto": "Un vaquero descansa junto a una fogata en Campfire (temporada 3). Años después, en Morning Walk (temporada 17), dos personas caminan entre los árboles; Annette Kowalski recuerda las dos escenas en la entrevista de FiveThirtyEight de 2014.",
+   "personas": [
+    "Bob Ross",
+    "Annette Kowalski"
+   ],
+   "decision": "Quien llenó la tabla tuvo que decidir, cuadro por cuadro, si había una persona: marcó al vaquero y no a los caminantes.",
+   "mismo_problema": "Un vaquero marcado y dos caminantes sin marcar: la misma tabla que usaríamos para imaginar una temporada más no vio a dos personas.",
+   "estado": "comprobado",
+   "segundos": 45,
+   "visuales": [
+    {
+     "estado": "por_hacer",
+     "descripcion": "Fotogramas de las dos escenas: minuto y permiso pendientes (T23)"
+    }
+   ]
+  },
+  "capitulos": [
+   {
+    "n": 1,
+    "pregunta": {
+     "id": "Q-FOGATA",
+     "texto": "¿Cuántas personas hay en los cuadros de Bob Ross según la tabla?"
+    },
+    "resultado": {
+     "id": "R-FOGATA",
+     "texto": "La tabla marca persona en 1 de 403 fichas, Campfire; Morning Walk tiene 0 aunque dos fuentes describen a dos caminantes.",
+     "cifras": [
+      {
+       "valor": 1,
+       "de": 403,
+       "unidad": "fichas con PERSON=1"
+      }
+     ],
+     "signo": "negativo",
+     "estado": "comprobado",
+     "limite": "Una etiqueta no es un censo: falta el minuto exacto y el permiso de cada reproducción.",
+     "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+     "tarjeta_e2": null
+    },
+    "funcion": "pista · tropiezo",
+    "inicio_s": 45,
+    "segundos": 150,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Tabla con las fichas de Campfire y Morning Walk",
+      "ref": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md"
+     }
+    ],
+    "cambios_visuales_sugeridos": 5
+   },
+   {
+    "n": 2,
+    "pregunta": {
+     "id": "Q-CREDITOS",
+     "texto": "¿Sabe la tabla quién pintó cada cuadro?"
+    },
+    "resultado": {
+     "id": "R-STE",
+     "texto": "La guía de la televisión pública atribuye Mountain Lake Falls a Steve Ross; la tabla lo cuenta como episodio sin invitado.",
+     "cifras": [],
+     "signo": "negativo",
+     "estado": "comprobado",
+     "limite": "Corrige un episodio; no es una auditoría de toda la autoría.",
+     "fuente": "research/PRIORITY_CLOSURE_2026-12-05.md",
+     "tarjeta_e2": "STE"
+    },
+    "funcion": "tropiezo",
+    "inicio_s": 195,
+    "segundos": 150,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Las dos fuentes lado a lado: crédito APT y fila del CSV",
+      "ref": "research/PRIORITY_CLOSURE_2026-12-05.md"
+     }
+    ],
+    "cambios_visuales_sugeridos": 5,
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "inferida",
+     "motivo": "Si la tabla no ve a dos caminantes, tampoco es una auditoría de autores: la revisión de personas desemboca en la excepción de autoría.",
+     "bitacora": "ALCANCE",
+     "cita": "No son un censo de seres humanos ni una auditoría completa de autores; S29E06 ya es una excepción de autoría documentada."
+    }
+   },
+   {
+    "n": 3,
+    "pregunta": {
+     "id": "Q-ERAS",
+     "texto": "¿Pintaba lo mismo en las primeras temporadas que en las últimas?"
+    },
+    "resultado": {
+     "id": "R-REE",
+     "texto": "Las nubes bajan de 64 de 119 episodios (53.8 %) en las temporadas 1 a 10 a 38 de 137 (27.7 %) en las 21 a 31, y sin Mountain Lake Falls quedan 37 de 136.",
+     "cifras": [
+      {
+       "valor": 64,
+       "de": 119
+      },
+      {
+       "valor": 38,
+       "de": 137
+      },
+      {
+       "valor": 37,
+       "de": 136
+      }
+     ],
+     "signo": "positivo",
+     "estado": "comprobado",
+     "limite": "Describe el catálogo por era; no prueba una evolución artística ni un quiebre.",
+     "fuente": "research/experiments/br03/README.md",
+     "tarjeta_e2": "REE"
+    },
+    "funcion": "hallazgo · datos",
+    "inicio_s": 345,
+    "segundos": 150,
+    "visuales": [
+     {
+      "estado": "por_hacer",
+      "descripcion": "Barras de nubes por era; la visual de este corte requiere comprobación (E2)",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 5,
+    "transicion": {
+     "tipo": "por_eso",
+     "fuerza": "registrada",
+     "motivo": "Con un cuadro mal acreditado había que comprobar si el cambio por eras seguía en pie sin él.",
+     "bitacora": "PRIORITY",
+     "cita": "Script y JSON también demuestran que BR-03 permanece: en la última era 37/136 nubes y Jaccard .698."
+    }
+   },
+   {
+    "n": 4,
+    "pregunta": {
+     "id": "Q-T31",
+     "texto": "¿Podríamos anticipar la temporada 31 usando solo las anteriores?"
+    },
+    "resultado": {
+     "id": "R-T31",
+     "texto": "Prueba retrospectiva propuesta en T25, sin ejecutar.",
+     "cifras": [],
+     "signo": "pendiente",
+     "estado": "pendiente",
+     "limite": "Incluso un acierto en frecuencias deja abiertas muchas composiciones.",
+     "fuente": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md",
+     "tarjeta_e2": null
+    },
+    "funcion": "condicional",
+    "inicio_s": 495,
+    "segundos": 150,
+    "visuales": [
+     {
+      "estado": "por_hacer",
+      "descripcion": "Recuentos predichos frente a observados de la temporada 31",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 5,
+    "ramas": {
+     "si_positivo": {
+      "lleva_a": "Trece lienzos para una temporada 32, cada uno con su incertidumbre.",
+      "motivo": "La meta del episodio según los votos de la segunda ronda.",
+      "bitacora": "R02"
+     },
+     "si_negativo": {
+      "lleva_a": "Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto.",
+      "motivo": "Si falla, hacer visible el límite y ofrecer una selección curatorial.",
+      "bitacora": "R02"
+     }
+    },
+    "transicion": {
+     "tipo": "por_eso",
+     "fuerza": "inferida",
+     "motivo": "Si el repertorio cambia por era, repetir la última temporada y usar el promedio histórico dan predicciones distintas: justo las dos referencias de la prueba.",
+     "bitacora": "R02",
+     "cita": "Contrastar recuentos de motivos con repetir la última temporada y con el promedio histórico."
+    }
+   }
+  ],
+  "cierre": {
+   "tipo": "condicional",
+   "responde": "R-T31",
+   "vuelve_a": "CTX-FOGATA",
+   "segundos": 75,
+   "si_positivo": "Trece lienzos para una temporada 32, cada uno con su incertidumbre.",
+   "si_negativo": "Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto.",
+   "limite": "Incluso un acierto en frecuencias deja abiertas muchas composiciones.",
+   "nota": "El cierre se escribe cuando exista el resultado; las dos versiones quedan decididas desde ahora."
+  },
+  "laterales": [
+   {
+    "id": "R-SEQ",
+    "pregunta": "Q-BR14",
+    "razon": "interés bajo registrado; otra cadena conecta mejor",
+    "voto": null,
+    "estado": "comprobado"
+   },
+   {
+    "id": "R-LAGO",
+    "pregunta": "Q-BR07",
+    "razon": "lleva a Q-CREDITOS, que sí está en la cadena, pero ningún resultado de la cadena lleva a su pregunta",
+    "voto": null,
+    "estado": "comprobado"
+   },
+   {
+    "id": "R-WAT",
+    "pregunta": "Q-AGUA",
+    "razon": "su pregunta pertenece a una línea descartada por decisión editorial",
+    "voto": null,
+    "estado": "comprobado"
+   },
+   {
+    "id": "R-HER",
+    "pregunta": "Q-DESCRIBIR",
+    "razon": "su pregunta pertenece a una línea descartada por decisión editorial",
+    "voto": null,
+    "estado": "comprobado"
+   },
+   {
+    "id": "R-PCA",
+    "pregunta": "Q-PCA",
+    "razon": "lleva a Q-T31, que sí está en la cadena, pero ningún resultado de la cadena lleva a su pregunta",
+    "voto": 4.5,
+    "estado": "provisional"
+   }
+  ],
+  "cadena": "Preguntamos: ¿Cuántas personas hay en los cuadros de Bob Ross según la tabla? Encontramos: La tabla marca persona en 1 de 403 fichas, Campfire; Morning Walk tiene 0 aunque dos fuentes describen a dos caminantes. Pero entonces preguntamos: ¿Sabe la tabla quién pintó cada cuadro? Encontramos: La guía de la televisión pública atribuye Mountain Lake Falls a Steve Ross; la tabla lo cuenta como episodio sin invitado. Por eso preguntamos: ¿Pintaba lo mismo en las primeras temporadas que en las últimas? Encontramos: Las nubes bajan de 64 de 119 episodios (53.8 %) en las temporadas 1 a 10 a 38 de 137 (27.7 %) en las 21 a 31, y sin Mountain Lake Falls quedan 37 de 136. Por eso preguntamos: ¿Podríamos anticipar la temporada 31 usando solo las anteriores? Todavía no hay respuesta: la prueba no se ha ejecutado.",
+  "eleccion": {
+   "puntaje": 21.29,
+   "desglose": {
+    "conexion": 6,
+    "votos": 7.6,
+    "interes_bajo": 0,
+    "e2": 1.69,
+    "giros": 3,
+    "cierre": 2,
+    "provisional": 0,
+    "apertura": 3,
+    "densidad": -2
+   },
+   "pesos": {
+    "registrada": 3,
+    "inferida": 1.5,
+    "editorial": 0,
+    "voto": 2,
+    "interes_bajo": -3,
+    "giro": 1,
+    "cierre": 2,
+    "provisional": -1,
+    "e2": 1,
+    "densidad": -2,
+    "apertura": 3
+   },
+   "posicion": 1,
+   "alternativas": [
+    {
+     "preguntas": [
+      "Q-BR14",
+      "Q-BR07",
+      "Q-CREDITOS",
+      "Q-ERAS",
+      "Q-T31"
+     ],
+     "puntaje": 19.51,
+     "desglose": {
+      "conexion": 10.5,
+      "votos": 3.5999999999999996,
+      "interes_bajo": -3,
+      "e2": 3.41,
+      "giros": 3,
+      "cierre": 2,
+      "provisional": 0,
+      "apertura": 0,
+      "densidad": 0
+     }
+    },
+    {
+     "preguntas": [
+      "Q-FOGATA",
+      "Q-CREDITOS",
+      "Q-T31"
+     ],
+     "puntaje": 18.94,
+     "desglose": {
+      "conexion": 4.5,
+      "votos": 7.6,
+      "interes_bajo": 0,
+      "e2": 0.84,
+      "giros": 3,
+      "cierre": 2,
+      "provisional": 0,
+      "apertura": 3,
+      "densidad": -2
+     }
+    },
+    {
+     "preguntas": [
+      "Q-BR14",
+      "Q-BR07",
+      "Q-CREDITOS",
+      "Q-T31"
+     ],
+     "puntaje": 15.16,
+     "desglose": {
+      "conexion": 9,
+      "votos": 3.5999999999999996,
+      "interes_bajo": -3,
+      "e2": 2.56,
+      "giros": 3,
+      "cierre": 2,
+      "provisional": 0,
+      "apertura": 0,
+      "densidad": -2
+     }
+    }
+   ]
+  },
+  "avisos": [
+   "CTX-FOGATA: contexto sin tarjeta E2",
+   "R-FOGATA: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-T31: sin tarjeta E2; no suma nota al elegir la cadena"
+  ]
+ }
+}

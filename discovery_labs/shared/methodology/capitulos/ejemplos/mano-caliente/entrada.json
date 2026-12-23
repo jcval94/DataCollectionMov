@@ -1,0 +1,306 @@
+{
+ "schema_version": "capitulos-entrada-0.1",
+ "episode_id": "mano-caliente",
+ "revision": 1,
+ "synthetic": false,
+ "titulo": "La mano caliente: ¿ilusión o error al medirla?",
+ "nota": "Tema ajeno a Discovery Labs para probar la skill. No es un episodio ni una investigación del laboratorio: las bitácoras son publicaciones y un cálculo propio reproducible. Las cifras de terceros se copian solo donde se leyeron en la fuente el 23 dic 2026; lo que no se pudo leer queda provisional.",
+ "pregunta_central": "¿La mano caliente en el básquetbol es una ilusión o un error al medirla?",
+ "promesa": "Mostrar cómo un método para buscar rachas puede esconderlas, sin afirmar cuánto dura ni cuánto vale una racha en partido.",
+ "duracion_objetivo_s": 600,
+ "aprobaciones": {
+  "fase1": "NOT_APPLICABLE",
+  "referencia": null,
+  "audiovisual": "NOT_APPLICABLE",
+  "nota": "Prueba de método fuera de un episodio; no hay guía científica que aprobar. La skill debe tratarla como borrador."
+ },
+ "bitacoras": [
+  {
+   "id": "GVT1985",
+   "fecha": "1985",
+   "ruta": "Gilovich, Vallone y Tversky (1985), The hot hand in basketball, Cognitive Psychology 17",
+   "descripcion": "Encuesta a aficionados, tiros de los 76ers 1980–81, tiros libres de los Celtics y experimento de tiro en Cornell."
+  },
+  {
+   "id": "MS2018",
+   "fecha": "2018",
+   "ruta": "https://econpapers.repec.org/RePEc:wly:emetrp:v:86:y:2018:i:6:p:2019-2047",
+   "descripcion": "Miller y Sanjurjo, Econometrica 86(6), 2019–2047: sesgo de selección de rachas y reanálisis de GVT."
+  },
+  {
+   "id": "MS2018-arxiv",
+   "fecha": "2019",
+   "ruta": "https://ar5iv.labs.arxiv.org/html/1902.01265",
+   "descripcion": "Versión de trabajo del mismo artículo; de aquí se leyeron .49 frente a .45, 26 jugadores con 100 tiros, el ejemplo de tres volados (5/12) y la frase del reanálisis."
+  },
+  {
+   "id": "SIM",
+   "fecha": "2026-12-23",
+   "ruta": "ejemplos/mano-caliente/sesgo_rachas.py",
+   "descripcion": "Cálculo propio: enumeración exacta de 3 volados y simulación de 100,000 secuencias de 100 tiros con semilla 2026."
+  },
+  {
+   "id": "WIKI",
+   "fecha": "2026-12-21",
+   "ruta": "https://en.wikipedia.org/wiki/Hot_hand",
+   "descripcion": "Fuente secundaria para estudios posteriores (concurso de triples 1986–2020). Solo orienta; no confirma cifras."
+  }
+ ],
+ "decisiones_editoriales": [],
+ "nodos": [
+  {
+   "id": "CTX-1985",
+   "tipo": "contexto",
+   "texto": "En 1985 Thomas Gilovich, Robert Vallone y Amos Tversky preguntaron a aficionados si un tirador que acaba de anotar tiene más probabilidad de anotar, y pusieron a 26 jugadores de Cornell a tirar 100 veces cada uno.",
+   "personas": [
+    "Thomas Gilovich",
+    "Robert Vallone",
+    "Amos Tversky"
+   ],
+   "decision": "Llamar ilusión a la mano caliente o no, con la creencia de aficionados y jugadores de un lado y las tablas de tiros del otro.",
+   "estado": "comprobado",
+   "fuente": "MS2018-arxiv",
+   "tarjeta_e2": {
+    "id": "CTX",
+    "nota": 54,
+    "criterios": {
+     "E": 2,
+     "N": 0,
+     "V": 0,
+     "A": 1,
+     "B": 2
+    }
+   },
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Foto o dibujo de un tiro en la cancha de Cornell, rotulado"
+   }
+  },
+  {
+   "id": "Q-RACHA",
+   "tipo": "pregunta",
+   "texto": "¿Anota más un jugador justo después de tres aciertos seguidos?",
+   "fuente": "GVT1985"
+  },
+  {
+   "id": "R-CORNELL",
+   "tipo": "resultado",
+   "responde": "Q-RACHA",
+   "texto": "Tras tres aciertos anotaron .49 y tras tres fallos .45: 4 puntos de diferencia que la prueba de 1985 no distinguió del azar.",
+   "cifras": [
+    {
+     "valor": 0.49,
+     "frente_a": 0.45,
+     "unidad": "proporción de aciertos"
+    }
+   ],
+   "signo": "nulo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "CORNELL",
+    "nota": 70,
+    "criterios": {
+     "E": 2,
+     "N": 1,
+     "V": 1,
+     "A": 1,
+     "B": 2
+    }
+   },
+   "limite": "26 jugadores de un equipo universitario, 100 tiros cada uno, sin defensa; no dice nada de partidos.",
+   "fuente": "MS2018-arxiv",
+   "bitacora": "GVT1985",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Dos barras: .49 y .45"
+   }
+  },
+  {
+   "id": "Q-METODO",
+   "tipo": "pregunta",
+   "texto": "Si nadie tuviera racha, ¿qué diferencia esperaría ver ese mismo método?",
+   "fuente": "MS2018"
+  },
+  {
+   "id": "R-SESGO",
+   "tipo": "resultado",
+   "responde": "Q-METODO",
+   "texto": "Con 100 tiros al 50 % y sin racha, el método espera 8 puntos menos tras tres aciertos que tras tres fallos, no cero.",
+   "cifras": [
+    {
+     "valor": 0.46,
+     "frente_a": 0.54,
+     "unidad": "proporción esperada tras 3 aciertos frente a tras 3 fallos"
+    },
+    {
+     "valor": "5/12",
+     "frente_a": "1/2",
+     "unidad": "proporción de caras tras cara en 3 volados"
+    }
+   ],
+   "signo": "positivo",
+   "estado": "comprobado",
+   "tarjeta_e2": {
+    "id": "SESGO",
+    "nota": 85,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 1,
+     "A": 2,
+     "B": 1
+    }
+   },
+   "limite": "Es un tirador ideal al 50 % y rachas de tres; con otra probabilidad o largo cambia el tamaño del sesgo.",
+   "fuente": "SIM",
+   "bitacora": "MS2018",
+   "visual": {
+    "estado": "existe",
+    "ref": "ejemplos/mano-caliente/sesgo_rachas.py",
+    "descripcion": "Tabla de los ocho resultados de tres volados, generada por el script"
+   }
+  },
+  {
+   "id": "Q-CORREGIDO",
+   "tipo": "pregunta",
+   "texto": "Si el método espera 8 puntos menos, ¿qué significan los 4 puntos más de Cornell?",
+   "fuente": "MS2018"
+  },
+  {
+   "id": "R-REANALISIS",
+   "tipo": "resultado",
+   "responde": "Q-CORREGIDO",
+   "texto": "Al corregir el sesgo, Miller y Sanjurjo encuentran evidencia significativa de rachas en los mismos tiros de 1985.",
+   "cifras": [
+    {
+     "valor": "+4",
+     "frente_a": "−8",
+     "unidad": "puntos observados frente a esperados sin racha (cálculo ilustrativo propio)"
+    }
+   ],
+   "signo": "positivo",
+   "estado": "provisional",
+   "responde_central": true,
+   "tarjeta_e2": {
+    "id": "REANALISIS",
+    "nota": 62,
+    "criterios": {
+     "E": 1,
+     "N": 2,
+     "V": 1,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "limite": "Leí su conclusión, no su tabla corregida; el tamaño exacto del efecto no está verificado aquí.",
+   "fuente": "MS2018-arxiv",
+   "bitacora": "MS2018",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Escala con −8 esperado y +4 observado"
+   }
+  },
+  {
+   "id": "Q-PARTIDO",
+   "tipo": "pregunta",
+   "texto": "¿Y en partidos de verdad, con defensa?",
+   "fuente": "GVT1985"
+  },
+  {
+   "id": "R-76ERS",
+   "tipo": "resultado",
+   "responde": "Q-PARTIDO",
+   "texto": "En los 76ers de 1980–81 el porcentaje bajaba tras aciertos seguidos, pero estudios posteriores lo atribuyen a más defensa y tiros más difíciles.",
+   "signo": "mixto",
+   "estado": "provisional",
+   "tarjeta_e2": {
+    "id": "76ERS",
+    "nota": 52,
+    "criterios": {
+     "E": 1,
+     "N": 2,
+     "V": 0,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "limite": "Resumen de Miller y Sanjurjo sobre otros trabajos; no leí esos estudios ni sus cifras.",
+   "fuente": "MS2018-arxiv",
+   "bitacora": "MS2018",
+   "visual": {
+    "estado": "ninguno"
+   }
+  },
+  {
+   "id": "Q-CONCURSO",
+   "tipo": "pregunta",
+   "texto": "¿Aparece la racha donde nadie defiende y todos tiran igual?",
+   "fuente": "WIKI"
+  },
+  {
+   "id": "R-TRIPLES",
+   "tipo": "resultado",
+   "responde": "Q-CONCURSO",
+   "texto": "En el concurso de triples de la NBA de 1986 a 2020, Miller y Sanjurjo reportan evidencia considerable de rachas.",
+   "signo": "positivo",
+   "estado": "provisional",
+   "tarjeta_e2": {
+    "id": "TRIPLES",
+    "nota": 40,
+    "criterios": {
+     "E": 1,
+     "N": 1,
+     "V": 0,
+     "A": 1,
+     "B": 1
+    }
+   },
+   "limite": "Fuente secundaria; falta leer el artículo de 2021 antes de usar una cifra.",
+   "fuente": "WIKI",
+   "bitacora": "WIKI",
+   "visual": {
+    "estado": "ninguno"
+   }
+  }
+ ],
+ "aristas": [
+  {
+   "de": "R-CORNELL",
+   "a": "Q-METODO",
+   "tipo": "pero",
+   "motivo": "La diferencia salió positiva y aun así se llamó azar; Miller y Sanjurjo revisan qué espera el método cuando no hay racha.",
+   "bitacora": "MS2018",
+   "cita": "GVT's paired t-test finds the difference to be statistically indistinguishable from zero"
+  },
+  {
+   "de": "R-SESGO",
+   "a": "Q-CORREGIDO",
+   "tipo": "por_eso",
+   "motivo": "Si el punto de comparación no es cero sino −8, los +4 de Cornell hay que leerlos contra −8.",
+   "bitacora": "MS2018",
+   "cita": "reveals significant evidence of streak shooting, with large effect sizes"
+  },
+  {
+   "de": "R-REANALISIS",
+   "a": "Q-PARTIDO",
+   "tipo": "pero",
+   "motivo": "El experimento no tenía defensa. Miller y Sanjurjo citan estudios de partido donde la baja tras aciertos desaparece al controlar defensa y lugar del tiro (paráfrasis, no cita textual).",
+   "bitacora": "MS2018",
+   "cita": null
+  },
+  {
+   "de": "R-76ERS",
+   "a": "Q-CONCURSO",
+   "tipo": "por_eso",
+   "motivo": "Si en partido la defensa tapa la racha, hay que buscarla donde no hay defensa.",
+   "bitacora": "WIKI",
+   "cita": "considerable evidence of hot hand shooting in and across individuals"
+  }
+ ],
+ "apertura": {
+  "nodo": "CTX-1985",
+  "mismo_problema": "Tres psicólogos deciden si una creencia es ilusión mirando una diferencia de 4 puntos; el video entero trata de cómo se lee esa diferencia.",
+  "segundos": 50,
+  "pregunta": "Q-RACHA"
+ }
+}

@@ -38,4 +38,6 @@ P00/P13 son integradores de interfaces compartidas. P01 perfil/candidato; P02 pr
 ## Estado
 El diseño inicial P00 por sí solo no activa P01–P13, no certifica capacidades de terceros y no cierra P00 hasta revisión independiente, ejecución local/CI del harness, confirmación del tablero e interfaces. No se debe bloquear la investigación existente por estos trabajos; solo la promoción de la nueva metodología.
 
+**P05a (capítulos):** [arquitectura narrativa por capítulos](capitulos/SKILL.md), previa al guion: arma la cadena pregunta → resultado → pregunta desde las bitácoras y la mide. Experimental; no está en el enrutador ni en `registry.json`. [Comparación con el método actual](capitulos/COMPARACION.md).
+
 **P11 (T11):** [bitácora y límites de consumo por intento](optimizer/BUDGET_LEDGER.md). Separada del plan estimado; modo sin llamadas API para la edición.

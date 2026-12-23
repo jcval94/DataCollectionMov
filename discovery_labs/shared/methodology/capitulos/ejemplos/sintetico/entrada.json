@@ -1,0 +1,40 @@
+{
+ "schema_version": "capitulos-entrada-0.1",
+ "episode_id": "demo-bicis",
+ "revision": 1,
+ "synthetic": true,
+ "titulo": "Ciudad inventada: ¿dónde faltan bicicletas?",
+ "nota": "Caso sintético para pruebas. Ciudad, personas, cifras y bitácoras inventadas; no describe datos reales.",
+ "pregunta_central": "¿Por qué faltan bicicletas en la estación del mercado cada mañana?",
+ "promesa": "Mostrar qué explica el hueco de la mañana en una ciudad inventada, sin afirmar causas fuera de ella.",
+ "duracion_objetivo_s": 480,
+ "aprobaciones": {"fase1": "PENDING", "referencia": null, "audiovisual": "BLOCKED"},
+ "bitacoras": [
+  {"id": "B1", "fecha": "2026-01-10", "ruta": "bitacora_b1.md", "descripcion": "Bitácora inventada de la primera ronda."},
+  {"id": "B2", "fecha": "2026-01-20", "ruta": "bitacora_b2.md", "descripcion": "Bitácora inventada de la segunda ronda."}
+ ],
+ "decisiones_editoriales": [
+  {"id": "D1", "tipo": "descarte", "objeto": "Q-CLIMA", "valor": null, "fuente": "decisión inventada"},
+  {"id": "D2", "tipo": "voto", "objeto": "Q-HUECO", "valor": 5, "fuente": "voto inventado"}
+ ],
+ "nodos": [
+  {"id": "CTX", "tipo": "contexto", "texto": "Lucía y Ramón reparten bicicletas; ella quiere llevar más al mercado y él cree que sobran.", "personas": ["Lucía", "Ramón"], "decision": "Mover o no diez bicicletas antes de las siete.", "estado": "comprobado", "fuente": "sintético", "visual": {"estado": "existe", "descripcion": "Dibujo de la estación"}},
+  {"id": "Q-HUECO", "tipo": "pregunta", "texto": "¿A qué hora se vacía la estación del mercado?", "fuente": "sintético"},
+  {"id": "R-HUECO", "tipo": "resultado", "responde": "Q-HUECO", "texto": "Se vacía a las 7:40 en 18 de 20 mañanas.", "cifras": [{"valor": 18, "de": 20}], "signo": "positivo", "estado": "comprobado", "tarjeta_e2": {"id": "S1", "nota": 90}, "limite": "Veinte mañanas de un mes inventado.", "fuente": "sintético", "bitacora": "B1", "visual": {"estado": "existe", "descripcion": "Línea de bicicletas por hora"}},
+  {"id": "Q-LLUVIA", "tipo": "pregunta", "texto": "¿Se vacía igual los días de lluvia?", "fuente": "sintético"},
+  {"id": "R-LLUVIA", "tipo": "resultado", "responde": "Q-LLUVIA", "texto": "Con lluvia se vacía a la misma hora: 4 de 4 mañanas.", "cifras": [{"valor": 4, "de": 4}], "signo": "nulo", "estado": "comprobado", "tarjeta_e2": {"id": "S2", "nota": 70}, "limite": "Solo cuatro mañanas con lluvia.", "fuente": "sintético", "bitacora": "B1", "visual": {"estado": "por_hacer", "descripcion": "Dos líneas: con y sin lluvia"}},
+  {"id": "Q-ORIGEN", "tipo": "pregunta", "texto": "¿De dónde vienen las bicicletas que se llevan?", "fuente": "sintético"},
+  {"id": "R-ORIGEN", "tipo": "resultado", "responde": "Q-ORIGEN", "texto": "El 70 % de los viajes empieza en el mercado y termina en la escuela.", "cifras": [{"valor": 70, "unidad": "%"}], "signo": "positivo", "estado": "provisional", "responde_central": true, "tarjeta_e2": {"id": "S3", "nota": 80}, "limite": "Falta revisar viajes de ida y vuelta.", "fuente": "sintético", "bitacora": "B2", "visual": {"estado": "existe", "descripcion": "Mapa de flechas"}},
+  {"id": "Q-CLIMA", "tipo": "pregunta", "texto": "¿Influye la temperatura?", "fuente": "sintético"},
+  {"id": "R-CLIMA", "tipo": "resultado", "responde": "Q-CLIMA", "texto": "La temperatura no cambia la hora del hueco.", "signo": "nulo", "estado": "comprobado", "limite": "Un mes.", "fuente": "sintético", "bitacora": "B2", "visual": {"estado": "ninguno"}},
+  {"id": "Q-PRECIO", "tipo": "pregunta", "texto": "¿Cambiaría el hueco con una tarifa de mañana?", "fuente": "sintético"},
+  {"id": "R-PRECIO", "tipo": "resultado", "responde": "Q-PRECIO", "texto": "Sin datos de tarifas.", "signo": "pendiente", "estado": "bloqueado", "limite": "No hay fuente.", "fuente": "sintético", "visual": {"estado": "ninguno"}}
+ ],
+ "aristas": [
+  {"de": "R-HUECO", "a": "Q-LLUVIA", "tipo": "por_eso", "fuerza": "registrada", "motivo": "Si el hueco es tan regular, había que ver si la lluvia lo mueve.", "bitacora": "B1", "cita": "probar lluvia"},
+  {"de": "R-LLUVIA", "a": "Q-ORIGEN", "tipo": "pero", "fuerza": "registrada", "motivo": "La lluvia no lo explica: hay que seguir a las bicicletas.", "bitacora": "B2", "cita": "seguir viajes"},
+  {"de": "R-HUECO", "a": "Q-CLIMA", "tipo": "por_eso", "fuerza": "registrada", "motivo": "Probar temperatura.", "bitacora": "B1", "cita": "probar temperatura"},
+  {"de": "R-ORIGEN", "a": "Q-PRECIO", "tipo": "por_eso", "fuerza": "editorial", "motivo": "Sería interesante hablar de tarifas."}
+ ],
+ "apertura": {"nodo": "CTX", "pregunta": "Q-HUECO", "mismo_problema": "La decisión de Lucía y Ramón depende de saber cuándo y por qué se vacía la estación.", "segundos": 40}
+}
