@@ -1,6 +1,6 @@
-# Model Set — catálogo científico compartido (24 familias)
+# Model Set — catálogo científico compartido (29 familias)
 
-**Fuente canónica:** `discovery_labs/shared/model_catalog/MODEL_SET.md`. Este catálogo pertenece a AI Discovery Labs, no a un episodio. Es un repertorio para **planear** métodos, no una autorización para entrenar. La selección debe responder una pregunta y cumplir el contrato de Question Forge.
+**Fuente canónica:** `discovery_labs/shared/model_catalog/MODEL_SET.md`. El [catálogo ALG](../methodology/forge/catalog.json) es el repertorio de inspiración para la ronda editorial (incluye herramientas sin equivalente M); este Model Set se usa para el diseño formal. Este catálogo pertenece a AI Discovery Labs, no a un episodio. Es un repertorio para **planear** métodos, no una autorización para entrenar. La selección debe responder una pregunta y cumplir el contrato de Question Forge.
 
 Por cada pregunta principal: **al menos un modelo razonado más un ejercicio estadístico formal diferente**, con qué/por qué/dónde, datos disponibles, variable objetivo (si aplica), baseline, split, validación, complejidad, riesgo de leakage y una visualización evidencia. El uso de modelos complejos sin condiciones mínimas se rechaza.
 
@@ -34,6 +34,11 @@ El catálogo contiene variantes clásicas, supervisadas, no supervisadas, causal
 | M22 | Riesgo colectivo (frecuencia × severidad, Poisson-Gamma) | Para datos futuros con eventos y pérdidas/impacto; escenarios de riesgo | Bondad de ajuste, dispersion, IC para VaR/TVaR | Future data con eventos y severidades → Research | **No aplicable al CSV actual sin eventos/pérdidas** |
 | M23 | Aprendizaje por refuerzo / bandits | Para futuras decisiones repetidas con acciones, reward e interacción/simulador | Evaluación off-policy, intervalos, baseline aleatorio | Future simulador/entorno → Research | **No aplicable a observacións estáticos sin reward** |
 | M24 | Bondad de ajuste / modelos de generación binaria | ¿Se ajusta una distribución paramétrica a los datos observados? | Chi-cuadrada con celdas suficientes, G-test, bootstrap paramétrico | Silver validado → Research | Tablas dispersas: preferir exacto/permutación y modelar dependencia |
+| M25 | Frecuencias, n-gramas, TF-IDF y contraste léxico (keyness) | Estudiar expresiones distintivas y su contexto por autor/grupo; usar tokenización y unidades explícitas | Comparar tasas por exposición y contraste (log-odds o permutación por documentos si hay soporte); sensibilidad a tokenización, edición y género | Texto autorizado → Silver tokens y pasajes → Research textual | Sin cuerpo no hay conteo; no confundir citas, notas, n-gramas o copias con voz independiente |
+| M26 | Recuperación léxica/semántica (BM25, embeddings de texto, alineación de pasajes) | Localizar ideas y correspondencias entre textos con trazabilidad | Precision/recall@k o acuerdo sobre pares anotados, incluyendo negativos; comparar lexical frente a semántico y revisar por documento | Texto autorizado → índice versionado → Research textual | Similitud no equivale a influencia, identidad semántica ni vigencia de una crítica; conservar fuente/localizador |
+| M27 | NLI / extracción semántica LLM con evidencia | Extraer afirmaciones y contrastar pares de pasajes, no inventar hechos | Matriz de confusión y precisión/recall o acuerdo humano por clase, incluyendo abstención; baseline búsqueda/reglas y evaluación separada por documento | Corpus → esquema anotado → Research textual | No convertir salida LLM en fuente primaria; comprobar citas y negación/fecha/género; no equiparar discrepancia contextual con contradicción |
+| M28 | Distribuciones y cambio lingüístico diacrónico (Jensen-Shannon / alineación semántica) | Separar grafía, léxico y sentido por periodos comparables; usar anotación de sentidos si procede | Remuestreo/permutación por documentos y sensibilidad por género, tamaño, normalización y periodo; sin soporte, comparación descriptiva | Corpus por periodo → Silver texto original/normalizado → Research temporal/textual | No usar distancia de edición como cambio de significado; evitar comparar géneros incompatibles, versiones y fechas editoriales |
+| M29 | Estilometría / atribución de voz con clasificadores regularizados | Identificar señales de estilo con varios documentos comparables y autoría conocida | Baseline mayoría y evaluación fuera de documentos (leave-one-document-out; autores fuera si tarea lo permite), IC solo con unidades independientes | Texto autorizado y etiquetas → Gold → Research predictivo | Quitar nombres, fechas y marcadores de editor; confusión género/autor; una predicción no autentica ni implica intencionalidad |
 
 ## Mapeo por tipo de problema (genérico)
 
@@ -48,6 +53,9 @@ El catálogo contiene variantes clásicas, supervisadas, no supervisadas, causal
 | Heterogeneidad y grupos | M19 | Intervalos por grupo y sensibilidad | Confusión y tamaños pequeños |
 | Causalidad hipotética | M20 | Placebos, pretrends, sensibilidad a confusores | No identificabilidad |
 | Decisiones y riesgo | M21–M23 | Sensibilidad de supuestos, simulación, evaluación off-policy | Faltan reward, costos, severidad o entorno |
+| Corpus: palabras y voz | M25, M29 | Tasas/distintividad y validación fuera de documento | Edición, género y autor confundidos |
+| Corpus: ideas y contradicciones | M26, M27 | Baselines léxicos, pasajes anotados y abstención | Alucinación, negación, fuente y cronología |
+| Corpus: cambio histórico | M28 | Sensibilidad por corpus, género y época | Comparación no comparable |
 
 ## Ficha obligatoria del plan de modelo
 

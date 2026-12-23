@@ -75,7 +75,7 @@ class EntryPackTests(unittest.TestCase):
             MODEL_CATALOG.read_text(encoding="utf-8"),
             re.M,
         ))
-        self.assertEqual(len(models), 24)
+        self.assertTrue({f'M{i:02d}' for i in range(1, 25)} <= models)
         master = (PACK / "QUESTIONS_MASTER.md").read_text(encoding="utf-8")
         self.assertEqual(master.count("### BR-"), len(questions))
         for q in questions:

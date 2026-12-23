@@ -1,0 +1,316 @@
+{
+  "version": 2,
+  "episodio": "boletines-ficticios",
+  "dataset_id": "ejemplo-ficticio",
+  "revision": "revisión ficticia para pruebas",
+  "catalogo_sha256": "7aff1829db831fb406bd337d6d2a42c804aaa5d5fd69a807c1eab2d97d28a0d8",
+  "fuentes": [
+    {
+      "id": "F1",
+      "url": "https://example.org/boletin-a",
+      "estado": "texto_completo",
+      "localizador": "Boletín ficticio A",
+      "origen": "catalogo",
+      "registro": "A",
+      "grupo": "Voz A · 1900"
+    },
+    {
+      "id": "F2",
+      "url": "https://example.org/boletin-b",
+      "estado": "texto_completo",
+      "localizador": "Boletín ficticio B",
+      "origen": "catalogo",
+      "registro": "B",
+      "grupo": "Voz B · 1905"
+    },
+    {
+      "id": "F3",
+      "url": "https://example.org/boletin-c",
+      "estado": "metadatos",
+      "localizador": "Ficha ficticia C",
+      "origen": "catalogo",
+      "registro": "C",
+      "grupo": "Voz C · 1910"
+    },
+    {
+      "id": "F4",
+      "url": "https://example.org/control",
+      "estado": "no_accesible",
+      "localizador": "Contraste ficticio por localizar",
+      "origen": "externa",
+      "registro": "D",
+      "grupo": "Control externo"
+    }
+  ],
+  "cobertura": {
+    "unidad_inventario": "boletín",
+    "total_catalogado": 3,
+    "revisadas": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "seleccion_y_huecos": "Dos textos completos, tercera voz conocida solo por su ficha; falta control externo.",
+    "ampliaciones": [
+      {
+        "hueco": "Texto C y contraste de recepción",
+        "insumo": "Texto completo y testimonio comparable",
+        "fuente_candidata": "Ficha C y catálogo ficticio de testimonios",
+        "parada": "Una edición identificable y un testimonio verificable o declarar bloqueo",
+        "estado": "pendiente"
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "id": "01",
+      "pregunta": "¿Qué palabras delataban a cada boletín?",
+      "escena": "Dos hojas hablan del mismo asunto, pero cada una insiste en palabras distintas.",
+      "origen_pregunta": "catalogo",
+      "algoritmo_id": "ALG-113",
+      "metodo": "N-gramas y TF-IDF",
+      "por_que_metodo": "Separar expresiones distintivas de vocabulario común.",
+      "unidad": "expresión por boletín",
+      "especulativa": false,
+      "insumos": [
+        {
+          "dato": "Texto para cotejo de F1",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F1"
+        },
+        {
+          "dato": "Texto para cotejo de F2",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F2"
+        }
+      ],
+      "respuesta_a": "Aparece un contraste defendible.",
+      "respuesta_b": "El contraste desaparece al incluir contexto comparable.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ],
+      "viabilidad": "viable",
+      "prueba": "Frecuencias relativas y pasajes de control.",
+      "limite": "Ejemplo sintético; tamaño, género y composición del corpus limitan la interpretación.",
+      "visual": "Pasajes y fichas comparadas.",
+      "alcance": "contenido"
+    },
+    {
+      "id": "02",
+      "pregunta": "¿Dos autores pedían lo mismo con palabras diferentes?",
+      "escena": "Al colocar las dos hojas lado a lado, sus peticiones podrían parecer rivales o hermanas.",
+      "origen_pregunta": "catalogo",
+      "algoritmo_id": "ALG-116",
+      "metodo": "Embeddings textuales",
+      "por_que_metodo": "Comparar pasajes similares aunque difiera el vocabulario.",
+      "unidad": "pasaje",
+      "especulativa": false,
+      "insumos": [
+        {
+          "dato": "Texto para cotejo de F1",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F1"
+        },
+        {
+          "dato": "Texto para cotejo de F2",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F2"
+        },
+        {
+          "dato": "Pares de pasajes anotados por revisor humano",
+          "tipo": "pasaje",
+          "estado": "pendiente",
+          "fuente": null
+        }
+      ],
+      "respuesta_a": "Aparece un contraste defendible.",
+      "respuesta_b": "El contraste desaparece al incluir contexto comparable.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ],
+      "viabilidad": "condicional",
+      "prueba": "Recuperar pares y revisar manualmente sus contextos.",
+      "limite": "Ejemplo sintético; tamaño, género y composición del corpus limitan la interpretación.",
+      "visual": "Pasajes y fichas comparadas.",
+      "alcance": "contenido"
+    },
+    {
+      "id": "03",
+      "pregunta": "¿En qué se contradicen los boletines?",
+      "escena": "Una promesa y una objeción podrían ocultar un desacuerdo o hablar de problemas distintos.",
+      "origen_pregunta": "catalogo",
+      "algoritmo_id": "ALG-117",
+      "metodo": "NLI con revisión humana",
+      "por_que_metodo": "Proponer pares y cotejar si son realmente comparables.",
+      "unidad": "par de pasajes",
+      "especulativa": false,
+      "insumos": [
+        {
+          "dato": "Texto para cotejo de F1",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F1"
+        },
+        {
+          "dato": "Texto para cotejo de F2",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F2"
+        },
+        {
+          "dato": "Pares de pasajes anotados por revisor humano",
+          "tipo": "pasaje",
+          "estado": "pendiente",
+          "fuente": null
+        }
+      ],
+      "respuesta_a": "Aparece un contraste defendible.",
+      "respuesta_b": "El contraste desaparece al incluir contexto comparable.",
+      "fuentes": [
+        "F1",
+        "F2"
+      ],
+      "viabilidad": "condicional",
+      "prueba": "Etiquetar pares con citas y revisión independiente.",
+      "limite": "Ejemplo sintético; tamaño, género y composición del corpus limitan la interpretación.",
+      "visual": "Pasajes y fichas comparadas.",
+      "alcance": "contenido"
+    },
+    {
+      "id": "04",
+      "pregunta": "¿Cambió el vocabulario al pasar los años?",
+      "escena": "Una ficha posterior sugiere otro momento; falta leerla para distinguir cambios de época y de autor.",
+      "origen_pregunta": "catalogo",
+      "algoritmo_id": "ALG-118",
+      "metodo": "Divergencia Jensen-Shannon",
+      "por_que_metodo": "Comparar periodos con control de género.",
+      "unidad": "documento y periodo",
+      "especulativa": false,
+      "insumos": [
+        {
+          "dato": "Texto para cotejo de F1",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F1"
+        },
+        {
+          "dato": "Texto para cotejo de F2",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F2"
+        },
+        {
+          "dato": "Texto para cotejo de F3",
+          "tipo": "texto_completo",
+          "estado": "pendiente",
+          "fuente": "F3"
+        }
+      ],
+      "respuesta_a": "Aparece un contraste defendible.",
+      "respuesta_b": "El contraste desaparece al incluir contexto comparable.",
+      "fuentes": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "viabilidad": "condicional",
+      "prueba": "Contrastar distribuciones una vez obtenido el texto C.",
+      "limite": "Ejemplo sintético; tamaño, género y composición del corpus limitan la interpretación.",
+      "visual": "Pasajes y fichas comparadas.",
+      "alcance": "contenido"
+    },
+    {
+      "id": "05",
+      "pregunta": "¿Cuál de los dos boletines habría convencido a un lector de otra ciudad?",
+      "escena": "Imaginemos a un lector sin contexto previo. ¿Qué argumentos conservarían su fuerza?",
+      "origen_pregunta": "libre",
+      "algoritmo_id": null,
+      "metodo": "Escenarios lingüísticos y contraste documental",
+      "por_que_metodo": "Explorar una hipótesis, no reconstruir una reacción real.",
+      "unidad": "escenario hipotético",
+      "especulativa": true,
+      "insumos": [
+        {
+          "dato": "Texto para cotejo de F1",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F1"
+        },
+        {
+          "dato": "Texto para cotejo de F2",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F2"
+        },
+        {
+          "dato": "Texto para cotejo de F4",
+          "tipo": "texto_completo",
+          "estado": "pendiente",
+          "fuente": "F4"
+        }
+      ],
+      "respuesta_a": "Aparece un contraste defendible.",
+      "respuesta_b": "El contraste desaparece al incluir contexto comparable.",
+      "fuentes": [
+        "F1",
+        "F2",
+        "F4"
+      ],
+      "viabilidad": "condicional",
+      "prueba": "Buscar testimonios de lectores comparables y variar los supuestos.",
+      "limite": "Ejemplo sintético; tamaño, género y composición del corpus limitan la interpretación.",
+      "visual": "Pasajes y fichas comparadas.",
+      "alcance": "contenido",
+      "supuestos": "Simular lector con acceso a ambos textos; no atribuir emociones o decisiones históricas sin testimonio."
+    },
+    {
+      "id": "06",
+      "pregunta": "¿Qué historia se pierde si falta el tercer boletín?",
+      "escena": "Tenemos dos voces y una ficha sin texto: el silencio del tercero puede cambiar lo que creemos saber.",
+      "origen_pregunta": "libre",
+      "algoritmo_id": null,
+      "metodo": "Crítica documental y contraste de fuentes",
+      "por_que_metodo": "Examinar los límites del inventario y las omisiones.",
+      "unidad": "registro documental",
+      "especulativa": false,
+      "insumos": [
+        {
+          "dato": "Texto para cotejo de F1",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F1"
+        },
+        {
+          "dato": "Texto para cotejo de F2",
+          "tipo": "texto_completo",
+          "estado": "disponible",
+          "fuente": "F2"
+        },
+        {
+          "dato": "Texto para cotejo de F3",
+          "tipo": "texto_completo",
+          "estado": "pendiente",
+          "fuente": "F3"
+        }
+      ],
+      "respuesta_a": "Aparece un contraste defendible.",
+      "respuesta_b": "El contraste desaparece al incluir contexto comparable.",
+      "fuentes": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "viabilidad": "condicional",
+      "prueba": "Localizar y cotejar C antes de atribuir una postura.",
+      "limite": "Ejemplo sintético; tamaño, género y composición del corpus limitan la interpretación.",
+      "visual": "Pasajes y fichas comparadas.",
+      "alcance": "contenido"
+    }
+  ]
+}
