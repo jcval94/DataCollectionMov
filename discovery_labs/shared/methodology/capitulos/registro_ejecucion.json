@@ -1,5 +1,5 @@
 {
- "nota": "Registro por intento según SKILL_STANDARD.md. Revisor independiente pendiente. Las salidas se regeneran con test.cjs y deben coincidir con estos hashes.",
+ "nota": "Registro por intento según SKILL_STANDARD.md. Revisor independiente pendiente. Las salidas versionadas corresponden a los intentos 0.2.0 (cap-ross-03, cap-ross-04, cap-mano-02); los de 0.1.0 quedan como historia.",
  "intentos": [
   {
    "run_id": "cap-ross-01",
@@ -132,6 +132,144 @@
    "estado": "draft",
    "fecha": "2026-12-23",
    "errores": []
+  },
+  {
+   "run_id": "cap-ross-03",
+   "skill_id": "capitulos",
+   "skill_version": "0.2.0",
+   "episode_id": "bob-ross",
+   "entrada": {
+    "ruta": "ejemplos/ross/entrada.json",
+    "sha256": "16807f175cf62a4339e65141b0c20a3360b6dc35cd75a7c4a66f9d325abd03d9"
+   },
+   "opciones": {
+    "alternativa": 0
+   },
+   "salidas": {
+    "arquitectura.json": "f296e6b588e5d7e706ba3d5ad07c18aefcdbef20cd64e54c695dd4f2bf929166",
+    "medicion.json": "562e5c20fb154e3933509c7e9b6db2ca064ed890fab8af00bcb5cd2dfaa4bab8",
+    "ARQUITECTURA.md": "faaa6d932cf81129ed1ec61fff3e9684b0b0d00a4742ff3402fe7e2f9f5b59ea",
+    "escaleta.md": "3b1befb278256cbdc3ca451aaa2c545e51fd2d02fc8fbcab67506c78280dc196"
+   },
+   "runtime": "node v22.24.0, sin dependencias, sin red",
+   "modelo": null,
+   "costo_usd": 0,
+   "nota_costo": "sin llamadas a servicios; cómputo local de menos de un segundo",
+   "linea_base": {
+    "ruta": "ejemplos/ross/actual_r02.json",
+    "sha256": "df49e773498a4118135c13689570d68e26129d5ed7e5905b38dc8820e399440e"
+   },
+   "resultado": {
+    "no_criticos": "17/21",
+    "porcentaje": 81,
+    "criticos_ok": true,
+    "por_grupo": {
+     "conexión": "6/7",
+     "claridad": "4/4",
+     "ritmo": "6/6",
+     "tiempo visual": "1/4",
+     "orden": "1/1",
+     "aprobaciones": "5/5"
+    },
+    "veredicto": "revisar: menos del 85 % de los criterios"
+   },
+   "revisor": null,
+   "estado": "draft",
+   "fecha": "2026-12-23",
+   "errores": [],
+   "cambio": "0.2.0: ids persistentes, dependencias documentadas/editoriales, criterio O1 (crítico), tiempos de voz/mirar/pausa y mapa de capítulos en la escaleta. Mismas entradas y mismos no críticos que 0.1.0."
+  },
+  {
+   "run_id": "cap-ross-04",
+   "skill_id": "capitulos",
+   "skill_version": "0.2.0",
+   "episode_id": "bob-ross",
+   "entrada": {
+    "ruta": "ejemplos/ross/entrada.json",
+    "sha256": "16807f175cf62a4339e65141b0c20a3360b6dc35cd75a7c4a66f9d325abd03d9"
+   },
+   "opciones": {
+    "alternativa": 1
+   },
+   "salidas": {
+    "arquitectura.json": "cc014ead83bb52e455b0388722d1f5bcb3422ff2df25d9e0366a3cab212a40fe",
+    "medicion.json": "342549d2d520741634b0b35ba81f924a256e844b2e2a7d415c6242b5d9a18dc2",
+    "ARQUITECTURA.md": "9ab9eefa2817d4abdcf6ef1d41bbd4ace24583d53f0f6653340a0db295e373b6",
+    "escaleta.md": "d32dcf3c6905facfe962fe3b410061125cad3ce80890be7a7ca6f2662bc2f821"
+   },
+   "runtime": "node v22.24.0, sin dependencias, sin red",
+   "modelo": null,
+   "costo_usd": 0,
+   "nota_costo": "sin llamadas a servicios; cómputo local de menos de un segundo",
+   "linea_base": {
+    "ruta": "ejemplos/ross/actual_r02.json",
+    "sha256": "df49e773498a4118135c13689570d68e26129d5ed7e5905b38dc8820e399440e"
+   },
+   "resultado": {
+    "no_criticos": "19/21",
+    "porcentaje": 90,
+    "criticos_ok": true,
+    "por_grupo": {
+     "conexión": "7/7",
+     "claridad": "4/4",
+     "ritmo": "6/6",
+     "tiempo visual": "2/4",
+     "orden": "1/1",
+     "aprobaciones": "5/5"
+    },
+    "veredicto": "válida como borrador privado; no abre la Fase 2"
+   },
+   "revisor": null,
+   "estado": "draft",
+   "fecha": "2026-12-23",
+   "errores": [],
+   "cambio": "0.2.0: ids persistentes, dependencias documentadas/editoriales, criterio O1 (crítico), tiempos de voz/mirar/pausa y mapa de capítulos en la escaleta. Mismas entradas y mismos no críticos que 0.1.0."
+  },
+  {
+   "run_id": "cap-mano-02",
+   "skill_id": "capitulos",
+   "skill_version": "0.2.0",
+   "episode_id": "mano-caliente",
+   "entrada": {
+    "ruta": "ejemplos/mano-caliente/entrada.json",
+    "sha256": "c9d272822c0d0341f7f3f4b9bec92b84c8bba574d6767234a5d40ad937dd45c6"
+   },
+   "opciones": {
+    "alternativa": 0
+   },
+   "salidas": {
+    "arquitectura.json": "8f5a40bb6915d921e1a955cc8665a376c642744d041e5eeb2b84f18f250a3709",
+    "medicion.json": "eb52eef33fcdfd852d850acf32219c3f96fd7155d1e71a8e8a34ff4ad9f4a133",
+    "ARQUITECTURA.md": "00752710dc329c070459b1eb5d0db2d052895b14a82f8f592cce2d376dc73875",
+    "escaleta.md": "9f0dd7f8a0c0f158d1acd90ebf5f231e97d32350fb255691605cdeec5254921d"
+   },
+   "runtime": "node v22.24.0, sin dependencias, sin red",
+   "modelo": null,
+   "costo_usd": 0,
+   "nota_costo": "sin llamadas a servicios; cómputo local de menos de un segundo",
+   "linea_base": {
+    "ruta": "ejemplos/mano-caliente/actual_siete_actos.json",
+    "sha256": "7ed9028af8e8f65e1fdbac9313dcaf2facd4227cf117df1ead296b6cf5b94fd9"
+   },
+   "resultado": {
+    "no_criticos": "17/20",
+    "porcentaje": 85,
+    "criticos_ok": true,
+    "por_grupo": {
+     "conexión": "6/6",
+     "claridad": "4/4",
+     "ritmo": "6/6",
+     "tiempo visual": "1/4",
+     "orden": "1/1",
+     "aprobaciones": "5/5"
+    },
+    "veredicto": "válida como borrador privado; no abre la Fase 2"
+   },
+   "revisor": null,
+   "estado": "draft",
+   "fecha": "2026-12-23",
+   "errores": [],
+   "cambio": "0.2.0: ids persistentes, dependencias documentadas/editoriales, criterio O1 (crítico), tiempos de voz/mirar/pausa y mapa de capítulos en la escaleta. Mismas entradas y mismos no críticos que 0.1.0."
   }
  ]
 }

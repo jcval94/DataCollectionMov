@@ -6,7 +6,7 @@
  "revision": 1,
  "owner": "capitulos-skill",
  "synthetic": false,
- "skill_version": "0.1.0",
+ "skill_version": "0.2.0",
  "status": "draft",
  "payload": {
   "pregunta_central": "¿La mano caliente en el básquetbol es una ilusión o un error al medirla?",
@@ -40,6 +40,7 @@
   },
   "capitulos": [
    {
+    "id": "Q-RACHA",
     "n": 1,
     "pregunta": {
      "id": "Q-RACHA",
@@ -71,9 +72,16 @@
       "ref": null
      }
     ],
-    "cambios_visuales_sugeridos": 4
+    "cambios_visuales_sugeridos": 4,
+    "tiempos": {
+     "voz_s": 95,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": []
    },
    {
+    "id": "Q-METODO",
     "n": 2,
     "pregunta": {
      "id": "Q-METODO",
@@ -117,9 +125,24 @@
      "motivo": "La diferencia salió positiva y aun así se llamó azar; Miller y Sanjurjo revisan qué espera el método cuando no hay racha.",
      "bitacora": "MS2018",
      "cita": "GVT's paired t-test finds the difference to be statistically indistinguishable from zero"
-    }
+    },
+    "tiempos": {
+     "voz_s": 120,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-RACHA",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "pero",
+      "bitacora": "MS2018"
+     }
+    ]
    },
    {
+    "id": "Q-CORREGIDO",
     "n": 3,
     "pregunta": {
      "id": "Q-CORREGIDO",
@@ -159,9 +182,24 @@
      "motivo": "Si el punto de comparación no es cero sino −8, los +4 de Cornell hay que leerlos contra −8.",
      "bitacora": "MS2018",
      "cita": "reveals significant evidence of streak shooting, with large effect sizes"
-    }
+    },
+    "tiempos": {
+     "voz_s": 90,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-METODO",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "por_eso",
+      "bitacora": "MS2018"
+     }
+    ]
    },
    {
+    "id": "Q-PARTIDO",
     "n": 4,
     "pregunta": {
      "id": "Q-PARTIDO",
@@ -189,9 +227,24 @@
      "motivo": "El experimento no tenía defensa. Miller y Sanjurjo citan estudios de partido donde la baja tras aciertos desaparece al controlar defensa y lugar del tiro (paráfrasis, no cita textual).",
      "bitacora": "MS2018",
      "cita": null
-    }
+    },
+    "tiempos": {
+     "voz_s": 83,
+     "visual_sin_voz_s": 0,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-CORREGIDO",
+      "relacion": "editorial",
+      "fuerza": "editorial",
+      "tipo": "pero",
+      "bitacora": "MS2018"
+     }
+    ]
    },
    {
+    "id": "Q-CONCURSO",
     "n": 5,
     "pregunta": {
      "id": "Q-CONCURSO",
@@ -219,7 +272,21 @@
      "motivo": "Si en partido la defensa tapa la racha, hay que buscarla donde no hay defensa.",
      "bitacora": "WIKI",
      "cita": "considerable evidence of hot hand shooting in and across individuals"
-    }
+    },
+    "tiempos": {
+     "voz_s": 68,
+     "visual_sin_voz_s": 0,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-PARTIDO",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "por_eso",
+      "bitacora": "WIKI"
+     }
+    ]
    }
   ],
   "cierre": {

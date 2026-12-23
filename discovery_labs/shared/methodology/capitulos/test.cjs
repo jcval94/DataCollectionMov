@@ -172,4 +172,88 @@ prueba('ross: las notas E2 copiadas son las de la cartera vigente', () => {
   }
 })
 
+// ---------- 0.2.0: orden, ablación y tiempos (revisión de Jake, 23 dic 2026: barajar capítulos no cambiaba nada).
+const ross = leer('ejemplos/ross/entrada.json'), rossArq = leer('ejemplos/ross/salida/arquitectura.json')
+const mano = leer('ejemplos/mano-caliente/entrada.json'), manoArq = leer('ejemplos/mano-caliente/salida/arquitectura.json')
+const barajada = (a, orden) => { const b = copia(a); b.payload.capitulos = orden.map((k, i) => ({ ...a.payload.capitulos[k], n: i + 1 })); return b }
+
+prueba('ross: de 24 órdenes solo pasa el elegido; antes empataba con tres que rompen dependencias', () => {
+  const p = C.permutar(ross, rossArq)
+  assert.equal(p.ordenes_probados, 24); assert.equal(p.ordenes_validos, 1); assert.equal(p.original_valido, true)
+  assert.deepEqual(p.intercambiables, [])
+  // 3012 (la prueba de la temporada 31 antes de todo) sacaba el mismo 80 % de no críticos que el orden elegido.
+  const m = C.medir(ross, barajada(rossArq, [3, 0, 1, 2]))
+  assert.equal(m.resumen.porcentaje, C.medir(ross, rossArq).resumen.porcentaje)
+  assert.equal(m.criterios.find(c => c.id === 'O1').pasa, false)
+  assert.equal(m.resumen.criticos_ok, false)
+})
+
+prueba('mano caliente: un puente editorial deja intercambiar dos capítulos y el orden elegido pasa', () => {
+  const p = C.permutar(mano, manoArq)
+  assert.equal(p.ordenes_probados, 120); assert.equal(p.ordenes_validos, 10); assert.equal(p.original_valido, true)
+  assert.deepEqual(p.intercambiables, [['Q-CORREGIDO', 'Q-PARTIDO']])
+  const dep = manoArq.payload.capitulos.find(c => c.id === 'Q-PARTIDO').depende
+  assert.deepEqual(dep.map(d => [d.capitulo, d.relacion]), [['Q-CORREGIDO', 'editorial']])
+  const m = C.medir(mano, barajada(manoArq, [0, 1, 3, 2, 4]))
+  assert.equal(m.criterios.find(c => c.id === 'O1').pasa, true)          // mover lo editorial no castiga
+  assert.match(m.criterios.find(c => c.id === 'O1').detalle, /aviso: .*editorial/)
+})
+
+prueba('dos capítulos genuinamente independientes se pueden intercambiar sin castigo', () => {
+  // Lluvia y clima salen los dos del hueco y no dependen entre sí (aristas registradas en el ejemplo sintético).
+  const e = copia(sint); e.decisiones_editoriales = []
+  const cap = (q, r, k) => ({ id: q, n: k, pregunta: { id: q }, resultado: { id: r }, segundos: 60, visuales: [] })
+  const arqI = copia(arq); arqI.payload.capitulos = [cap('Q-HUECO', 'R-HUECO', 1), cap('Q-LLUVIA', 'R-LLUVIA', 2), cap('Q-CLIMA', 'R-CLIMA', 3)]
+  const p = C.permutar(e, arqI)
+  assert.equal(p.ordenes_validos, 2)
+  assert.deepEqual(p.intercambiables, [['Q-LLUVIA', 'Q-CLIMA']])
+  assert.equal(C.violaciones(e, [arqI.payload.capitulos[1], arqI.payload.capitulos[0], arqI.payload.capitulos[2]]).duras.length, 1)
+})
+
+prueba('ablación: quitar un capítulo dice qué pregunta o cierre se queda sin sustento, y cuál es prescindible', () => {
+  const a = Object.fromEntries(C.ablacion(ross, rossArq).map(x => [x.id, x]))
+  assert.equal(a['Q-FOGATA'].pierde.length, 4)                          // tres preguntas en cadena y la apertura
+  assert.ok(a['Q-T31'].pierde.some(x => /cierre/.test(x)))
+  const m = Object.fromEntries(C.ablacion(mano, manoArq).map(x => [x.id, x]))
+  assert.equal(m['Q-CONCURSO'].prescindible, true)
+  assert.deepEqual(m['Q-CORREGIDO'].puentes_editoriales, ['Q-PARTIDO'])
+})
+
+prueba('tres relojes: voz, visual sin voz y pausa suman el capítulo; un pendiente no tiene nada que mirar todavía', () => {
+  for (const c of rossArq.payload.capitulos) {
+    const t = c.tiempos
+    assert.equal(t.voz_s + t.visual_sin_voz_s + t.pausa_s, c.segundos)
+    if (c.resultado.estado === 'pendiente') assert.equal(t.visual_sin_voz_s, 0)
+  }
+  const e = copia(ross); e.tiempos = { observar_s: 20, pausa_s: 0 }
+  const a2 = C.armar(e)
+  assert.equal(a2.payload.capitulos[0].tiempos.visual_sin_voz_s, 20)
+  assert.equal(a2.payload.capitulos[0].tiempos.pausa_s, 0)
+})
+
+prueba('la escaleta trae el mapa de capítulos y la skill guion lo acepta y detecta un capítulo fuera de orden', () => {
+  const md = C.aEscaleta(ross, rossArq)
+  assert.match(md, /\n## Mapa de capítulos\n/)
+  assert.match(md, /- Q-CREDITOS: .*\| depende: Q-FOGATA \|/)
+  assert.match(md, /> capitulo: Q-ERAS\n> observar: 8\n/)
+  const guion = path.resolve(aqui, '../../../../.claude/skills/guion/scripts/guion.py')
+  const py = ['python3', 'python'].find(x => { try { execFileSync(x, ['--version'], { stdio: 'pipe' }); return true } catch { return false } })
+  if (!py || !fs.existsSync(guion)) { console.log('   (sin Python o sin la copia de la skill guion: parte omitida)'); return }
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'capitulos-guion-'))
+  const f = path.join(tmp, 'escaleta.md'), arqF = path.join(tmp, 'arquitectura.json')
+  fs.writeFileSync(f, md); fs.writeFileSync(arqF, JSON.stringify(rossArq))
+  const corre = (...a) => { try { return { codigo: 0, out: execFileSync(py, [guion, ...a], { encoding: 'utf8', stdio: 'pipe' }) } }
+    catch (err) { return { codigo: err.status, out: String(err.stdout) } } }
+  assert.equal(corre('mapa', f, '--mapa', arqF).codigo, 0)
+  // Mover la prueba de la temporada 31 antes de las eras: el guion ya no respeta el mapa.
+  const partes = md.split(/(?=^## )/m)
+  const i31 = partes.findIndex(x => /capitulo: Q-T31/.test(x)), iEras = partes.findIndex(x => /capitulo: Q-ERAS/.test(x))
+  ;[partes[i31], partes[iEras]] = [partes[iEras], partes[i31]]
+  fs.writeFileSync(f, partes.join(''))
+  const r = corre('mapa', f, '--json')
+  assert.equal(r.codigo, 2)
+  assert.ok(JSON.parse(r.out).bloqueos.some(b => /Q-T31/.test(b) && /bitácora/.test(b)))
+  fs.rmSync(tmp, { recursive: true })
+})
+
 console.log(`\n${n} pruebas pasaron`)

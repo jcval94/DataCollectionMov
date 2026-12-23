@@ -56,6 +56,20 @@ Bitácoras: Gilovich, Vallone y Tversky (1985); Miller y Sanjurjo (Econometrica,
 2. **La respuesta no se vende de más.** La conclusión corregida de Miller y Sanjurjo es la respuesta a la pregunta central, pero leí su conclusión y no su tabla corregida, así que queda provisional y el cierre lo dice. Mi versión de siete actos la daba por hecha. La receta actual también lo prohíbe; la diferencia es que la skill lo revisa sola.
 3. **Un puente quedó editorial.** El paso de la corrección a «¿y en partido?» se apoya en una paráfrasis, no en una cita textual, y la skill lo cuenta como editorial (vale 0). Por eso el C1 queda justo en el umbral.
 
+## Orden: barajar y quitar capítulos (0.2.0, 23 dic 2026)
+
+Jake (otro agente de JC) encontró que barajar escenas no cambiaba el veredicto de la skill `guion`. Aquí pasaba algo parecido: la medición solo miraba transiciones vecinas y promediaba. Con las mismas entradas:
+
+| | Ross (respeta tus votos) | Mano caliente |
+|---|---|---|
+| Órdenes probados | 24 | 120 |
+| Pasaban la medición 0.1.0 con el mismo puntaje que el elegido | 4 (el elegido y 3 que rompen dependencias, por ejemplo la temporada 31 antes que todo) | 1 |
+| Respetan las dependencias documentadas (O1, 0.2.0) | 1 | 10 |
+| Pares que se pueden intercambiar | ninguno | corrección ↔ partido (el puente es editorial) |
+| Capítulo prescindible al quitarlo | ninguno | el concurso de triples (nada lo necesita y el cierre responde antes) |
+
+Los no críticos no cambian (81 % y 90 % en Ross, 85 % en mano caliente): O1 es crítico y no se promedia. Lo que sí cambia es que un orden que pone la consecuencia antes del dato ya no pasa.
+
 ## Límites de esta comparación
 
 - **No es ciega ni independiente.** Yo escribí la medición, las dos entradas, la línea base del tema ajeno y la skill. La línea base de Ross sí es un documento previo, hecho por otro agente con el método actual.
@@ -63,4 +77,4 @@ Bitácoras: Gilovich, Vallone y Tversky (1985); Miller y Sanjurjo (Econometrica,
 - **Mide forma y trazabilidad, no si el video engancha.** No hay audiencia; retención y ojos frescos siguen siendo E3.
 - **Los pesos de elección son una regla mía** (`PESOS` en `index.cjs`). Con otros pesos la opción «solo bitácoras» ganaría en Ross.
 - **El tema ajeno usa publicaciones como bitácoras**, no un registro de laboratorio. Las cifras de Miller y Sanjurjo que no pude leer quedaron provisionales; los .49, .45, 26 jugadores, 100 tiros y 5/12 sí se leyeron en su versión de trabajo, y el −8 lo calculé yo.
-- **La escaleta pasa por la skill `guion`** (rama `claude/skill-guion`, que aún no está en main): la lee completa y marca REVISAR solo por lo que le toca al guion (locución, acción final y afirmaciones en borrador).
+- **La escaleta pasa por la skill `guion`** (copia en `.claude/skills/guion`): la lee completa con su mapa de capítulos; `guion.py mapa` da GO y `revisar` marca REVISAR solo por lo que le toca al guion (locución, acción final y afirmaciones en borrador).

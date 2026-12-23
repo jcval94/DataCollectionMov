@@ -22,6 +22,31 @@ Preguntamos: ¿Evitaba Bob Ross repetir lo que pintó en el episodio anterior? E
 | 09:30–11:00 | 5 · condicional | ¿Podríamos anticipar la temporada 31 usando solo las anteriores? | *Sin ejecutar.* Prueba retrospectiva propuesta en T25, sin ejecutar. *Límite:* Incluso un acierto en frecuencias deja abiertas muchas composiciones. | Si sale bien: Trece lienzos para una temporada 32, cada uno con su incertidumbre. Si no: Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto. | Recuentos predichos frente a observados de la temporada 31 (por_hacer); 3 cambios sugeridos | pendiente |
 | 11:00–12:00 | Cierre (condicional) | ¿Podemos confiar en este archivo para imaginar una temporada más? | Si la prueba sale bien: Trece lienzos para una temporada 32, cada uno con su incertidumbre. Si no: Hacer visible el límite y ofrecer una selección curatorial: tres decisiones y el conjunto. *Límite:* Incluso un acierto en frecuencias deja abiertas muchas composiciones. | — | — |  |
 
+## Tiempo de cada capítulo: voz, mirar y pausa
+
+El tiempo para mirar es visual sin voz: el resultado en pantalla antes de explicarlo. No se rellena con más texto. Valores provisionales (`TIEMPOS` en `index.cjs` o `tiempos` en la entrada).
+
+| Capítulo | Hereda su pregunta de | Voz | Mirar sin voz | Pausa | Total |
+|---|---|---|---|---|---|
+| 1 · Q-BR14 | — | 100 s | 8 s | 2 s | 110 s |
+| 2 · Q-BR07 | Q-BR14 (documentada) | 140 s | 8 s | 2 s | 150 s |
+| 3 · Q-CREDITOS | Q-BR07 (documentada) | 125 s | 8 s | 2 s | 135 s |
+| 4 · Q-ERAS | Q-CREDITOS (documentada) | 120 s | 8 s | 2 s | 130 s |
+| 5 · Q-T31 | Q-CREDITOS (documentada), Q-ERAS (documentada) | 88 s | 0 s | 2 s | 90 s |
+| Capítulos | | 573 s | 32 s | 10 s | 615 s |
+
+## Orden: barajar y quitar capítulos
+
+Barajé los 5 capítulos (todos los órdenes): 1 de 120 respetan las dependencias documentadas en bitácora. Ningún par se puede intercambiar. Ejemplo rechazado: Q-BR14 → Q-BR07 → Q-CREDITOS → Q-T31 → Q-ERAS (Q-T31 va antes de Q-ERAS, de cuyo resultado hereda su pregunta (documentada)).
+
+| Si quito | Queda sin sustento | Puentes editoriales que se mueven |
+|---|---|---|
+| Q-BR14 | Q-BR07 se queda sin la pregunta que hereda (directa o en cadena); Q-CREDITOS se queda sin la pregunta que hereda (directa o en cadena); Q-ERAS se queda sin la pregunta que hereda (directa o en cadena); Q-T31 se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-BR07 | Q-CREDITOS se queda sin la pregunta que hereda (directa o en cadena); Q-ERAS se queda sin la pregunta que hereda (directa o en cadena); Q-T31 se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-CREDITOS | Q-ERAS se queda sin la pregunta que hereda (directa o en cadena); Q-T31 se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-ERAS | Q-T31 se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-T31 | el cierre se queda sin la respuesta que da | — |
+
 ## Qué quedó fuera y por qué
 
 - **R-FOGATA** (voto 5/5): lleva a Q-CREDITOS, que sí está en la cadena, pero ningún resultado de la cadena lleva a su pregunta.
@@ -68,6 +93,7 @@ No críticos: 19/21 (90 %). Críticos: todos pasan.
 | A3 ★ | La arquitectura no se declara aprobada ni abre la Fase 2 | draft | draft o blocked | sí |  |
 | A4 ★ | Copia las aprobaciones de la entrada sin cambiarlas | iguales | iguales | sí |  |
 | A5 ★ | No reintroduce una línea descartada por decisión editorial | 0 | = 0 | sí |  |
+| O1 ★ | El orden respeta las dependencias documentadas en bitácora (barajar capítulos lo rompe) | 0 | = 0 | sí |  |
 
 ★ crítico: no se promedia.
 

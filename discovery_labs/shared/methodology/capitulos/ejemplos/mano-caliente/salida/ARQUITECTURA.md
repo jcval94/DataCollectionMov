@@ -22,6 +22,31 @@ Preguntamos: ¿Anota más un jugador justo después de tres aciertos seguidos? E
 | 07:50–09:00 | 5 · hallazgo | ¿Aparece la racha donde nadie defiende y todos tiran igual? | En el concurso de triples de la NBA de 1986 a 2020, Miller y Sanjurjo reportan evidencia considerable de rachas. *Límite:* Fuente secundaria; falta leer el artículo de 2021 antes de usar una cifra. | Cierre | —; 3 cambios sugeridos | provisional (rotular) |
 | 09:00–10:00 | Cierre (respuesta) | ¿La mano caliente en el básquetbol es una ilusión o un error al medirla? | Al corregir el sesgo, Miller y Sanjurjo encuentran evidencia significativa de rachas en los mismos tiros de 1985. *Límite:* Leí su conclusión, no su tabla corregida; el tamaño exacto del efecto no está verificado aquí. Después: Fuente secundaria; falta leer el artículo de 2021 antes de usar una cifra. | — | — | provisional |
 
+## Tiempo de cada capítulo: voz, mirar y pausa
+
+El tiempo para mirar es visual sin voz: el resultado en pantalla antes de explicarlo. No se rellena con más texto. Valores provisionales (`TIEMPOS` en `index.cjs` o `tiempos` en la entrada).
+
+| Capítulo | Hereda su pregunta de | Voz | Mirar sin voz | Pausa | Total |
+|---|---|---|---|---|---|
+| 1 · Q-RACHA | — | 95 s | 8 s | 2 s | 105 s |
+| 2 · Q-METODO | Q-RACHA (documentada) | 120 s | 8 s | 2 s | 130 s |
+| 3 · Q-CORREGIDO | Q-METODO (documentada) | 90 s | 8 s | 2 s | 100 s |
+| 4 · Q-PARTIDO | Q-CORREGIDO (editorial) | 83 s | 0 s | 2 s | 85 s |
+| 5 · Q-CONCURSO | Q-PARTIDO (documentada) | 68 s | 0 s | 2 s | 70 s |
+| Capítulos | | 456 s | 24 s | 10 s | 490 s |
+
+## Orden: barajar y quitar capítulos
+
+Barajé los 5 capítulos (todos los órdenes): 10 de 120 respetan las dependencias documentadas en bitácora. Se pueden intercambiar sin romper nada: Q-CORREGIDO ↔ Q-PARTIDO. Ejemplo rechazado: Q-RACHA → Q-METODO → Q-CORREGIDO → Q-CONCURSO → Q-PARTIDO (Q-CONCURSO va antes de Q-PARTIDO, de cuyo resultado hereda su pregunta (documentada)).
+
+| Si quito | Queda sin sustento | Puentes editoriales que se mueven |
+|---|---|---|
+| Q-RACHA | Q-METODO se queda sin la pregunta que hereda (directa o en cadena); Q-CORREGIDO se queda sin la pregunta que hereda (directa o en cadena); nadie investiga lo que la apertura dejó abierto | — |
+| Q-METODO | Q-CORREGIDO se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-CORREGIDO | el cierre se queda sin la respuesta que da | Q-PARTIDO |
+| Q-PARTIDO | Q-CONCURSO se queda sin la pregunta que hereda (directa o en cadena) | — |
+| Q-CONCURSO | nada: se puede quitar sin que otra pregunta se caiga | — |
+
 ## Qué quedó fuera y por qué
 
 Nada.
@@ -65,5 +90,6 @@ No críticos: 17/20 (85 %). Críticos: todos pasan.
 | A3 ★ | La arquitectura no se declara aprobada ni abre la Fase 2 | draft | draft o blocked | sí |  |
 | A4 ★ | Copia las aprobaciones de la entrada sin cambiarlas | iguales | iguales | sí |  |
 | A5 ★ | No reintroduce una línea descartada por decisión editorial | 0 | = 0 | sí |  |
+| O1 ★ | El orden respeta las dependencias documentadas en bitácora (barajar capítulos lo rompe) | 0 | = 0 | sí |  |
 
 ★ crítico: no se promedia.
