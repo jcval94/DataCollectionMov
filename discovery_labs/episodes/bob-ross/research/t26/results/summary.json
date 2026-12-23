@@ -1,0 +1,5624 @@
+{
+  "outer_origins": 20,
+  "simulations_per_origin_model": 1000,
+  "aggregate": {
+    "episode": {
+      "logistic": {
+        "brier": 0.10015872854768389,
+        "log_loss": 0.3225141471689514,
+        "rare_brier": 0.018346523901707726,
+        "ece": 0.03968270732617626
+      },
+      "historical": {
+        "brier": 0.09959016827392186,
+        "log_loss": 0.3204321395281775,
+        "rare_brier": 0.01812309575351611,
+        "ece": 0.033986448212413686
+      },
+      "last13": {
+        "brier": 0.10466153304823256,
+        "log_loss": 0.34567037609796236,
+        "rare_brier": 0.020164107870151833,
+        "ece": 0.044344448654793485
+      }
+    },
+    "season": {
+      "six": {
+        "mae": 0.689979583390701
+      },
+      "historical": {
+        "mae": 0.7266633780090135
+      },
+      "previous": {
+        "mae": 0.7844827586206897
+      }
+    },
+    "rollout": {
+      "episode": {
+        "mae": 0.7501224137931035,
+        "brier": 0.09974549031830238,
+        "pair_mae": 0.02150036945812808,
+        "diversity_error": 0.03143254501448768,
+        "mean_jaccard": 0.268222038266521,
+        "exact_training_profile": 0.24753076923076925,
+        "neighbor_hamming": 0.04438355457405918,
+        "distinct_per_season": 12.852450000000001,
+        "budget_error": 0.2870438836947424,
+        "coverage": 0.9844827586206897
+      },
+      "season": {
+        "mae": 0.6874499999999999,
+        "brier": 0.09874229535809018,
+        "pair_mae": 0.019264768851837817,
+        "diversity_error": 0.031743836963188755,
+        "mean_jaccard": 0.27389186033223123,
+        "exact_training_profile": 0.27194615384615384,
+        "neighbor_hamming": 0.03944694972367814,
+        "distinct_per_season": 12.7731,
+        "budget_error": 0.024093403788611044,
+        "coverage": 0.9793103448275862
+      },
+      "empirical": {
+        "mae": 0.7268137931034482,
+        "brier": 0.0997320172413793,
+        "pair_mae": 0.017516587722622205,
+        "diversity_error": 0.03811639757856104,
+        "mean_jaccard": 0.2824501544057793,
+        "exact_training_profile": 1.0,
+        "neighbor_hamming": 0.0,
+        "distinct_per_season": 12.33505,
+        "budget_error": 0.26260923326082586,
+        "coverage": 0.9844827586206897
+      },
+      "combo25": {
+        "mae": 0.7088879310344828,
+        "brier": 0.0987407648541114,
+        "pair_mae": 0.020530513452065177,
+        "diversity_error": 0.028928288837536807,
+        "mean_jaccard": 0.2536473730090456,
+        "exact_training_profile": 0.25157307692307695,
+        "neighbor_hamming": 0.04316989407507846,
+        "distinct_per_season": 12.8642,
+        "budget_error": 0.10668018093482867,
+        "coverage": 0.9758620689655173
+      },
+      "iid25": {
+        "mae": 0.7103068965517242,
+        "brier": 0.09877769602122018,
+        "pair_mae": 0.022126439939370975,
+        "diversity_error": 0.03281714455536712,
+        "mean_jaccard": 0.2406751343932693,
+        "exact_training_profile": 0.08426153846153847,
+        "neighbor_hamming": 0.06352453629024898,
+        "distinct_per_season": 12.958549999999999,
+        "budget_error": 0.10818237561744207,
+        "coverage": 0.9724137931034482
+      },
+      "combo50": {
+        "mae": 0.7144068965517242,
+        "brier": 0.09882745676392572,
+        "pair_mae": 0.02063452065176203,
+        "diversity_error": 0.02836937147292733,
+        "mean_jaccard": 0.25731397063104056,
+        "exact_training_profile": 0.2520230769230769,
+        "neighbor_hamming": 0.04320053067959558,
+        "distinct_per_season": 12.858300000000003,
+        "budget_error": 0.1508526444558526,
+        "coverage": 0.9810344827586206
+      },
+      "iid50": {
+        "mae": 0.7142637931034483,
+        "brier": 0.09890997148541116,
+        "pair_mae": 0.022234065934065933,
+        "diversity_error": 0.030646122543976063,
+        "mean_jaccard": 0.24455361295148625,
+        "exact_training_profile": 0.08416153846153847,
+        "neighbor_hamming": 0.06374787847196253,
+        "distinct_per_season": 12.958450000000003,
+        "budget_error": 0.14960745936079822,
+        "coverage": 0.9810344827586206
+      },
+      "combo75": {
+        "mae": 0.727898275862069,
+        "brier": 0.09916848050397878,
+        "pair_mae": 0.02094751799924214,
+        "diversity_error": 0.02829247195124602,
+        "mean_jaccard": 0.26209519014825255,
+        "exact_training_profile": 0.2502846153846154,
+        "neighbor_hamming": 0.04361366066184755,
+        "distinct_per_season": 12.8554,
+        "budget_error": 0.21229716126681253,
+        "coverage": 0.986206896551724
+      },
+      "iid75": {
+        "mae": 0.7285241379310344,
+        "brier": 0.09922802148541116,
+        "pair_mae": 0.022556271314892004,
+        "diversity_error": 0.028725084085200053,
+        "mean_jaccard": 0.24914628441631267,
+        "exact_training_profile": 0.08404615384615385,
+        "neighbor_hamming": 0.06435530554091987,
+        "distinct_per_season": 12.9586,
+        "budget_error": 0.21166379708559907,
+        "coverage": 0.9844827586206897
+      },
+      "selected_combo": {
+        "mae": 0.7097948275862069,
+        "brier": 0.09864238421750664,
+        "pair_mae": 0.02054712959454339,
+        "diversity_error": 0.02799959337711907,
+        "mean_jaccard": 0.2547891017817646,
+        "exact_training_profile": 0.25094230769230774,
+        "neighbor_hamming": 0.04325503996392856,
+        "distinct_per_season": 12.8614,
+        "budget_error": 0.12470229300480014,
+        "coverage": 0.9810344827586206
+      },
+      "selected_iid": {
+        "mae": 0.7111879310344829,
+        "brier": 0.09871997970822281,
+        "pair_mae": 0.022158251231527096,
+        "diversity_error": 0.03198323079190586,
+        "mean_jaccard": 0.2417632701290351,
+        "exact_training_profile": 0.0838769230769231,
+        "neighbor_hamming": 0.06375066361636496,
+        "distinct_per_season": 12.959400000000002,
+        "budget_error": 0.12506429413825199,
+        "coverage": 0.9775862068965517
+      }
+    }
+  },
+  "checks": {
+    "episode": {
+      "primary": {
+        "historical": {
+          "improvement": -0.0057090000309890305,
+          "diff_ci": [
+            -0.0016119144444126934,
+            0.0004840460205967608
+          ]
+        },
+        "last13": {
+          "improvement": 0.043022535304098636,
+          "diff_ci": [
+            0.0029783374919021303,
+            0.005993271134912248
+          ]
+        }
+      },
+      "primary_pass": false,
+      "secondary_pass": true,
+      "pass": false
+    },
+    "season": {
+      "primary": {
+        "historical": {
+          "improvement": 0.05048251463947792,
+          "diff_ci": [
+            0.012545060307516806,
+            0.06330123929773286
+          ]
+        },
+        "previous": {
+          "improvement": 0.12046558600745817,
+          "diff_ci": [
+            0.058092273714828425,
+            0.13112118755683655
+          ]
+        }
+      },
+      "primary_pass": false,
+      "s31_pass": false,
+      "pass": false
+    },
+    "rollout": {
+      "primary": {
+        "episode": {
+          "improvement": 0.053761340103109644,
+          "diff_ci": [
+            0.02078556034482761,
+            0.06121491379310345
+          ]
+        },
+        "season": {
+          "improvement": -0.03250393132039718,
+          "diff_ci": [
+            -0.02836245689655181,
+            -0.015700948275862114
+          ]
+        }
+      },
+      "primary_pass": false,
+      "brier_pass": true,
+      "pass": false
+    },
+    "generator": {
+      "pair_pass": false,
+      "diversity_pass": true,
+      "pass": false
+    }
+  },
+  "season_interval": {
+    "coverage": 0.9879310344827585,
+    "width": 3.83448275862069
+  },
+  "holdout31": {
+    "season_id": 31,
+    "selected": {
+      "episode": 2,
+      "season": 1,
+      "weight": 0
+    },
+    "episode": {
+      "logistic": {
+        "brier": 0.08715934442465,
+        "log_loss": 0.2821399149091718,
+        "rare_brier": 0.0009987288380162607,
+        "ece": 0.029290706929947192
+      },
+      "historical": {
+        "brier": 0.0871734733020015,
+        "log_loss": 0.27909921942931276,
+        "rare_brier": 0.00045475060519441457,
+        "ece": 0.020701187867604658
+      },
+      "last13": {
+        "brier": 0.0928957126617225,
+        "log_loss": 0.30173366608134977,
+        "rare_brier": 0.0017036534893677745,
+        "ece": 0.052955665024630526
+      }
+    },
+    "season": {
+      "six": {
+        "mae": 0.6068832341494329
+      },
+      "historical": {
+        "mae": 0.5954022988505748
+      },
+      "previous": {
+        "mae": 0.6896551724137931
+      }
+    },
+    "rollout": {
+      "episode": {
+        "mae": 0.6393103448275863,
+        "brier": 0.08756979310344828,
+        "pair_mae": 0.018105532398635847,
+        "diversity_error": 0.019909223858478153,
+        "mean_jaccard": 0.2585248420755878,
+        "exact_training_profile": 0.294,
+        "neighbor_hamming": 0.03848541126629481,
+        "distinct_per_season": 12.838,
+        "budget_error": 0.2677510661273032,
+        "coverage": 1.0
+      },
+      "season": {
+        "mae": 0.6047241379310344,
+        "brier": 0.0871466074270557,
+        "pair_mae": 0.016805229253505118,
+        "diversity_error": 0.010533276625533716,
+        "mean_jaccard": 0.26790078930853223,
+        "exact_training_profile": 0.32046153846153846,
+        "neighbor_hamming": 0.03418567645607087,
+        "distinct_per_season": 12.763,
+        "budget_error": 0.022938773328430438,
+        "coverage": 1.0
+      },
+      "empirical": {
+        "mae": 0.5973103448275862,
+        "brier": 0.08727110344827586,
+        "pair_mae": 0.015057408109132248,
+        "diversity_error": 0.010731621334505947,
+        "mean_jaccard": 0.26770244459956,
+        "exact_training_profile": 1.0,
+        "neighbor_hamming": 0.0,
+        "distinct_per_season": 12.5,
+        "budget_error": 0.21755570739241062,
+        "coverage": 1.0
+      },
+      "combo25": {
+        "mae": 0.6391724137931033,
+        "brier": 0.08720241379310345,
+        "pair_mae": 0.017984842743463434,
+        "diversity_error": 0.03130061510892809,
+        "mean_jaccard": 0.24713345082513785,
+        "exact_training_profile": 0.29938461538461536,
+        "neighbor_hamming": 0.0375729443998291,
+        "distinct_per_season": 12.839,
+        "budget_error": 0.10822820582537508,
+        "coverage": 1.0
+      },
+      "iid25": {
+        "mae": 0.6355862068965517,
+        "brier": 0.08713911405835542,
+        "pair_mae": 0.019164835164835168,
+        "diversity_error": 0.044675670907147136,
+        "mean_jaccard": 0.2337583950269188,
+        "exact_training_profile": 0.11053846153846154,
+        "neighbor_hamming": 0.05748275899142027,
+        "distinct_per_season": 12.948,
+        "budget_error": 0.11149274050422175,
+        "coverage": 1.0
+      },
+      "combo50": {
+        "mae": 0.6331724137931035,
+        "brier": 0.08711659416445623,
+        "pair_mae": 0.017876468359226978,
+        "diversity_error": 0.028677250418261663,
+        "mean_jaccard": 0.24975681551580428,
+        "exact_training_profile": 0.2937692307692308,
+        "neighbor_hamming": 0.03777984095422121,
+        "distinct_per_season": 12.844,
+        "budget_error": 0.14844072129971697,
+        "coverage": 1.0
+      },
+      "iid50": {
+        "mae": 0.6312068965517242,
+        "brier": 0.08691982758620691,
+        "pair_mae": 0.019107427055702918,
+        "diversity_error": 0.041942785472027566,
+        "mean_jaccard": 0.23649128046203838,
+        "exact_training_profile": 0.1076923076923077,
+        "neighbor_hamming": 0.05805039826408029,
+        "distinct_per_season": 12.952,
+        "budget_error": 0.15316485923075146,
+        "coverage": 1.0
+      },
+      "combo75": {
+        "mae": 0.6301034482758622,
+        "brier": 0.08734803448275862,
+        "pair_mae": 0.018000378931413416,
+        "diversity_error": 0.02475012246696129,
+        "mean_jaccard": 0.25368394346710466,
+        "exact_training_profile": 0.297,
+        "neighbor_hamming": 0.03811936350653951,
+        "distinct_per_season": 12.832,
+        "budget_error": 0.20357865233419975,
+        "coverage": 1.0
+      },
+      "iid75": {
+        "mae": 0.6298275862068963,
+        "brier": 0.0871572175066313,
+        "pair_mae": 0.019207464948844257,
+        "diversity_error": 0.03807250344238472,
+        "mean_jaccard": 0.24036156249168122,
+        "exact_training_profile": 0.10292307692307692,
+        "neighbor_hamming": 0.058915119752860984,
+        "distinct_per_season": 12.943,
+        "budget_error": 0.20964761785144112,
+        "coverage": 1.0
+      },
+      "selected_combo": {
+        "mae": 0.6391724137931033,
+        "brier": 0.08720241379310345,
+        "pair_mae": 0.017984842743463434,
+        "diversity_error": 0.03130061510892809,
+        "mean_jaccard": 0.24713345082513785,
+        "exact_training_profile": 0.29938461538461536,
+        "neighbor_hamming": 0.0375729443998291,
+        "distinct_per_season": 12.839,
+        "budget_error": 0.10822820582537508,
+        "coverage": 1.0
+      },
+      "selected_iid": {
+        "mae": 0.6355862068965517,
+        "brier": 0.08713911405835542,
+        "pair_mae": 0.019164835164835168,
+        "diversity_error": 0.044675670907147136,
+        "mean_jaccard": 0.2337583950269188,
+        "exact_training_profile": 0.11053846153846154,
+        "neighbor_hamming": 0.05748275899142027,
+        "distinct_per_season": 12.948,
+        "budget_error": 0.11149274050422175,
+        "coverage": 1.0
+      }
+    },
+    "season_interval": {
+      "coverage": 1.0,
+      "width": 3.8275862068965516
+    },
+    "inner_episode": [
+      0.08776080255991141,
+      0.08731163003005847,
+      0.08715934442465,
+      0.08735091235082633
+    ],
+    "inner_season": [
+      0.6135523064574513,
+      0.6068832341494329
+    ],
+    "inner_combo": [
+      0.6391724137931033,
+      0.6331724137931035,
+      0.6301034482758622
+    ]
+  },
+  "all_origins": [
+    {
+      "season_id": 5,
+      "selected": {
+        "episode": 0,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.0959191161621552,
+          "log_loss": 0.3196776352438994,
+          "rare_brier": 0.02191449175824176,
+          "ece": 0.05714138439616813
+        },
+        "historical": {
+          "brier": 0.09551361529301894,
+          "log_loss": 0.31689706790084016,
+          "rare_brier": 0.021840121430723062,
+          "ece": 0.04967218857915019
+        },
+        "last13": {
+          "brier": 0.09592716396903589,
+          "log_loss": 0.331645251066514,
+          "rare_brier": 0.024767324512222477,
+          "ece": 0.04784009094353923
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.9014313597918023
+        },
+        "historical": {
+          "mae": 0.8793103448275862
+        },
+        "previous": {
+          "mae": 0.8620689655172413
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.9582068965517242,
+          "brier": 0.09562268965517241,
+          "pair_mae": 0.023990716180371355,
+          "diversity_error": 0.11608910142117423,
+          "mean_jaccard": 0.31749834033041313,
+          "exact_training_profile": 0.22138461538461537,
+          "neighbor_hamming": 0.06011140629534538,
+          "distinct_per_season": 12.65,
+          "budget_error": 0.39737150292778145,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 0.9027586206896553,
+          "brier": 0.0956516923076923,
+          "pair_mae": 0.019558544903372492,
+          "diversity_error": 0.11884394981622592,
+          "mean_jaccard": 0.3202531887254648,
+          "exact_training_profile": 0.27992307692307694,
+          "neighbor_hamming": 0.04812201619778688,
+          "distinct_per_season": 12.464,
+          "budget_error": 0.02452309694209503,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.8881379310344829,
+          "brier": 0.0954879098143236,
+          "pair_mae": 0.016878741947707467,
+          "diversity_error": 0.14022318411645335,
+          "mean_jaccard": 0.34163242302569224,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 10.917,
+          "budget_error": 0.0919128171763175,
+          "coverage": 0.896551724137931
+        },
+        "combo25": {
+          "mae": 0.9012413793103449,
+          "brier": 0.0952591777188329,
+          "pair_mae": 0.02167733990147783,
+          "diversity_error": 0.09665613726402883,
+          "mean_jaccard": 0.2980653761732677,
+          "exact_training_profile": 0.254,
+          "neighbor_hamming": 0.05378779876260803,
+          "distinct_per_season": 12.641,
+          "budget_error": 0.14480416395575796,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 0.9004827586206896,
+          "brier": 0.09525900795755969,
+          "pair_mae": 0.020454717696097004,
+          "diversity_error": 0.07618328515480666,
+          "mean_jaccard": 0.27759252406404555,
+          "exact_training_profile": 0.07323076923076922,
+          "neighbor_hamming": 0.07463395299934424,
+          "distinct_per_season": 12.941,
+          "budget_error": 0.13982953806115814,
+          "coverage": 0.9310344827586207
+        },
+        "combo50": {
+          "mae": 0.9023103448275864,
+          "brier": 0.09528386472148542,
+          "pair_mae": 0.02198711633194392,
+          "diversity_error": 0.10339555301035769,
+          "mean_jaccard": 0.3048047919195966,
+          "exact_training_profile": 0.2479230769230769,
+          "neighbor_hamming": 0.054432361116202976,
+          "distinct_per_season": 12.633,
+          "budget_error": 0.2002700065061808,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 0.9003448275862069,
+          "brier": 0.09545264721485411,
+          "pair_mae": 0.020952823039029934,
+          "diversity_error": 0.08187592100688817,
+          "mean_jaccard": 0.28328515991612707,
+          "exact_training_profile": 0.06653846153846153,
+          "neighbor_hamming": 0.07623607504367828,
+          "distinct_per_season": 12.952,
+          "budget_error": 0.19746779440468445,
+          "coverage": 0.9310344827586207
+        },
+        "combo75": {
+          "mae": 0.923655172413793,
+          "brier": 0.09531853050397877,
+          "pair_mae": 0.02289996210685866,
+          "diversity_error": 0.10923507271362048,
+          "mean_jaccard": 0.3106443116228594,
+          "exact_training_profile": 0.23623076923076924,
+          "neighbor_hamming": 0.05681432401245603,
+          "distinct_per_season": 12.648,
+          "budget_error": 0.28666363044892645,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.9166206896551724,
+          "brier": 0.09562573474801062,
+          "pair_mae": 0.02182777567260326,
+          "diversity_error": 0.08836247393778501,
+          "mean_jaccard": 0.2897717128470239,
+          "exact_training_profile": 0.059923076923076926,
+          "neighbor_hamming": 0.07875331645688186,
+          "distinct_per_season": 12.955,
+          "budget_error": 0.2821119063109954,
+          "coverage": 0.9310344827586207
+        },
+        "selected_combo": {
+          "mae": 0.9012413793103449,
+          "brier": 0.0952591777188329,
+          "pair_mae": 0.02167733990147783,
+          "diversity_error": 0.09665613726402883,
+          "mean_jaccard": 0.2980653761732677,
+          "exact_training_profile": 0.254,
+          "neighbor_hamming": 0.05378779876260803,
+          "distinct_per_season": 12.641,
+          "budget_error": 0.14480416395575796,
+          "coverage": 0.9310344827586207
+        },
+        "selected_iid": {
+          "mae": 0.9004827586206896,
+          "brier": 0.09525900795755969,
+          "pair_mae": 0.020454717696097004,
+          "diversity_error": 0.07618328515480666,
+          "mean_jaccard": 0.27759252406404555,
+          "exact_training_profile": 0.07323076923076922,
+          "neighbor_hamming": 0.07463395299934424,
+          "distinct_per_season": 12.941,
+          "budget_error": 0.13982953806115814,
+          "coverage": 0.9310344827586207
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.793103448275862
+      },
+      "inner_episode": [
+        0.0959191161621552,
+        0.09364375295619899,
+        0.09496904117657674,
+        0.09404524500222466
+      ],
+      "inner_season": [
+        0.9014313597918023,
+        0.9014313597918023
+      ],
+      "inner_combo": [
+        0.9012413793103449,
+        0.9023103448275864,
+        0.923655172413793
+      ]
+    },
+    {
+      "season_id": 6,
+      "selected": {
+        "episode": 0,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.08729908770629974,
+          "log_loss": 0.2918651356024349,
+          "rare_brier": 0.025173206999479704,
+          "ece": 0.04832470069667757
+        },
+        "historical": {
+          "brier": 0.08755035890615828,
+          "log_loss": 0.29070254638689885,
+          "rare_brier": 0.025262826399190034,
+          "ece": 0.032533558395627354
+        },
+        "last13": {
+          "brier": 0.08631854598603368,
+          "log_loss": 0.2909950621590373,
+          "rare_brier": 0.02754447933019362,
+          "ece": 0.04310344827586207
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 1.0817659352142113
+        },
+        "historical": {
+          "mae": 1.0413793103448274
+        },
+        "previous": {
+          "mae": 1.0
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 1.144758620689655,
+          "brier": 0.0881235278514589,
+          "pair_mae": 0.026818112921561197,
+          "diversity_error": 0.0388531704788358,
+          "mean_jaccard": 0.2972019780763127,
+          "exact_training_profile": 0.21946153846153846,
+          "neighbor_hamming": 0.05788063704193785,
+          "distinct_per_season": 12.676,
+          "budget_error": 0.3546959247648903,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 1.0883793103448276,
+          "brier": 0.08842729177718833,
+          "pair_mae": 0.023564797271693826,
+          "diversity_error": 0.03170988915470929,
+          "mean_jaccard": 0.3043452594004392,
+          "exact_training_profile": 0.2776923076923077,
+          "neighbor_hamming": 0.04628116735873314,
+          "distinct_per_season": 12.437,
+          "budget_error": 0.02324242424242421,
+          "coverage": 0.9310344827586207
+        },
+        "empirical": {
+          "mae": 1.0388275862068965,
+          "brier": 0.08752453580901856,
+          "pair_mae": 0.019359984842743462,
+          "diversity_error": 0.024053707154668647,
+          "mean_jaccard": 0.31200144140047986,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 11.395,
+          "budget_error": 0.07173040752351097,
+          "coverage": 0.9310344827586207
+        },
+        "combo25": {
+          "mae": 1.1235862068965519,
+          "brier": 0.08805785145888594,
+          "pair_mae": 0.02549374763167867,
+          "diversity_error": 0.05458591791952411,
+          "mean_jaccard": 0.2814692306356244,
+          "exact_training_profile": 0.251,
+          "neighbor_hamming": 0.051793103771427505,
+          "distinct_per_season": 12.633,
+          "budget_error": 0.12497596656217337,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 1.1230344827586207,
+          "brier": 0.08816407427055703,
+          "pair_mae": 0.02376866237211065,
+          "diversity_error": 0.07517277958864493,
+          "mean_jaccard": 0.2608823689665036,
+          "exact_training_profile": 0.07361538461538461,
+          "neighbor_hamming": 0.07194695026198258,
+          "distinct_per_season": 12.939,
+          "budget_error": 0.12904493207941475,
+          "coverage": 0.9310344827586207
+        },
+        "combo50": {
+          "mae": 1.1213793103448275,
+          "brier": 0.08774039257294429,
+          "pair_mae": 0.025542250852595674,
+          "diversity_error": 0.049941684602795855,
+          "mean_jaccard": 0.28611346395235265,
+          "exact_training_profile": 0.24315384615384616,
+          "neighbor_hamming": 0.052870026869842636,
+          "distinct_per_season": 12.624,
+          "budget_error": 0.17463949843260188,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 1.1242758620689655,
+          "brier": 0.08792707161803713,
+          "pair_mae": 0.023958885941644567,
+          "diversity_error": 0.06948771981223906,
+          "mean_jaccard": 0.26656742874290945,
+          "exact_training_profile": 0.067,
+          "neighbor_hamming": 0.07366047814173195,
+          "distinct_per_season": 12.956,
+          "budget_error": 0.1824033437826541,
+          "coverage": 0.9310344827586207
+        },
+        "combo75": {
+          "mae": 1.130655172413793,
+          "brier": 0.08760018832891248,
+          "pair_mae": 0.026027093596059113,
+          "diversity_error": 0.045392811670106836,
+          "mean_jaccard": 0.29066233688504167,
+          "exact_training_profile": 0.232,
+          "neighbor_hamming": 0.055002652903302356,
+          "distinct_per_season": 12.642,
+          "budget_error": 0.2564545454545454,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 1.1364137931034484,
+          "brier": 0.08777915119363397,
+          "pair_mae": 0.02450701023114816,
+          "diversity_error": 0.06449081687543223,
+          "mean_jaccard": 0.2715643316797163,
+          "exact_training_profile": 0.059076923076923075,
+          "neighbor_hamming": 0.07626790527340312,
+          "distinct_per_season": 12.963,
+          "budget_error": 0.2599373040752351,
+          "coverage": 0.9655172413793104
+        },
+        "selected_combo": {
+          "mae": 1.1235862068965519,
+          "brier": 0.08805785145888594,
+          "pair_mae": 0.02549374763167867,
+          "diversity_error": 0.05458591791952411,
+          "mean_jaccard": 0.2814692306356244,
+          "exact_training_profile": 0.251,
+          "neighbor_hamming": 0.051793103771427505,
+          "distinct_per_season": 12.633,
+          "budget_error": 0.12497596656217337,
+          "coverage": 0.9310344827586207
+        },
+        "selected_iid": {
+          "mae": 1.1230344827586207,
+          "brier": 0.08816407427055703,
+          "pair_mae": 0.02376866237211065,
+          "diversity_error": 0.07517277958864493,
+          "mean_jaccard": 0.2608823689665036,
+          "exact_training_profile": 0.07361538461538461,
+          "neighbor_hamming": 0.07194695026198258,
+          "distinct_per_season": 12.939,
+          "budget_error": 0.12904493207941475,
+          "coverage": 0.9310344827586207
+        }
+      },
+      "season_interval": {
+        "coverage": 0.9655172413793104,
+        "width": 3.8620689655172415
+      },
+      "inner_episode": [
+        0.08729908770629974,
+        0.08631291948433142,
+        0.08649243529994258,
+        0.08647604254443529
+      ],
+      "inner_season": [
+        1.0817659352142113,
+        1.0817659352142113
+      ],
+      "inner_combo": [
+        1.1235862068965519,
+        1.1213793103448275,
+        1.130655172413793
+      ]
+    },
+    {
+      "season_id": 7,
+      "selected": {
+        "episode": 0,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.09118754286497417,
+          "log_loss": 0.3018688623385405,
+          "rare_brier": 0.017564360658766254,
+          "ece": 0.03559342277481428
+        },
+        "historical": {
+          "brier": 0.08877728225727273,
+          "log_loss": 0.2931968644485393,
+          "rare_brier": 0.017657853344318776,
+          "ece": 0.01962528959473525
+        },
+        "last13": {
+          "brier": 0.0909469225355925,
+          "log_loss": 0.3039092952993856,
+          "rare_brier": 0.019087368675280766,
+          "ece": 0.05106100795755967
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.8862941946748145
+        },
+        "historical": {
+          "mae": 0.8678160919540229
+        },
+        "previous": {
+          "mae": 0.8620689655172413
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.994551724137931,
+          "brier": 0.0923506472148541,
+          "pair_mae": 0.02331072375899962,
+          "diversity_error": 0.006112243759984259,
+          "mean_jaccard": 0.28378397113623055,
+          "exact_training_profile": 0.22138461538461537,
+          "neighbor_hamming": 0.05466313034582596,
+          "distinct_per_season": 12.733,
+          "budget_error": 0.326153644696639,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 0.8937586206896553,
+          "brier": 0.08969572679045094,
+          "pair_mae": 0.01993273967411898,
+          "diversity_error": 0.018441589243880063,
+          "mean_jaccard": 0.3083378041400949,
+          "exact_training_profile": 0.274,
+          "neighbor_hamming": 0.04367904528918175,
+          "distinct_per_season": 12.526,
+          "budget_error": 0.037766477520733234,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.8694827586206896,
+          "brier": 0.08846582758620691,
+          "pair_mae": 0.0170428192497158,
+          "diversity_error": 0.024730302140879123,
+          "mean_jaccard": 0.31462651703709393,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 11.627,
+          "budget_error": 0.07097817546922737,
+          "coverage": 0.9655172413793104
+        },
+        "combo25": {
+          "mae": 0.921448275862069,
+          "brier": 0.0902097824933687,
+          "pair_mae": 0.02165214096248579,
+          "diversity_error": 0.00776531980270212,
+          "mean_jaccard": 0.2821308950935127,
+          "exact_training_profile": 0.24846153846153846,
+          "neighbor_hamming": 0.04912997374024529,
+          "distinct_per_season": 12.692,
+          "budget_error": 0.11732518550851163,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 0.9229655172413792,
+          "brier": 0.08997462068965517,
+          "pair_mae": 0.021025198938992042,
+          "diversity_error": 0.02648639866397212,
+          "mean_jaccard": 0.2634098162322427,
+          "exact_training_profile": 0.08223076923076923,
+          "neighbor_hamming": 0.06644031883604251,
+          "distinct_per_season": 12.933,
+          "budget_error": 0.12139415102575295,
+          "coverage": 0.9310344827586207
+        },
+        "combo50": {
+          "mae": 0.938310344827586,
+          "brier": 0.09083733952254643,
+          "pair_mae": 0.021893709738537322,
+          "diversity_error": 0.005788190053498676,
+          "mean_jaccard": 0.28410802484271613,
+          "exact_training_profile": 0.245,
+          "neighbor_hamming": 0.04988063689751121,
+          "distinct_per_season": 12.69,
+          "budget_error": 0.1585137494543867,
+          "coverage": 0.9310344827586207
+        },
+        "iid50": {
+          "mae": 0.9395517241379312,
+          "brier": 0.09024357294429707,
+          "pair_mae": 0.021316407730200836,
+          "diversity_error": 0.025926626877814607,
+          "mean_jaccard": 0.2639695880184002,
+          "exact_training_profile": 0.07561538461538461,
+          "neighbor_hamming": 0.0678673745686045,
+          "distinct_per_season": 12.937,
+          "budget_error": 0.1646010475774771,
+          "coverage": 0.9655172413793104
+        },
+        "combo75": {
+          "mae": 0.9614137931034485,
+          "brier": 0.09125045888594165,
+          "pair_mae": 0.022380636604774535,
+          "diversity_error": 0.00584347553736686,
+          "mean_jaccard": 0.28405273935884795,
+          "exact_training_profile": 0.23584615384615384,
+          "neighbor_hamming": 0.05163660508566178,
+          "distinct_per_season": 12.708,
+          "budget_error": 0.22694238323876037,
+          "coverage": 0.9310344827586207
+        },
+        "iid75": {
+          "mae": 0.960310344827586,
+          "brier": 0.09089720689655173,
+          "pair_mae": 0.021902425161045853,
+          "diversity_error": 0.02500603708131982,
+          "mean_jaccard": 0.264890177814895,
+          "exact_training_profile": 0.07023076923076924,
+          "neighbor_hamming": 0.0700954913439659,
+          "distinct_per_season": 12.94,
+          "budget_error": 0.24211479703186387,
+          "coverage": 0.9655172413793104
+        },
+        "selected_combo": {
+          "mae": 0.921448275862069,
+          "brier": 0.0902097824933687,
+          "pair_mae": 0.02165214096248579,
+          "diversity_error": 0.00776531980270212,
+          "mean_jaccard": 0.2821308950935127,
+          "exact_training_profile": 0.24846153846153846,
+          "neighbor_hamming": 0.04912997374024529,
+          "distinct_per_season": 12.692,
+          "budget_error": 0.11732518550851163,
+          "coverage": 0.9310344827586207
+        },
+        "selected_iid": {
+          "mae": 0.9229655172413792,
+          "brier": 0.08997462068965517,
+          "pair_mae": 0.021025198938992042,
+          "diversity_error": 0.02648639866397212,
+          "mean_jaccard": 0.2634098162322427,
+          "exact_training_profile": 0.08223076923076923,
+          "neighbor_hamming": 0.06644031883604251,
+          "distinct_per_season": 12.933,
+          "budget_error": 0.12139415102575295,
+          "coverage": 0.9310344827586207
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.7586206896551726
+      },
+      "inner_episode": [
+        0.09118754286497417,
+        0.090324975569945,
+        0.08990970028009522,
+        0.09003226246333242
+      ],
+      "inner_season": [
+        0.8862941946748145,
+        0.8862941946748145
+      ],
+      "inner_combo": [
+        0.921448275862069,
+        0.938310344827586,
+        0.9614137931034485
+      ]
+    },
+    {
+      "season_id": 8,
+      "selected": {
+        "episode": 1,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.1105225440801874,
+          "log_loss": 0.359256346705271,
+          "rare_brier": 0.03665894272367593,
+          "ece": 0.04088691279345474
+        },
+        "historical": {
+          "brier": 0.10449569843004917,
+          "log_loss": 0.34166011948717157,
+          "rare_brier": 0.03680195631400735,
+          "ece": 0.03221946718948218
+        },
+        "last13": {
+          "brier": 0.11162575109619445,
+          "log_loss": 0.35579127391716897,
+          "rare_brier": 0.0374383269791433,
+          "ece": 0.03457749147404319
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.865411681914145
+        },
+        "historical": {
+          "mae": 0.8571428571428572
+        },
+        "previous": {
+          "mae": 1.0
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.9043448275862068,
+          "brier": 0.10623705570291776,
+          "pair_mae": 0.021930087154225085,
+          "diversity_error": 0.026212033415346725,
+          "mean_jaccard": 0.2950626272659405,
+          "exact_training_profile": 0.22838461538461538,
+          "neighbor_hamming": 0.04794960234973293,
+          "distinct_per_season": 12.69,
+          "budget_error": 0.15570443349753696,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.8603448275862068,
+          "brier": 0.10500666843501326,
+          "pair_mae": 0.02064001515725654,
+          "diversity_error": 0.034914958979920974,
+          "mean_jaccard": 0.30376555283051476,
+          "exact_training_profile": 0.25461538461538463,
+          "neighbor_hamming": 0.0433236076017985,
+          "distinct_per_season": 12.591,
+          "budget_error": 0.02111189303307532,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.8564137931034483,
+          "brier": 0.10439305039787797,
+          "pair_mae": 0.018717506631299737,
+          "diversity_error": 0.03752005149408999,
+          "mean_jaccard": 0.3063706453446838,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 11.749,
+          "budget_error": 0.05719774806474316,
+          "coverage": 0.8620689655172413
+        },
+        "combo25": {
+          "mae": 0.875344827586207,
+          "brier": 0.10462436870026526,
+          "pair_mae": 0.02192345585449034,
+          "diversity_error": 0.012897168365701095,
+          "mean_jaccard": 0.2817477622162949,
+          "exact_training_profile": 0.23476923076923076,
+          "neighbor_hamming": 0.047883289370399255,
+          "distinct_per_season": 12.719,
+          "budget_error": 0.08866361717100633,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 0.8755517241379313,
+          "brier": 0.10455994429708224,
+          "pair_mae": 0.021298408488063664,
+          "diversity_error": 0.001242994306682066,
+          "mean_jaccard": 0.2676075995439117,
+          "exact_training_profile": 0.0953076923076923,
+          "neighbor_hamming": 0.06298939040188606,
+          "distinct_per_season": 12.923,
+          "budget_error": 0.0897670654468684,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.8768965517241378,
+          "brier": 0.1052739098143236,
+          "pair_mae": 0.02183175445244411,
+          "diversity_error": 0.017619788883100118,
+          "mean_jaccard": 0.2864703827336939,
+          "exact_training_profile": 0.23661538461538462,
+          "neighbor_hamming": 0.047424403414989894,
+          "distinct_per_season": 12.681,
+          "budget_error": 0.09612385643912731,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 0.8770000000000002,
+          "brier": 0.10511203978779841,
+          "pair_mae": 0.021303713527851462,
+          "diversity_error": 0.0034837677865958705,
+          "mean_jaccard": 0.27233436163718966,
+          "exact_training_profile": 0.0963076923076923,
+          "neighbor_hamming": 0.06251724184906253,
+          "distinct_per_season": 12.931,
+          "budget_error": 0.10330964109781844,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.8848275862068966,
+          "brier": 0.10564155968169762,
+          "pair_mae": 0.02184842743463433,
+          "diversity_error": 0.022146507117037362,
+          "mean_jaccard": 0.29099710096763115,
+          "exact_training_profile": 0.23423076923076924,
+          "neighbor_hamming": 0.04745358112655007,
+          "distinct_per_season": 12.685,
+          "budget_error": 0.12099929627023216,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.884689655172414,
+          "brier": 0.10545723607427056,
+          "pair_mae": 0.02138120500189466,
+          "diversity_error": 0.00793260669174134,
+          "mean_jaccard": 0.27678320054233513,
+          "exact_training_profile": 0.095,
+          "neighbor_hamming": 0.06242970869661524,
+          "distinct_per_season": 12.917,
+          "budget_error": 0.131137227304715,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.875344827586207,
+          "brier": 0.10462436870026526,
+          "pair_mae": 0.02192345585449034,
+          "diversity_error": 0.012897168365701095,
+          "mean_jaccard": 0.2817477622162949,
+          "exact_training_profile": 0.23476923076923076,
+          "neighbor_hamming": 0.047883289370399255,
+          "distinct_per_season": 12.719,
+          "budget_error": 0.08866361717100633,
+          "coverage": 0.9310344827586207
+        },
+        "selected_iid": {
+          "mae": 0.8755517241379313,
+          "brier": 0.10455994429708224,
+          "pair_mae": 0.021298408488063664,
+          "diversity_error": 0.001242994306682066,
+          "mean_jaccard": 0.2676075995439117,
+          "exact_training_profile": 0.0953076923076923,
+          "neighbor_hamming": 0.06298939040188606,
+          "distinct_per_season": 12.923,
+          "budget_error": 0.0897670654468684,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.793103448275862
+      },
+      "inner_episode": [
+        0.10758843315592483,
+        0.1105225440801874,
+        0.10665485589998275,
+        0.11058318410872685
+      ],
+      "inner_season": [
+        0.865411681914145,
+        0.8528853801943742
+      ],
+      "inner_combo": [
+        0.875344827586207,
+        0.8768965517241378,
+        0.8848275862068966
+      ]
+    },
+    {
+      "season_id": 9,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.11059680801910363,
+          "log_loss": 0.3574914007096798,
+          "rare_brier": 0.0289190347423407,
+          "ece": 0.016257441143040754
+        },
+        "historical": {
+          "brier": 0.1092121835471589,
+          "log_loss": 0.3544520299624272,
+          "rare_brier": 0.02870090837123804,
+          "ece": 0.03174182139699381
+        },
+        "last13": {
+          "brier": 0.11100322091701403,
+          "log_loss": 0.36663970431600656,
+          "rare_brier": 0.0312839632894578,
+          "ece": 0.04101932550208411
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 1.2536550874844719
+        },
+        "historical": {
+          "mae": 1.25
+        },
+        "previous": {
+          "mae": 1.4827586206896552
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 1.2213793103448274,
+          "brier": 0.10820774535809018,
+          "pair_mae": 0.02840621447517999,
+          "diversity_error": 0.003160665283960973,
+          "mean_jaccard": 0.27479656267326696,
+          "exact_training_profile": 0.19992307692307693,
+          "neighbor_hamming": 0.053801061316464956,
+          "distinct_per_season": 12.813,
+          "budget_error": 0.23725919003604548,
+          "coverage": 0.896551724137931
+        },
+        "season": {
+          "mae": 1.2419655172413793,
+          "brier": 0.10857325994694961,
+          "pair_mae": 0.026510231148162183,
+          "diversity_error": 0.01902189631844614,
+          "mean_jaccard": 0.2969791242756741,
+          "exact_training_profile": 0.22815384615384615,
+          "neighbor_hamming": 0.0452519895738134,
+          "distinct_per_season": 12.728,
+          "budget_error": 0.020175676009764526,
+          "coverage": 0.896551724137931
+        },
+        "empirical": {
+          "mae": 1.248965517241379,
+          "brier": 0.10877164456233421,
+          "pair_mae": 0.024023114816218265,
+          "diversity_error": 0.025063002239925303,
+          "mean_jaccard": 0.30302023019715324,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 11.918,
+          "budget_error": 0.14751858105209398,
+          "coverage": 0.9310344827586207
+        },
+        "combo25": {
+          "mae": 1.2516206896551725,
+          "brier": 0.1084906923076923,
+          "pair_mae": 0.027935392194012882,
+          "diversity_error": 0.004503075843464932,
+          "mean_jaccard": 0.273454152113763,
+          "exact_training_profile": 0.2096923076923077,
+          "neighbor_hamming": 0.050116711125924036,
+          "distinct_per_season": 12.814,
+          "budget_error": 0.09743008266356963,
+          "coverage": 0.896551724137931
+        },
+        "iid25": {
+          "mae": 1.2584827586206897,
+          "brier": 0.10875566578249335,
+          "pair_mae": 0.027065176203107236,
+          "diversity_error": 0.01412775705419933,
+          "mean_jaccard": 0.2638294709030286,
+          "exact_training_profile": 0.08276923076923078,
+          "neighbor_hamming": 0.06519363448654229,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.09939559990494898,
+          "coverage": 0.8620689655172413
+        },
+        "combo50": {
+          "mae": 1.243655172413793,
+          "brier": 0.10841385145888595,
+          "pair_mae": 0.027917392951875713,
+          "diversity_error": 0.003169362002608034,
+          "mean_jaccard": 0.2747878659546199,
+          "exact_training_profile": 0.2083076923076923,
+          "neighbor_hamming": 0.050641910068117656,
+          "distinct_per_season": 12.817,
+          "budget_error": 0.12026740869298139,
+          "coverage": 0.896551724137931
+        },
+        "iid50": {
+          "mae": 1.2495172413793103,
+          "brier": 0.10878388859416446,
+          "pair_mae": 0.02712372110647973,
+          "diversity_error": 0.013857159222543824,
+          "mean_jaccard": 0.2641000687346841,
+          "exact_training_profile": 0.07976923076923077,
+          "neighbor_hamming": 0.06606366101738352,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.12398883702964937,
+          "coverage": 0.896551724137931
+        },
+        "combo75": {
+          "mae": 1.2371379310344828,
+          "brier": 0.10832986472148541,
+          "pair_mae": 0.028039219401288368,
+          "diversity_error": 0.001904074264989064,
+          "mean_jaccard": 0.2760531536922389,
+          "exact_training_profile": 0.20953846153846153,
+          "neighbor_hamming": 0.05146949630832443,
+          "distinct_per_season": 12.814,
+          "budget_error": 0.16673884640968564,
+          "coverage": 0.896551724137931
+        },
+        "iid75": {
+          "mae": 1.2381724137931034,
+          "brier": 0.10885454376657824,
+          "pair_mae": 0.027382720727548316,
+          "diversity_error": 0.013664294395063614,
+          "mean_jaccard": 0.2642929335621643,
+          "exact_training_profile": 0.07638461538461538,
+          "neighbor_hamming": 0.0675543772288813,
+          "distinct_per_season": 12.953,
+          "budget_error": 0.16874547729551306,
+          "coverage": 0.896551724137931
+        },
+        "selected_combo": {
+          "mae": 1.2516206896551725,
+          "brier": 0.1084906923076923,
+          "pair_mae": 0.027935392194012882,
+          "diversity_error": 0.004503075843464932,
+          "mean_jaccard": 0.273454152113763,
+          "exact_training_profile": 0.2096923076923077,
+          "neighbor_hamming": 0.050116711125924036,
+          "distinct_per_season": 12.814,
+          "budget_error": 0.09743008266356963,
+          "coverage": 0.896551724137931
+        },
+        "selected_iid": {
+          "mae": 1.2584827586206897,
+          "brier": 0.10875566578249335,
+          "pair_mae": 0.027065176203107236,
+          "diversity_error": 0.01412775705419933,
+          "mean_jaccard": 0.2638294709030286,
+          "exact_training_profile": 0.08276923076923078,
+          "neighbor_hamming": 0.06519363448654229,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.09939559990494898,
+          "coverage": 0.8620689655172413
+        }
+      },
+      "season_interval": {
+        "coverage": 0.9310344827586207,
+        "width": 3.8620689655172415
+      },
+      "inner_episode": [
+        0.11046351904658094,
+        0.11236880345732683,
+        0.11059680801910363,
+        0.1146566655399577
+      ],
+      "inner_season": [
+        1.2737639116949462,
+        1.2536550874844719
+      ],
+      "inner_combo": [
+        1.2516206896551725,
+        1.243655172413793,
+        1.2371379310344828
+      ]
+    },
+    {
+      "season_id": 10,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10507817589381534,
+          "log_loss": 0.33080019088365625,
+          "rare_brier": 0.016978223241959505,
+          "ece": 0.03170212997391147
+        },
+        "historical": {
+          "brier": 0.10610770137548511,
+          "log_loss": 0.3365139973029776,
+          "rare_brier": 0.017011303118025328,
+          "ece": 0.0365845434518725
+        },
+        "last13": {
+          "brier": 0.11601052887998702,
+          "log_loss": 0.37438525041800824,
+          "rare_brier": 0.020536469025480023,
+          "ece": 0.03230390299355817
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6747343704599531
+        },
+        "historical": {
+          "mae": 0.7088122605363985
+        },
+        "previous": {
+          "mae": 1.1379310344827587
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.5792758620689655,
+          "brier": 0.10369601326259946,
+          "pair_mae": 0.019723190602500947,
+          "diversity_error": 0.023897681562283196,
+          "mean_jaccard": 0.2730702682348699,
+          "exact_training_profile": 0.1986923076923077,
+          "neighbor_hamming": 0.052758621003478764,
+          "distinct_per_season": 12.804,
+          "budget_error": 0.22333519974241992,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.6740689655172413,
+          "brier": 0.10472899204244032,
+          "pair_mae": 0.019417014020462295,
+          "diversity_error": 0.03749639357901138,
+          "mean_jaccard": 0.2866689802515981,
+          "exact_training_profile": 0.22892307692307692,
+          "neighbor_hamming": 0.046482758833525276,
+          "distinct_per_season": 12.723,
+          "budget_error": 0.01753365426145952,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.7290689655172413,
+          "brier": 0.10662245358090185,
+          "pair_mae": 0.0165481242895036,
+          "diversity_error": 0.04782829695233534,
+          "mean_jaccard": 0.29700088362492205,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.014,
+          "budget_error": 0.20183949143624505,
+          "coverage": 0.9655172413793104
+        },
+        "combo25": {
+          "mae": 0.6441724137931032,
+          "brier": 0.10390524933687004,
+          "pair_mae": 0.02028533535430087,
+          "diversity_error": 0.015549048068914356,
+          "mean_jaccard": 0.26472163474150107,
+          "exact_training_profile": 0.21523076923076923,
+          "neighbor_hamming": 0.05053315678697366,
+          "distinct_per_season": 12.831,
+          "budget_error": 0.1038085818170396,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.6422758620689655,
+          "brier": 0.10471129442970822,
+          "pair_mae": 0.02130049261083744,
+          "diversity_error": 0.004266717420337324,
+          "mean_jaccard": 0.25343930409292403,
+          "exact_training_profile": 0.07876923076923077,
+          "neighbor_hamming": 0.0671883294794422,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.10170887159471963,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.6187931034482758,
+          "brier": 0.1039751803713528,
+          "pair_mae": 0.01990147783251232,
+          "diversity_error": 0.01860511165754672,
+          "mean_jaccard": 0.26777769833013343,
+          "exact_training_profile": 0.21092307692307694,
+          "neighbor_hamming": 0.05046419127084888,
+          "distinct_per_season": 12.814,
+          "budget_error": 0.12489985785972874,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.6189310344827587,
+          "brier": 0.10479737135278515,
+          "pair_mae": 0.021008525956801822,
+          "diversity_error": 0.007552515091118012,
+          "mean_jaccard": 0.2567251017637047,
+          "exact_training_profile": 0.07823076923076923,
+          "neighbor_hamming": 0.06698939049788392,
+          "distinct_per_season": 12.954,
+          "budget_error": 0.12434813372179772,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.6003448275862069,
+          "brier": 0.10383092307692308,
+          "pair_mae": 0.01974725274725275,
+          "diversity_error": 0.021850601655440532,
+          "mean_jaccard": 0.27102318832802724,
+          "exact_training_profile": 0.20907692307692308,
+          "neighbor_hamming": 0.051132626291650995,
+          "distinct_per_season": 12.814,
+          "budget_error": 0.16520068478627917,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.5967931034482759,
+          "brier": 0.10460414058355437,
+          "pair_mae": 0.020825691549829484,
+          "diversity_error": 0.010142971383610505,
+          "mean_jaccard": 0.2593155580561972,
+          "exact_training_profile": 0.07723076923076923,
+          "neighbor_hamming": 0.06745623399030704,
+          "distinct_per_season": 12.952,
+          "budget_error": 0.1650100519086847,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.6441724137931032,
+          "brier": 0.10390524933687004,
+          "pair_mae": 0.02028533535430087,
+          "diversity_error": 0.015549048068914356,
+          "mean_jaccard": 0.26472163474150107,
+          "exact_training_profile": 0.21523076923076923,
+          "neighbor_hamming": 0.05053315678697366,
+          "distinct_per_season": 12.831,
+          "budget_error": 0.1038085818170396,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.6422758620689655,
+          "brier": 0.10471129442970822,
+          "pair_mae": 0.02130049261083744,
+          "diversity_error": 0.004266717420337324,
+          "mean_jaccard": 0.25343930409292403,
+          "exact_training_profile": 0.07876923076923077,
+          "neighbor_hamming": 0.0671883294794422,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.10170887159471963,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.8275862068965516
+      },
+      "inner_episode": [
+        0.10530244830812387,
+        0.10715504049665972,
+        0.10507817589381534,
+        0.10730900575913598
+      ],
+      "inner_season": [
+        0.6831896551724139,
+        0.6747343704599532
+      ],
+      "inner_combo": [
+        0.6441724137931032,
+        0.6187931034482758,
+        0.6003448275862069
+      ]
+    },
+    {
+      "season_id": 11,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 2
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10226879111364773,
+          "log_loss": 0.3239550768966907,
+          "rare_brier": 0.012245608331715077,
+          "ece": 0.03149725185909121
+        },
+        "historical": {
+          "brier": 0.10470076883044137,
+          "log_loss": 0.33167459886168044,
+          "rare_brier": 0.011843370598463769,
+          "ece": 0.04072934172960496
+        },
+        "last13": {
+          "brier": 0.10943336220429817,
+          "log_loss": 0.3491990869036906,
+          "rare_brier": 0.013109829730708856,
+          "ece": 0.039124668435013256
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.7376592595577961
+        },
+        "historical": {
+          "mae": 0.8172413793103448
+        },
+        "previous": {
+          "mae": 0.7241379310344828
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7941034482758621,
+          "brier": 0.10184573209549072,
+          "pair_mae": 0.022409814323607422,
+          "diversity_error": 0.018066331370187982,
+          "mean_jaccard": 0.2700894942856377,
+          "exact_training_profile": 0.19323076923076923,
+          "neighbor_hamming": 0.05134748037904501,
+          "distinct_per_season": 12.855,
+          "budget_error": 0.17638940285231786,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.7341034482758622,
+          "brier": 0.10244679840848805,
+          "pair_mae": 0.020987305797650627,
+          "diversity_error": 0.005317109098089745,
+          "mean_jaccard": 0.28283871655773596,
+          "exact_training_profile": 0.21415384615384617,
+          "neighbor_hamming": 0.045986737574808874,
+          "distinct_per_season": 12.773,
+          "budget_error": 0.02849909104608162,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.8084482758620688,
+          "brier": 0.10462886206896552,
+          "pair_mae": 0.019155740810913223,
+          "diversity_error": 0.0032795209064439,
+          "mean_jaccard": 0.2914353465622696,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.033,
+          "budget_error": 0.1758394309825489,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.7697586206896553,
+          "brier": 0.10232496286472148,
+          "pair_mae": 0.022293482379689276,
+          "diversity_error": 0.02695415434112297,
+          "mean_jaccard": 0.26120167131470273,
+          "exact_training_profile": 0.19176923076923078,
+          "neighbor_hamming": 0.05034748034379803,
+          "distinct_per_season": 12.871,
+          "budget_error": 0.09600595335552824,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.7644137931034484,
+          "brier": 0.1026804297082228,
+          "pair_mae": 0.0237673361121637,
+          "diversity_error": 0.037882971042699554,
+          "mean_jaccard": 0.25027285461312615,
+          "exact_training_profile": 0.06946153846153846,
+          "neighbor_hamming": 0.06851193691618167,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.09728181542449375,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.7782758620689656,
+          "brier": 0.1018864350132626,
+          "pair_mae": 0.02224895793861311,
+          "diversity_error": 0.024144519685361354,
+          "mean_jaccard": 0.26401130597046435,
+          "exact_training_profile": 0.19584615384615384,
+          "neighbor_hamming": 0.05022015938907862,
+          "distinct_per_season": 12.867,
+          "budget_error": 0.10843204063673736,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.7692758620689656,
+          "brier": 0.10249007161803714,
+          "pair_mae": 0.02369458128078818,
+          "diversity_error": 0.0348416134152843,
+          "mean_jaccard": 0.2533142122405414,
+          "exact_training_profile": 0.07061538461538462,
+          "neighbor_hamming": 0.06860742763802409,
+          "distinct_per_season": 12.961,
+          "budget_error": 0.11019066132639253,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.7861379310344828,
+          "brier": 0.10179004244031829,
+          "pair_mae": 0.022237021599090568,
+          "diversity_error": 0.020860378631593568,
+          "mean_jaccard": 0.26729544702423214,
+          "exact_training_profile": 0.19507692307692306,
+          "neighbor_hamming": 0.0505092840627409,
+          "distinct_per_season": 12.865,
+          "budget_error": 0.13821466751874764,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.7823448275862067,
+          "brier": 0.10246538992042438,
+          "pair_mae": 0.02379727169382342,
+          "diversity_error": 0.03232672490489236,
+          "mean_jaccard": 0.25582910075093335,
+          "exact_training_profile": 0.07023076923076924,
+          "neighbor_hamming": 0.06931299795267673,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.14028363303598892,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.7861379310344828,
+          "brier": 0.10179004244031829,
+          "pair_mae": 0.022237021599090568,
+          "diversity_error": 0.020860378631593568,
+          "mean_jaccard": 0.26729544702423214,
+          "exact_training_profile": 0.19507692307692306,
+          "neighbor_hamming": 0.0505092840627409,
+          "distinct_per_season": 12.865,
+          "budget_error": 0.13821466751874764,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.7823448275862067,
+          "brier": 0.10246538992042438,
+          "pair_mae": 0.02379727169382342,
+          "diversity_error": 0.03232672490489236,
+          "mean_jaccard": 0.25582910075093335,
+          "exact_training_profile": 0.07023076923076924,
+          "neighbor_hamming": 0.06931299795267673,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.14028363303598892,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.8620689655172415
+      },
+      "inner_episode": [
+        0.10236575318875771,
+        0.10193657244582854,
+        0.10226879111364773,
+        0.10185415797904905
+      ],
+      "inner_season": [
+        0.7207454224370295,
+        0.7376592595577961
+      ],
+      "inner_combo": [
+        0.7697586206896553,
+        0.7782758620689656,
+        0.7861379310344828
+      ]
+    },
+    {
+      "season_id": 12,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 2
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10467659871440006,
+          "log_loss": 0.33037198306552856,
+          "rare_brier": 0.022413783571628845,
+          "ece": 0.028920145302115646
+        },
+        "historical": {
+          "brier": 0.1048863686368176,
+          "log_loss": 0.3296451905389306,
+          "rare_brier": 0.022368624557126158,
+          "ece": 0.03314728853521956
+        },
+        "last13": {
+          "brier": 0.10775523737346397,
+          "log_loss": 0.35201450268043954,
+          "rare_brier": 0.02403846153846155,
+          "ece": 0.029840848806366043
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.9802291045115318
+        },
+        "historical": {
+          "mae": 0.9780564263322885
+        },
+        "previous": {
+          "mae": 1.2758620689655173
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.974896551724138,
+          "brier": 0.10463793103448275,
+          "pair_mae": 0.02636036377415688,
+          "diversity_error": 0.072171269135271,
+          "mean_jaccard": 0.2736528141888123,
+          "exact_training_profile": 0.19415384615384615,
+          "neighbor_hamming": 0.05011405861291748,
+          "distinct_per_season": 12.864,
+          "budget_error": 0.180916384254199,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 0.9798275862068965,
+          "brier": 0.1050206074270557,
+          "pair_mae": 0.025240242516104586,
+          "diversity_error": 0.05750506340357053,
+          "mean_jaccard": 0.2883190199205128,
+          "exact_training_profile": 0.20553846153846153,
+          "neighbor_hamming": 0.04572413811718042,
+          "distinct_per_season": 12.813,
+          "budget_error": 0.019511557434259762,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.972137931034483,
+          "brier": 0.1054672625994695,
+          "pair_mae": 0.022813186813186816,
+          "diversity_error": 0.051143592767631196,
+          "mean_jaccard": 0.2946804905564521,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.048,
+          "budget_error": 0.22915061466802875,
+          "coverage": 0.9655172413793104
+        },
+        "combo25": {
+          "mae": 0.9864827586206897,
+          "brier": 0.10498277984084882,
+          "pair_mae": 0.026305418719211823,
+          "diversity_error": 0.08007459184537952,
+          "mean_jaccard": 0.2657494914787038,
+          "exact_training_profile": 0.19192307692307692,
+          "neighbor_hamming": 0.04912997371187577,
+          "distinct_per_season": 12.887,
+          "budget_error": 0.08790161408809265,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 0.9959310344827587,
+          "brier": 0.10533159151193636,
+          "pair_mae": 0.027238347859037514,
+          "diversity_error": 0.09083411918649476,
+          "mean_jaccard": 0.25498996413758857,
+          "exact_training_profile": 0.07084615384615385,
+          "neighbor_hamming": 0.06846419158291359,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.0963523060730043,
+          "coverage": 0.9310344827586207
+        },
+        "combo50": {
+          "mae": 0.973344827586207,
+          "brier": 0.1047266551724138,
+          "pair_mae": 0.0261549829480864,
+          "diversity_error": 0.07761199340806546,
+          "mean_jaccard": 0.26821208991601786,
+          "exact_training_profile": 0.19576923076923078,
+          "neighbor_hamming": 0.04898673762581669,
+          "distinct_per_season": 12.89,
+          "budget_error": 0.10491793987273765,
+          "coverage": 0.9310344827586207
+        },
+        "iid50": {
+          "mae": 0.982793103448276,
+          "brier": 0.10509124403183025,
+          "pair_mae": 0.027135657446002277,
+          "diversity_error": 0.08850783160613479,
+          "mean_jaccard": 0.25731625171794853,
+          "exact_training_profile": 0.06915384615384615,
+          "neighbor_hamming": 0.06836339583075964,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.10950254498431408,
+          "coverage": 0.9310344827586207
+        },
+        "combo75": {
+          "mae": 0.9722758620689655,
+          "brier": 0.10466783023872679,
+          "pair_mae": 0.02621314892004547,
+          "diversity_error": 0.0748859174330671,
+          "mean_jaccard": 0.2709381658910162,
+          "exact_training_profile": 0.1966153846153846,
+          "neighbor_hamming": 0.04925729466802799,
+          "distinct_per_season": 12.875,
+          "budget_error": 0.1380125534632323,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.9827931034482758,
+          "brier": 0.10479617771883289,
+          "pair_mae": 0.02720026525198939,
+          "diversity_error": 0.08667380250363854,
+          "mean_jaccard": 0.2591502808204448,
+          "exact_training_profile": 0.07238461538461538,
+          "neighbor_hamming": 0.0686366053902759,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.13989073618094577,
+          "coverage": 0.9655172413793104
+        },
+        "selected_combo": {
+          "mae": 0.9722758620689655,
+          "brier": 0.10466783023872679,
+          "pair_mae": 0.02621314892004547,
+          "diversity_error": 0.0748859174330671,
+          "mean_jaccard": 0.2709381658910162,
+          "exact_training_profile": 0.1966153846153846,
+          "neighbor_hamming": 0.04925729466802799,
+          "distinct_per_season": 12.875,
+          "budget_error": 0.1380125534632323,
+          "coverage": 0.9655172413793104
+        },
+        "selected_iid": {
+          "mae": 0.9827931034482758,
+          "brier": 0.10479617771883289,
+          "pair_mae": 0.02720026525198939,
+          "diversity_error": 0.08667380250363854,
+          "mean_jaccard": 0.2591502808204448,
+          "exact_training_profile": 0.07238461538461538,
+          "neighbor_hamming": 0.0686366053902759,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.13989073618094577,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 0.9655172413793104,
+        "width": 3.896551724137931
+      },
+      "inner_episode": [
+        0.1054163531802031,
+        0.10750819137905251,
+        0.10467659871440006,
+        0.10568971895076804
+      ],
+      "inner_season": [
+        0.9571204657411553,
+        0.9802291045115317
+      ],
+      "inner_combo": [
+        0.9864827586206897,
+        0.973344827586207,
+        0.9722758620689655
+      ]
+    },
+    {
+      "season_id": 13,
+      "selected": {
+        "episode": 2,
+        "season": 0,
+        "weight": 2
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.08971684116964444,
+          "log_loss": 0.2845041422054684,
+          "rare_brier": 0.01224772284325394,
+          "ece": 0.03991011035071161
+        },
+        "historical": {
+          "brier": 0.09004193411303722,
+          "log_loss": 0.2849229265469501,
+          "rare_brier": 0.01233081697806433,
+          "ece": 0.027429083106658328
+        },
+        "last13": {
+          "brier": 0.09625196232339091,
+          "log_loss": 0.31859526094625124,
+          "rare_brier": 0.01442307692307693,
+          "ece": 0.04196665403561955
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6037600548731059
+        },
+        "historical": {
+          "mae": 0.5517241379310345
+        },
+        "previous": {
+          "mae": 0.7931034482758621
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.6091724137931036,
+          "brier": 0.09071087533156501,
+          "pair_mae": 0.01922773777946192,
+          "diversity_error": 0.057851923596368704,
+          "mean_jaccard": 0.2793294135849685,
+          "exact_training_profile": 0.21369230769230768,
+          "neighbor_hamming": 0.04865782519630515,
+          "distinct_per_season": 12.836,
+          "budget_error": 0.21334376753756945,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.5889310344827586,
+          "brier": 0.09001751458885943,
+          "pair_mae": 0.017300113679424023,
+          "diversity_error": 0.04221538589202467,
+          "mean_jaccard": 0.2949659512893125,
+          "exact_training_profile": 0.23053846153846153,
+          "neighbor_hamming": 0.0442546420931243,
+          "distinct_per_season": 12.784,
+          "budget_error": 0.025348070087921677,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.5535517241379311,
+          "brier": 0.0906445596816976,
+          "pair_mae": 0.01523285335354301,
+          "diversity_error": 0.04339036216632375,
+          "mean_jaccard": 0.29379097501501344,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.178,
+          "budget_error": 0.23849155078880097,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.6195862068965519,
+          "brier": 0.09034654111405835,
+          "pair_mae": 0.01870310723759,
+          "diversity_error": 0.06440735045563573,
+          "mean_jaccard": 0.27277398672570147,
+          "exact_training_profile": 0.21176923076923077,
+          "neighbor_hamming": 0.04828647239592213,
+          "distinct_per_season": 12.873,
+          "budget_error": 0.0869071522105132,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.6212068965517241,
+          "brier": 0.08998807161803714,
+          "pair_mae": 0.020116331943918153,
+          "diversity_error": 0.07579953899690889,
+          "mean_jaccard": 0.2613817981844283,
+          "exact_training_profile": 0.07484615384615384,
+          "neighbor_hamming": 0.06660477507716188,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.09378468541497786,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.6107931034482758,
+          "brier": 0.09029588063660478,
+          "pair_mae": 0.01870670708601743,
+          "diversity_error": 0.061809983686763936,
+          "mean_jaccard": 0.27537135349457326,
+          "exact_training_profile": 0.2173076923076923,
+          "neighbor_hamming": 0.047742705809668856,
+          "distinct_per_season": 12.841,
+          "budget_error": 0.11058234083681488,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.6125172413793103,
+          "brier": 0.09017145092838195,
+          "pair_mae": 0.020110079575596816,
+          "diversity_error": 0.07352732642964543,
+          "mean_jaccard": 0.26365401075169176,
+          "exact_training_profile": 0.07769230769230769,
+          "neighbor_hamming": 0.06653846206372747,
+          "distinct_per_season": 12.952,
+          "budget_error": 0.11301883145226667,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.6097931034482758,
+          "brier": 0.09036986206896554,
+          "pair_mae": 0.018892951875710495,
+          "diversity_error": 0.059674937905650594,
+          "mean_jaccard": 0.2775063992756866,
+          "exact_training_profile": 0.21807692307692308,
+          "neighbor_hamming": 0.04796021244789545,
+          "distinct_per_season": 12.842,
+          "budget_error": 0.15403342270998324,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.6116206896551722,
+          "brier": 0.09049807161803713,
+          "pair_mae": 0.020311860553239865,
+          "diversity_error": 0.07218218817486355,
+          "mean_jaccard": 0.26499914900647364,
+          "exact_training_profile": 0.07638461538461538,
+          "neighbor_hamming": 0.0668620694993207,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.15740506329113932,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.6097931034482758,
+          "brier": 0.09036986206896554,
+          "pair_mae": 0.018892951875710495,
+          "diversity_error": 0.059674937905650594,
+          "mean_jaccard": 0.2775063992756866,
+          "exact_training_profile": 0.21807692307692308,
+          "neighbor_hamming": 0.04796021244789545,
+          "distinct_per_season": 12.842,
+          "budget_error": 0.15403342270998324,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.6116206896551722,
+          "brier": 0.09049807161803713,
+          "pair_mae": 0.020311860553239865,
+          "diversity_error": 0.07218218817486355,
+          "mean_jaccard": 0.26499914900647364,
+          "exact_training_profile": 0.07638461538461538,
+          "neighbor_hamming": 0.0668620694993207,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.15740506329113932,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.7586206896551726
+      },
+      "inner_episode": [
+        0.0901995882168657,
+        0.08964931434698015,
+        0.08971684116964444,
+        0.09009429864545992
+      ],
+      "inner_season": [
+        0.6037600548731059,
+        0.56885830814806
+      ],
+      "inner_combo": [
+        0.6195862068965519,
+        0.6107931034482758,
+        0.6097931034482758
+      ]
+    },
+    {
+      "season_id": 14,
+      "selected": {
+        "episode": 2,
+        "season": 0,
+        "weight": 1
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.08912979501807784,
+          "log_loss": 0.29072153755087915,
+          "rare_brier": 0.017960222748404163,
+          "ece": 0.03442570893361849
+        },
+        "historical": {
+          "brier": 0.08829497581525977,
+          "log_loss": 0.2901196454559741,
+          "rare_brier": 0.01840409014284447,
+          "ece": 0.029731627398970197
+        },
+        "last13": {
+          "brier": 0.09102812212418124,
+          "log_loss": 0.30586339601021384,
+          "rare_brier": 0.02004840397697541,
+          "ece": 0.045566502463054194
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6172895695009639
+        },
+        "historical": {
+          "mae": 0.6870026525198938
+        },
+        "previous": {
+          "mae": 0.5862068965517241
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7170689655172412,
+          "brier": 0.08810009814323608,
+          "pair_mae": 0.019921371731716563,
+          "diversity_error": 0.03465134292213662,
+          "mean_jaccard": 0.27890315813236444,
+          "exact_training_profile": 0.222,
+          "neighbor_hamming": 0.047193634193104045,
+          "distinct_per_season": 12.876,
+          "budget_error": 0.2315193831655601,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.6207931034482758,
+          "brier": 0.08859730238726791,
+          "pair_mae": 0.018369837059492234,
+          "diversity_error": 0.014277542217502659,
+          "mean_jaccard": 0.2992769588369984,
+          "exact_training_profile": 0.24061538461538462,
+          "neighbor_hamming": 0.042591512102920275,
+          "distinct_per_season": 12.823,
+          "budget_error": 0.018720496894409872,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.6871379310344827,
+          "brier": 0.08860457029177718,
+          "pair_mae": 0.016248010610079577,
+          "diversity_error": 0.015799414118644883,
+          "mean_jaccard": 0.2977550869358562,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.251,
+          "budget_error": 0.2328678517883916,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.6560344827586205,
+          "brier": 0.08898359416445623,
+          "pair_mae": 0.019553050397877983,
+          "diversity_error": 0.03711787756821694,
+          "mean_jaccard": 0.2764366234862841,
+          "exact_training_profile": 0.2226923076923077,
+          "neighbor_hamming": 0.04630504002594031,
+          "distinct_per_season": 12.902,
+          "budget_error": 0.09432897836795878,
+          "coverage": 0.9655172413793104
+        },
+        "iid25": {
+          "mae": 0.6631724137931035,
+          "brier": 0.08842059416445623,
+          "pair_mae": 0.019606479727169387,
+          "diversity_error": 0.04890735757141301,
+          "mean_jaccard": 0.26464714348308804,
+          "exact_training_profile": 0.07576923076923077,
+          "neighbor_hamming": 0.06608488116642604,
+          "distinct_per_season": 12.975,
+          "budget_error": 0.09566395373741693,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.666448275862069,
+          "brier": 0.08823661803713528,
+          "pair_mae": 0.019401288366805606,
+          "diversity_error": 0.036497401809092056,
+          "mean_jaccard": 0.277057099245409,
+          "exact_training_profile": 0.22607692307692306,
+          "neighbor_hamming": 0.0459442973113977,
+          "distinct_per_season": 12.893,
+          "budget_error": 0.12272563718140918,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.677344827586207,
+          "brier": 0.08803589124668436,
+          "pair_mae": 0.01958696475937855,
+          "diversity_error": 0.047973701732949514,
+          "mean_jaccard": 0.26558079932155154,
+          "exact_training_profile": 0.07592307692307693,
+          "neighbor_hamming": 0.06617241431314212,
+          "distinct_per_season": 12.971,
+          "budget_error": 0.1233523238380809,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.6879310344827586,
+          "brier": 0.08830968169761273,
+          "pair_mae": 0.01955001894657067,
+          "diversity_error": 0.035208556880106656,
+          "mean_jaccard": 0.2783459441743944,
+          "exact_training_profile": 0.22223076923076923,
+          "neighbor_hamming": 0.04639257316807142,
+          "distinct_per_season": 12.873,
+          "budget_error": 0.17139965731419998,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.6949655172413793,
+          "brier": 0.08772007957559681,
+          "pair_mae": 0.019616900341038274,
+          "diversity_error": 0.04718344834840876,
+          "mean_jaccard": 0.2663710527060923,
+          "exact_training_profile": 0.07546153846153845,
+          "neighbor_hamming": 0.06656498727030478,
+          "distinct_per_season": 12.964,
+          "budget_error": 0.1710291282929963,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.666448275862069,
+          "brier": 0.08823661803713528,
+          "pair_mae": 0.019401288366805606,
+          "diversity_error": 0.036497401809092056,
+          "mean_jaccard": 0.277057099245409,
+          "exact_training_profile": 0.22607692307692306,
+          "neighbor_hamming": 0.0459442973113977,
+          "distinct_per_season": 12.893,
+          "budget_error": 0.12272563718140918,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.677344827586207,
+          "brier": 0.08803589124668436,
+          "pair_mae": 0.01958696475937855,
+          "diversity_error": 0.047973701732949514,
+          "mean_jaccard": 0.26558079932155154,
+          "exact_training_profile": 0.07592307692307693,
+          "neighbor_hamming": 0.06617241431314212,
+          "distinct_per_season": 12.971,
+          "budget_error": 0.1233523238380809,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.7586206896551726
+      },
+      "inner_episode": [
+        0.08958042246343258,
+        0.09039316822999759,
+        0.08912979501807784,
+        0.09130757738216258
+      ],
+      "inner_season": [
+        0.6172895695009639,
+        0.578108349605657
+      ],
+      "inner_combo": [
+        0.6560344827586205,
+        0.666448275862069,
+        0.6879310344827586
+      ]
+    },
+    {
+      "season_id": 15,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 1
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.09348901373720815,
+          "log_loss": 0.296430013986006,
+          "rare_brier": 0.001955732406912849,
+          "ece": 0.04376659367789876
+        },
+        "historical": {
+          "brier": 0.09204497094061449,
+          "log_loss": 0.2913568873139934,
+          "rare_brier": 0.000525048025719888,
+          "ece": 0.041056079778521826
+        },
+        "last13": {
+          "brier": 0.09746995615222216,
+          "log_loss": 0.3220049803935149,
+          "rare_brier": 0.0029107796964939823,
+          "ece": 0.03741947707464949
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.715117689227742
+        },
+        "historical": {
+          "mae": 0.7019704433497537
+        },
+        "previous": {
+          "mae": 0.7586206896551724
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7445862068965516,
+          "brier": 0.09044535543766578,
+          "pair_mae": 0.018855248200075787,
+          "diversity_error": 0.02982052322247758,
+          "mean_jaccard": 0.2828425012444556,
+          "exact_training_profile": 0.22907692307692307,
+          "neighbor_hamming": 0.04629442993408212,
+          "distinct_per_season": 12.856,
+          "budget_error": 0.27381974138024534,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.7162758620689658,
+          "brier": 0.09231434482758621,
+          "pair_mae": 0.017149677908298598,
+          "diversity_error": 0.061834720213390704,
+          "mean_jaccard": 0.3148566982353687,
+          "exact_training_profile": 0.2723076923076923,
+          "neighbor_hamming": 0.03965517254718221,
+          "distinct_per_season": 12.778,
+          "budget_error": 0.02286062288177901,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.7055172413793104,
+          "brier": 0.0912249973474801,
+          "pair_mae": 0.014993368700265249,
+          "diversity_error": 0.04537179234583083,
+          "mean_jaccard": 0.29839377036780884,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.241,
+          "budget_error": 0.20456425686366242,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.7399655172413793,
+          "brier": 0.09214486737400529,
+          "pair_mae": 0.018275483137552104,
+          "diversity_error": 0.03674002078029226,
+          "mean_jaccard": 0.28976199880227027,
+          "exact_training_profile": 0.252,
+          "neighbor_hamming": 0.04328647233803685,
+          "distinct_per_season": 12.852,
+          "budget_error": 0.1109921551733488,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.7410689655172417,
+          "brier": 0.09247609814323608,
+          "pair_mae": 0.020145509662751044,
+          "diversity_error": 0.026053646173668787,
+          "mean_jaccard": 0.2790756241956468,
+          "exact_training_profile": 0.09361538461538461,
+          "neighbor_hamming": 0.06189389965797846,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.1112597468549456,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.7362413793103448,
+          "brier": 0.0914192175066313,
+          "pair_mae": 0.01820121258052293,
+          "diversity_error": 0.03537799374258355,
+          "mean_jaccard": 0.28839997176456156,
+          "exact_training_profile": 0.24615384615384617,
+          "neighbor_hamming": 0.04368700284510851,
+          "distinct_per_season": 12.839,
+          "budget_error": 0.15147491379403843,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.7371379310344828,
+          "brier": 0.09206559416445623,
+          "pair_mae": 0.020081659719590757,
+          "diversity_error": 0.024542264713248885,
+          "mean_jaccard": 0.2775642427352269,
+          "exact_training_profile": 0.09023076923076923,
+          "neighbor_hamming": 0.06258355485218076,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.14671629310438325,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.7381724137931036,
+          "brier": 0.09099823076923078,
+          "pair_mae": 0.01837646835922698,
+          "diversity_error": 0.033153974266914854,
+          "mean_jaccard": 0.28617595228889287,
+          "exact_training_profile": 0.242,
+          "neighbor_hamming": 0.04455437686265661,
+          "distinct_per_season": 12.849,
+          "budget_error": 0.20464462838041245,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.7370344827586208,
+          "brier": 0.09159028116710877,
+          "pair_mae": 0.020238537324744222,
+          "diversity_error": 0.021851955330575212,
+          "mean_jaccard": 0.2748739333525532,
+          "exact_training_profile": 0.08638461538461538,
+          "neighbor_hamming": 0.06414588909596204,
+          "distinct_per_season": 12.963,
+          "budget_error": 0.1993714655181764,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.7362413793103448,
+          "brier": 0.0914192175066313,
+          "pair_mae": 0.01820121258052293,
+          "diversity_error": 0.03537799374258355,
+          "mean_jaccard": 0.28839997176456156,
+          "exact_training_profile": 0.24615384615384617,
+          "neighbor_hamming": 0.04368700284510851,
+          "distinct_per_season": 12.839,
+          "budget_error": 0.15147491379403843,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.7371379310344828,
+          "brier": 0.09206559416445623,
+          "pair_mae": 0.020081659719590757,
+          "diversity_error": 0.024542264713248885,
+          "mean_jaccard": 0.2775642427352269,
+          "exact_training_profile": 0.09023076923076923,
+          "neighbor_hamming": 0.06258355485218076,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.14671629310438325,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.7586206896551726
+      },
+      "inner_episode": [
+        0.09388301442691367,
+        0.09352090230056867,
+        0.09348901373720815,
+        0.09581798954273901
+      ],
+      "inner_season": [
+        0.7270701384001879,
+        0.715117689227742
+      ],
+      "inner_combo": [
+        0.7399655172413793,
+        0.7362413793103448,
+        0.7381724137931036
+      ]
+    },
+    {
+      "season_id": 16,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 1
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10323528355246166,
+          "log_loss": 0.33592224633852996,
+          "rare_brier": 0.030497908081282638,
+          "ece": 0.04043947634798996
+        },
+        "historical": {
+          "brier": 0.10056874580883075,
+          "log_loss": 0.33142702453842926,
+          "rare_brier": 0.03071019420327001,
+          "ece": 0.04174335516700048
+        },
+        "last13": {
+          "brier": 0.1067267092513398,
+          "log_loss": 0.35879371711370395,
+          "rare_brier": 0.03280350601779173,
+          "ece": 0.05579765062523684
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.767314685569721
+        },
+        "historical": {
+          "mae": 0.7655172413793103
+        },
+        "previous": {
+          "mae": 0.7586206896551724
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7593793103448278,
+          "brier": 0.10154206366047745,
+          "pair_mae": 0.022768662372110646,
+          "diversity_error": 0.08457071949653813,
+          "mean_jaccard": 0.2824288798546985,
+          "exact_training_profile": 0.23715384615384616,
+          "neighbor_hamming": 0.045567639479270346,
+          "distinct_per_season": 12.836,
+          "budget_error": 0.24842899129122956,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.7717241379310344,
+          "brier": 0.10245870557029177,
+          "pair_mae": 0.020676392572944298,
+          "diversity_error": 0.1098824494290275,
+          "mean_jaccard": 0.30774060978718787,
+          "exact_training_profile": 0.28946153846153844,
+          "neighbor_hamming": 0.03811405846562523,
+          "distinct_per_season": 12.755,
+          "budget_error": 0.02559975008654994,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.77,
+          "brier": 0.10077519363395225,
+          "pair_mae": 0.01837324744221296,
+          "diversity_error": 0.09769992877492875,
+          "mean_jaccard": 0.2955580891330891,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.306,
+          "budget_error": 0.17417194114575515,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.7695862068965517,
+          "brier": 0.10224799999999999,
+          "pair_mae": 0.021707464948844263,
+          "diversity_error": 0.08599642297874163,
+          "mean_jaccard": 0.283854583336902,
+          "exact_training_profile": 0.26553846153846156,
+          "neighbor_hamming": 0.041748010772638594,
+          "distinct_per_season": 12.838,
+          "budget_error": 0.0907244205078636,
+          "coverage": 0.9655172413793104
+        },
+        "iid25": {
+          "mae": 0.761448275862069,
+          "brier": 0.10155988328912467,
+          "pair_mae": 0.022880826070481242,
+          "diversity_error": 0.07245163949298564,
+          "mean_jaccard": 0.270309799851146,
+          "exact_training_profile": 0.09846153846153846,
+          "neighbor_hamming": 0.060419098573808484,
+          "distinct_per_season": 12.944,
+          "budget_error": 0.09961047176753993,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.764206896551724,
+          "brier": 0.10205731564986738,
+          "pair_mae": 0.021869079196665402,
+          "diversity_error": 0.08606565665950036,
+          "mean_jaccard": 0.28392381701766073,
+          "exact_training_profile": 0.2593846153846154,
+          "neighbor_hamming": 0.04241644579143478,
+          "distinct_per_season": 12.823,
+          "budget_error": 0.12758893629855755,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 0.7561724137931035,
+          "brier": 0.101382124668435,
+          "pair_mae": 0.022984653277756725,
+          "diversity_error": 0.07213036774479084,
+          "mean_jaccard": 0.2699885281029512,
+          "exact_training_profile": 0.09307692307692307,
+          "neighbor_hamming": 0.061522546868771316,
+          "distinct_per_season": 12.964,
+          "budget_error": 0.13558527318178173,
+          "coverage": 0.9655172413793104
+        },
+        "combo75": {
+          "mae": 0.763103448275862,
+          "brier": 0.10186701326259946,
+          "pair_mae": 0.022215422508525956,
+          "diversity_error": 0.08531638710777192,
+          "mean_jaccard": 0.2831745474659323,
+          "exact_training_profile": 0.2500769230769231,
+          "neighbor_hamming": 0.04374270576124008,
+          "distinct_per_season": 12.832,
+          "budget_error": 0.1779337638847645,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.7541724137931033,
+          "brier": 0.10133041644562334,
+          "pair_mae": 0.023258620689655177,
+          "diversity_error": 0.07148969093584476,
+          "mean_jaccard": 0.2693478512940051,
+          "exact_training_profile": 0.08838461538461538,
+          "neighbor_hamming": 0.06320954955885044,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.18563588784295373,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.764206896551724,
+          "brier": 0.10205731564986738,
+          "pair_mae": 0.021869079196665402,
+          "diversity_error": 0.08606565665950036,
+          "mean_jaccard": 0.28392381701766073,
+          "exact_training_profile": 0.2593846153846154,
+          "neighbor_hamming": 0.04241644579143478,
+          "distinct_per_season": 12.823,
+          "budget_error": 0.12758893629855755,
+          "coverage": 0.9655172413793104
+        },
+        "selected_iid": {
+          "mae": 0.7561724137931035,
+          "brier": 0.101382124668435,
+          "pair_mae": 0.022984653277756725,
+          "diversity_error": 0.07213036774479084,
+          "mean_jaccard": 0.2699885281029512,
+          "exact_training_profile": 0.09307692307692307,
+          "neighbor_hamming": 0.061522546868771316,
+          "distinct_per_season": 12.964,
+          "budget_error": 0.13558527318178173,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.8620689655172415
+      },
+      "inner_episode": [
+        0.10391217949902479,
+        0.10640402800622165,
+        0.10323528355246166,
+        0.10663163127284185
+      ],
+      "inner_season": [
+        0.7613968439509058,
+        0.767314685569721
+      ],
+      "inner_combo": [
+        0.7695862068965517,
+        0.764206896551724,
+        0.763103448275862
+      ]
+    },
+    {
+      "season_id": 17,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10747038595874907,
+          "log_loss": 0.35048386781817253,
+          "rare_brier": 0.04183957813372963,
+          "ece": 0.07394435783823777
+        },
+        "historical": {
+          "brier": 0.10569954147312409,
+          "log_loss": 0.3474347257857656,
+          "rare_brier": 0.042540205534413546,
+          "ece": 0.049541202898734656
+        },
+        "last13": {
+          "brier": 0.1033704595896714,
+          "log_loss": 0.3393933702201625,
+          "rare_brier": 0.039279173207744635,
+          "ece": 0.03287230011367942
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.8184487893079053
+        },
+        "historical": {
+          "mae": 0.8642241379310345
+        },
+        "previous": {
+          "mae": 0.896551724137931
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.8829310344827587,
+          "brier": 0.10605304774535809,
+          "pair_mae": 0.025922697991663506,
+          "diversity_error": 0.03519690840447867,
+          "mean_jaccard": 0.272554920762491,
+          "exact_training_profile": 0.21992307692307692,
+          "neighbor_hamming": 0.04799204268908271,
+          "distinct_per_season": 12.869,
+          "budget_error": 0.29502100973604817,
+          "coverage": 0.896551724137931
+        },
+        "season": {
+          "mae": 0.8194827586206895,
+          "brier": 0.10419635809018568,
+          "pair_mae": 0.022250094732853356,
+          "diversity_error": 0.04730337130190079,
+          "mean_jaccard": 0.2846613836599131,
+          "exact_training_profile": 0.26169230769230767,
+          "neighbor_hamming": 0.03964986749136677,
+          "distinct_per_season": 12.769,
+          "budget_error": 0.01692297700991558,
+          "coverage": 0.896551724137931
+        },
+        "empirical": {
+          "mae": 0.8753793103448276,
+          "brier": 0.10629082758620689,
+          "pair_mae": 0.020979158772262224,
+          "diversity_error": 0.053790744013820974,
+          "mean_jaccard": 0.2911487563718333,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.268,
+          "budget_error": 0.16745482770670023,
+          "coverage": 0.896551724137931
+        },
+        "combo25": {
+          "mae": 0.8235517241379311,
+          "brier": 0.10452850663129973,
+          "pair_mae": 0.023777377794619175,
+          "diversity_error": 0.026352714358324397,
+          "mean_jaccard": 0.2637107267163367,
+          "exact_training_profile": 0.23692307692307693,
+          "neighbor_hamming": 0.044013262792848624,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.11788855899402755,
+          "coverage": 0.896551724137931
+        },
+        "iid25": {
+          "mae": 0.8233793103448276,
+          "brier": 0.10436514588859418,
+          "pair_mae": 0.02478628268283441,
+          "diversity_error": 0.014464256861372288,
+          "mean_jaccard": 0.2518222692193846,
+          "exact_training_profile": 0.08846153846153847,
+          "neighbor_hamming": 0.06212997395659869,
+          "distinct_per_season": 12.955,
+          "budget_error": 0.11157821416644137,
+          "coverage": 0.896551724137931
+        },
+        "combo50": {
+          "mae": 0.8389310344827585,
+          "brier": 0.10492163660477455,
+          "pair_mae": 0.02418150814702539,
+          "diversity_error": 0.028356355795080807,
+          "mean_jaccard": 0.26571436815309313,
+          "exact_training_profile": 0.2336153846153846,
+          "neighbor_hamming": 0.044713528049966464,
+          "distinct_per_season": 12.87,
+          "budget_error": 0.16410248073169365,
+          "coverage": 0.896551724137931
+        },
+        "iid50": {
+          "mae": 0.8359310344827586,
+          "brier": 0.10469346419098144,
+          "pair_mae": 0.02524895793861311,
+          "diversity_error": 0.01696489758251643,
+          "mean_jaccard": 0.25432290994052875,
+          "exact_training_profile": 0.08630769230769231,
+          "neighbor_hamming": 0.06349602173068203,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.15145146731909764,
+          "coverage": 0.896551724137931
+        },
+        "combo75": {
+          "mae": 0.8566896551724136,
+          "brier": 0.10551855702917771,
+          "pair_mae": 0.02494789693065555,
+          "diversity_error": 0.03138742842356504,
+          "mean_jaccard": 0.26874544078157736,
+          "exact_training_profile": 0.22707692307692307,
+          "neighbor_hamming": 0.04607427077769087,
+          "distinct_per_season": 12.865,
+          "budget_error": 0.21871066490846192,
+          "coverage": 0.896551724137931
+        },
+        "iid75": {
+          "mae": 0.8611724137931035,
+          "brier": 0.10528748010610078,
+          "pair_mae": 0.026008336491095112,
+          "diversity_error": 0.019562499297878316,
+          "mean_jaccard": 0.25692051165589064,
+          "exact_training_profile": 0.0813076923076923,
+          "neighbor_hamming": 0.06569761328857679,
+          "distinct_per_season": 12.955,
+          "budget_error": 0.21519342352915152,
+          "coverage": 0.896551724137931
+        },
+        "selected_combo": {
+          "mae": 0.8235517241379311,
+          "brier": 0.10452850663129973,
+          "pair_mae": 0.023777377794619175,
+          "diversity_error": 0.026352714358324397,
+          "mean_jaccard": 0.2637107267163367,
+          "exact_training_profile": 0.23692307692307693,
+          "neighbor_hamming": 0.044013262792848624,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.11788855899402755,
+          "coverage": 0.896551724137931
+        },
+        "selected_iid": {
+          "mae": 0.8233793103448276,
+          "brier": 0.10436514588859418,
+          "pair_mae": 0.02478628268283441,
+          "diversity_error": 0.014464256861372288,
+          "mean_jaccard": 0.2518222692193846,
+          "exact_training_profile": 0.08846153846153847,
+          "neighbor_hamming": 0.06212997395659869,
+          "distinct_per_season": 12.955,
+          "budget_error": 0.11157821416644137,
+          "coverage": 0.896551724137931
+        }
+      },
+      "season_interval": {
+        "coverage": 0.896551724137931,
+        "width": 3.896551724137931
+      },
+      "inner_episode": [
+        0.10816719096507929,
+        0.10771108250916524,
+        0.10747038595874907,
+        0.108415962975584
+      ],
+      "inner_season": [
+        0.8371939984206368,
+        0.8184487893079054
+      ],
+      "inner_combo": [
+        0.8235517241379311,
+        0.8389310344827585,
+        0.8566896551724136
+      ]
+    },
+    {
+      "season_id": 18,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.09456036592024686,
+          "log_loss": 0.3095456358900793,
+          "rare_brier": 0.01388660538107144,
+          "ece": 0.039164436448743525
+        },
+        "historical": {
+          "brier": 0.09311420442594719,
+          "log_loss": 0.30482544485008717,
+          "rare_brier": 0.012717369136288053,
+          "ece": 0.019302458957631368
+        },
+        "last13": {
+          "brier": 0.10431778812320683,
+          "log_loss": 0.3532852331366179,
+          "rare_brier": 0.018871009942438517,
+          "ece": 0.05049261083743844
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.557524054339641
+        },
+        "historical": {
+          "mae": 0.6125760649087222
+        },
+        "previous": {
+          "mae": 0.8620689655172413
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.6414827586206897,
+          "brier": 0.09321150928381962,
+          "pair_mae": 0.018287798408488064,
+          "diversity_error": 0.0477773178437578,
+          "mean_jaccard": 0.2709102034766434,
+          "exact_training_profile": 0.22623076923076924,
+          "neighbor_hamming": 0.045543766778249006,
+          "distinct_per_season": 12.852,
+          "budget_error": 0.24475694100873352,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.5535172413793104,
+          "brier": 0.09247435543766577,
+          "pair_mae": 0.01566388783630163,
+          "diversity_error": 0.04972678365919317,
+          "mean_jaccard": 0.2728596692920788,
+          "exact_training_profile": 0.24476923076923077,
+          "neighbor_hamming": 0.040108753421558785,
+          "distinct_per_season": 12.755,
+          "budget_error": 0.027672093126745602,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.6129655172413793,
+          "brier": 0.09317437135278514,
+          "pair_mae": 0.013977074649488441,
+          "diversity_error": 0.06446261420203728,
+          "mean_jaccard": 0.2875954998349229,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.279,
+          "budget_error": 0.2314739221901992,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.5750344827586208,
+          "brier": 0.09207143236074272,
+          "pair_mae": 0.016997536945812807,
+          "diversity_error": 0.02984594416855671,
+          "mean_jaccard": 0.2529788298014423,
+          "exact_training_profile": 0.22515384615384615,
+          "neighbor_hamming": 0.04400530519479742,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.08984762458215216,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.581344827586207,
+          "brier": 0.09295487267904509,
+          "pair_mae": 0.018995831754452446,
+          "diversity_error": 0.01778535448128213,
+          "mean_jaccard": 0.24091824011416774,
+          "exact_training_profile": 0.08069230769230769,
+          "neighbor_hamming": 0.06287267950148537,
+          "distinct_per_season": 12.953,
+          "budget_error": 0.09500787050489032,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.586896551724138,
+          "brier": 0.09239762334217508,
+          "pair_mae": 0.017236074270557032,
+          "diversity_error": 0.03504473848894399,
+          "mean_jaccard": 0.2581776241218296,
+          "exact_training_profile": 0.2276923076923077,
+          "neighbor_hamming": 0.04411671104626014,
+          "distinct_per_season": 12.855,
+          "budget_error": 0.13054755329387616,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.589448275862069,
+          "brier": 0.09299672679045094,
+          "pair_mae": 0.01909492231906025,
+          "diversity_error": 0.022423233896989553,
+          "mean_jaccard": 0.24555611952987516,
+          "exact_training_profile": 0.07976923076923077,
+          "neighbor_hamming": 0.0634535813807295,
+          "distinct_per_season": 12.95,
+          "budget_error": 0.1302027257076692,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.6008275862068966,
+          "brier": 0.09257994164456235,
+          "pair_mae": 0.017590943539219403,
+          "diversity_error": 0.040407888638092276,
+          "mean_jaccard": 0.2635407742709779,
+          "exact_training_profile": 0.22623076923076924,
+          "neighbor_hamming": 0.044785146078524685,
+          "distinct_per_season": 12.85,
+          "budget_error": 0.1859638375604577,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.603551724137931,
+          "brier": 0.09316080901856763,
+          "pair_mae": 0.019408866995073895,
+          "diversity_error": 0.028124671594326606,
+          "mean_jaccard": 0.2512575572272122,
+          "exact_training_profile": 0.08076923076923077,
+          "neighbor_hamming": 0.06428116761319913,
+          "distinct_per_season": 12.962,
+          "budget_error": 0.17917073411218173,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.5750344827586208,
+          "brier": 0.09207143236074272,
+          "pair_mae": 0.016997536945812807,
+          "diversity_error": 0.02984594416855671,
+          "mean_jaccard": 0.2529788298014423,
+          "exact_training_profile": 0.22515384615384615,
+          "neighbor_hamming": 0.04400530519479742,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.08984762458215216,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.581344827586207,
+          "brier": 0.09295487267904509,
+          "pair_mae": 0.018995831754452446,
+          "diversity_error": 0.01778535448128213,
+          "mean_jaccard": 0.24091824011416774,
+          "exact_training_profile": 0.08069230769230769,
+          "neighbor_hamming": 0.06287267950148537,
+          "distinct_per_season": 12.953,
+          "budget_error": 0.09500787050489032,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.9310344827586206
+      },
+      "inner_episode": [
+        0.0952815554178765,
+        0.09661297215428062,
+        0.09456036592024686,
+        0.09696593884196995
+      ],
+      "inner_season": [
+        0.5495860700602081,
+        0.557524054339641
+      ],
+      "inner_combo": [
+        0.5750344827586208,
+        0.586896551724138,
+        0.6008275862068966
+      ]
+    },
+    {
+      "season_id": 19,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.11491757870368416,
+          "log_loss": 0.36421907304541284,
+          "rare_brier": 0.015412012755796857,
+          "ece": 0.042263064897517084
+        },
+        "historical": {
+          "brier": 0.10975770689715211,
+          "log_loss": 0.34550237037136844,
+          "rare_brier": 0.013810223276044913,
+          "ece": 0.03772786274620464
+        },
+        "last13": {
+          "brier": 0.11092202132842527,
+          "log_loss": 0.35691673264507995,
+          "rare_brier": 0.015261524190095617,
+          "ece": 0.05257673361121636
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.7750518289036691
+        },
+        "historical": {
+          "mae": 0.8544061302681992
+        },
+        "previous": {
+          "mae": 0.7931034482758621
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.9041724137931036,
+          "brier": 0.11102462334217508,
+          "pair_mae": 0.02444600227358848,
+          "diversity_error": 0.020274516178695773,
+          "mean_jaccard": 0.26786488876906833,
+          "exact_training_profile": 0.21676923076923077,
+          "neighbor_hamming": 0.048000000248161645,
+          "distinct_per_season": 12.882,
+          "budget_error": 0.34367803305315275,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.762,
+          "brier": 0.10847380901856765,
+          "pair_mae": 0.020237589996210687,
+          "diversity_error": 0.020130235912718425,
+          "mean_jaccard": 0.267720608503091,
+          "exact_training_profile": 0.25115384615384617,
+          "neighbor_hamming": 0.03966578261640209,
+          "distinct_per_season": 12.757,
+          "budget_error": 0.03180351479672869,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.8545862068965517,
+          "brier": 0.10925541379310344,
+          "pair_mae": 0.01865346722243274,
+          "diversity_error": 0.0375408846495385,
+          "mean_jaccard": 0.28513125723991106,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.3,
+          "budget_error": 0.2612778506422222,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.797241379310345,
+          "brier": 0.10788757559681697,
+          "pair_mae": 0.021614058355437664,
+          "diversity_error": 0.001473223688329972,
+          "mean_jaccard": 0.24906359627870253,
+          "exact_training_profile": 0.23184615384615384,
+          "neighbor_hamming": 0.043671087703739224,
+          "distinct_per_season": 12.875,
+          "budget_error": 0.12625257481371635,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.8041724137931034,
+          "brier": 0.10840301061007958,
+          "pair_mae": 0.023989200454717693,
+          "diversity_error": 0.01251481874816146,
+          "mean_jaccard": 0.2350755538422111,
+          "exact_training_profile": 0.08730769230769231,
+          "neighbor_hamming": 0.06268965563063437,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.1267698161930267,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.8251379310344827,
+          "brier": 0.10857795490716181,
+          "pair_mae": 0.022286282682834408,
+          "diversity_error": 0.006175486601594032,
+          "mean_jaccard": 0.2537658591919666,
+          "exact_training_profile": 0.22646153846153846,
+          "neighbor_hamming": 0.04479310363359176,
+          "distinct_per_season": 12.859,
+          "budget_error": 0.1902987227083252,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.8282413793103448,
+          "brier": 0.1089654721485411,
+          "pair_mae": 0.024606479727169384,
+          "diversity_error": 0.00773482747665441,
+          "mean_jaccard": 0.23985554511371815,
+          "exact_training_profile": 0.08261538461538462,
+          "neighbor_hamming": 0.06446684400909222,
+          "distinct_per_season": 12.962,
+          "budget_error": 0.1868504468462563,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.8589655172413792,
+          "brier": 0.1096878302387268,
+          "pair_mae": 0.023237211064797272,
+          "diversity_error": 0.012240213975899611,
+          "mean_jaccard": 0.25983058656627217,
+          "exact_training_profile": 0.22076923076923077,
+          "neighbor_hamming": 0.046320955129483574,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.2633676882255665,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.8666551724137931,
+          "brier": 0.10971687798408487,
+          "pair_mae": 0.025443160287987873,
+          "diversity_error": 0.0018775701851775906,
+          "mean_jaccard": 0.24571280240519497,
+          "exact_training_profile": 0.07746153846153846,
+          "neighbor_hamming": 0.06667639312950464,
+          "distinct_per_season": 12.962,
+          "budget_error": 0.26379187872204113,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.797241379310345,
+          "brier": 0.10788757559681697,
+          "pair_mae": 0.021614058355437664,
+          "diversity_error": 0.001473223688329972,
+          "mean_jaccard": 0.24906359627870253,
+          "exact_training_profile": 0.23184615384615384,
+          "neighbor_hamming": 0.043671087703739224,
+          "distinct_per_season": 12.875,
+          "budget_error": 0.12625257481371635,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.8041724137931034,
+          "brier": 0.10840301061007958,
+          "pair_mae": 0.023989200454717693,
+          "diversity_error": 0.01251481874816146,
+          "mean_jaccard": 0.2350755538422111,
+          "exact_training_profile": 0.08730769230769231,
+          "neighbor_hamming": 0.06268965563063437,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.1267698161930267,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.896551724137931
+      },
+      "inner_episode": [
+        0.11362773019969187,
+        0.11728629434344132,
+        0.11491757870368416,
+        0.1217127081343319
+      ],
+      "inner_season": [
+        0.7671707822158076,
+        0.7750518289036691
+      ],
+      "inner_combo": [
+        0.797241379310345,
+        0.8251379310344827,
+        0.8589655172413792
+      ]
+    },
+    {
+      "season_id": 20,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10088643554922229,
+          "log_loss": 0.324264290246877,
+          "rare_brier": 0.018745198165223027,
+          "ece": 0.04278136334092622
+        },
+        "historical": {
+          "brier": 0.09994623929055443,
+          "log_loss": 0.3198257931922871,
+          "rare_brier": 0.018344126877718185,
+          "ece": 0.03596410541627449
+        },
+        "last13": {
+          "brier": 0.10526511665674228,
+          "log_loss": 0.3445517054098938,
+          "rare_brier": 0.020833333333333346,
+          "ece": 0.03647214854111406
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.684460700778792
+        },
+        "historical": {
+          "mae": 0.8203266787658803
+        },
+        "previous": {
+          "mae": 0.7586206896551724
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.8496206896551723,
+          "brier": 0.10124559416445623,
+          "pair_mae": 0.022664835164835168,
+          "diversity_error": 0.008579750064739045,
+          "mean_jaccard": 0.2699364489214379,
+          "exact_training_profile": 0.24461538461538462,
+          "neighbor_hamming": 0.04432360761154156,
+          "distinct_per_season": 12.841,
+          "budget_error": 0.3293417057664049,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.6858620689655172,
+          "brier": 0.09879820689655172,
+          "pair_mae": 0.019662751042061388,
+          "diversity_error": 0.002317463500166206,
+          "mean_jaccard": 0.2636741623568651,
+          "exact_training_profile": 0.26853846153846156,
+          "neighbor_hamming": 0.03990185688407375,
+          "distinct_per_season": 12.784,
+          "budget_error": 0.016214281193830605,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.8217586206896551,
+          "brier": 0.10100413527851458,
+          "pair_mae": 0.018953391436150057,
+          "diversity_error": 0.020201038598153975,
+          "mean_jaccard": 0.28155773745485285,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.334,
+          "budget_error": 0.29318937223150987,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.7344827586206898,
+          "brier": 0.0988824350132626,
+          "pair_mae": 0.021057787040545662,
+          "diversity_error": 0.01469437610699964,
+          "mean_jaccard": 0.24666232274969924,
+          "exact_training_profile": 0.2483076923076923,
+          "neighbor_hamming": 0.04370291794521304,
+          "distinct_per_season": 12.877,
+          "budget_error": 0.11530295371825931,
+          "coverage": 0.9655172413793104
+        },
+        "iid25": {
+          "mae": 0.7367586206896551,
+          "brier": 0.09859132095490716,
+          "pair_mae": 0.022597195907540737,
+          "diversity_error": 0.02870942747967639,
+          "mean_jaccard": 0.23264727137702249,
+          "exact_training_profile": 0.08015384615384616,
+          "neighbor_hamming": 0.0640318307334987,
+          "distinct_per_season": 12.969,
+          "budget_error": 0.1201044252881263,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.7683103448275862,
+          "brier": 0.09918159416445624,
+          "pair_mae": 0.02144486547934824,
+          "diversity_error": 0.008640909745282865,
+          "mean_jaccard": 0.252715789111416,
+          "exact_training_profile": 0.24907692307692308,
+          "neighbor_hamming": 0.04377984102614797,
+          "distinct_per_season": 12.883,
+          "budget_error": 0.17527274024916362,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.7691034482758622,
+          "brier": 0.09906768700265252,
+          "pair_mae": 0.02294846532777567,
+          "diversity_error": 0.02214986164539337,
+          "mean_jaccard": 0.2392068372113055,
+          "exact_training_profile": 0.08192307692307692,
+          "neighbor_hamming": 0.06389655221110353,
+          "distinct_per_season": 12.973,
+          "budget_error": 0.1804796368008877,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.8097931034482758,
+          "brier": 0.10022546949602124,
+          "pair_mae": 0.021964001515725657,
+          "diversity_error": 0.0008481298705682594,
+          "mean_jaccard": 0.2605085689861306,
+          "exact_training_profile": 0.2483076923076923,
+          "neighbor_hamming": 0.043777188508843,
+          "distinct_per_season": 12.87,
+          "budget_error": 0.24806584369743953,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.8071379310344828,
+          "brier": 0.10002476127320956,
+          "pair_mae": 0.02344941265630921,
+          "diversity_error": 0.01388739962170396,
+          "mean_jaccard": 0.24746929923499492,
+          "exact_training_profile": 0.08146153846153846,
+          "neighbor_hamming": 0.06398939040131293,
+          "distinct_per_season": 12.969,
+          "budget_error": 0.2547210161112326,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.7344827586206898,
+          "brier": 0.0988824350132626,
+          "pair_mae": 0.021057787040545662,
+          "diversity_error": 0.01469437610699964,
+          "mean_jaccard": 0.24666232274969924,
+          "exact_training_profile": 0.2483076923076923,
+          "neighbor_hamming": 0.04370291794521304,
+          "distinct_per_season": 12.877,
+          "budget_error": 0.11530295371825931,
+          "coverage": 0.9655172413793104
+        },
+        "selected_iid": {
+          "mae": 0.7367586206896551,
+          "brier": 0.09859132095490716,
+          "pair_mae": 0.022597195907540737,
+          "diversity_error": 0.02870942747967639,
+          "mean_jaccard": 0.23264727137702249,
+          "exact_training_profile": 0.08015384615384616,
+          "neighbor_hamming": 0.0640318307334987,
+          "distinct_per_season": 12.969,
+          "budget_error": 0.1201044252881263,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.9310344827586206
+      },
+      "inner_episode": [
+        0.10157180710216124,
+        0.10250738385374471,
+        0.10088643554922229,
+        0.10282030388953038
+      ],
+      "inner_season": [
+        0.6915531729933352,
+        0.684460700778792
+      ],
+      "inner_combo": [
+        0.7344827586206898,
+        0.7683103448275862,
+        0.8097931034482758
+      ]
+    },
+    {
+      "season_id": 21,
+      "selected": {
+        "episode": 2,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10126008152410268,
+          "log_loss": 0.335295035286879,
+          "rare_brier": 0.021394972166627696,
+          "ece": 0.037600754885001704
+        },
+        "historical": {
+          "brier": 0.10320052082390294,
+          "log_loss": 0.340633500744824,
+          "rare_brier": 0.020635612094193147,
+          "ece": 0.05118550362307795
+        },
+        "last13": {
+          "brier": 0.10794470308017105,
+          "log_loss": 0.36787469909951515,
+          "rare_brier": 0.022325888397316966,
+          "ece": 0.060155361879499804
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6863307222267088
+        },
+        "historical": {
+          "mae": 0.7999999999999998
+        },
+        "previous": {
+          "mae": 0.6551724137931034
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7502758620689653,
+          "brier": 0.10315170291777187,
+          "pair_mae": 0.021633194391815082,
+          "diversity_error": 0.06287280051224739,
+          "mean_jaccard": 0.26885848149792835,
+          "exact_training_profile": 0.25876923076923075,
+          "neighbor_hamming": 0.04324137948797299,
+          "distinct_per_season": 12.838,
+          "budget_error": 0.30508864303211386,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 0.686310344827586,
+          "brier": 0.10002016180371352,
+          "pair_mae": 0.01848522167487685,
+          "diversity_error": 0.05162472116872571,
+          "mean_jaccard": 0.25761040215440667,
+          "exact_training_profile": 0.2663846153846154,
+          "neighbor_hamming": 0.03893368711064641,
+          "distinct_per_season": 12.783,
+          "budget_error": 0.018901800856012275,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.802241379310345,
+          "brier": 0.10386468169761275,
+          "pair_mae": 0.01858507010231148,
+          "diversity_error": 0.0749817057942058,
+          "mean_jaccard": 0.28096738677988675,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.351,
+          "budget_error": 0.30029763923658775,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.7073793103448276,
+          "brier": 0.10082145358090185,
+          "pair_mae": 0.01978306176582039,
+          "diversity_error": 0.03432862482033419,
+          "mean_jaccard": 0.24031430580601515,
+          "exact_training_profile": 0.2483076923076923,
+          "neighbor_hamming": 0.04250928398135763,
+          "distinct_per_season": 12.879,
+          "budget_error": 0.1179533769415058,
+          "coverage": 0.9655172413793104
+        },
+        "iid25": {
+          "mae": 0.7050344827586206,
+          "brier": 0.10043927851458886,
+          "pair_mae": 0.02167411898446381,
+          "diversity_error": 0.020953828361181287,
+          "mean_jaccard": 0.22693950934686224,
+          "exact_training_profile": 0.07553846153846154,
+          "neighbor_hamming": 0.06371087580604048,
+          "distinct_per_season": 12.961,
+          "budget_error": 0.1183671700449541,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.7156551724137931,
+          "brier": 0.10123479045092837,
+          "pair_mae": 0.020175634710117473,
+          "diversity_error": 0.04129886488326448,
+          "mean_jaccard": 0.24728454586894544,
+          "exact_training_profile": 0.25346153846153846,
+          "neighbor_hamming": 0.04261538477843771,
+          "distinct_per_season": 12.872,
+          "budget_error": 0.16348477751756443,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 0.7146551724137931,
+          "brier": 0.10100518567639258,
+          "pair_mae": 0.02203846153846154,
+          "diversity_error": 0.02834765396954314,
+          "mean_jaccard": 0.2343333349552241,
+          "exact_training_profile": 0.078,
+          "neighbor_hamming": 0.0637267909150284,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.15896753613825412,
+          "coverage": 0.9655172413793104
+        },
+        "combo75": {
+          "mae": 0.729103448275862,
+          "brier": 0.1021068647214854,
+          "pair_mae": 0.020790261462675257,
+          "diversity_error": 0.05043910259092296,
+          "mean_jaccard": 0.2564247835766039,
+          "exact_training_profile": 0.2543846153846154,
+          "neighbor_hamming": 0.04301061025319191,
+          "distinct_per_season": 12.861,
+          "budget_error": 0.22349263775606337,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.7346896551724138,
+          "brier": 0.1018474376657825,
+          "pair_mae": 0.022719022356953392,
+          "diversity_error": 0.03737873032887176,
+          "mean_jaccard": 0.24336441131455272,
+          "exact_training_profile": 0.07923076923076923,
+          "neighbor_hamming": 0.06422811719374015,
+          "distinct_per_season": 12.964,
+          "budget_error": 0.22970158012328729,
+          "coverage": 0.9655172413793104
+        },
+        "selected_combo": {
+          "mae": 0.7073793103448276,
+          "brier": 0.10082145358090185,
+          "pair_mae": 0.01978306176582039,
+          "diversity_error": 0.03432862482033419,
+          "mean_jaccard": 0.24031430580601515,
+          "exact_training_profile": 0.2483076923076923,
+          "neighbor_hamming": 0.04250928398135763,
+          "distinct_per_season": 12.879,
+          "budget_error": 0.1179533769415058,
+          "coverage": 0.9655172413793104
+        },
+        "selected_iid": {
+          "mae": 0.7050344827586206,
+          "brier": 0.10043927851458886,
+          "pair_mae": 0.02167411898446381,
+          "diversity_error": 0.020953828361181287,
+          "mean_jaccard": 0.22693950934686224,
+          "exact_training_profile": 0.07553846153846154,
+          "neighbor_hamming": 0.06371087580604048,
+          "distinct_per_season": 12.961,
+          "budget_error": 0.1183671700449541,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.7241379310344827
+      },
+      "inner_episode": [
+        0.10246653380437813,
+        0.10033769935188686,
+        0.10126008152410268,
+        0.09933754172845503
+      ],
+      "inner_season": [
+        0.6863307222267087,
+        0.6811262840976477
+      ],
+      "inner_combo": [
+        0.7073793103448276,
+        0.7156551724137931,
+        0.729103448275862
+      ]
+    },
+    {
+      "season_id": 22,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.0987413988323197,
+          "log_loss": 0.319027114135386,
+          "rare_brier": 0.02544062490481961,
+          "ece": 0.03250996764125229
+        },
+        "historical": {
+          "brier": 0.09922663866839519,
+          "log_loss": 0.32307718129507745,
+          "rare_brier": 0.026770797666290227,
+          "ece": 0.023732308466766053
+        },
+        "last13": {
+          "brier": 0.10209833270178098,
+          "log_loss": 0.34302460797744316,
+          "rare_brier": 0.02846260881975169,
+          "ece": 0.03135657446002273
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.7361321082355934
+        },
+        "historical": {
+          "mae": 0.7996715927750411
+        },
+        "previous": {
+          "mae": 0.9310344827586207
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.8695862068965519,
+          "brier": 0.09923918832891246,
+          "pair_mae": 0.02288973095869648,
+          "diversity_error": 0.003035137780484809,
+          "mean_jaccard": 0.26260385285850574,
+          "exact_training_profile": 0.25346153846153846,
+          "neighbor_hamming": 0.04456763946723479,
+          "distinct_per_season": 12.86,
+          "budget_error": 0.32873160554399955,
+          "coverage": 0.9310344827586207
+        },
+        "season": {
+          "mae": 0.7389310344827584,
+          "brier": 0.09570876127320954,
+          "pair_mae": 0.018893330807123913,
+          "diversity_error": 0.006823567145314735,
+          "mean_jaccard": 0.2588154234936758,
+          "exact_training_profile": 0.27784615384615385,
+          "neighbor_hamming": 0.039156498802109405,
+          "distinct_per_season": 12.749,
+          "budget_error": 0.021335654578466413,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.7951724137931034,
+          "brier": 0.09936735278514588,
+          "pair_mae": 0.017997347480106105,
+          "diversity_error": 0.01108142498527126,
+          "mean_jaccard": 0.2767204156242618,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.376,
+          "budget_error": 0.34793001422684844,
+          "coverage": 0.9655172413793104
+        },
+        "combo25": {
+          "mae": 0.758758620689655,
+          "brier": 0.09654832891246684,
+          "pair_mae": 0.020611026904130355,
+          "diversity_error": 0.02582181490982835,
+          "mean_jaccard": 0.2398171757291622,
+          "exact_training_profile": 0.2570769230769231,
+          "neighbor_hamming": 0.043045093017701916,
+          "distinct_per_season": 12.863,
+          "budget_error": 0.12213509079332031,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 0.7571724137931034,
+          "brier": 0.09700776657824933,
+          "pair_mae": 0.022645509662751046,
+          "diversity_error": 0.04017069615799815,
+          "mean_jaccard": 0.2254682944809924,
+          "exact_training_profile": 0.07953846153846154,
+          "neighbor_hamming": 0.06535013313390887,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.12465830065367856,
+          "coverage": 0.9310344827586207
+        },
+        "combo50": {
+          "mae": 0.7684137931034483,
+          "brier": 0.0970306525198939,
+          "pair_mae": 0.021113868889730963,
+          "diversity_error": 0.02121923931700806,
+          "mean_jaccard": 0.2444197513219825,
+          "exact_training_profile": 0.2559230769230769,
+          "neighbor_hamming": 0.0434244033740117,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.17687500006009996,
+          "coverage": 0.9310344827586207
+        },
+        "iid50": {
+          "mae": 0.7613793103448275,
+          "brier": 0.09740615915119363,
+          "pair_mae": 0.0229518757104964,
+          "diversity_error": 0.035059524467697445,
+          "mean_jaccard": 0.2305794661712931,
+          "exact_training_profile": 0.08076923076923077,
+          "neighbor_hamming": 0.0659708228162848,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.17115086212906547,
+          "coverage": 0.9310344827586207
+        },
+        "combo75": {
+          "mae": 0.8124482758620691,
+          "brier": 0.09783713793103449,
+          "pair_mae": 0.021823417961348998,
+          "diversity_error": 0.013531220284923484,
+          "mean_jaccard": 0.25210777035406706,
+          "exact_training_profile": 0.2549230769230769,
+          "neighbor_hamming": 0.04400530524007403,
+          "distinct_per_season": 12.873,
+          "budget_error": 0.24655406803404897,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.8059999999999999,
+          "brier": 0.09834918832891247,
+          "pair_mae": 0.02364323607427056,
+          "diversity_error": 0.0276667778802393,
+          "mean_jaccard": 0.23797221275875124,
+          "exact_training_profile": 0.08207692307692308,
+          "neighbor_hamming": 0.06649867428495333,
+          "distinct_per_season": 12.966,
+          "budget_error": 0.24112417040100736,
+          "coverage": 0.9310344827586207
+        },
+        "selected_combo": {
+          "mae": 0.758758620689655,
+          "brier": 0.09654832891246684,
+          "pair_mae": 0.020611026904130355,
+          "diversity_error": 0.02582181490982835,
+          "mean_jaccard": 0.2398171757291622,
+          "exact_training_profile": 0.2570769230769231,
+          "neighbor_hamming": 0.043045093017701916,
+          "distinct_per_season": 12.863,
+          "budget_error": 0.12213509079332031,
+          "coverage": 0.9310344827586207
+        },
+        "selected_iid": {
+          "mae": 0.7571724137931034,
+          "brier": 0.09700776657824933,
+          "pair_mae": 0.022645509662751046,
+          "diversity_error": 0.04017069615799815,
+          "mean_jaccard": 0.2254682944809924,
+          "exact_training_profile": 0.07953846153846154,
+          "neighbor_hamming": 0.06535013313390887,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.12465830065367856,
+          "coverage": 0.9310344827586207
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.8620689655172415
+      },
+      "inner_episode": [
+        0.09930362062583237,
+        0.09864120124728179,
+        0.0987413988323197,
+        0.09945528971092486
+      ],
+      "inner_season": [
+        0.6865009550618278,
+        0.7361321082355934
+      ],
+      "inner_combo": [
+        0.758758620689655,
+        0.7684137931034483,
+        0.8124482758620691
+      ]
+    },
+    {
+      "season_id": 23,
+      "selected": {
+        "episode": 2,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10674289502278482,
+          "log_loss": 0.3343389955017878,
+          "rare_brier": 0.019341229850567767,
+          "ece": 0.03528552521062631
+        },
+        "historical": {
+          "brier": 0.11055697539889156,
+          "log_loss": 0.3457988621877452,
+          "rare_brier": 0.019963868034744214,
+          "ece": 0.04001423303357703
+        },
+        "last13": {
+          "brier": 0.11939384507118499,
+          "log_loss": 0.384019037924166,
+          "rare_brier": 0.022254531183102624,
+          "ece": 0.04518757104964001
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6803804181299643
+        },
+        "historical": {
+          "mae": 0.7006269592476488
+        },
+        "previous": {
+          "mae": 0.7586206896551724
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.6816206896551725,
+          "brier": 0.10972881962864724,
+          "pair_mae": 0.0207192118226601,
+          "diversity_error": 0.013390163263478333,
+          "mean_jaccard": 0.25941265928597435,
+          "exact_training_profile": 0.2580769230769231,
+          "neighbor_hamming": 0.043761273419054655,
+          "distinct_per_season": 12.866,
+          "budget_error": 0.3653898932283688,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.6801379310344827,
+          "brier": 0.11001456763925731,
+          "pair_mae": 0.018496589617279274,
+          "diversity_error": 0.01290368209174772,
+          "mean_jaccard": 0.25892617811424373,
+          "exact_training_profile": 0.2796153846153846,
+          "neighbor_hamming": 0.03854641920672013,
+          "distinct_per_season": 12.747,
+          "budget_error": 0.02475748933462182,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.7041379310344829,
+          "brier": 0.10950077984084881,
+          "pair_mae": 0.01726923076923077,
+          "diversity_error": 0.029319672706211136,
+          "mean_jaccard": 0.27534216872870715,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.421,
+          "budget_error": 0.38641101185565796,
+          "coverage": 0.9655172413793104
+        },
+        "combo25": {
+          "mae": 0.6724827586206896,
+          "brier": 0.10881663660477457,
+          "pair_mae": 0.01960041682455476,
+          "diversity_error": 0.007658249020512403,
+          "mean_jaccard": 0.2383642470019836,
+          "exact_training_profile": 0.25346153846153846,
+          "neighbor_hamming": 0.04279840865244086,
+          "distinct_per_season": 12.845,
+          "budget_error": 0.13585132109270034,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.6678275862068965,
+          "brier": 0.10868022015915119,
+          "pair_mae": 0.023233800682076547,
+          "diversity_error": 0.02145101264790178,
+          "mean_jaccard": 0.22457148337459423,
+          "exact_training_profile": 0.08138461538461539,
+          "neighbor_hamming": 0.06461008007652484,
+          "distinct_per_season": 12.968,
+          "budget_error": 0.13292028660994173,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.6708965517241379,
+          "brier": 0.10894110875331565,
+          "pair_mae": 0.019800871542250853,
+          "diversity_error": 0.0027576184289985484,
+          "mean_jaccard": 0.24326487759349746,
+          "exact_training_profile": 0.2583846153846154,
+          "neighbor_hamming": 0.04284350150049879,
+          "distinct_per_season": 12.855,
+          "budget_error": 0.1952475546232352,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.6659655172413793,
+          "brier": 0.10889216180371354,
+          "pair_mae": 0.023469874952633574,
+          "diversity_error": 0.01664099871449981,
+          "mean_jaccard": 0.2293814973079962,
+          "exact_training_profile": 0.07907692307692307,
+          "neighbor_hamming": 0.06517506681783841,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.19038053597944707,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.6714137931034484,
+          "brier": 0.10901468169761273,
+          "pair_mae": 0.020163508904888213,
+          "diversity_error": 0.004011430671174071,
+          "mean_jaccard": 0.2500339266936701,
+          "exact_training_profile": 0.25776923076923075,
+          "neighbor_hamming": 0.04319628665825495,
+          "distinct_per_season": 12.87,
+          "budget_error": 0.2733424234567611,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.6641724137931034,
+          "brier": 0.10932337135278515,
+          "pair_mae": 0.02386926866237211,
+          "diversity_error": 0.009845641353786155,
+          "mean_jaccard": 0.23617685466870986,
+          "exact_training_profile": 0.08115384615384616,
+          "neighbor_hamming": 0.06589124720085125,
+          "distinct_per_season": 12.953,
+          "budget_error": 0.26928203738185585,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.6724827586206896,
+          "brier": 0.10881663660477457,
+          "pair_mae": 0.01960041682455476,
+          "diversity_error": 0.007658249020512403,
+          "mean_jaccard": 0.2383642470019836,
+          "exact_training_profile": 0.25346153846153846,
+          "neighbor_hamming": 0.04279840865244086,
+          "distinct_per_season": 12.845,
+          "budget_error": 0.13585132109270034,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.6678275862068965,
+          "brier": 0.10868022015915119,
+          "pair_mae": 0.023233800682076547,
+          "diversity_error": 0.02145101264790178,
+          "mean_jaccard": 0.22457148337459423,
+          "exact_training_profile": 0.08138461538461539,
+          "neighbor_hamming": 0.06461008007652484,
+          "distinct_per_season": 12.968,
+          "budget_error": 0.13292028660994173,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.793103448275862
+      },
+      "inner_episode": [
+        0.10684838061477789,
+        0.10438858055298496,
+        0.10674289502278482,
+        0.1046562209211425
+      ],
+      "inner_season": [
+        0.6803804181299642,
+        0.6996916755865208
+      ],
+      "inner_combo": [
+        0.6724827586206896,
+        0.6708965517241379,
+        0.6714137931034484
+      ]
+    },
+    {
+      "season_id": 24,
+      "selected": {
+        "episode": 1,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.1041189642257529,
+          "log_loss": 0.332767651265122,
+          "rare_brier": 0.02070568762809146,
+          "ece": 0.04704684542994601
+        },
+        "historical": {
+          "brier": 0.10177448423224285,
+          "log_loss": 0.32739482976122525,
+          "rare_brier": 0.020381332556332555,
+          "ece": 0.031065428824049515
+        },
+        "last13": {
+          "brier": 0.10829656796405566,
+          "log_loss": 0.3475106714202433,
+          "rare_brier": 0.022183173968888255,
+          "ece": 0.039124668435013256
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.5298562108906936
+        },
+        "historical": {
+          "mae": 0.5817091454272864
+        },
+        "previous": {
+          "mae": 0.5862068965517241
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.6280689655172415,
+          "brier": 0.10415696021220158,
+          "pair_mae": 0.0200481242895036,
+          "diversity_error": 0.0276027188892648,
+          "mean_jaccard": 0.26516885645540234,
+          "exact_training_profile": 0.28084615384615386,
+          "neighbor_hamming": 0.03944827599221697,
+          "distinct_per_season": 12.815,
+          "budget_error": 0.3478424532907292,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.5133103448275862,
+          "brier": 0.10089806366047747,
+          "pair_mae": 0.018556839712012125,
+          "diversity_error": 0.02520463918694449,
+          "mean_jaccard": 0.262770776753082,
+          "exact_training_profile": 0.28923076923076924,
+          "neighbor_hamming": 0.037644562423229215,
+          "distinct_per_season": 12.791,
+          "budget_error": 0.03117658545244747,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.5837931034482758,
+          "brier": 0.10224632891246685,
+          "pair_mae": 0.01764380447139068,
+          "diversity_error": 0.03694752708118093,
+          "mean_jaccard": 0.27451366464731847,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.427,
+          "budget_error": 0.3661250610216128,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.5444137931034482,
+          "brier": 0.10137519893899204,
+          "pair_mae": 0.019554945054945056,
+          "diversity_error": 0.005330416324026421,
+          "mean_jaccard": 0.24289655389016396,
+          "exact_training_profile": 0.2733076923076923,
+          "neighbor_hamming": 0.040583554526074574,
+          "distinct_per_season": 12.868,
+          "budget_error": 0.10127910176186042,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.5501724137931034,
+          "brier": 0.10054080371352785,
+          "pair_mae": 0.022403940886699506,
+          "diversity_error": 0.008742643421602664,
+          "mean_jaccard": 0.22882349414453487,
+          "exact_training_profile": 0.08346153846153846,
+          "neighbor_hamming": 0.06368435061436432,
+          "distinct_per_season": 12.965,
+          "budget_error": 0.10749651622065425,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.5545172413793104,
+          "brier": 0.10188608753315649,
+          "pair_mae": 0.019446570670708603,
+          "diversity_error": 0.011153817498423396,
+          "mean_jaccard": 0.24871995506456093,
+          "exact_training_profile": 0.2763846153846154,
+          "neighbor_hamming": 0.04003448290578448,
+          "distinct_per_season": 12.832,
+          "budget_error": 0.16378604713087477,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.5576551724137931,
+          "brier": 0.1015115331564987,
+          "pair_mae": 0.02221485411140584,
+          "diversity_error": 0.0024617804099704155,
+          "mean_jaccard": 0.23510435715616712,
+          "exact_training_profile": 0.087,
+          "neighbor_hamming": 0.06261008004127787,
+          "distinct_per_season": 12.949,
+          "budget_error": 0.1609441263924023,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.583344827586207,
+          "brier": 0.10282320689655174,
+          "pair_mae": 0.019603069344448658,
+          "diversity_error": 0.018216149976308826,
+          "mean_jaccard": 0.25578228754244636,
+          "exact_training_profile": 0.27792307692307694,
+          "neighbor_hamming": 0.03977188342236555,
+          "distinct_per_season": 12.817,
+          "budget_error": 0.2485401411263481,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.5870344827586207,
+          "brier": 0.10244834482758619,
+          "pair_mae": 0.022221485411140583,
+          "diversity_error": 0.004634971360339052,
+          "mean_jaccard": 0.2422011089264766,
+          "exact_training_profile": 0.09138461538461538,
+          "neighbor_hamming": 0.0617135283018534,
+          "distinct_per_season": 12.947,
+          "budget_error": 0.24409639195846103,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.5444137931034482,
+          "brier": 0.10137519893899204,
+          "pair_mae": 0.019554945054945056,
+          "diversity_error": 0.005330416324026421,
+          "mean_jaccard": 0.24289655389016396,
+          "exact_training_profile": 0.2733076923076923,
+          "neighbor_hamming": 0.040583554526074574,
+          "distinct_per_season": 12.868,
+          "budget_error": 0.10127910176186042,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.5501724137931034,
+          "brier": 0.10054080371352785,
+          "pair_mae": 0.022403940886699506,
+          "diversity_error": 0.008742643421602664,
+          "mean_jaccard": 0.22882349414453487,
+          "exact_training_profile": 0.08346153846153846,
+          "neighbor_hamming": 0.06368435061436432,
+          "distinct_per_season": 12.965,
+          "budget_error": 0.10749651622065425,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 0.9655172413793104,
+        "width": 3.793103448275862
+      },
+      "inner_episode": [
+        0.10290209524724207,
+        0.1041189642257529,
+        0.1025413249660455,
+        0.10373048329167749
+      ],
+      "inner_season": [
+        0.5298562108906936,
+        0.5040412450868006
+      ],
+      "inner_combo": [
+        0.5444137931034482,
+        0.5545172413793104,
+        0.583344827586207
+      ]
+    },
+    {
+      "season_id": 25,
+      "selected": {
+        "episode": 1,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.09357720112682505,
+          "log_loss": 0.3121603430886095,
+          "rare_brier": 0.013581627707995812,
+          "ece": 0.05148321013987863
+        },
+        "historical": {
+          "brier": 0.08939552361512722,
+          "log_loss": 0.2925224233641351,
+          "rare_brier": 0.012667468594853789,
+          "ece": 0.023936237828492978
+        },
+        "last13": {
+          "brier": 0.09449263790396796,
+          "log_loss": 0.3209017858802352,
+          "rare_brier": 0.015535060177917325,
+          "ece": 0.06091322470632815
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.7556755057121894
+        },
+        "historical": {
+          "mae": 0.6839080459770116
+        },
+        "previous": {
+          "mae": 0.8275862068965517
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7596206896551725,
+          "brier": 0.08984964190981432,
+          "pair_mae": 0.01955968169761273,
+          "diversity_error": 0.013486844357681188,
+          "mean_jaccard": 0.2631358065066433,
+          "exact_training_profile": 0.28176923076923077,
+          "neighbor_hamming": 0.0394907163115075,
+          "distinct_per_season": 12.836,
+          "budget_error": 0.3509528351325856,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.7613793103448276,
+          "brier": 0.0894681803713528,
+          "pair_mae": 0.01908942781356574,
+          "diversity_error": 0.010246903363950649,
+          "mean_jaccard": 0.25989586551291277,
+          "exact_training_profile": 0.2857692307692308,
+          "neighbor_hamming": 0.03798143246683937,
+          "distinct_per_season": 12.781,
+          "budget_error": 0.028700555497327307,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.6779310344827586,
+          "brier": 0.08971737400530504,
+          "pair_mae": 0.015667677150435773,
+          "diversity_error": 0.02751713813252274,
+          "mean_jaccard": 0.27716610028148486,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.42,
+          "budget_error": 0.3665024630541873,
+          "coverage": 0.9655172413793104
+        },
+        "combo25": {
+          "mae": 0.7966551724137931,
+          "brier": 0.08895928647214855,
+          "pair_mae": 0.020316786661614246,
+          "diversity_error": 0.008973188577506536,
+          "mean_jaccard": 0.2406757735714556,
+          "exact_training_profile": 0.2713076923076923,
+          "neighbor_hamming": 0.041167108919184944,
+          "distinct_per_season": 12.857,
+          "budget_error": 0.11900691751388746,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.7948620689655171,
+          "brier": 0.08952589124668435,
+          "pair_mae": 0.020299355816597194,
+          "diversity_error": 0.02122429626996933,
+          "mean_jaccard": 0.2284246658789928,
+          "exact_training_profile": 0.0843076923076923,
+          "neighbor_hamming": 0.06416180420896182,
+          "distinct_per_season": 12.952,
+          "budget_error": 0.10783073053139082,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.7768275862068965,
+          "brier": 0.08888160742705571,
+          "pair_mae": 0.01980030314513073,
+          "diversity_error": 0.003710840722645603,
+          "mean_jaccard": 0.24593812142631652,
+          "exact_training_profile": 0.277,
+          "neighbor_hamming": 0.04024137946074972,
+          "distinct_per_season": 12.849,
+          "budget_error": 0.17159396289697101,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.7725172413793104,
+          "brier": 0.08915107427055703,
+          "pair_mae": 0.01988897309586965,
+          "diversity_error": 0.0158823993356233,
+          "mean_jaccard": 0.23376656281333882,
+          "exact_training_profile": 0.08946153846153847,
+          "neighbor_hamming": 0.06277984132789649,
+          "distinct_per_season": 12.946,
+          "budget_error": 0.1724560318624882,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.7629310344827587,
+          "brier": 0.08921136074270557,
+          "pair_mae": 0.01948313755210307,
+          "diversity_error": 0.004157063436539238,
+          "mean_jaccard": 0.25380602558550136,
+          "exact_training_profile": 0.2786923076923077,
+          "neighbor_hamming": 0.03960477466909931,
+          "distinct_per_season": 12.848,
+          "budget_error": 0.25309432973482854,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.757758620689655,
+          "brier": 0.08950841114058354,
+          "pair_mae": 0.019773399014778325,
+          "diversity_error": 0.007990659271598144,
+          "mean_jaccard": 0.24165830287736398,
+          "exact_training_profile": 0.09707692307692307,
+          "neighbor_hamming": 0.06157294474656765,
+          "distinct_per_season": 12.938,
+          "budget_error": 0.25771313279530433,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.7966551724137931,
+          "brier": 0.08895928647214855,
+          "pair_mae": 0.020316786661614246,
+          "diversity_error": 0.008973188577506536,
+          "mean_jaccard": 0.2406757735714556,
+          "exact_training_profile": 0.2713076923076923,
+          "neighbor_hamming": 0.041167108919184944,
+          "distinct_per_season": 12.857,
+          "budget_error": 0.11900691751388746,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.7948620689655171,
+          "brier": 0.08952589124668435,
+          "pair_mae": 0.020299355816597194,
+          "diversity_error": 0.02122429626996933,
+          "mean_jaccard": 0.2284246658789928,
+          "exact_training_profile": 0.0843076923076923,
+          "neighbor_hamming": 0.06416180420896182,
+          "distinct_per_season": 12.952,
+          "budget_error": 0.10783073053139082,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.689655172413793
+      },
+      "inner_episode": [
+        0.09290566390398465,
+        0.09357720112682505,
+        0.09196402177288826,
+        0.09401242128681905
+      ],
+      "inner_season": [
+        0.7556755057121894,
+        0.7400307739451718
+      ],
+      "inner_combo": [
+        0.7966551724137931,
+        0.7768275862068965,
+        0.7629310344827587
+      ]
+    },
+    {
+      "season_id": 26,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 1
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.0998480335817819,
+          "log_loss": 0.31845994481780204,
+          "rare_brier": 0.02329232105775269,
+          "ece": 0.030203774522963685
+        },
+        "historical": {
+          "brier": 0.10092654624418698,
+          "log_loss": 0.32420622771316765,
+          "rare_brier": 0.02432171047615739,
+          "ece": 0.0184740687702397
+        },
+        "last13": {
+          "brier": 0.11349334163373574,
+          "log_loss": 0.37312218415663667,
+          "rare_brier": 0.02711276818419676,
+          "ece": 0.05011367942402426
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.4917995120467111
+        },
+        "historical": {
+          "mae": 0.496551724137931
+        },
+        "previous": {
+          "mae": 0.7586206896551724
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.49872413793103454,
+          "brier": 0.10085287798408488,
+          "pair_mae": 0.020815081470253884,
+          "diversity_error": 0.06119038773640917,
+          "mean_jaccard": 0.2592700858161072,
+          "exact_training_profile": 0.278,
+          "neighbor_hamming": 0.042124668601327214,
+          "distinct_per_season": 12.871,
+          "budget_error": 0.33778658516041377,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.48448275862068974,
+          "brier": 0.10033532625994696,
+          "pair_mae": 0.01882322849564229,
+          "diversity_error": 0.06464624199434721,
+          "mean_jaccard": 0.26272594007404526,
+          "exact_training_profile": 0.33015384615384613,
+          "neighbor_hamming": 0.0354854112422237,
+          "distinct_per_season": 12.748,
+          "budget_error": 0.01926689616160468,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.49224137931034484,
+          "brier": 0.10050387002652521,
+          "pair_mae": 0.015786472148541113,
+          "diversity_error": 0.07371578812924967,
+          "mean_jaccard": 0.2717954862089477,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.493,
+          "budget_error": 0.24778588699861098,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.4813103448275862,
+          "brier": 0.1004184403183024,
+          "pair_mae": 0.020015536187949982,
+          "diversity_error": 0.04467702997648673,
+          "mean_jaccard": 0.24275672805618478,
+          "exact_training_profile": 0.2997692307692308,
+          "neighbor_hamming": 0.03941644575102971,
+          "distinct_per_season": 12.847,
+          "budget_error": 0.11011261886926668,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.49006896551724133,
+          "brier": 0.100224525198939,
+          "pair_mae": 0.021392383478590373,
+          "diversity_error": 0.029543126791090585,
+          "mean_jaccard": 0.22762282487078864,
+          "exact_training_profile": 0.09061538461538461,
+          "neighbor_hamming": 0.06127586251497269,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.11142530492014066,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.4802413793103449,
+          "brier": 0.10033919098143237,
+          "pair_mae": 0.020020083364910953,
+          "diversity_error": 0.04810015645644966,
+          "mean_jaccard": 0.2461798545361477,
+          "exact_training_profile": 0.2925384615384615,
+          "neighbor_hamming": 0.03985145902117858,
+          "distinct_per_season": 12.859,
+          "budget_error": 0.16533355769423197,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.4841724137931034,
+          "brier": 0.09998536604774537,
+          "pair_mae": 0.021505873436907918,
+          "diversity_error": 0.03391799972275089,
+          "mean_jaccard": 0.23199769780244894,
+          "exact_training_profile": 0.08976923076923077,
+          "neighbor_hamming": 0.06194164503251131,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.16589525926350004,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.48600000000000004,
+          "brier": 0.10044094429708222,
+          "pair_mae": 0.020339712012125807,
+          "diversity_error": 0.05334510972250173,
+          "mean_jaccard": 0.2514248078021998,
+          "exact_training_profile": 0.2893846153846154,
+          "neighbor_hamming": 0.04068700281215402,
+          "distinct_per_season": 12.857,
+          "budget_error": 0.2426783852804388,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.486551724137931,
+          "brier": 0.09975482228116711,
+          "pair_mae": 0.021755210306934447,
+          "diversity_error": 0.039271780587645994,
+          "mean_jaccard": 0.23735147866734405,
+          "exact_training_profile": 0.08730769230769231,
+          "neighbor_hamming": 0.06316445671881621,
+          "distinct_per_season": 12.961,
+          "budget_error": 0.24364390252181814,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.4802413793103449,
+          "brier": 0.10033919098143237,
+          "pair_mae": 0.020020083364910953,
+          "diversity_error": 0.04810015645644966,
+          "mean_jaccard": 0.2461798545361477,
+          "exact_training_profile": 0.2925384615384615,
+          "neighbor_hamming": 0.03985145902117858,
+          "distinct_per_season": 12.859,
+          "budget_error": 0.16533355769423197,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.4841724137931034,
+          "brier": 0.09998536604774537,
+          "pair_mae": 0.021505873436907918,
+          "diversity_error": 0.03391799972275089,
+          "mean_jaccard": 0.23199769780244894,
+          "exact_training_profile": 0.08976923076923077,
+          "neighbor_hamming": 0.06194164503251131,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.16589525926350004,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.9310344827586206
+      },
+      "inner_episode": [
+        0.09909392840189633,
+        0.09868166240729864,
+        0.0998480335817819,
+        0.10127246348767889
+      ],
+      "inner_season": [
+        0.4906741617670428,
+        0.49179951204671113
+      ],
+      "inner_combo": [
+        0.4813103448275862,
+        0.4802413793103449,
+        0.48600000000000004
+      ]
+    },
+    {
+      "season_id": 27,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 1
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10852679162490224,
+          "log_loss": 0.3440789556838497,
+          "rare_brier": 0.01380833644096044,
+          "ece": 0.040553699058514525
+        },
+        "historical": {
+          "brier": 0.1103886046318014,
+          "log_loss": 0.34964858960409856,
+          "rare_brier": 0.013364836275792498,
+          "ece": 0.05975994303733089
+        },
+        "last13": {
+          "brier": 0.11260014615925945,
+          "log_loss": 0.3648927036895937,
+          "rare_brier": 0.01626052518909662,
+          "ece": 0.05693444486547935
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.8459416216026253
+        },
+        "historical": {
+          "mae": 0.9496021220159151
+        },
+        "previous": {
+          "mae": 0.8620689655172413
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.9667241379310346,
+          "brier": 0.11007880901856765,
+          "pair_mae": 0.023105342932929145,
+          "diversity_error": 0.006385299180809989,
+          "mean_jaccard": 0.2590053643008751,
+          "exact_training_profile": 0.26976923076923076,
+          "neighbor_hamming": 0.041843501470696466,
+          "distinct_per_season": 12.865,
+          "budget_error": 0.2745373315967555,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 0.8564482758620688,
+          "brier": 0.10771170026525198,
+          "pair_mae": 0.02017411898446381,
+          "diversity_error": 0.007544927113077304,
+          "mean_jaccard": 0.26016499223314243,
+          "exact_training_profile": 0.3243846153846154,
+          "neighbor_hamming": 0.035278514673790104,
+          "distinct_per_season": 12.77,
+          "budget_error": 0.028977959276591164,
+          "coverage": 0.9310344827586207
+        },
+        "empirical": {
+          "mae": 0.948344827586207,
+          "brier": 0.11054063660477455,
+          "pair_mae": 0.019515346722243275,
+          "diversity_error": 0.018266691997461226,
+          "mean_jaccard": 0.27088675711752636,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.46,
+          "budget_error": 0.20175692145132024,
+          "coverage": 0.9310344827586207
+        },
+        "combo25": {
+          "mae": 0.8818275862068966,
+          "brier": 0.10771472944297082,
+          "pair_mae": 0.021568965517241377,
+          "diversity_error": 0.011228052597667404,
+          "mean_jaccard": 0.24139201252239773,
+          "exact_training_profile": 0.2976923076923077,
+          "neighbor_hamming": 0.03946419111954478,
+          "distinct_per_season": 12.851,
+          "budget_error": 0.11202042368638644,
+          "coverage": 0.9310344827586207
+        },
+        "iid25": {
+          "mae": 0.8814827586206898,
+          "brier": 0.10849534482758622,
+          "pair_mae": 0.02343198181129216,
+          "diversity_error": 0.026104612001246613,
+          "mean_jaccard": 0.22651545311881852,
+          "exact_training_profile": 0.09023076923076923,
+          "neighbor_hamming": 0.061570292217513686,
+          "distinct_per_season": 12.958,
+          "budget_error": 0.11301501287223815,
+          "coverage": 0.9310344827586207
+        },
+        "combo50": {
+          "mae": 0.9073448275862069,
+          "brier": 0.10831622546419098,
+          "pair_mae": 0.021920045471769612,
+          "diversity_error": 0.007159148697251538,
+          "mean_jaccard": 0.2454609164228136,
+          "exact_training_profile": 0.2866153846153846,
+          "neighbor_hamming": 0.040061008088004134,
+          "distinct_per_season": 12.869,
+          "budget_error": 0.15205186899818723,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 0.9048275862068966,
+          "brier": 0.10879359681697613,
+          "pair_mae": 0.023746873815839335,
+          "diversity_error": 0.02115168649014809,
+          "mean_jaccard": 0.23146837862991704,
+          "exact_training_profile": 0.08815384615384615,
+          "neighbor_hamming": 0.06231565032039697,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.14690308558513634,
+          "coverage": 0.9655172413793104
+        },
+        "combo75": {
+          "mae": 0.9353793103448278,
+          "brier": 0.10930398408488064,
+          "pair_mae": 0.02240962485790072,
+          "diversity_error": 0.0018446419433217343,
+          "mean_jaccard": 0.2507754231767434,
+          "exact_training_profile": 0.279,
+          "neighbor_hamming": 0.040729443113104655,
+          "distinct_per_season": 12.874,
+          "budget_error": 0.21395112470020372,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.9322413793103451,
+          "brier": 0.10930654907161806,
+          "pair_mae": 0.0242752936718454,
+          "diversity_error": 0.015253508987869868,
+          "mean_jaccard": 0.23736655613219526,
+          "exact_training_profile": 0.08592307692307692,
+          "neighbor_hamming": 0.06337135325572811,
+          "distinct_per_season": 12.963,
+          "budget_error": 0.20605457297606575,
+          "coverage": 0.9655172413793104
+        },
+        "selected_combo": {
+          "mae": 0.9073448275862069,
+          "brier": 0.10831622546419098,
+          "pair_mae": 0.021920045471769612,
+          "diversity_error": 0.007159148697251538,
+          "mean_jaccard": 0.2454609164228136,
+          "exact_training_profile": 0.2866153846153846,
+          "neighbor_hamming": 0.040061008088004134,
+          "distinct_per_season": 12.869,
+          "budget_error": 0.15205186899818723,
+          "coverage": 0.9655172413793104
+        },
+        "selected_iid": {
+          "mae": 0.9048275862068966,
+          "brier": 0.10879359681697613,
+          "pair_mae": 0.023746873815839335,
+          "diversity_error": 0.02115168649014809,
+          "mean_jaccard": 0.23146837862991704,
+          "exact_training_profile": 0.08815384615384615,
+          "neighbor_hamming": 0.06231565032039697,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.14690308558513634,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 0.9655172413793104,
+        "width": 3.896551724137931
+      },
+      "inner_episode": [
+        0.10874755136106368,
+        0.10839509325959967,
+        0.10852679162490224,
+        0.10891861702504055
+      ],
+      "inner_season": [
+        0.81370439574958,
+        0.8459416216026253
+      ],
+      "inner_combo": [
+        0.8818275862068966,
+        0.9073448275862069,
+        0.9353793103448278
+      ]
+    },
+    {
+      "season_id": 28,
+      "selected": {
+        "episode": 2,
+        "season": 0,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.09954450881411653,
+          "log_loss": 0.322037759371909,
+          "rare_brier": 0.014113969080657658,
+          "ece": 0.031282403192977974
+        },
+        "historical": {
+          "brier": 0.09985390096653934,
+          "log_loss": 0.32187173403230124,
+          "rare_brier": 0.013411338870968903,
+          "ece": 0.032504672052085855
+        },
+        "last13": {
+          "brier": 0.10361405835543766,
+          "log_loss": 0.34639184236080356,
+          "rare_brier": 0.015618310261167417,
+          "ece": 0.03419856006062903
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6910664844845564
+        },
+        "historical": {
+          "mae": 0.6768837803320563
+        },
+        "previous": {
+          "mae": 0.7586206896551724
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7000344827586207,
+          "brier": 0.1003451273209549,
+          "pair_mae": 0.020676392572944298,
+          "diversity_error": 0.024768837956540474,
+          "mean_jaccard": 0.2574458831335856,
+          "exact_training_profile": 0.28607692307692306,
+          "neighbor_hamming": 0.040156498823888026,
+          "distinct_per_season": 12.849,
+          "budget_error": 0.26854032577037873,
+          "coverage": 0.9655172413793104
+        },
+        "season": {
+          "mae": 0.6758620689655171,
+          "brier": 0.09960697082228116,
+          "pair_mae": 0.018973285335354306,
+          "diversity_error": 0.02685506650080363,
+          "mean_jaccard": 0.25953211167784873,
+          "exact_training_profile": 0.31023076923076925,
+          "neighbor_hamming": 0.036183023960831076,
+          "distinct_per_season": 12.772,
+          "budget_error": 0.03493473805328823,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.6638620689655174,
+          "brier": 0.1002883023872679,
+          "pair_mae": 0.016608184918529747,
+          "diversity_error": 0.03580125985125995,
+          "mean_jaccard": 0.26847830502830505,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.508,
+          "budget_error": 0.2892329653734135,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.6949310344827587,
+          "brier": 0.09943471352785145,
+          "pair_mae": 0.020412087912087918,
+          "diversity_error": 0.007341284045948943,
+          "mean_jaccard": 0.24001832922299404,
+          "exact_training_profile": 0.28646153846153843,
+          "neighbor_hamming": 0.04005039802336922,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.09932073639926653,
+          "coverage": 0.9655172413793104
+        },
+        "iid25": {
+          "mae": 0.7000344827586208,
+          "brier": 0.09986698938992043,
+          "pair_mae": 0.022265062523683214,
+          "diversity_error": 0.007043685579545239,
+          "mean_jaccard": 0.22563335959749986,
+          "exact_training_profile": 0.09015384615384615,
+          "neighbor_hamming": 0.06177718876330898,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.10228625364064582,
+          "coverage": 0.9655172413793104
+        },
+        "combo50": {
+          "mae": 0.6921724137931035,
+          "brier": 0.09943559416445623,
+          "pair_mae": 0.020276430466085637,
+          "diversity_error": 0.011589413589054937,
+          "mean_jaccard": 0.24426645876610004,
+          "exact_training_profile": 0.2873846153846154,
+          "neighbor_hamming": 0.03984615399086704,
+          "distinct_per_season": 12.854,
+          "budget_error": 0.1321739239869117,
+          "coverage": 0.9655172413793104
+        },
+        "iid50": {
+          "mae": 0.7007241379310346,
+          "brier": 0.10012288859416445,
+          "pair_mae": 0.02240204622963244,
+          "diversity_error": 0.0025240549755254915,
+          "mean_jaccard": 0.2301529902015196,
+          "exact_training_profile": 0.08953846153846154,
+          "neighbor_hamming": 0.06185145931203778,
+          "distinct_per_season": 12.96,
+          "budget_error": 0.135150228326921,
+          "coverage": 0.9655172413793104
+        },
+        "combo75": {
+          "mae": 0.6913448275862069,
+          "brier": 0.09954385941644563,
+          "pair_mae": 0.02035619552860932,
+          "diversity_error": 0.017530934860511854,
+          "mean_jaccard": 0.25020798003755695,
+          "exact_training_profile": 0.28584615384615386,
+          "neighbor_hamming": 0.039737400664733004,
+          "distinct_per_season": 12.85,
+          "budget_error": 0.19125896228111175,
+          "coverage": 0.9655172413793104
+        },
+        "iid75": {
+          "mae": 0.703655172413793,
+          "brier": 0.1001826047745358,
+          "pair_mae": 0.022627320954907163,
+          "diversity_error": 0.0027284482548623756,
+          "mean_jaccard": 0.23540549343190748,
+          "exact_training_profile": 0.08961538461538461,
+          "neighbor_hamming": 0.06219893943174527,
+          "distinct_per_season": 12.953,
+          "budget_error": 0.19205206572938777,
+          "coverage": 0.9655172413793104
+        },
+        "selected_combo": {
+          "mae": 0.6949310344827587,
+          "brier": 0.09943471352785145,
+          "pair_mae": 0.020412087912087918,
+          "diversity_error": 0.007341284045948943,
+          "mean_jaccard": 0.24001832922299404,
+          "exact_training_profile": 0.28646153846153843,
+          "neighbor_hamming": 0.04005039802336922,
+          "distinct_per_season": 12.862,
+          "budget_error": 0.09932073639926653,
+          "coverage": 0.9655172413793104
+        },
+        "selected_iid": {
+          "mae": 0.7000344827586208,
+          "brier": 0.09986698938992043,
+          "pair_mae": 0.022265062523683214,
+          "diversity_error": 0.007043685579545239,
+          "mean_jaccard": 0.22563335959749986,
+          "exact_training_profile": 0.09015384615384615,
+          "neighbor_hamming": 0.06177718876330898,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.10228625364064582,
+          "coverage": 0.9655172413793104
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.6551724137931036
+      },
+      "inner_episode": [
+        0.09963009637120498,
+        0.10033077072706088,
+        0.09954450881411653,
+        0.10246756630731287
+      ],
+      "inner_season": [
+        0.6910664844845563,
+        0.6535593277854852
+      ],
+      "inner_combo": [
+        0.6949310344827587,
+        0.6921724137931035,
+        0.6913448275862069
+      ]
+    },
+    {
+      "season_id": 29,
+      "selected": {
+        "episode": 1,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.10613761459375519,
+          "log_loss": 0.34249846168489445,
+          "rare_brier": 0.020990739289746325,
+          "ece": 0.03458631217773152
+        },
+        "historical": {
+          "brier": 0.10032309573809887,
+          "log_loss": 0.3243288258856805,
+          "rare_brier": 0.020541711994142096,
+          "ece": 0.025249809236582987
+        },
+        "last13": {
+          "brier": 0.10399298976885185,
+          "log_loss": 0.34124747978077774,
+          "rare_brier": 0.021255530184101624,
+          "ece": 0.040450928381962854
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6823339100356908
+        },
+        "historical": {
+          "mae": 0.7536945812807881
+        },
+        "previous": {
+          "mae": 0.6551724137931034
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.7667931034482759,
+          "brier": 0.10146122281167108,
+          "pair_mae": 0.021265062523683213,
+          "diversity_error": 0.0018615757866145,
+          "mean_jaccard": 0.2661543698871009,
+          "exact_training_profile": 0.2980769230769231,
+          "neighbor_hamming": 0.03793103460308451,
+          "distinct_per_season": 12.845,
+          "budget_error": 0.31366213643063606,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.6752413793103448,
+          "brier": 0.0989371777188329,
+          "pair_mae": 0.01935771125426298,
+          "diversity_error": 0.006052035877855966,
+          "mean_jaccard": 0.25824075822263043,
+          "exact_training_profile": 0.28184615384615386,
+          "neighbor_hamming": 0.037745358182547185,
+          "distinct_per_season": 12.792,
+          "budget_error": 0.022416453017546877,
+          "coverage": 0.9655172413793104
+        },
+        "empirical": {
+          "mae": 0.7590344827586207,
+          "brier": 0.10027671618037134,
+          "pair_mae": 0.01840697233800682,
+          "diversity_error": 0.0029906892964585152,
+          "mean_jaccard": 0.2672834833969449,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.511,
+          "budget_error": 0.274023718684683,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.6993793103448276,
+          "brier": 0.09900387798408487,
+          "pair_mae": 0.020431034482758625,
+          "diversity_error": 0.02300358976100378,
+          "mean_jaccard": 0.24128920433948262,
+          "exact_training_profile": 0.2723076923076923,
+          "neighbor_hamming": 0.04028381976886437,
+          "distinct_per_season": 12.872,
+          "budget_error": 0.10169730046218367,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.7044137931034483,
+          "brier": 0.09908545358090186,
+          "pair_mae": 0.0218556271314892,
+          "diversity_error": 0.03689076966166896,
+          "mean_jaccard": 0.22740202443881743,
+          "exact_training_profile": 0.08838461538461538,
+          "neighbor_hamming": 0.06090185717550608,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.09923401889214863,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.7138275862068968,
+          "brier": 0.09975651724137931,
+          "pair_mae": 0.020498294808639638,
+          "diversity_error": 0.016605687313390044,
+          "mean_jaccard": 0.24768710678709635,
+          "exact_training_profile": 0.2816153846153846,
+          "neighbor_hamming": 0.039259947077012976,
+          "distinct_per_season": 12.856,
+          "budget_error": 0.1524078713263751,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.7171379310344828,
+          "brier": 0.09946304774535808,
+          "pair_mae": 0.021866426676771508,
+          "diversity_error": 0.03042703554301407,
+          "mean_jaccard": 0.23386575855747233,
+          "exact_training_profile": 0.09369230769230769,
+          "neighbor_hamming": 0.059726790859435615,
+          "distinct_per_season": 12.959,
+          "budget_error": 0.14817560804320148,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.728758620689655,
+          "brier": 0.10018054111405836,
+          "pair_mae": 0.020691170898067452,
+          "diversity_error": 0.008198487373567709,
+          "mean_jaccard": 0.2560943067269187,
+          "exact_training_profile": 0.2906923076923077,
+          "neighbor_hamming": 0.03843236086804133,
+          "distinct_per_season": 12.855,
+          "budget_error": 0.22572633443287943,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.737,
+          "brier": 0.10042516445623342,
+          "pair_mae": 0.022245358090185678,
+          "diversity_error": 0.022550194463656026,
+          "mean_jaccard": 0.24174259963683037,
+          "exact_training_profile": 0.099,
+          "neighbor_hamming": 0.05905305079026864,
+          "distinct_per_season": 12.961,
+          "budget_error": 0.21612254755906427,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.6993793103448276,
+          "brier": 0.09900387798408487,
+          "pair_mae": 0.020431034482758625,
+          "diversity_error": 0.02300358976100378,
+          "mean_jaccard": 0.24128920433948262,
+          "exact_training_profile": 0.2723076923076923,
+          "neighbor_hamming": 0.04028381976886437,
+          "distinct_per_season": 12.872,
+          "budget_error": 0.10169730046218367,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.7044137931034483,
+          "brier": 0.09908545358090186,
+          "pair_mae": 0.0218556271314892,
+          "diversity_error": 0.03689076966166896,
+          "mean_jaccard": 0.22740202443881743,
+          "exact_training_profile": 0.08838461538461538,
+          "neighbor_hamming": 0.06090185717550608,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.09923401889214863,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 0.9655172413793104,
+        "width": 3.896551724137931
+      },
+      "inner_episode": [
+        0.10358452070068837,
+        0.10613761459375519,
+        0.10372614493962455,
+        0.1077218946905205
+      ],
+      "inner_season": [
+        0.6907107670654469,
+        0.6823339100356909
+      ],
+      "inner_combo": [
+        0.6993793103448276,
+        0.7138275862068968,
+        0.728758620689655
+      ]
+    },
+    {
+      "season_id": 30,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.08432599216999476,
+          "log_loss": 0.2792008154991432,
+          "rare_brier": 0.00705659748791652,
+          "ece": 0.035989145267782185
+        },
+        "historical": {
+          "brier": 0.08710161892747187,
+          "log_loss": 0.2824260085198304,
+          "rare_brier": 0.006809169176894044,
+          "ece": 0.0174343536412502
+        },
+        "last13": {
+          "brier": 0.09476330319926381,
+          "log_loss": 0.32380452421026307,
+          "rare_brier": 0.010694662480376767,
+          "ece": 0.04632436528988253
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.443219437878419
+        },
+        "historical": {
+          "mae": 0.4375743162901308
+        },
+        "previous": {
+          "mae": 0.6896551724137931
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.5035862068965516,
+          "brier": 0.08722862599469497,
+          "pair_mae": 0.018431034482758624,
+          "diversity_error": 0.005096532591571584,
+          "mean_jaccard": 0.25487268236772137,
+          "exact_training_profile": 0.28892307692307695,
+          "neighbor_hamming": 0.040071618182441364,
+          "distinct_per_season": 12.837,
+          "budget_error": 0.31113050466340514,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.4443793103448276,
+          "brier": 0.08734699469496021,
+          "pair_mae": 0.01690773020083365,
+          "diversity_error": 0.012464830193423287,
+          "mean_jaccard": 0.2622409799695731,
+          "exact_training_profile": 0.3146923076923077,
+          "neighbor_hamming": 0.036331565090383475,
+          "distinct_per_season": 12.738,
+          "budget_error": 0.01824748898609227,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.4480344827586207,
+          "brier": 0.08726410875331564,
+          "pair_mae": 0.013472148541114058,
+          "diversity_error": 0.01902616105404567,
+          "mean_jaccard": 0.26880231083019546,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.496,
+          "budget_error": 0.263637364305777,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.468896551724138,
+          "brier": 0.08732193633952254,
+          "pair_mae": 0.018031640773020084,
+          "diversity_error": 0.006546850425821649,
+          "mean_jaccard": 0.24322929935032814,
+          "exact_training_profile": 0.29384615384615387,
+          "neighbor_hamming": 0.03958355451719119,
+          "distinct_per_season": 12.841,
+          "budget_error": 0.09807474536473507,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.4621724137931034,
+          "brier": 0.08691662864721486,
+          "pair_mae": 0.019203675634710118,
+          "diversity_error": 0.01881509018047478,
+          "mean_jaccard": 0.230961059595675,
+          "exact_training_profile": 0.102,
+          "neighbor_hamming": 0.05974535849719093,
+          "distinct_per_season": 12.945,
+          "budget_error": 0.0990006125381854,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.45965517241379306,
+          "brier": 0.08702642970822282,
+          "pair_mae": 0.017907351269420235,
+          "diversity_error": 0.004067602929791858,
+          "mean_jaccard": 0.24570854684635793,
+          "exact_training_profile": 0.2937692307692308,
+          "neighbor_hamming": 0.03943236086689509,
+          "distinct_per_season": 12.838,
+          "budget_error": 0.15815501927924674,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.44827586206896547,
+          "brier": 0.08690868965517243,
+          "pair_mae": 0.019103637741568775,
+          "diversity_error": 0.015713391007141003,
+          "mean_jaccard": 0.23406275876900878,
+          "exact_training_profile": 0.10046153846153846,
+          "neighbor_hamming": 0.05975862109833039,
+          "distinct_per_season": 12.953,
+          "budget_error": 0.1547757089344192,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.473551724137931,
+          "brier": 0.08689257029177719,
+          "pair_mae": 0.01806517620310724,
+          "diversity_error": 0.0005914850319187481,
+          "mean_jaccard": 0.24918466474423104,
+          "exact_training_profile": 0.2906153846153846,
+          "neighbor_hamming": 0.03972413807075757,
+          "distinct_per_season": 12.82,
+          "budget_error": 0.22695809087030158,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.4599310344827585,
+          "brier": 0.08682419098143236,
+          "pair_mae": 0.019262599469496024,
+          "diversity_error": 0.012021018317822624,
+          "mean_jaccard": 0.23775513145832716,
+          "exact_training_profile": 0.09792307692307692,
+          "neighbor_hamming": 0.060037135693889396,
+          "distinct_per_season": 12.957,
+          "budget_error": 0.2269925736289223,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.468896551724138,
+          "brier": 0.08732193633952254,
+          "pair_mae": 0.018031640773020084,
+          "diversity_error": 0.006546850425821649,
+          "mean_jaccard": 0.24322929935032814,
+          "exact_training_profile": 0.29384615384615387,
+          "neighbor_hamming": 0.03958355451719119,
+          "distinct_per_season": 12.841,
+          "budget_error": 0.09807474536473507,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.4621724137931034,
+          "brier": 0.08691662864721486,
+          "pair_mae": 0.019203675634710118,
+          "diversity_error": 0.01881509018047478,
+          "mean_jaccard": 0.230961059595675,
+          "exact_training_profile": 0.102,
+          "neighbor_hamming": 0.05974535849719093,
+          "distinct_per_season": 12.945,
+          "budget_error": 0.0990006125381854,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.896551724137931
+      },
+      "inner_episode": [
+        0.08535953989356046,
+        0.08179075476997318,
+        0.08432599216999476,
+        0.0813000277404953
+      ],
+      "inner_season": [
+        0.4451806239737273,
+        0.443219437878419
+      ],
+      "inner_combo": [
+        0.468896551724138,
+        0.45965517241379306,
+        0.473551724137931
+      ]
+    },
+    {
+      "season_id": 31,
+      "selected": {
+        "episode": 2,
+        "season": 1,
+        "weight": 0
+      },
+      "episode": {
+        "logistic": {
+          "brier": 0.08715934442465,
+          "log_loss": 0.2821399149091718,
+          "rare_brier": 0.0009987288380162607,
+          "ece": 0.029290706929947192
+        },
+        "historical": {
+          "brier": 0.0871734733020015,
+          "log_loss": 0.27909921942931276,
+          "rare_brier": 0.00045475060519441457,
+          "ece": 0.020701187867604658
+        },
+        "last13": {
+          "brier": 0.0928957126617225,
+          "log_loss": 0.30173366608134977,
+          "rare_brier": 0.0017036534893677745,
+          "ece": 0.052955665024630526
+        }
+      },
+      "season": {
+        "six": {
+          "mae": 0.6068832341494329
+        },
+        "historical": {
+          "mae": 0.5954022988505748
+        },
+        "previous": {
+          "mae": 0.6896551724137931
+        }
+      },
+      "rollout": {
+        "episode": {
+          "mae": 0.6393103448275863,
+          "brier": 0.08756979310344828,
+          "pair_mae": 0.018105532398635847,
+          "diversity_error": 0.019909223858478153,
+          "mean_jaccard": 0.2585248420755878,
+          "exact_training_profile": 0.294,
+          "neighbor_hamming": 0.03848541126629481,
+          "distinct_per_season": 12.838,
+          "budget_error": 0.2677510661273032,
+          "coverage": 1.0
+        },
+        "season": {
+          "mae": 0.6047241379310344,
+          "brier": 0.0871466074270557,
+          "pair_mae": 0.016805229253505118,
+          "diversity_error": 0.010533276625533716,
+          "mean_jaccard": 0.26790078930853223,
+          "exact_training_profile": 0.32046153846153846,
+          "neighbor_hamming": 0.03418567645607087,
+          "distinct_per_season": 12.763,
+          "budget_error": 0.022938773328430438,
+          "coverage": 1.0
+        },
+        "empirical": {
+          "mae": 0.5973103448275862,
+          "brier": 0.08727110344827586,
+          "pair_mae": 0.015057408109132248,
+          "diversity_error": 0.010731621334505947,
+          "mean_jaccard": 0.26770244459956,
+          "exact_training_profile": 1.0,
+          "neighbor_hamming": 0.0,
+          "distinct_per_season": 12.5,
+          "budget_error": 0.21755570739241062,
+          "coverage": 1.0
+        },
+        "combo25": {
+          "mae": 0.6391724137931033,
+          "brier": 0.08720241379310345,
+          "pair_mae": 0.017984842743463434,
+          "diversity_error": 0.03130061510892809,
+          "mean_jaccard": 0.24713345082513785,
+          "exact_training_profile": 0.29938461538461536,
+          "neighbor_hamming": 0.0375729443998291,
+          "distinct_per_season": 12.839,
+          "budget_error": 0.10822820582537508,
+          "coverage": 1.0
+        },
+        "iid25": {
+          "mae": 0.6355862068965517,
+          "brier": 0.08713911405835542,
+          "pair_mae": 0.019164835164835168,
+          "diversity_error": 0.044675670907147136,
+          "mean_jaccard": 0.2337583950269188,
+          "exact_training_profile": 0.11053846153846154,
+          "neighbor_hamming": 0.05748275899142027,
+          "distinct_per_season": 12.948,
+          "budget_error": 0.11149274050422175,
+          "coverage": 1.0
+        },
+        "combo50": {
+          "mae": 0.6331724137931035,
+          "brier": 0.08711659416445623,
+          "pair_mae": 0.017876468359226978,
+          "diversity_error": 0.028677250418261663,
+          "mean_jaccard": 0.24975681551580428,
+          "exact_training_profile": 0.2937692307692308,
+          "neighbor_hamming": 0.03777984095422121,
+          "distinct_per_season": 12.844,
+          "budget_error": 0.14844072129971697,
+          "coverage": 1.0
+        },
+        "iid50": {
+          "mae": 0.6312068965517242,
+          "brier": 0.08691982758620691,
+          "pair_mae": 0.019107427055702918,
+          "diversity_error": 0.041942785472027566,
+          "mean_jaccard": 0.23649128046203838,
+          "exact_training_profile": 0.1076923076923077,
+          "neighbor_hamming": 0.05805039826408029,
+          "distinct_per_season": 12.952,
+          "budget_error": 0.15316485923075146,
+          "coverage": 1.0
+        },
+        "combo75": {
+          "mae": 0.6301034482758622,
+          "brier": 0.08734803448275862,
+          "pair_mae": 0.018000378931413416,
+          "diversity_error": 0.02475012246696129,
+          "mean_jaccard": 0.25368394346710466,
+          "exact_training_profile": 0.297,
+          "neighbor_hamming": 0.03811936350653951,
+          "distinct_per_season": 12.832,
+          "budget_error": 0.20357865233419975,
+          "coverage": 1.0
+        },
+        "iid75": {
+          "mae": 0.6298275862068963,
+          "brier": 0.0871572175066313,
+          "pair_mae": 0.019207464948844257,
+          "diversity_error": 0.03807250344238472,
+          "mean_jaccard": 0.24036156249168122,
+          "exact_training_profile": 0.10292307692307692,
+          "neighbor_hamming": 0.058915119752860984,
+          "distinct_per_season": 12.943,
+          "budget_error": 0.20964761785144112,
+          "coverage": 1.0
+        },
+        "selected_combo": {
+          "mae": 0.6391724137931033,
+          "brier": 0.08720241379310345,
+          "pair_mae": 0.017984842743463434,
+          "diversity_error": 0.03130061510892809,
+          "mean_jaccard": 0.24713345082513785,
+          "exact_training_profile": 0.29938461538461536,
+          "neighbor_hamming": 0.0375729443998291,
+          "distinct_per_season": 12.839,
+          "budget_error": 0.10822820582537508,
+          "coverage": 1.0
+        },
+        "selected_iid": {
+          "mae": 0.6355862068965517,
+          "brier": 0.08713911405835542,
+          "pair_mae": 0.019164835164835168,
+          "diversity_error": 0.044675670907147136,
+          "mean_jaccard": 0.2337583950269188,
+          "exact_training_profile": 0.11053846153846154,
+          "neighbor_hamming": 0.05748275899142027,
+          "distinct_per_season": 12.948,
+          "budget_error": 0.11149274050422175,
+          "coverage": 1.0
+        }
+      },
+      "season_interval": {
+        "coverage": 1.0,
+        "width": 3.8275862068965516
+      },
+      "inner_episode": [
+        0.08776080255991141,
+        0.08731163003005847,
+        0.08715934442465,
+        0.08735091235082633
+      ],
+      "inner_season": [
+        0.6135523064574513,
+        0.6068832341494329
+      ],
+      "inner_combo": [
+        0.6391724137931033,
+        0.6331724137931035,
+        0.6301034482758622
+      ]
+    }
+  ],
+  "runtime_seconds": 15.475722252000025
+}

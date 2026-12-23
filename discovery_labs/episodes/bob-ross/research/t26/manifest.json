@@ -1,0 +1,32 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "seed": 20261222,
+  "input_sha256": {
+    "csv": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf",
+    "dictionary": "ad7d6e54677e242886bdb6907b91b86ff438f44bb9fb542834fefb387378a791"
+  },
+  "outputs": {
+    "results/loss_by_motif.csv": "be2e61d2b1a74a28216c7ac1636a0b3150085d3d23a11b3c685784f61a1eca6a",
+    "results/pca_oos.json": "1e722f2a2118157a0db6981f9178c708b812bc9db0ff0c19a7660e205379c87a",
+    "results/scenario32.json": "e84303b69961fa4bb3a78e25c923e0bc9e53913339d1eaa67db6e15e8a53869b",
+    "results/summary.json": "e21031b7076462f9cb35586d08c1f4622db82c60e7387dde5f76a9af64db84b3",
+    "figures/comparacion.svg": "73bdebbcbf6695f0f2206a424fa3f09cf60c4033a03c70ba625d3eabc3c1432f",
+    "figures/pca_utilidad.svg": "bdeb2d190732c722e9bdc7098d1e4828a4bbe5c990e88546f19705cc2b1e9ecb"
+  },
+  "reproducible_not_committed": {
+    "forecast.csv": "33b9c7bd57e5fa76bf99ed2fee87f7cdb16e29dbdcce4339d86be6cfe066c9d1"
+  },
+  "v1_invalid": {
+    "summary_sha256": "c690d189cdd6d0fb43c037462e92ef8875be7427bd2022ff74852de81cc5e378",
+    "forecast_and_scenario_equal": true,
+    "all_selection_episode_rollout_equal": true,
+    "reason": "unsigned count subtraction; corrected only previous baseline losses, downstream comparisons"
+  },
+  "paid_api_calls": 0
+}

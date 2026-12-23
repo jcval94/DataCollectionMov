@@ -1,0 +1,233 @@
+{
+  "ep_config": "((3, 6, 13), 0.05)",
+  "season_decay": 0.75,
+  "weight_episode": 0.5,
+  "marginal_expected_counts": {
+    "ARBOLES": 12.21051844752163,
+    "AURORA_BOREALIS": 0.14512674419092036,
+    "BEACH": 0.9667361991133565,
+    "BOAT": 0.02324889309281534,
+    "BUSHES": 3.58552001933682,
+    "CACTUS": 0.0418480075670676,
+    "CLIFF": 0.07904623651557215,
+    "ESTRUCTURAS": 3.604000374441307,
+    "FIRE": 0.013949335855689204,
+    "FLOWERS": 0.3486509634179226,
+    "FOG": 0.8601154341074115,
+    "GRASS": 4.944628793139341,
+    "HILLS": 0.5372576086333871,
+    "LAGOS": 4.921361736848797,
+    "MONTANAS": 5.236138336502578,
+    "MOON": 0.03254845032994147,
+    "NIGHT": 0.3639471702436523,
+    "NUBES": 4.431317264957742,
+    "OCEAN": 1.0504322142474918,
+    "PATH": 2.0417418227188073,
+    "PERSON": 0.013949335855689204,
+    "PORTRAIT": 0.03254845032994147,
+    "RIVER": 3.2792899027989484,
+    "ROCKS": 2.50853600434799,
+    "SNOW": 2.255403900616571,
+    "SUN": 1.3889271557969243,
+    "WATERFALL": 1.0200298155876564,
+    "WAVES": 1.0318330997732394,
+    "WINTER": 2.199606557193814
+  },
+  "first_next_episode": {
+    "ARBOLES": 0.8936613866471727,
+    "AURORA_BOREALIS": 0.006393861892583121,
+    "BEACH": 0.09752577884582667,
+    "BOAT": 0.006393861892583121,
+    "BUSHES": 0.33556073621991966,
+    "CACTUS": 0.011508951406649618,
+    "CLIFF": 0.04699149678353984,
+    "ESTRUCTURAS": 0.3127739813559095,
+    "FIRE": 0.0038363171355498735,
+    "FLOWERS": 0.05826982338759538,
+    "FOG": 0.09439711475430994,
+    "GRASS": 0.34291031376769443,
+    "HILLS": 0.06679247971162248,
+    "LAGOS": 0.34939908733045977,
+    "MONTANAS": 0.33053182058302216,
+    "MOON": 0.006393861892583121,
+    "NIGHT": 0.04986039043639602,
+    "NUBES": 0.45959847596450787,
+    "OCEAN": 0.12310637541644891,
+    "PATH": 0.14091315521508857,
+    "PERSON": 0.0038363171355498735,
+    "PORTRAIT": 0.008951406649616368,
+    "RIVER": 0.299831522759086,
+    "ROCKS": 0.19634941023964478,
+    "SNOW": 0.24840006169074794,
+    "SUN": 0.17582182397473464,
+    "WATERFALL": 0.10762549073957459,
+    "WAVES": 0.11745494431930217,
+    "WINTER": 0.24325802271999689
+  },
+  "combined_expected_counts": {
+    "ARBOLES": 11.915000000000001,
+    "AURORA_BOREALIS": 0.129,
+    "BEACH": 1.0849999999999997,
+    "BOAT": 0.068,
+    "BUSHES": 3.8049999999999997,
+    "CACTUS": 0.094,
+    "CLIFF": 0.23500000000000001,
+    "ESTRUCTURAS": 3.495,
+    "FIRE": 0.06999999999999999,
+    "FLOWERS": 0.5579999999999999,
+    "FOG": 0.974,
+    "GRASS": 4.979,
+    "HILLS": 0.7380000000000001,
+    "LAGOS": 4.867999999999999,
+    "MONTANAS": 5.215,
+    "MOON": 0.081,
+    "NIGHT": 0.5249999999999999,
+    "NUBES": 5.114,
+    "OCEAN": 1.275,
+    "PATH": 1.985,
+    "PERSON": 0.07,
+    "PORTRAIT": 0.082,
+    "RIVER": 3.6740000000000004,
+    "ROCKS": 2.6430000000000002,
+    "SNOW": 2.3739999999999997,
+    "SUN": 1.501,
+    "WATERFALL": 1.267,
+    "WAVES": 1.262,
+    "WINTER": 2.2539999999999996
+  },
+  "illustrative_profiles": [
+    {
+      "episode": 1,
+      "motifs": [
+        "ARBOLES",
+        "AURORA_BOREALIS",
+        "ESTRUCTURAS",
+        "FLOWERS",
+        "MONTANAS",
+        "MOON",
+        "NIGHT",
+        "NUBES",
+        "PATH",
+        "RIVER",
+        "SUN",
+        "WATERFALL"
+      ]
+    },
+    {
+      "episode": 2,
+      "motifs": [
+        "ARBOLES",
+        "BUSHES",
+        "GRASS",
+        "MONTANAS",
+        "NIGHT"
+      ]
+    },
+    {
+      "episode": 3,
+      "motifs": [
+        "ARBOLES",
+        "ESTRUCTURAS",
+        "SNOW",
+        "WINTER"
+      ]
+    },
+    {
+      "episode": 4,
+      "motifs": [
+        "ARBOLES",
+        "BEACH",
+        "GRASS",
+        "NUBES",
+        "OCEAN",
+        "RIVER",
+        "ROCKS",
+        "SUN",
+        "WAVES"
+      ]
+    },
+    {
+      "episode": 5,
+      "motifs": []
+    },
+    {
+      "episode": 6,
+      "motifs": [
+        "ARBOLES",
+        "BUSHES",
+        "LAGOS",
+        "NUBES",
+        "PATH"
+      ]
+    },
+    {
+      "episode": 7,
+      "motifs": [
+        "ARBOLES",
+        "BUSHES",
+        "FOG",
+        "GRASS",
+        "MONTANAS",
+        "SUN"
+      ]
+    },
+    {
+      "episode": 8,
+      "motifs": [
+        "ARBOLES",
+        "ESTRUCTURAS",
+        "MONTANAS",
+        "ROCKS"
+      ]
+    },
+    {
+      "episode": 9,
+      "motifs": [
+        "ARBOLES",
+        "NUBES",
+        "RIVER"
+      ]
+    },
+    {
+      "episode": 10,
+      "motifs": [
+        "ARBOLES",
+        "GRASS",
+        "MONTANAS",
+        "NUBES",
+        "RIVER",
+        "ROCKS",
+        "SUN",
+        "WATERFALL"
+      ]
+    },
+    {
+      "episode": 11,
+      "motifs": [
+        "ARBOLES"
+      ]
+    },
+    {
+      "episode": 12,
+      "motifs": [
+        "ARBOLES",
+        "FOG",
+        "RIVER",
+        "SNOW",
+        "SUN",
+        "WINTER"
+      ]
+    },
+    {
+      "episode": 13,
+      "motifs": [
+        "ARBOLES",
+        "BUSHES",
+        "FLOWERS",
+        "HILLS",
+        "NUBES"
+      ]
+    }
+  ],
+  "warning": "Exploratory hypothetical annotated profiles; not predicted paintings or attribution."
+}
