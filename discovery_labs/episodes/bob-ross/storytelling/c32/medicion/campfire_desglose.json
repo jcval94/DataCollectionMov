@@ -1,0 +1,225 @@
+{
+ "origen": "python -B discovery_labs/episodes/bob-ross/research/atlas_visual/explain.py SALIDA_NUEVA.json (salida 120 comprobaciones contra research/t30/results/report.json, error < 1e-8)",
+ "entorno": "Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1 en CPU; las versiones fijadas del episodio son Python 3.12.16, NumPy 2.3.5 y SciPy 1.17.0. No se guardó el JSON completo del atlas, solo Campfire.",
+ "unidad": "nats de sorpresa (−log de la probabilidad que el modelo, ajustado sin esta ficha, daba a cada marca); sumar las marcas da el puntaje",
+ "variantes": {
+  "all_reduced": {
+   "marcas": [
+    "TREE_ANY",
+    "BUSHES",
+    "FIRE",
+    "LAKE"
+   ],
+   "arbol_total": 11.59,
+   "independiente_total": 12.5,
+   "arbol_por_marca": {
+    "TREE_ANY": 0.09,
+    "BUSHES": 1.13,
+    "FIRE": 6.69,
+    "LAKE": 0.95
+   },
+   "vecinos": [
+    {
+     "episodio": "S04E06",
+     "titulo": "Warm Summer Day",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S13E09",
+     "titulo": "Emerald Waters",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S29E01",
+     "titulo": "Island In The Wilderness",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S01E08",
+     "titulo": "Peaceful Valley",
+     "comparten": 3,
+     "union": 5,
+     "distancia": 0.4
+    },
+    {
+     "episodio": "S01E10",
+     "titulo": "Mountain Lake",
+     "comparten": 3,
+     "union": 5,
+     "distancia": 0.4
+    }
+   ]
+  },
+  "clean_raw": {
+   "marcas": [
+    "BUSHES",
+    "DECIDUOUS",
+    "FIRE",
+    "LAKE",
+    "PERSON",
+    "TREE",
+    "TREES"
+   ],
+   "arbol_total": 21.69,
+   "independiente_total": 22.33,
+   "arbol_por_marca": {
+    "BUSHES": 1.09,
+    "DECIDUOUS": 0.23,
+    "FIRE": 6.63,
+    "LAKE": 0.97,
+    "PERSON": 0.69,
+    "TREE": 0.02,
+    "TREES": 0.07
+   },
+   "vecinos": [
+    {
+     "episodio": "S04E06",
+     "titulo": "Warm Summer Day",
+     "comparten": 5,
+     "union": 7,
+     "distancia": 0.286
+    },
+    {
+     "episodio": "S13E09",
+     "titulo": "Emerald Waters",
+     "comparten": 5,
+     "union": 7,
+     "distancia": 0.286
+    },
+    {
+     "episodio": "S02E05",
+     "titulo": "Autumn Splendor",
+     "comparten": 5,
+     "union": 8,
+     "distancia": 0.375
+    },
+    {
+     "episodio": "S06E12",
+     "titulo": "Marshlands",
+     "comparten": 5,
+     "union": 8,
+     "distancia": 0.375
+    },
+    {
+     "episodio": "S01E11",
+     "titulo": "Winter Glow",
+     "comparten": 4,
+     "union": 7,
+     "distancia": 0.429
+    }
+   ]
+  },
+  "clean_reduced": {
+   "marcas": [
+    "TREE_ANY",
+    "BUSHES",
+    "FIRE",
+    "LAKE"
+   ],
+   "arbol_total": 12.24,
+   "independiente_total": 12.5,
+   "arbol_por_marca": {
+    "TREE_ANY": 0.07,
+    "BUSHES": 1.1,
+    "FIRE": 6.62,
+    "LAKE": 0.97
+   },
+   "vecinos": [
+    {
+     "episodio": "S04E06",
+     "titulo": "Warm Summer Day",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S13E09",
+     "titulo": "Emerald Waters",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S29E01",
+     "titulo": "Island In The Wilderness",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S01E08",
+     "titulo": "Peaceful Valley",
+     "comparten": 3,
+     "union": 5,
+     "distancia": 0.4
+    },
+    {
+     "episodio": "S01E10",
+     "titulo": "Mountain Lake",
+     "comparten": 3,
+     "union": 5,
+     "distancia": 0.4
+    }
+   ]
+  },
+  "host_reduced": {
+   "marcas": [
+    "TREE_ANY",
+    "BUSHES",
+    "FIRE",
+    "LAKE"
+   ],
+   "arbol_total": 12.21,
+   "independiente_total": 12.5,
+   "arbol_por_marca": {
+    "TREE_ANY": 0.08,
+    "BUSHES": 1.12,
+    "FIRE": 6.63,
+    "LAKE": 0.98
+   },
+   "vecinos": [
+    {
+     "episodio": "S04E06",
+     "titulo": "Warm Summer Day",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S13E09",
+     "titulo": "Emerald Waters",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S29E01",
+     "titulo": "Island In The Wilderness",
+     "comparten": 3,
+     "union": 4,
+     "distancia": 0.25
+    },
+    {
+     "episodio": "S01E08",
+     "titulo": "Peaceful Valley",
+     "comparten": 3,
+     "union": 5,
+     "distancia": 0.4
+    },
+    {
+     "episodio": "S01E10",
+     "titulo": "Mountain Lake",
+     "comparten": 3,
+     "union": 5,
+     "distancia": 0.4
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "schema_version": "capitulos-0.1",
+ "artifact_type": "chapter_architecture",
+ "artifact_id": "bob-ross:arquitectura",
+ "episode_id": "bob-ross",
+ "revision": 2,
+ "owner": "capitulos-skill",
+ "synthetic": false,
+ "skill_version": "0.1.0",
+ "status": "draft",
+ "payload": {
+  "pregunta_central": "Si Bob Ross nos hubiera regalado una temporada más, ¿podríamos adivinar qué pintaría mirando sus 403 episodios?",
+  "promesa": "Probar qué ve y qué no ve la tabla de 403 episodios y si anticipa una temporada mejor que copiar el pasado; cuando no alcance, imaginar trece cuadros rotulados como ficción y mostrar al final lo que Ross sí dejó preparado, sin llamarlo acierto.",
+  "uso": "Borrador privado. No abre la Fase 2 ni autoriza guion, grabación o publicación.",
+  "fase2_abierta": false,
+  "aprobaciones": {
+   "fase1": "PENDING",
+   "referencia": "research/CURRENT_STATUS.md (corte 22 dic 2026, releído el 23 dic en cde111a): Fase 1 no aprobada; HF-02 pendiente; HF-03 y HF-04 sin iniciar",
+   "hf02": "PENDING",
+   "hf04": "NOT_STARTED",
+   "registro": "research/execution_registry.json: approval PENDING, audiovisual BLOCKED, O2_future_activation BLOCKED_PENDING_HF02",
+   "audiovisual": "BLOCKED",
+   "guion": "Sin RESEARCH_APPROVED ni STORY_APPROVED en el repositorio (T19 #71 bloqueado)"
+  },
+  "apertura": {
+   "nodo": "CTX-FOGATA",
+   "texto": "En la temporada 3, Bob Ross pinta a un vaquero junto a una fogata. En 2014 Walt Hickey convirtió 403 episodios en una tabla de marcas y puso persona solo en ese cuadro.",
+   "personas": [
+    "Bob Ross",
+    "Walt Hickey",
+    "Annette Kowalski"
+   ],
+   "decision": "Hickey decidió cuadro por cuadro qué marcar; Annette Kowalski, socia de Ross, recordaba dos escenas con gente. Con esa tabla queremos imaginar una temporada más: ¿le creemos a la tabla o a la memoria?",
+   "mismo_problema": "Imaginar una temporada más de Ross exige confiar en una tabla que vio a una sola persona en 403 cuadros.",
+   "estado": "comprobado",
+   "segundos": 45,
+   "visuales": [
+    {
+     "estado": "por_hacer",
+     "descripcion": "Ficha de Campfire con PERSON=1 y FIRE=1; el fotograma solo con minuto y permiso (T23)"
+    }
+   ]
+  },
+  "capitulos": [
+   {
+    "n": 1,
+    "pregunta": {
+     "id": "Q-PERSONAS",
+     "texto": "¿Hay alguien más en los otros 402 cuadros?"
+    },
+    "resultado": {
+     "id": "R-PERSONAS",
+     "texto": "Según la tabla, nadie: la marca de persona aparece en 1 de 403 fichas. Pero en Morning Walk, temporada 17, un reportaje describe dos caminantes y la marca vale 0.",
+     "cifras": [
+      {
+       "valor": 1,
+       "de": 403,
+       "unidad": "fichas con PERSON=1"
+      }
+     ],
+     "signo": "negativo",
+     "estado": "comprobado",
+     "limite": "Una etiqueta no es un censo: los caminantes están documentados por texto, sin minuto ni fotograma verificado ni permiso de reproducción.",
+     "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md; research/t27/README.md",
+     "tarjeta_e2": null
+    },
+    "funcion": "pista · tropiezo",
+    "inicio_s": 45,
+    "segundos": 105,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Las dos fichas lado a lado: marcas de Campfire y de Morning Walk",
+      "ref": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md"
+     }
+    ],
+    "cambios_visuales_sugeridos": 4
+   },
+   {
+    "n": 2,
+    "pregunta": {
+     "id": "Q-RAREZA",
+     "texto": "Si el vaquero es único entre 403 cuadros, ¿es la fogata el cuadro más raro?"
+    },
+    "resultado": {
+     "id": "R-RAREZA",
+     "texto": "No: no está en ninguna de las 16 listas de los diez más raros. Night Light, con faro, noche y olas, encabeza dos métodos y además un extremo del mapa.",
+     "cifras": [
+      {
+       "valor": 0,
+       "de": 16,
+       "unidad": "listas de diez con Campfire (4 variantes × 3 métodos y el conteo)"
+      },
+      {
+       "valor": 6.6,
+       "de": 12.2,
+       "unidad": "nats de sorpresa del árbol en Campfire que aporta el fuego, variante principal"
+      }
+     ],
+     "signo": "negativo",
+     "estado": "provisional",
+     "limite": "T30 está aislado y sin revisión científica: ningún método pasó su puerta y el orden cambia con la representación. El mapa es la auditoría archivada de #20 (segunda dirección, 15.9 %), no un eje aceptado.",
+     "fuente": "research/t30/README.md; research/t30/results/report.json; research/atlas_visual/BITACORA.md; research/visualization/pca/audit/README.md",
+     "tarjeta_e2": null
+    },
+    "funcion": "tropiezo",
+    "inicio_s": 150,
+    "segundos": 105,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Desglose del atlas: sorpresa por motivo de Campfire frente a Night Light y sus cinco vecinos",
+      "ref": "research/atlas_visual/BITACORA.md"
+     }
+    ],
+    "cambios_visuales_sugeridos": 4,
+    "rotulo": "provisional: no se presenta como resultado confirmado",
+    "transicion": {
+     "tipo": "por_eso",
+     "fuerza": "registrada",
+     "motivo": "Si el vaquero es la única persona, la bitácora del atlas pregunta cuánta de esa sorpresa recupera cada algoritmo.",
+     "bitacora": "ATLAS",
+     "cita": "En Campfire un vaquero junto al fuego cambia lo que parece un paisaje habitual. ¿Qué parte de la sorpresa puede recuperar cada algoritmo?"
+    }
+   },
+   {
+    "n": 3,
+    "pregunta": {
+     "id": "Q-ORDEN",
+     "texto": "¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes?"
+    },
+    "resultado": {
+     "id": "R-ORDEN",
+     "texto": "Como lanzar una moneda: al ordenar pares de temporadas acierta 50.24 % (meta 60 %) y 217 de 225 predicciones caen en el periodo central. El repertorio sí cambia entre temporadas.",
+     "cifras": [
+      {
+       "valor": 50.24,
+       "frente_a": 60,
+       "unidad": "% de pares de temporadas bien ordenados"
+      },
+      {
+       "valor": 217,
+       "de": 225,
+       "unidad": "predicciones en el periodo central (temporadas 8 a 25)"
+      }
+     ],
+     "signo": "mixto",
+     "estado": "comprobado",
+     "limite": "Ordena emisiones, no fechas de creación ni la vida de Ross; solo tres bloques interiores y sin revisión científica. Fallar al ordenar cuadros sueltos no prueba que sea imposible pronosticar.",
+     "fuente": "research/t28/README.md; research/t28/results/report.json",
+     "tarjeta_e2": null
+    },
+    "funcion": "complicación",
+    "inicio_s": 255,
+    "segundos": 90,
+    "visuales": [
+     {
+      "estado": "por_hacer",
+      "descripcion": "Dos fichas mezcladas para que el espectador elija; luego la matriz de épocas y los centros por temporada",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 3,
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "inferida",
+     "motivo": "La rareza y el mapa dicen dónde cae cada cuadro, no cuándo; el mismo mapa se usa en T28 para seguir las temporadas.",
+     "bitacora": "T28",
+     "cita": "Proyectamos las doce familias a tres dimensiones mediante análisis de componentes principales (PCA). El centro de cada temporada es el promedio de sus puntos."
+    }
+   },
+   {
+    "n": 4,
+    "pregunta": {
+     "id": "Q-T26",
+     "texto": "Si ordenar cuadros sueltos falla, ¿se puede anticipar una temporada entera mejor que copiando el pasado?"
+    },
+    "resultado": {
+     "id": "R-T26",
+     "texto": "No lo suficiente: con 20 temporadas ocultas, el modelo de temporada mejora 5.05 % al promedio histórico (meta 10 %) y combinarlo con el de episodio empeora: 0.710 frente a 0.687.",
+     "cifras": [
+      {
+       "valor": 5.05,
+       "frente_a": 10,
+       "unidad": "% de mejora en error de recuentos"
+      },
+      {
+       "valor": 0.71,
+       "frente_a": 0.687,
+       "unidad": "error medio por motivo, combinación frente a temporada sola"
+      }
+     ],
+     "signo": "negativo",
+     "estado": "comprobado",
+     "limite": "Prueba retrospectiva de etiquetas, no de cuadros; sí gana 12 % a copiar la temporada anterior. Ningún predictor pasó su puerta y falta revisión científica.",
+     "fuente": "research/t26/README.md; research/t26/results/summary.json",
+     "tarjeta_e2": null
+    },
+    "funcion": "tropiezo",
+    "inicio_s": 345,
+    "segundos": 105,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Tres comparaciones de error: episodio, temporada y combinación frente a sus referencias",
+      "ref": "research/t26/figures/comparacion.svg"
+     }
+    ],
+    "cambios_visuales_sugeridos": 4,
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "inferida",
+     "motivo": "Ordenar cuadros sueltos falla, pero el repertorio sí cambia de una temporada a otra; eso pide probar la escala de temporada.",
+     "bitacora": "T28",
+     "cita": "El catálogo de Bob Ross permite seguir cambios en el repertorio de una temporada a la siguiente. Adivinar el orden de dos paisajes individuales fue mucho más difícil."
+    }
+   },
+   {
+    "n": 5,
+    "pregunta": {
+     "id": "Q-TRECE",
+     "texto": "Si no podemos anticiparla, ¿podemos imaginar trece cuadros distintos sin fingir que es un pronóstico?"
+    },
+    "resultado": {
+     "id": "R-TRECE",
+     "texto": "Sí, como ficción rotulada: 62 apariciones de 21 motivos en 13 escenas de 3 a 6, con variedad 0.765 frente a 0.739 de la mediana histórica.",
+     "cifras": [
+      {
+       "valor": 13,
+       "unidad": "cuadros hipotéticos"
+      },
+      {
+       "valor": 0.765,
+       "frente_a": 0.739,
+       "unidad": "distancia media entre cuadros de una temporada"
+      }
+     ],
+     "signo": "positivo",
+     "estado": "provisional",
+     "limite": "Construcción editorial con cuotas de un pronóstico que no pasó su puerta; tres escenas repiten etiquetas de episodios previos. Sin imágenes, sin atribución a Ross y sin validar como predicción.",
+     "fuente": "research/season32/BITACORA.md; research/season32/Temporada_32_Bob_Ross.md",
+     "tarjeta_e2": null
+    },
+    "funcion": "hallazgo",
+    "inicio_s": 450,
+    "segundos": 105,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Tabla de cuotas: 29 motivos, recuento esperado y los cuadros que lo cumplen",
+      "ref": "research/season32/Temporada_32_Bob_Ross.md"
+     }
+    ],
+    "cambios_visuales_sugeridos": 4,
+    "rotulo": "provisional: no se presenta como resultado confirmado",
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "registrada",
+     "motivo": "El protocolo congelado dice qué hacer si el pronóstico no cumple: fichas solo ilustrativas, con aviso de escenario y sin atribución a Ross.",
+     "bitacora": "T26P",
+     "cita": "Si no cumple, conservar el baseline simple/curaduría; no seleccionar resultados a posteriori ni gastar en difusión. S32 fichas sólo ilustrativas con semilla y prominente aviso de escenario, sin atribución a Ross."
+    }
+   },
+   {
+    "n": 6,
+    "pregunta": {
+     "id": "Q-HANKINS",
+     "texto": "¿Y qué dejó Bob Ross preparado de verdad para otra temporada?"
+    },
+    "resultado": {
+     "id": "R-HANKINS",
+     "texto": "Siete diseños: en 2024 Nicholas Hankins los volvió a pintar en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.",
+     "cifras": [
+      {
+       "valor": 7,
+       "de": 13,
+       "unidad": "episodios de la continuación con diseño de Ross"
+      }
+     ],
+     "signo": "positivo",
+     "estado": "comprobado",
+     "limite": "Atribución por transcripciones de PBS y AP, no por imágenes ni originales. Las 203 casillas para compararlos con el pronóstico siguen vacías: la atribución no valida ninguna predicción.",
+     "fuente": "research/t31/README.md; storytelling/APRENDIZAJE_11_TEMPORADA_QUE_EXISTE.md",
+     "tarjeta_e2": null
+    },
+    "funcion": "hallazgo · datos · respuesta",
+    "inicio_s": 555,
+    "segundos": 105,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Siete tarjetas de texto con título y enlace a PBS, sin imágenes",
+      "ref": "research/t31/README.md"
+     }
+    ],
+    "cambios_visuales_sugeridos": 4,
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "registrada",
+     "motivo": "La bitácora propone explícitamente pasar de la temporada hipotética a revelar las siete pinturas documentadas.",
+     "bitacora": "APR11",
+     "cita": "Propuesta para el final: pasar del mapa a la predicción hipotética y revelar las siete pinturas documentadas."
+    }
+   }
+  ],
+  "cierre": {
+   "tipo": "respuesta",
+   "responde": "R-HANKINS",
+   "vuelve_a": "CTX-FOGATA",
+   "segundos": 60,
+   "texto": "Siete diseños: en 2024 Nicholas Hankins los volvió a pintar en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.",
+   "limite": "Atribución por transcripciones de PBS y AP, no por imágenes ni originales. Las 203 casillas para compararlos con el pronóstico siguen vacías: la atribución no valida ninguna predicción.",
+   "rotulo": null
+  },
+  "laterales": [
+   {
+    "id": "R-OFICIO",
+    "pregunta": "Q-OFICIO",
+    "razon": "lleva a Q-PERSONAS, Q-RAREZA, que sí está en la cadena, pero ningún resultado de la cadena lleva a su pregunta",
+    "voto": null,
+    "estado": "comprobado"
+   },
+   {
+    "id": "R-CONTRASTE",
+    "pregunta": "Q-CONTRASTE",
+    "razon": "no hay arista registrada que lo una a la cadena elegida",
+    "voto": null,
+    "estado": "pendiente"
+   }
+  ],
+  "cadena": "Preguntamos: ¿Hay alguien más en los otros 402 cuadros? Encontramos: Según la tabla, nadie: la marca de persona aparece en 1 de 403 fichas. Pero en Morning Walk, temporada 17, un reportaje describe dos caminantes y la marca vale 0. Por eso preguntamos: Si el vaquero es único entre 403 cuadros, ¿es la fogata el cuadro más raro? Encontramos: No: no está en ninguna de las 16 listas de los diez más raros. Night Light, con faro, noche y olas, encabeza dos métodos y además un extremo del mapa. Pero entonces preguntamos: ¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes? Encontramos: Como lanzar una moneda: al ordenar pares de temporadas acierta 50.24 % (meta 60 %) y 217 de 225 predicciones caen en el periodo central. El repertorio sí cambia entre temporadas. Pero entonces preguntamos: Si ordenar cuadros sueltos falla, ¿se puede anticipar una temporada entera mejor que copiando el pasado? Encontramos: No lo suficiente: con 20 temporadas ocultas, el modelo de temporada mejora 5.05 % al promedio histórico (meta 10 %) y combinarlo con el de episodio empeora: 0.710 frente a 0.687. Pero entonces preguntamos: Si no podemos anticiparla, ¿podemos imaginar trece cuadros distintos sin fingir que es un pronóstico? Encontramos: Sí, como ficción rotulada: 62 apariciones de 21 motivos en 13 escenas de 3 a 6, con variedad 0.765 frente a 0.739 de la mediana histórica. Pero entonces preguntamos: ¿Y qué dejó Bob Ross preparado de verdad para otra temporada? Encontramos: Siete diseños: en 2024 Nicholas Hankins los volvió a pintar en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.",
+  "eleccion": {
+   "puntaje": 36.4,
+   "desglose": {
+    "conexion": 12,
+    "votos": 13.4,
+    "interes_bajo": 0,
+    "e2": 0,
+    "giros": 8,
+    "cierre": 2,
+    "provisional": -2,
+    "apertura": 3,
+    "densidad": 0
+   },
+   "pesos": {
+    "registrada": 3,
+    "inferida": 1.5,
+    "editorial": 0,
+    "voto": 2,
+    "interes_bajo": -3,
+    "giro": 1,
+    "cierre": 2,
+    "provisional": -1,
+    "e2": 1,
+    "densidad": -2,
+    "apertura": 3
+   },
+   "posicion": 1,
+   "alternativas": [
+    {
+     "preguntas": [
+      "Q-OFICIO",
+      "Q-PERSONAS",
+      "Q-RAREZA",
+      "Q-ORDEN",
+      "Q-T26",
+      "Q-TRECE",
+      "Q-HANKINS"
+     ],
+     "puntaje": 35.64,
+     "desglose": {
+      "conexion": 13.5,
+      "votos": 13.4,
+      "interes_bajo": 0,
+      "e2": 0.74,
+      "giros": 8,
+      "cierre": 2,
+      "provisional": -2,
+      "apertura": 0,
+      "densidad": 0
+     }
+    },
+    {
+     "preguntas": [
+      "Q-PERSONAS",
+      "Q-RAREZA",
+      "Q-ORDEN",
+      "Q-T26",
+      "Q-TRECE"
+     ],
+     "puntaje": 30.4,
+     "desglose": {
+      "conexion": 9,
+      "votos": 13.4,
+      "interes_bajo": 0,
+      "e2": 0,
+      "giros": 7,
+      "cierre": 0,
+      "provisional": -2,
+      "apertura": 3,
+      "densidad": 0
+     }
+    },
+    {
+     "preguntas": [
+      "Q-OFICIO",
+      "Q-PERSONAS",
+      "Q-RAREZA",
+      "Q-ORDEN",
+      "Q-T26",
+      "Q-TRECE"
+     ],
+     "puntaje": 29.64,
+     "desglose": {
+      "conexion": 10.5,
+      "votos": 13.4,
+      "interes_bajo": 0,
+      "e2": 0.74,
+      "giros": 7,
+      "cierre": 0,
+      "provisional": -2,
+      "apertura": 0,
+      "densidad": 0
+     }
+    }
+   ]
+  },
+  "avisos": [
+   "CTX-FOGATA: contexto sin tarjeta E2",
+   "R-PERSONAS: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-RAREZA: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-ORDEN: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-T26: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-TRECE: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-HANKINS: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-CONTRASTE: sin tarjeta E2; no suma nota al elegir la cadena"
+  ]
+ }
+}

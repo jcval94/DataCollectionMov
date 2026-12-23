@@ -1,0 +1,18 @@
+ok 1 · la entrada sintética es válida y la elección es determinista
+ok 2 · arma la cadena que sigue las aristas registradas y empieza donde la apertura deja la pregunta
+ok 3 · un resultado nulo motiva la pregunta siguiente y se rotula como nulo útil
+ok 4 · no usa preguntas descartadas ni resultados bloqueados; los explica como laterales
+ok 5 · lo provisional queda rotulado y el cierre responde con él sin presentarlo como confirmado
+ok 6 · nunca aprueba: copia las aprobaciones, queda en borrador y no abre la Fase 2
+ok 7 · la medición de la salida de la skill pasa todos los críticos
+ok 8 · bloquea entradas mal formadas
+ok 9 · la medición detecta arquitecturas defectuosas hechas de otra forma
+ok 10 · un pendiente solo entra con sus dos ramas escritas y deja el cierre condicional
+ok 11 · la escaleta sigue el formato guion.md y nunca marca como verificado algo sin aprobación
+ok 12 · ross: la salida versionada se reproduce byte a byte
+ok 13 · mano-caliente: la salida versionada se reproduce byte a byte
+ok 14 · ross: cada cita de una transición aparece en su bitácora
+ok 15 · ross: las aprobaciones de la entrada coinciden con el estado del episodio en el repositorio
+ok 16 · ross: las notas E2 copiadas son las de la cartera vigente
+
+16 pruebas pasaron

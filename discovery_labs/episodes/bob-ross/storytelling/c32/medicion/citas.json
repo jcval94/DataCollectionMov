@@ -1,0 +1,42 @@
+[
+ {
+  "arista": "R-OFICIO→Q-PERSONAS",
+  "estado": "encontrada",
+  "ruta": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md"
+ },
+ {
+  "arista": "R-PERSONAS→Q-RAREZA",
+  "estado": "encontrada",
+  "ruta": "research/atlas_visual/BITACORA.md"
+ },
+ {
+  "arista": "R-RAREZA→Q-ORDEN",
+  "estado": "encontrada",
+  "ruta": "research/t28/README.md"
+ },
+ {
+  "arista": "R-ORDEN→Q-T26",
+  "estado": "encontrada",
+  "ruta": "research/t28/README.md"
+ },
+ {
+  "arista": "R-T26→Q-TRECE",
+  "estado": "encontrada",
+  "ruta": "research/t26/PROTOCOL.md"
+ },
+ {
+  "arista": "R-TRECE→Q-HANKINS",
+  "estado": "encontrada",
+  "ruta": "storytelling/APRENDIZAJE_11_TEMPORADA_QUE_EXISTE.md"
+ },
+ {
+  "arista": "R-PERSONAS→Q-ORDEN",
+  "estado": "encontrada",
+  "ruta": "research/t26/PENDIENTES_EDITORIALES.md"
+ },
+ {
+  "arista": "R-T26→Q-HANKINS",
+  "estado": "encontrada",
+  "ruta": "research/t31/README.md"
+ }
+]

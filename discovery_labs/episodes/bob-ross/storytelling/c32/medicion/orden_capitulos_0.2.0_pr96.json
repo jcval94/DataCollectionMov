@@ -1,0 +1,102 @@
+{
+ "permutaciones": {
+  "capitulos": 7,
+  "ordenes_probados": 5040,
+  "ordenes_validos": 1,
+  "exhaustivo": true,
+  "original_valido": true,
+  "intercambiables": [],
+  "ejemplo_rechazado": {
+   "orden": [
+    "Q-OFICIO",
+    "Q-PERSONAS",
+    "Q-RAREZA",
+    "Q-ORDEN",
+    "Q-T26",
+    "Q-HANKINS",
+    "Q-TRECE"
+   ],
+   "por_que": "Q-HANKINS va antes de Q-TRECE, de cuyo resultado hereda su pregunta (documentada)"
+  }
+ },
+ "ablacion": [
+  {
+   "id": "Q-OFICIO",
+   "pierde": [
+    "Q-PERSONAS se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-RAREZA se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-ORDEN se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-T26 se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-TRECE se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-HANKINS se queda sin la pregunta que hereda (directa o en cadena)"
+   ],
+   "puentes_editoriales": [
+    "Q-RAREZA"
+   ],
+   "prescindible": false
+  },
+  {
+   "id": "Q-PERSONAS",
+   "pierde": [
+    "Q-RAREZA se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-ORDEN se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-T26 se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-TRECE se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-HANKINS se queda sin la pregunta que hereda (directa o en cadena)",
+    "nadie investiga lo que la apertura dejó abierto"
+   ],
+   "puentes_editoriales": [],
+   "prescindible": false
+  },
+  {
+   "id": "Q-RAREZA",
+   "pierde": [
+    "Q-ORDEN se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-T26 se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-TRECE se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-HANKINS se queda sin la pregunta que hereda (directa o en cadena)"
+   ],
+   "puentes_editoriales": [],
+   "prescindible": false
+  },
+  {
+   "id": "Q-ORDEN",
+   "pierde": [
+    "Q-T26 se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-TRECE se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-HANKINS se queda sin la pregunta que hereda (directa o en cadena)"
+   ],
+   "puentes_editoriales": [],
+   "prescindible": false
+  },
+  {
+   "id": "Q-T26",
+   "pierde": [
+    "Q-TRECE se queda sin la pregunta que hereda (directa o en cadena)",
+    "Q-HANKINS se queda sin la pregunta que hereda (directa o en cadena)"
+   ],
+   "puentes_editoriales": [],
+   "prescindible": false
+  },
+  {
+   "id": "Q-TRECE",
+   "pierde": [
+    "Q-HANKINS se queda sin la pregunta que hereda (directa o en cadena)"
+   ],
+   "puentes_editoriales": [],
+   "prescindible": false
+  },
+  {
+   "id": "Q-HANKINS",
+   "pierde": [
+    "el cierre se queda sin la respuesta que da"
+   ],
+   "puentes_editoriales": [],
+   "prescindible": false
+  }
+ ],
+ "violaciones": {
+  "duras": [],
+  "blandas": []
+ }
+}
