@@ -540,6 +540,7 @@
  "apertura": {
   "nodo": "CTX-FOGATA",
   "mismo_problema": "Un vaquero marcado y dos caminantes sin marcar: la misma tabla que usaríamos para imaginar una temporada más no vio a dos personas.",
-  "segundos": 45
+  "segundos": 45,
+  "pregunta": "Q-FOGATA"
  }
 }

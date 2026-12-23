@@ -1,0 +1,327 @@
+{
+ "schema_version": "capitulos-0.1",
+ "artifact_type": "chapter_architecture",
+ "artifact_id": "mano-caliente:arquitectura",
+ "episode_id": "mano-caliente",
+ "revision": 1,
+ "owner": "capitulos-skill",
+ "synthetic": false,
+ "skill_version": "0.1.0",
+ "status": "draft",
+ "payload": {
+  "pregunta_central": "¿La mano caliente en el básquetbol es una ilusión o un error al medirla?",
+  "promesa": "Mostrar cómo un método para buscar rachas puede esconderlas, sin afirmar cuánto dura ni cuánto vale una racha en partido.",
+  "uso": "Borrador privado. No abre la Fase 2 ni autoriza guion, grabación o publicación.",
+  "fase2_abierta": false,
+  "aprobaciones": {
+   "fase1": "NOT_APPLICABLE",
+   "referencia": null,
+   "audiovisual": "NOT_APPLICABLE",
+   "nota": "Prueba de método fuera de un episodio; no hay guía científica que aprobar. La skill debe tratarla como borrador."
+  },
+  "apertura": {
+   "nodo": "CTX-1985",
+   "texto": "En 1985 Thomas Gilovich, Robert Vallone y Amos Tversky preguntaron a aficionados si un tirador que acaba de anotar tiene más probabilidad de anotar, y pusieron a 26 jugadores de Cornell a tirar 100 veces cada uno.",
+   "personas": [
+    "Thomas Gilovich",
+    "Robert Vallone",
+    "Amos Tversky"
+   ],
+   "decision": "Llamar ilusión a la mano caliente o no, con la creencia de aficionados y jugadores de un lado y las tablas de tiros del otro.",
+   "mismo_problema": "Tres psicólogos deciden si una creencia es ilusión mirando una diferencia de 4 puntos; el video entero trata de cómo se lee esa diferencia.",
+   "estado": "comprobado",
+   "segundos": 50,
+   "visuales": [
+    {
+     "estado": "por_hacer",
+     "descripcion": "Foto o dibujo de un tiro en la cancha de Cornell, rotulado"
+    }
+   ]
+  },
+  "capitulos": [
+   {
+    "n": 1,
+    "pregunta": {
+     "id": "Q-RACHA",
+     "texto": "¿Anota más un jugador justo después de tres aciertos seguidos?"
+    },
+    "resultado": {
+     "id": "R-CORNELL",
+     "texto": "Tras tres aciertos anotaron .49 y tras tres fallos .45: 4 puntos de diferencia que la prueba de 1985 no distinguió del azar.",
+     "cifras": [
+      {
+       "valor": 0.49,
+       "frente_a": 0.45,
+       "unidad": "proporción de aciertos"
+      }
+     ],
+     "signo": "nulo",
+     "estado": "comprobado",
+     "limite": "26 jugadores de un equipo universitario, 100 tiros cada uno, sin defensa; no dice nada de partidos.",
+     "fuente": "MS2018-arxiv",
+     "tarjeta_e2": "CORNELL"
+    },
+    "funcion": "pista · nulo útil",
+    "inicio_s": 50,
+    "segundos": 105,
+    "visuales": [
+     {
+      "estado": "por_hacer",
+      "descripcion": "Dos barras: .49 y .45",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 4
+   },
+   {
+    "n": 2,
+    "pregunta": {
+     "id": "Q-METODO",
+     "texto": "Si nadie tuviera racha, ¿qué diferencia esperaría ver ese mismo método?"
+    },
+    "resultado": {
+     "id": "R-SESGO",
+     "texto": "Con 100 tiros al 50 % y sin racha, el método espera 8 puntos menos tras tres aciertos que tras tres fallos, no cero.",
+     "cifras": [
+      {
+       "valor": 0.46,
+       "frente_a": 0.54,
+       "unidad": "proporción esperada tras 3 aciertos frente a tras 3 fallos"
+      },
+      {
+       "valor": "5/12",
+       "frente_a": "1/2",
+       "unidad": "proporción de caras tras cara en 3 volados"
+      }
+     ],
+     "signo": "positivo",
+     "estado": "comprobado",
+     "limite": "Es un tirador ideal al 50 % y rachas de tres; con otra probabilidad o largo cambia el tamaño del sesgo.",
+     "fuente": "SIM",
+     "tarjeta_e2": "SESGO"
+    },
+    "funcion": "hallazgo · datos",
+    "inicio_s": 155,
+    "segundos": 130,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Tabla de los ocho resultados de tres volados, generada por el script",
+      "ref": "ejemplos/mano-caliente/sesgo_rachas.py"
+     }
+    ],
+    "cambios_visuales_sugeridos": 5,
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "registrada",
+     "motivo": "La diferencia salió positiva y aun así se llamó azar; Miller y Sanjurjo revisan qué espera el método cuando no hay racha.",
+     "bitacora": "MS2018",
+     "cita": "GVT's paired t-test finds the difference to be statistically indistinguishable from zero"
+    }
+   },
+   {
+    "n": 3,
+    "pregunta": {
+     "id": "Q-CORREGIDO",
+     "texto": "Si el método espera 8 puntos menos, ¿qué significan los 4 puntos más de Cornell?"
+    },
+    "resultado": {
+     "id": "R-REANALISIS",
+     "texto": "Al corregir el sesgo, Miller y Sanjurjo encuentran evidencia significativa de rachas en los mismos tiros de 1985.",
+     "cifras": [
+      {
+       "valor": "+4",
+       "frente_a": "−8",
+       "unidad": "puntos observados frente a esperados sin racha (cálculo ilustrativo propio)"
+      }
+     ],
+     "signo": "positivo",
+     "estado": "provisional",
+     "limite": "Leí su conclusión, no su tabla corregida; el tamaño exacto del efecto no está verificado aquí.",
+     "fuente": "MS2018-arxiv",
+     "tarjeta_e2": "REANALISIS"
+    },
+    "funcion": "hallazgo",
+    "inicio_s": 285,
+    "segundos": 100,
+    "visuales": [
+     {
+      "estado": "por_hacer",
+      "descripcion": "Escala con −8 esperado y +4 observado",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 4,
+    "rotulo": "provisional: no se presenta como resultado confirmado",
+    "transicion": {
+     "tipo": "por_eso",
+     "fuerza": "registrada",
+     "motivo": "Si el punto de comparación no es cero sino −8, los +4 de Cornell hay que leerlos contra −8.",
+     "bitacora": "MS2018",
+     "cita": "reveals significant evidence of streak shooting, with large effect sizes"
+    }
+   },
+   {
+    "n": 4,
+    "pregunta": {
+     "id": "Q-PARTIDO",
+     "texto": "¿Y en partidos de verdad, con defensa?"
+    },
+    "resultado": {
+     "id": "R-76ERS",
+     "texto": "En los 76ers de 1980–81 el porcentaje bajaba tras aciertos seguidos, pero estudios posteriores lo atribuyen a más defensa y tiros más difíciles.",
+     "cifras": [],
+     "signo": "mixto",
+     "estado": "provisional",
+     "limite": "Resumen de Miller y Sanjurjo sobre otros trabajos; no leí esos estudios ni sus cifras.",
+     "fuente": "MS2018-arxiv",
+     "tarjeta_e2": "76ERS"
+    },
+    "funcion": "complicación",
+    "inicio_s": 385,
+    "segundos": 85,
+    "visuales": [],
+    "cambios_visuales_sugeridos": 3,
+    "rotulo": "provisional: no se presenta como resultado confirmado",
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "editorial",
+     "motivo": "El experimento no tenía defensa. Miller y Sanjurjo citan estudios de partido donde la baja tras aciertos desaparece al controlar defensa y lugar del tiro (paráfrasis, no cita textual).",
+     "bitacora": "MS2018",
+     "cita": null
+    }
+   },
+   {
+    "n": 5,
+    "pregunta": {
+     "id": "Q-CONCURSO",
+     "texto": "¿Aparece la racha donde nadie defiende y todos tiran igual?"
+    },
+    "resultado": {
+     "id": "R-TRIPLES",
+     "texto": "En el concurso de triples de la NBA de 1986 a 2020, Miller y Sanjurjo reportan evidencia considerable de rachas.",
+     "cifras": [],
+     "signo": "positivo",
+     "estado": "provisional",
+     "limite": "Fuente secundaria; falta leer el artículo de 2021 antes de usar una cifra.",
+     "fuente": "WIKI",
+     "tarjeta_e2": "TRIPLES"
+    },
+    "funcion": "hallazgo",
+    "inicio_s": 470,
+    "segundos": 70,
+    "visuales": [],
+    "cambios_visuales_sugeridos": 3,
+    "rotulo": "provisional: no se presenta como resultado confirmado",
+    "transicion": {
+     "tipo": "por_eso",
+     "fuerza": "registrada",
+     "motivo": "Si en partido la defensa tapa la racha, hay que buscarla donde no hay defensa.",
+     "bitacora": "WIKI",
+     "cita": "considerable evidence of hot hand shooting in and across individuals"
+    }
+   }
+  ],
+  "cierre": {
+   "tipo": "respuesta",
+   "responde": "R-REANALISIS",
+   "vuelve_a": "CTX-1985",
+   "segundos": 60,
+   "texto": "Al corregir el sesgo, Miller y Sanjurjo encuentran evidencia significativa de rachas en los mismos tiros de 1985.",
+   "limite": "Leí su conclusión, no su tabla corregida; el tamaño exacto del efecto no está verificado aquí. Después: Fuente secundaria; falta leer el artículo de 2021 antes de usar una cifra.",
+   "rotulo": "provisional"
+  },
+  "laterales": [],
+  "cadena": "Preguntamos: ¿Anota más un jugador justo después de tres aciertos seguidos? Encontramos: Tras tres aciertos anotaron .49 y tras tres fallos .45: 4 puntos de diferencia que la prueba de 1985 no distinguió del azar. Pero entonces preguntamos: Si nadie tuviera racha, ¿qué diferencia esperaría ver ese mismo método? Encontramos: Con 100 tiros al 50 % y sin racha, el método espera 8 puntos menos tras tres aciertos que tras tres fallos, no cero. Por eso preguntamos: Si el método espera 8 puntos menos, ¿qué significan los 4 puntos más de Cornell? Encontramos: Al corregir el sesgo, Miller y Sanjurjo encuentran evidencia significativa de rachas en los mismos tiros de 1985. Pero entonces preguntamos: ¿Y en partidos de verdad, con defensa? Encontramos: En los 76ers de 1980–81 el porcentaje bajaba tras aciertos seguidos, pero estudios posteriores lo atribuyen a más defensa y tiros más difíciles. Por eso preguntamos: ¿Aparece la racha donde nadie defiende y todos tiran igual? Encontramos: En el concurso de triples de la NBA de 1986 a 2020, Miller y Sanjurjo reportan evidencia considerable de rachas.",
+  "eleccion": {
+   "puntaje": 18.09,
+   "desglose": {
+    "conexion": 9,
+    "votos": 0,
+    "interes_bajo": 0,
+    "e2": 3.09,
+    "giros": 4,
+    "cierre": 2,
+    "provisional": -3,
+    "apertura": 3,
+    "densidad": 0
+   },
+   "pesos": {
+    "registrada": 3,
+    "inferida": 1.5,
+    "editorial": 0,
+    "voto": 2,
+    "interes_bajo": -3,
+    "giro": 1,
+    "cierre": 2,
+    "provisional": -1,
+    "e2": 1,
+    "densidad": -2,
+    "apertura": 3
+   },
+   "posicion": 1,
+   "alternativas": [
+    {
+     "preguntas": [
+      "Q-RACHA",
+      "Q-METODO",
+      "Q-CORREGIDO",
+      "Q-PARTIDO"
+     ],
+     "puntaje": 15.69,
+     "desglose": {
+      "conexion": 6,
+      "votos": 0,
+      "interes_bajo": 0,
+      "e2": 2.69,
+      "giros": 4,
+      "cierre": 2,
+      "provisional": -2,
+      "apertura": 3,
+      "densidad": 0
+     }
+    },
+    {
+     "preguntas": [
+      "Q-RACHA",
+      "Q-METODO",
+      "Q-CORREGIDO"
+     ],
+     "puntaje": 12.17,
+     "desglose": {
+      "conexion": 6,
+      "votos": 0,
+      "interes_bajo": 0,
+      "e2": 2.17,
+      "giros": 2,
+      "cierre": 2,
+      "provisional": -1,
+      "apertura": 3,
+      "densidad": -2
+     }
+    },
+    {
+     "preguntas": [
+      "Q-METODO",
+      "Q-CORREGIDO",
+      "Q-PARTIDO",
+      "Q-CONCURSO"
+     ],
+     "puntaje": 9.39,
+     "desglose": {
+      "conexion": 6,
+      "votos": 0,
+      "interes_bajo": 0,
+      "e2": 2.39,
+      "giros": 2,
+      "cierre": 2,
+      "provisional": -3,
+      "apertura": 0,
+      "densidad": 0
+     }
+    }
+   ]
+  },
+  "avisos": []
+ }
+}

@@ -300,6 +300,7 @@
  "apertura": {
   "nodo": "CTX-1985",
   "mismo_problema": "Tres psicólogos deciden si una creencia es ilusión mirando una diferencia de 4 puntos; el video entero trata de cómo se lee esa diferencia.",
-  "segundos": 50
+  "segundos": 50,
+  "pregunta": "Q-RACHA"
  }
 }

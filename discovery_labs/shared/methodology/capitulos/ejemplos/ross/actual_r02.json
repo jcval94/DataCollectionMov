@@ -29,7 +29,7 @@
    {"n": 5, "funcion": "06:45–09:30 · anticipar la temporada 31", "pregunta": {"id": "Q-T31"}, "resultado": {"id": "R-T31"}, "segundos": 165, "visuales": ["Recuentos frente a dos referencias"]},
    {"n": 6, "funcion": "09:30–11:15 · trece lugares", "pregunta": {"texto": "¿Qué trece lugares tendría una temporada imaginada?"}, "resultado": null, "segundos": 105, "visuales": ["Tres decisiones", "El conjunto"]}
   ],
-  "cierre": {"texto": "11:15–12:00 · Regresamos al fuego. Si pudieras entrar en ese cuadro, ¿a quién sentarías a tu lado?", "responde": null, "segundos": 45},
+  "cierre": {"vuelve_a": "CTX-FOGATA", "texto": "11:15–12:00 · Regresamos al fuego. Si pudieras entrar en ese cuadro, ¿a quién sentarías a tu lado?", "responde": null, "segundos": 45},
   "laterales": []
  }
 }

@@ -1,0 +1,137 @@
+{
+ "nota": "Registro por intento según SKILL_STANDARD.md. Revisor independiente pendiente. Las salidas se regeneran con test.cjs y deben coincidir con estos hashes.",
+ "intentos": [
+  {
+   "run_id": "cap-ross-01",
+   "skill_id": "capitulos",
+   "skill_version": "0.1.0",
+   "episode_id": "bob-ross",
+   "entrada": {
+    "ruta": "ejemplos/ross/entrada.json",
+    "sha256": "16807f175cf62a4339e65141b0c20a3360b6dc35cd75a7c4a66f9d325abd03d9"
+   },
+   "opciones": {
+    "alternativa": 0
+   },
+   "salidas": {
+    "arquitectura.json": "237c6a109091044bd26e40795ba74d009c33e9bf518b7bbcf9f19c6108c347f6",
+    "medicion.json": "d428970c715a06416e8410446035b7da97fcec809890bec3653a8b0cb03979be",
+    "ARQUITECTURA.md": "0da32dcbd427bf18118c498fe70686ebf3bdc80cf7297478add04706fbbe8c32",
+    "escaleta.md": "2a5bcb55d93c4378eb4a001f0d395fa6185e7f96be74c78fe3e3990863fe21d0"
+   },
+   "runtime": "node v22.24.0, sin dependencias, sin red",
+   "modelo": null,
+   "costo_usd": 0,
+   "nota_costo": "sin llamadas a servicios; cómputo local de menos de un segundo",
+   "linea_base": {
+    "ruta": "ejemplos/ross/actual_r02.json",
+    "sha256": "df49e773498a4118135c13689570d68e26129d5ed7e5905b38dc8820e399440e"
+   },
+   "resultado": {
+    "no_criticos": "17/21",
+    "porcentaje": 81,
+    "criticos_ok": true,
+    "por_grupo": {
+     "conexión": "6/7",
+     "claridad": "4/4",
+     "ritmo": "6/6",
+     "tiempo visual": "1/4",
+     "aprobaciones": "5/5"
+    },
+    "veredicto": "revisar: menos del 85 % de los criterios"
+   },
+   "revisor": null,
+   "estado": "draft",
+   "fecha": "2026-12-23",
+   "errores": []
+  },
+  {
+   "run_id": "cap-ross-02",
+   "skill_id": "capitulos",
+   "skill_version": "0.1.0",
+   "episode_id": "bob-ross",
+   "entrada": {
+    "ruta": "ejemplos/ross/entrada.json",
+    "sha256": "16807f175cf62a4339e65141b0c20a3360b6dc35cd75a7c4a66f9d325abd03d9"
+   },
+   "opciones": {
+    "alternativa": 1
+   },
+   "salidas": {
+    "arquitectura.json": "1cdb86715a0dfd81639ce964ca9661c99d62d04c945f07b694d88a9b4f0b0b98",
+    "medicion.json": "bb040feb67db5c84bc820e5dfc997f582fb4a0a67ed56a4ddd303475ec87addc",
+    "ARQUITECTURA.md": "a70bf0d1bcda0b4f0e5b23bcd3be94f6c97d03a107248f5fab88cb95cd6b6d4b",
+    "escaleta.md": "7f9ebd38518593ff94d7667b9dbc935b8380e293ea67887a2a3008db52107886"
+   },
+   "runtime": "node v22.24.0, sin dependencias, sin red",
+   "modelo": null,
+   "costo_usd": 0,
+   "nota_costo": "sin llamadas a servicios; cómputo local de menos de un segundo",
+   "linea_base": {
+    "ruta": "ejemplos/ross/actual_r02.json",
+    "sha256": "df49e773498a4118135c13689570d68e26129d5ed7e5905b38dc8820e399440e"
+   },
+   "resultado": {
+    "no_criticos": "19/21",
+    "porcentaje": 90,
+    "criticos_ok": true,
+    "por_grupo": {
+     "conexión": "7/7",
+     "claridad": "4/4",
+     "ritmo": "6/6",
+     "tiempo visual": "2/4",
+     "aprobaciones": "5/5"
+    },
+    "veredicto": "válida como borrador privado; no abre la Fase 2"
+   },
+   "revisor": null,
+   "estado": "draft",
+   "fecha": "2026-12-23",
+   "errores": []
+  },
+  {
+   "run_id": "cap-mano-01",
+   "skill_id": "capitulos",
+   "skill_version": "0.1.0",
+   "episode_id": "mano-caliente",
+   "entrada": {
+    "ruta": "ejemplos/mano-caliente/entrada.json",
+    "sha256": "c9d272822c0d0341f7f3f4b9bec92b84c8bba574d6767234a5d40ad937dd45c6"
+   },
+   "opciones": {
+    "alternativa": 0
+   },
+   "salidas": {
+    "arquitectura.json": "5cab0d33c3106d57956a14a09cdfc6292c0545c6bcf5083b95410560b2799252",
+    "medicion.json": "00bad78392a3cdcb018928794bda26cdc8f36c1b79aa9d55b6fdffb228f67a6a",
+    "ARQUITECTURA.md": "5b0c31b827a7d0478f344b70b916555fabaf3bf366fab414b9c5fcba4bc3009c",
+    "escaleta.md": "a0b394ce79bbf53420ddc00dfc863f0d8c34008fe47e59c2b19ae6cfdd278c8d"
+   },
+   "runtime": "node v22.24.0, sin dependencias, sin red",
+   "modelo": null,
+   "costo_usd": 0,
+   "nota_costo": "sin llamadas a servicios; cómputo local de menos de un segundo",
+   "linea_base": {
+    "ruta": "ejemplos/mano-caliente/actual_siete_actos.json",
+    "sha256": "7ed9028af8e8f65e1fdbac9313dcaf2facd4227cf117df1ead296b6cf5b94fd9"
+   },
+   "resultado": {
+    "no_criticos": "17/20",
+    "porcentaje": 85,
+    "criticos_ok": true,
+    "por_grupo": {
+     "conexión": "6/6",
+     "claridad": "4/4",
+     "ritmo": "6/6",
+     "tiempo visual": "1/4",
+     "aprobaciones": "5/5"
+    },
+    "veredicto": "válida como borrador privado; no abre la Fase 2"
+   },
+   "revisor": null,
+   "estado": "draft",
+   "fecha": "2026-12-23",
+   "errores": []
+  }
+ ]
+}

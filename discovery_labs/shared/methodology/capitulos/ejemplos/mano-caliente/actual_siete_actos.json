@@ -22,7 +22,7 @@
    {"n": 5, "funcion": "acto 6 · giro crítico", "pregunta": {"id": "Q-CORREGIDO"}, "resultado": {"id": "R-REANALISIS"}, "segundos": 100, "visuales": ["Escala −8 y +4"]},
    {"n": 6, "funcion": "acto 6 · giro crítico (cont.)", "pregunta": {"id": "Q-CONCURSO"}, "resultado": {"id": "R-TRIPLES"}, "segundos": 45, "visuales": []}
   ],
-  "cierre": {"texto": "Acto 7 · Conclusión humana: volver a los aficionados de 1985. Tenían algo de razón; el método los contradijo por un sesgo. Límite: no sabemos cuánto vale una racha en partido.", "responde": "R-REANALISIS", "segundos": 25},
+  "cierre": {"vuelve_a": "CTX-1985", "texto": "Acto 7 · Conclusión humana: volver a los aficionados de 1985. Tenían algo de razón; el método los contradijo por un sesgo. Límite: no sabemos cuánto vale una racha en partido.", "responde": "R-REANALISIS", "segundos": 25},
   "laterales": []
  }
 }
