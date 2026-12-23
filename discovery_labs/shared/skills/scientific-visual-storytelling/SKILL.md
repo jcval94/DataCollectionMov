@@ -83,3 +83,7 @@ description: "Diseñar, crear y auditar gráficas científicas durante las inves
 ## 7. Cierre de cada revisión
 
 Entregar contexto breve, qué se aprendió y qué cambió, figura principal con comparación, sensibilidad o contraejemplo, interpretación/limitación y acción recomendada. Si no hay sorpresa respaldada, decirlo. Registrar hasta tres preguntas humanas solo si cambian la investigación. Marcar resultado como ejecutado, inconcluso, refutado, planificado o bloqueado según evidencia y conservar las decisiones humanas reales.
+
+## Mostrar el mecanismo y el resultado
+
+Antes de elegir la figura, consulta por ID la [guía de visuales por algoritmo](../../methodology/forge/VISUALES.md). Para cada método central incorpora una vista que permita seguir una observación real desde sus entradas hasta el resultado, enlazada con una vista de validación. Si faltan estados intermedios, documenta el bloqueo. No simules el funcionamiento de un modelo ejecutado. Registra la escala y verifica el último fotograma contra la salida calculada. Tras la revisión aplica [reflexiones finales](../reflexiones-finales/SKILL.md) cuando haya un cierre narrativo.
