@@ -43,12 +43,12 @@ jobs:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
         run: python discovery_labs/scripts/run_batch1.py
+      - run: python discovery_labs/tests/batch1_browser.py
       - name: Lote 1B · NASA Exoplanetas
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
         run: python discovery_labs/scripts/run_fieldlab.py --case nasa-exoplanetas
-      - run: python discovery_labs/tests/batch1_browser.py
       - run: python discovery_labs/tests/fieldlab_browser.py --case nasa-exoplanetas
       - name: Evidencia de navegador
         if: always()
