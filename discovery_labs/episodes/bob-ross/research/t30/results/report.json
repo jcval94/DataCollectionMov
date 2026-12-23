@@ -1,0 +1,3173 @@
+{
+  "status": "EXECUTED_ISOLATED_NOT_REVIEWED",
+  "protocol_sha256": "bc128054dcd244c2ca7309c5d6844339cf7ae25f4049116d04550af7bcb40a39",
+  "primary": "clean_reduced",
+  "seed": 20261222,
+  "numpy": "2.3.5",
+  "variants": {
+    "clean_reduced": {
+      "n": 378,
+      "variables": [
+        "TREE_ANY",
+        "MOUNTAIN_ANY",
+        "SNOW_WINTER_ANY",
+        "BUILT_ANY",
+        "CLOUD_ANY",
+        "AURORA_BOREALIS",
+        "BEACH",
+        "BOAT",
+        "BUSHES",
+        "CACTUS",
+        "CLIFF",
+        "FIRE",
+        "FLOWERS",
+        "FOG",
+        "GRASS",
+        "HILLS",
+        "LAKE",
+        "MOON",
+        "NIGHT",
+        "OCEAN",
+        "PATH",
+        "RIVER",
+        "ROCKS",
+        "SUN",
+        "WATERFALL",
+        "WAVES"
+      ],
+      "metrics": {
+        "independent_null": {
+          "n_pairs": 1890,
+          "n_real": 378,
+          "scores": {
+            "independent": 0.6724867724867725,
+            "tree": 0.8243386243386244,
+            "jaccard5": 0.8513227513227514,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.15185185185185185,
+              "ci95": [
+                0.1326107096992704,
+                0.17165354330708663
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": -0.026984126984126982,
+              "ci95": [
+                -0.04586496633509738,
+                -0.005340909090909093
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.3243386243386243,
+              "ci95": [
+                0.29893587054856485,
+                0.35013393353147043
+              ],
+              "passes": true
+            }
+          }
+        },
+        "single_swap": {
+          "n_pairs": 1890,
+          "n_real": 378,
+          "scores": {
+            "independent": 0.6248677248677248,
+            "tree": 0.7846560846560846,
+            "jaccard5": 0.8277777777777777,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.15978835978835979,
+              "ci95": [
+                0.1362845883929435,
+                0.183739837398374
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": -0.043121693121693117,
+              "ci95": [
+                -0.0704399118678874,
+                -0.016309449140987184
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.28465608465608466,
+              "ci95": [
+                0.2623332391181459,
+                0.30739847872691295
+              ],
+              "passes": true
+            }
+          }
+        }
+      },
+      "tops": {
+        "independent": {
+          "count_spearman": 0.6145659199101668,
+          "top10": [
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 26.08337466965095,
+              "percentile": 1.0,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S23E12",
+              "title": "CRIMSON TIDE",
+              "count": 7,
+              "score": 22.040714739754687,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 20.451885096733548,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E02",
+              "title": "SURF'S UP",
+              "count": 6,
+              "score": 19.8375817257323,
+              "percentile": 0.9907161803713528,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S20E06",
+              "title": "CLIFFSIDE",
+              "count": 6,
+              "score": 19.8375817257323,
+              "percentile": 0.9907161803713528,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S12E05",
+              "title": "BLACK SEASCAPE",
+              "count": 6,
+              "score": 19.492957270049537,
+              "percentile": 0.986737400530504,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "NIGHT",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S21E08",
+              "title": "BY THE SEA",
+              "count": 8,
+              "score": 19.374337235053044,
+              "percentile": 0.9840848806366048,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S26E11",
+              "title": "STORM'S A COMIN'",
+              "count": 6,
+              "score": 19.15920983075451,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "HILLS",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S11E10",
+              "title": "SUNSET OVER THE WAVES",
+              "count": 6,
+              "score": 18.143467019908694,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S17E04",
+              "title": "STORMY SEAS",
+              "count": 6,
+              "score": 18.143467019908694,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            }
+          ]
+        },
+        "tree": {
+          "count_spearman": 0.4875467697648575,
+          "top10": [
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 22.496451686462915,
+              "percentile": 1.0,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 17.441821344123234,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E12",
+              "title": "MOUNTAIN-BY-THE-SEA",
+              "count": 7,
+              "score": 15.829005519906998,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "TREE_ANY",
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "BUSHES",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S16E12",
+              "title": "MIGHTY MOUNTAIN LAKE",
+              "count": 5,
+              "score": 15.2668990177894,
+              "percentile": 0.9920424403183024,
+              "motifs": [
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "FLOWERS",
+                "GRASS",
+                "LAKE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 14.708652483461641,
+              "percentile": 0.9893899204244032,
+              "motifs": [
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S07E12",
+              "title": "DOCK SCENE",
+              "count": 5,
+              "score": 14.440729782524734,
+              "percentile": 0.986737400530504,
+              "motifs": [
+                "TREE_ANY",
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BOAT",
+                "LAKE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E02",
+              "title": "BLUE MOON",
+              "count": 6,
+              "score": 14.032414618497254,
+              "percentile": 0.9840848806366048,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "MOON",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S25E06",
+              "title": "ORIENTAL FALLS",
+              "count": 5,
+              "score": 13.66791738648451,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "FOG",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S18E12",
+              "title": "SOUTHWEST SERENITY",
+              "count": 4,
+              "score": 13.588407128737504,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S21E11",
+              "title": "DESERT GLOW",
+              "count": 4,
+              "score": 13.588407128737504,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH"
+              ],
+              "tied_at_score": 3
+            }
+          ]
+        },
+        "jaccard5": {
+          "count_spearman": 0.10795509162180093,
+          "top10": [
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 0.5,
+              "percentile": 1.0,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S01E09",
+              "title": "SEASCAPE",
+              "count": 4,
+              "score": 0.48,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 0.4742857142857142,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S25E06",
+              "title": "ORIENTAL FALLS",
+              "count": 5,
+              "score": 0.4523809523809524,
+              "percentile": 0.9920424403183024,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "FOG",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S28E04",
+              "title": "GOLDEN RAYS OF SUNLIGHT",
+              "count": 3,
+              "score": 0.44666666666666666,
+              "percentile": 0.9893899204244032,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "SUN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 0.41666666666666663,
+              "percentile": 0.986737400530504,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S17E11",
+              "title": "MORNING WALK",
+              "count": 3,
+              "score": 0.4133333333333334,
+              "percentile": 0.9840848806366048,
+              "motifs": [
+                "TREE_ANY",
+                "FOG",
+                "PATH"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S11E03",
+              "title": "DAISY DELIGHT",
+              "count": 3,
+              "score": 0.4,
+              "percentile": 0.980106100795756,
+              "motifs": [
+                "TREE_ANY",
+                "BUILT_ANY",
+                "FLOWERS"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S14E12",
+              "title": "MISTY FOREST OVAL",
+              "count": 4,
+              "score": 0.4,
+              "percentile": 0.980106100795756,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "FOG",
+                "GRASS"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S06E10",
+              "title": "COUNTRY LIFE",
+              "count": 3,
+              "score": 0.39,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "GRASS"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "count": {
+          "count_spearman": 0.3772030428407487,
+          "top10": [
+            {
+              "episode": "S21E08",
+              "title": "BY THE SEA",
+              "count": 8,
+              "score": 5.051137237405586,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 5.051137237405586,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S27E04",
+              "title": "WILDERNESS FALLS",
+              "count": 8,
+              "score": 5.051137237405586,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "TREE_ANY",
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "BUSHES",
+                "GRASS",
+                "RIVER",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S01E11",
+              "title": "WINTER GLOW",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "LAKE"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S18E11",
+              "title": "ENCHANTED FOREST",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "PATH"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S19E10",
+              "title": "AFTER THE RAIN",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "PATH"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S21E09",
+              "title": "INDIAN SUMMER",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S24E02",
+              "title": "WAYSIDE POND",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "LAKE"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S25E08",
+              "title": "CYPRESS SWAMP",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "LAKE"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S30E05",
+              "title": "COPPER WINTER",
+              "count": 2,
+              "score": 3.952524948737476,
+              "percentile": 0.9827586206896551,
+              "motifs": [
+                "TREE_ANY",
+                "LAKE"
+              ],
+              "tied_at_score": 8
+            }
+          ]
+        }
+      },
+      "stability": {
+        "tree": {
+          "median_overlap_with_full": 6.0,
+          "min_overlap": 2,
+          "loo_full_overlap": 8,
+          "loo_winner_top10_fraction": 0.86,
+          "loo_top10_frequencies": {
+            "S03E08": 0.86,
+            "S24E10": 0.64,
+            "S09E12": 0.46,
+            "S16E12": 0.75,
+            "S08E10": 0.65,
+            "S07E12": 0.45,
+            "S03E02": 0.54,
+            "S25E06": 0.83,
+            "S18E12": 0.53,
+            "S21E11": 0.52
+          },
+          "passes": true
+        },
+        "independent": {
+          "median_overlap_with_full": 10.0,
+          "min_overlap": 8,
+          "loo_full_overlap": 10,
+          "loo_winner_top10_fraction": 1.0,
+          "loo_top10_frequencies": {
+            "S24E10": 1.0,
+            "S23E12": 1.0,
+            "S03E08": 1.0,
+            "S09E02": 1.0,
+            "S20E06": 1.0,
+            "S12E05": 1.0,
+            "S21E08": 1.0,
+            "S26E11": 1.0,
+            "S11E10": 0.86,
+            "S17E04": 0.64
+          },
+          "passes": true
+        }
+      },
+      "top10_overlap": {
+        "independent/tree": 2,
+        "independent/jaccard5": 2,
+        "independent/count": 2,
+        "tree/jaccard5": 4,
+        "tree/count": 1,
+        "jaccard5/count": 1
+      },
+      "tree_passes": false
+    },
+    "host_reduced": {
+      "n": 381,
+      "variables": [
+        "TREE_ANY",
+        "MOUNTAIN_ANY",
+        "SNOW_WINTER_ANY",
+        "BUILT_ANY",
+        "CLOUD_ANY",
+        "AURORA_BOREALIS",
+        "BEACH",
+        "BOAT",
+        "BUSHES",
+        "CACTUS",
+        "CLIFF",
+        "FIRE",
+        "FLOWERS",
+        "FOG",
+        "GRASS",
+        "HILLS",
+        "LAKE",
+        "MOON",
+        "NIGHT",
+        "OCEAN",
+        "PATH",
+        "RIVER",
+        "ROCKS",
+        "SUN",
+        "WATERFALL",
+        "WAVES"
+      ],
+      "metrics": {
+        "independent_null": {
+          "n_pairs": 1905,
+          "n_real": 381,
+          "scores": {
+            "independent": 0.6606299212598425,
+            "tree": 0.8070866141732282,
+            "jaccard5": 0.851968503937008,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.1464566929133858,
+              "ci95": [
+                0.12307291666666668,
+                0.1674540682414698
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": -0.04488188976377952,
+              "ci95": [
+                -0.06513914750225805,
+                -0.024866031746031744
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.30708661417322836,
+              "ci95": [
+                0.2822454308093995,
+                0.3323779252809027
+              ],
+              "passes": true
+            }
+          }
+        },
+        "single_swap": {
+          "n_pairs": 1890,
+          "n_real": 378,
+          "scores": {
+            "independent": 0.6513227513227514,
+            "tree": 0.78994708994709,
+            "jaccard5": 0.8211640211640212,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.13862433862433865,
+              "ci95": [
+                0.11612687597032949,
+                0.1622054573630424
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": -0.031216931216931212,
+              "ci95": [
+                -0.047470159574468075,
+                -0.012496710526315784
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.28994708994708995,
+              "ci95": [
+                0.27165344183781154,
+                0.3103372596395852
+              ],
+              "passes": true
+            }
+          }
+        }
+      },
+      "tops": {
+        "independent": {
+          "count_spearman": 0.6201125503878483,
+          "top10": [
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 26.01195214939393,
+              "percentile": 1.0,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S23E12",
+              "title": "CRIMSON TIDE",
+              "count": 7,
+              "score": 21.95871611390807,
+              "percentile": 0.9973684210526316,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 20.36157581549144,
+              "percentile": 0.9947368421052631,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E02",
+              "title": "SURF'S UP",
+              "count": 6,
+              "score": 19.746785389182154,
+              "percentile": 0.9907894736842106,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S20E06",
+              "title": "CLIFFSIDE",
+              "count": 6,
+              "score": 19.746785389182154,
+              "percentile": 0.9907894736842106,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S21E08",
+              "title": "BY THE SEA",
+              "count": 8,
+              "score": 19.407851496328274,
+              "percentile": 0.9868421052631579,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S12E05",
+              "title": "BLACK SEASCAPE",
+              "count": 6,
+              "score": 19.40222685512958,
+              "percentile": 0.9842105263157894,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "NIGHT",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S26E11",
+              "title": "STORM'S A COMIN'",
+              "count": 6,
+              "score": 19.06856900166811,
+              "percentile": 0.9815789473684211,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "HILLS",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S11E10",
+              "title": "SUNSET OVER THE WAVES",
+              "count": 6,
+              "score": 18.05338209663072,
+              "percentile": 0.9763157894736842,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S17E04",
+              "title": "STORMY SEAS",
+              "count": 6,
+              "score": 18.05338209663072,
+              "percentile": 0.9763157894736842,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            }
+          ]
+        },
+        "tree": {
+          "count_spearman": 0.4840375220774583,
+          "top10": [
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 22.0686344469806,
+              "percentile": 1.0,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 17.37204793291658,
+              "percentile": 0.9973684210526316,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E12",
+              "title": "MOUNTAIN-BY-THE-SEA",
+              "count": 7,
+              "score": 15.825793034717867,
+              "percentile": 0.9947368421052631,
+              "motifs": [
+                "TREE_ANY",
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "BUSHES",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S07E12",
+              "title": "DOCK SCENE",
+              "count": 5,
+              "score": 14.448680062943419,
+              "percentile": 0.9921052631578947,
+              "motifs": [
+                "TREE_ANY",
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BOAT",
+                "LAKE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S16E12",
+              "title": "MIGHTY MOUNTAIN LAKE",
+              "count": 5,
+              "score": 14.353585255325184,
+              "percentile": 0.9894736842105263,
+              "motifs": [
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "FLOWERS",
+                "GRASS",
+                "LAKE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E02",
+              "title": "BLUE MOON",
+              "count": 6,
+              "score": 14.339200872423588,
+              "percentile": 0.9868421052631579,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "MOON",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 13.935642175138488,
+              "percentile": 0.9842105263157894,
+              "motifs": [
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S25E06",
+              "title": "ORIENTAL FALLS",
+              "count": 5,
+              "score": 13.642808494174277,
+              "percentile": 0.9815789473684211,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "FOG",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S01E09",
+              "title": "SEASCAPE",
+              "count": 4,
+              "score": 13.142270037930473,
+              "percentile": 0.9789473684210527,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S22E08",
+              "title": "DEEP WILDERNESS HOME",
+              "count": 6,
+              "score": 13.03241829505158,
+              "percentile": 0.9763157894736842,
+              "motifs": [
+                "TREE_ANY",
+                "BUILT_ANY",
+                "CLIFF",
+                "GRASS",
+                "RIVER",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "jaccard5": {
+          "count_spearman": 0.08103707483809929,
+          "top10": [
+            {
+              "episode": "S09E10",
+              "title": "COUNTRY CHARM",
+              "count": 0,
+              "score": 0.6,
+              "percentile": 0.9973684210526316,
+              "motifs": [],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S15E04",
+              "title": "PEACEFUL REFLECTIONS",
+              "count": 0,
+              "score": 0.6,
+              "percentile": 0.9973684210526316,
+              "motifs": [],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S26E10",
+              "title": "PURPLE MOUNTAIN RANGE",
+              "count": 0,
+              "score": 0.6,
+              "percentile": 0.9973684210526316,
+              "motifs": [],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 0.5,
+              "percentile": 0.9921052631578947,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S01E09",
+              "title": "SEASCAPE",
+              "count": 4,
+              "score": 0.48,
+              "percentile": 0.9894736842105263,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 0.4742857142857142,
+              "percentile": 0.9868421052631579,
+              "motifs": [
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S25E06",
+              "title": "ORIENTAL FALLS",
+              "count": 5,
+              "score": 0.4523809523809524,
+              "percentile": 0.9842105263157894,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "FOG",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S28E04",
+              "title": "GOLDEN RAYS OF SUNLIGHT",
+              "count": 3,
+              "score": 0.44666666666666666,
+              "percentile": 0.9815789473684211,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "SUN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 0.41666666666666663,
+              "percentile": 0.9789473684210527,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S17E11",
+              "title": "MORNING WALK",
+              "count": 3,
+              "score": 0.4133333333333334,
+              "percentile": 0.9763157894736842,
+              "motifs": [
+                "TREE_ANY",
+                "FOG",
+                "PATH"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "count": {
+          "count_spearman": 0.34298226798206716,
+          "top10": [
+            {
+              "episode": "S09E10",
+              "title": "COUNTRY CHARM",
+              "count": 0,
+              "score": 5.058790335983303,
+              "percentile": 0.993421052631579,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S15E04",
+              "title": "PEACEFUL REFLECTIONS",
+              "count": 0,
+              "score": 5.058790335983303,
+              "percentile": 0.993421052631579,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S21E08",
+              "title": "BY THE SEA",
+              "count": 8,
+              "score": 5.058790335983303,
+              "percentile": 0.993421052631579,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 5.058790335983303,
+              "percentile": 0.993421052631579,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S26E10",
+              "title": "PURPLE MOUNTAIN RANGE",
+              "count": 0,
+              "score": 5.058790335983303,
+              "percentile": 0.993421052631579,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S27E04",
+              "title": "WILDERNESS FALLS",
+              "count": 8,
+              "score": 5.058790335983303,
+              "percentile": 0.993421052631579,
+              "motifs": [
+                "TREE_ANY",
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "BUSHES",
+                "GRASS",
+                "RIVER",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S01E11",
+              "title": "WINTER GLOW",
+              "count": 2,
+              "score": 3.960178047315193,
+              "percentile": 0.975,
+              "motifs": [
+                "TREE_ANY",
+                "LAKE"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S18E11",
+              "title": "ENCHANTED FOREST",
+              "count": 2,
+              "score": 3.960178047315193,
+              "percentile": 0.975,
+              "motifs": [
+                "TREE_ANY",
+                "PATH"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S19E10",
+              "title": "AFTER THE RAIN",
+              "count": 2,
+              "score": 3.960178047315193,
+              "percentile": 0.975,
+              "motifs": [
+                "TREE_ANY",
+                "PATH"
+              ],
+              "tied_at_score": 8
+            },
+            {
+              "episode": "S21E09",
+              "title": "INDIAN SUMMER",
+              "count": 2,
+              "score": 3.960178047315193,
+              "percentile": 0.975,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES"
+              ],
+              "tied_at_score": 8
+            }
+          ]
+        }
+      },
+      "stability": {},
+      "top10_overlap": {
+        "independent/tree": 2,
+        "independent/jaccard5": 2,
+        "independent/count": 2,
+        "tree/jaccard5": 5,
+        "tree/count": 1,
+        "jaccard5/count": 4
+      },
+      "tree_passes": false
+    },
+    "all_reduced": {
+      "n": 403,
+      "variables": [
+        "TREE_ANY",
+        "MOUNTAIN_ANY",
+        "SNOW_WINTER_ANY",
+        "BUILT_ANY",
+        "CLOUD_ANY",
+        "AURORA_BOREALIS",
+        "BEACH",
+        "BOAT",
+        "BUSHES",
+        "CACTUS",
+        "CLIFF",
+        "FIRE",
+        "FLOWERS",
+        "FOG",
+        "GRASS",
+        "HILLS",
+        "LAKE",
+        "MOON",
+        "NIGHT",
+        "OCEAN",
+        "PATH",
+        "RIVER",
+        "ROCKS",
+        "SUN",
+        "WATERFALL",
+        "WAVES"
+      ],
+      "metrics": {
+        "independent_null": {
+          "n_pairs": 2015,
+          "n_real": 403,
+          "scores": {
+            "independent": 0.6632754342431763,
+            "tree": 0.8064516129032258,
+            "jaccard5": 0.8218362282878412,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.14317617866004964,
+              "ci95": [
+                0.11935483870967742,
+                0.1662531017369727
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": -0.015384615384615387,
+              "ci95": [
+                -0.03225806451612903,
+                0.0024875930521091735
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.3064516129032258,
+              "ci95": [
+                0.28386476426799007,
+                0.32903225806451614
+              ],
+              "passes": true
+            }
+          }
+        },
+        "single_swap": {
+          "n_pairs": 1985,
+          "n_real": 397,
+          "scores": {
+            "independent": 0.6523929471032746,
+            "tree": 0.7808564231738035,
+            "jaccard5": 0.8241813602015113,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.12846347607052894,
+              "ci95": [
+                0.10226070528967254,
+                0.1539157773073613
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": -0.04332493702770781,
+              "ci95": [
+                -0.06184014425376419,
+                -0.022302276472036513
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.28085642317380355,
+              "ci95": [
+                0.2577581204237421,
+                0.30398059701492536
+              ],
+              "passes": true
+            }
+          }
+        }
+      },
+      "tops": {
+        "independent": {
+          "count_spearman": 0.5911287533827537,
+          "top10": [
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 25.833979479751058,
+              "percentile": 1.0,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S23E12",
+              "title": "CRIMSON TIDE",
+              "count": 7,
+              "score": 21.95747260978424,
+              "percentile": 0.9975124378109452,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 20.345562562129246,
+              "percentile": 0.9950248756218906,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E02",
+              "title": "SURF'S UP",
+              "count": 6,
+              "score": 19.740748807396592,
+              "percentile": 0.9912935323383084,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S20E06",
+              "title": "CLIFFSIDE",
+              "count": 6,
+              "score": 19.740748807396592,
+              "percentile": 0.9912935323383084,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 2
+            },
+            {
+              "episode": "S21E08",
+              "title": "BY THE SEA",
+              "count": 8,
+              "score": 19.559577336985875,
+              "percentile": 0.9875621890547264,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S12E05",
+              "title": "BLACK SEASCAPE",
+              "count": 6,
+              "score": 19.396642945920306,
+              "percentile": 0.9850746268656716,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "NIGHT",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S26E11",
+              "title": "STORM'S A COMIN'",
+              "count": 6,
+              "score": 18.86777559566916,
+              "percentile": 0.9825870646766169,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "HILLS",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S11E10",
+              "title": "SUNSET OVER THE WAVES",
+              "count": 6,
+              "score": 17.99475649004058,
+              "percentile": 0.9776119402985075,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S17E04",
+              "title": "STORMY SEAS",
+              "count": 6,
+              "score": 17.99475649004058,
+              "percentile": 0.9776119402985075,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            }
+          ]
+        },
+        "tree": {
+          "count_spearman": 0.45016011979254517,
+          "top10": [
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 18.990500206895213,
+              "percentile": 1.0,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 17.879348490970912,
+              "percentile": 0.9975124378109452,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S01E09",
+              "title": "SEASCAPE",
+              "count": 4,
+              "score": 17.334123653881786,
+              "percentile": 0.9950248756218906,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E12",
+              "title": "MOUNTAIN-BY-THE-SEA",
+              "count": 7,
+              "score": 16.00129842895669,
+              "percentile": 0.9925373134328358,
+              "motifs": [
+                "TREE_ANY",
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "BUSHES",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S07E12",
+              "title": "DOCK SCENE",
+              "count": 5,
+              "score": 14.47145115650608,
+              "percentile": 0.9900497512437811,
+              "motifs": [
+                "TREE_ANY",
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BOAT",
+                "LAKE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E02",
+              "title": "BLUE MOON",
+              "count": 6,
+              "score": 14.162308914398794,
+              "percentile": 0.9875621890547264,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "MOON",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 13.870111928972381,
+              "percentile": 0.9850746268656716,
+              "motifs": [
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S13E12",
+              "title": "OVAL ESSENCE",
+              "count": 6,
+              "score": 13.73587291682079,
+              "percentile": 0.9825870646766169,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "NIGHT",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S25E06",
+              "title": "ORIENTAL FALLS",
+              "count": 5,
+              "score": 13.58787515776787,
+              "percentile": 0.9800995024875622,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "FOG",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S22E08",
+              "title": "DEEP WILDERNESS HOME",
+              "count": 6,
+              "score": 13.266769869071501,
+              "percentile": 0.9776119402985075,
+              "motifs": [
+                "TREE_ANY",
+                "BUILT_ANY",
+                "CLIFF",
+                "GRASS",
+                "RIVER",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "jaccard5": {
+          "count_spearman": 0.1274680348736578,
+          "top10": [
+            {
+              "episode": "S29E10",
+              "title": "POT 'O POSIES",
+              "count": 1,
+              "score": 0.7333333333333334,
+              "percentile": 1.0,
+              "motifs": [
+                "FLOWERS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S05E09",
+              "title": "ANATOMY OF A WAVE",
+              "count": 2,
+              "score": 0.52,
+              "percentile": 0.9975124378109452,
+              "motifs": [
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S05E06",
+              "title": "OCEAN SUNRISE",
+              "count": 4,
+              "score": 0.5142857142857142,
+              "percentile": 0.9950248756218906,
+              "motifs": [
+                "CLOUD_ANY",
+                "GRASS",
+                "OCEAN",
+                "SUN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 6,
+              "score": 0.5,
+              "percentile": 0.9925373134328358,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "CLIFF",
+                "NIGHT",
+                "OCEAN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S01E09",
+              "title": "SEASCAPE",
+              "count": 4,
+              "score": 0.48,
+              "percentile": 0.9900497512437811,
+              "motifs": [
+                "BUILT_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "OCEAN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 0.4742857142857142,
+              "percentile": 0.9875621890547264,
+              "motifs": [
+                "CLOUD_ANY",
+                "CACTUS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S25E06",
+              "title": "ORIENTAL FALLS",
+              "count": 5,
+              "score": 0.4523809523809524,
+              "percentile": 0.9850746268656716,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "FOG",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S28E04",
+              "title": "GOLDEN RAYS OF SUNLIGHT",
+              "count": 3,
+              "score": 0.42666666666666664,
+              "percentile": 0.9825870646766169,
+              "motifs": [
+                "TREE_ANY",
+                "BUSHES",
+                "SUN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 0.41666666666666663,
+              "percentile": 0.9800995024875622,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S17E11",
+              "title": "MORNING WALK",
+              "count": 3,
+              "score": 0.4133333333333334,
+              "percentile": 0.9776119402985075,
+              "motifs": [
+                "TREE_ANY",
+                "FOG",
+                "PATH"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "count": {
+          "count_spearman": 0.2912339768157643,
+          "top10": [
+            {
+              "episode": "S29E10",
+              "title": "POT 'O POSIES",
+              "count": 1,
+              "score": 6.7226297948554485,
+              "percentile": 1.0,
+              "motifs": [
+                "FLOWERS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S21E08",
+              "title": "BY THE SEA",
+              "count": 8,
+              "score": 5.113191882421348,
+              "percentile": 0.9950248756218906,
+              "motifs": [
+                "TREE_ANY",
+                "CLOUD_ANY",
+                "BEACH",
+                "CLIFF",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 8,
+              "score": 5.113191882421348,
+              "percentile": 0.9950248756218906,
+              "motifs": [
+                "CLOUD_ANY",
+                "BEACH",
+                "BOAT",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S27E04",
+              "title": "WILDERNESS FALLS",
+              "count": 8,
+              "score": 5.113191882421348,
+              "percentile": 0.9950248756218906,
+              "motifs": [
+                "TREE_ANY",
+                "MOUNTAIN_ANY",
+                "CLOUD_ANY",
+                "BUSHES",
+                "GRASS",
+                "RIVER",
+                "ROCKS",
+                "WATERFALL"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S05E12",
+              "title": "INDIAN GIRL",
+              "count": 0,
+              "score": 4.324734522057078,
+              "percentile": 0.9838308457711443,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S07E05",
+              "title": "PORTRAIT OF SALLY",
+              "count": 0,
+              "score": 4.324734522057078,
+              "percentile": 0.9838308457711443,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S09E10",
+              "title": "COUNTRY CHARM",
+              "count": 0,
+              "score": 4.324734522057078,
+              "percentile": 0.9838308457711443,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S15E04",
+              "title": "PEACEFUL REFLECTIONS",
+              "count": 0,
+              "score": 4.324734522057078,
+              "percentile": 0.9838308457711443,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S16E06",
+              "title": "CONTEMPLATIVE LADY",
+              "count": 0,
+              "score": 4.324734522057078,
+              "percentile": 0.9838308457711443,
+              "motifs": [],
+              "tied_at_score": 6
+            },
+            {
+              "episode": "S26E10",
+              "title": "PURPLE MOUNTAIN RANGE",
+              "count": 0,
+              "score": 4.324734522057078,
+              "percentile": 0.9838308457711443,
+              "motifs": [],
+              "tied_at_score": 6
+            }
+          ]
+        }
+      },
+      "stability": {},
+      "top10_overlap": {
+        "independent/tree": 2,
+        "independent/jaccard5": 2,
+        "independent/count": 2,
+        "tree/jaccard5": 5,
+        "tree/count": 1,
+        "jaccard5/count": 2
+      },
+      "tree_passes": false
+    },
+    "clean_raw": {
+      "n": 378,
+      "variables": [
+        "APPLE_FRAME",
+        "AURORA_BOREALIS",
+        "BARN",
+        "BEACH",
+        "BOAT",
+        "BRIDGE",
+        "BUILDING",
+        "BUSHES",
+        "CABIN",
+        "CACTUS",
+        "CIRCLE_FRAME",
+        "CIRRUS",
+        "CLIFF",
+        "CLOUDS",
+        "CONIFER",
+        "CUMULUS",
+        "DECIDUOUS",
+        "DOCK",
+        "DOUBLE_OVAL_FRAME",
+        "FARM",
+        "FENCE",
+        "FIRE",
+        "FLORIDA_FRAME",
+        "FLOWERS",
+        "FOG",
+        "FRAMED",
+        "GRASS",
+        "HALF_CIRCLE_FRAME",
+        "HALF_OVAL_FRAME",
+        "HILLS",
+        "LAKE",
+        "LAKES",
+        "LIGHTHOUSE",
+        "MILL",
+        "MOON",
+        "MOUNTAIN",
+        "MOUNTAINS",
+        "NIGHT",
+        "OCEAN",
+        "OVAL_FRAME",
+        "PALM_TREES",
+        "PATH",
+        "PERSON",
+        "PORTRAIT",
+        "RECTANGLE_3D_FRAME",
+        "RECTANGULAR_FRAME",
+        "RIVER",
+        "ROCKS",
+        "SEASHELL_FRAME",
+        "SNOW",
+        "SNOWY_MOUNTAIN",
+        "SPLIT_FRAME",
+        "STRUCTURE",
+        "SUN",
+        "TOMB_FRAME",
+        "TREE",
+        "TREES",
+        "TRIPLE_FRAME",
+        "WATERFALL",
+        "WAVES",
+        "WINDMILL",
+        "WINDOW_FRAME",
+        "WINTER",
+        "WOOD_FRAMED"
+      ],
+      "metrics": {
+        "independent_null": {
+          "n_pairs": 1890,
+          "n_real": 378,
+          "scores": {
+            "independent": 0.7211640211640212,
+            "tree": 0.9412698412698413,
+            "jaccard5": 0.9309523809523809,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.22010582010582008,
+              "ci95": [
+                0.18999530831099196,
+                0.2510559991667824
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": 0.010317460317460319,
+              "ci95": [
+                -0.0005386704972124224,
+                0.021616546792328037
+              ],
+              "passes": false
+            },
+            "count": {
+              "delta": 0.4412698412698413,
+              "ci95": [
+                0.4233545379196022,
+                0.4565462339676999
+              ],
+              "passes": true
+            }
+          }
+        },
+        "single_swap": {
+          "n_pairs": 1890,
+          "n_real": 378,
+          "scores": {
+            "independent": 0.6608465608465608,
+            "tree": 0.8883597883597882,
+            "jaccard5": 0.8576719576719577,
+            "count": 0.5
+          },
+          "tree_advantage": {
+            "independent": {
+              "delta": 0.2275132275132275,
+              "ci95": [
+                0.20975029036004647,
+                0.24526733163554043
+              ],
+              "passes": true
+            },
+            "jaccard5": {
+              "delta": 0.03068783068783069,
+              "ci95": [
+                0.01080355809372089,
+                0.05015070172013621
+              ],
+              "passes": true
+            },
+            "count": {
+              "delta": 0.3883597883597884,
+              "ci95": [
+                0.3708631750287246,
+                0.4041901526122312
+              ],
+              "passes": true
+            }
+          }
+        }
+      },
+      "tops": {
+        "independent": {
+          "count_spearman": 0.4569308977206353,
+          "top10": [
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 10,
+              "score": 35.19844152717491,
+              "percentile": 1.0,
+              "motifs": [
+                "BEACH",
+                "BOAT",
+                "CLOUDS",
+                "FRAMED",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "OVAL_FRAME",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 8,
+              "score": 33.60232193130075,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "CLIFF",
+                "CLOUDS",
+                "CUMULUS",
+                "LIGHTHOUSE",
+                "NIGHT",
+                "OCEAN",
+                "STRUCTURE",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S31E10",
+              "title": "BALMY BEACH",
+              "count": 7,
+              "score": 32.95053531311187,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "BEACH",
+                "FRAMED",
+                "OCEAN",
+                "PALM_TREES",
+                "ROCKS",
+                "SEASHELL_FRAME",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S27E09",
+              "title": "ISLAND PARADISE",
+              "count": 9,
+              "score": 32.04365123641159,
+              "percentile": 0.9920424403183024,
+              "motifs": [
+                "BEACH",
+                "CLOUDS",
+                "FRAMED",
+                "HILLS",
+                "OCEAN",
+                "OVAL_FRAME",
+                "PALM_TREES",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S21E13",
+              "title": "FLORIDA'S GLORY",
+              "count": 5,
+              "score": 29.692862914468442,
+              "percentile": 0.9893899204244032,
+              "motifs": [
+                "BEACH",
+                "FLORIDA_FRAME",
+                "OCEAN",
+                "PALM_TREES",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S17E08",
+              "title": "VIEW FROM THE PARK",
+              "count": 9,
+              "score": 28.7073281135283,
+              "percentile": 0.986737400530504,
+              "motifs": [
+                "APPLE_FRAME",
+                "BRIDGE",
+                "BUILDING",
+                "DECIDUOUS",
+                "FRAMED",
+                "LAKE",
+                "STRUCTURE",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S23E12",
+              "title": "CRIMSON TIDE",
+              "count": 7,
+              "score": 27.002451229248507,
+              "percentile": 0.9840848806366048,
+              "motifs": [
+                "BEACH",
+                "CLIFF",
+                "CLOUDS",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E02",
+              "title": "BLUE MOON",
+              "count": 9,
+              "score": 26.485185071416453,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "CLOUDS",
+                "CUMULUS",
+                "MOON",
+                "NIGHT",
+                "OCEAN",
+                "PALM_TREES",
+                "TREE",
+                "TREES",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S09E02",
+              "title": "SURF'S UP",
+              "count": 7,
+              "score": 26.11897541855152,
+              "percentile": 0.9787798408488063,
+              "motifs": [
+                "BEACH",
+                "CLIFF",
+                "CLOUDS",
+                "CUMULUS",
+                "OCEAN",
+                "ROCKS",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S19E12",
+              "title": "EVENING'S PEACE",
+              "count": 11,
+              "score": 26.11332212537478,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "BARN",
+                "CONIFER",
+                "DECIDUOUS",
+                "FENCE",
+                "MOON",
+                "NIGHT",
+                "SNOW",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "WINTER"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "tree": {
+          "count_spearman": 0.4348205989790739,
+          "top10": [
+            {
+              "episode": "S07E12",
+              "title": "DOCK SCENE",
+              "count": 8,
+              "score": 36.58713315935877,
+              "percentile": 1.0,
+              "motifs": [
+                "BOAT",
+                "CLOUDS",
+                "CUMULUS",
+                "DECIDUOUS",
+                "DOCK",
+                "LAKE",
+                "STRUCTURE",
+                "TREE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 8,
+              "score": 30.493186872365875,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "CLIFF",
+                "CLOUDS",
+                "CUMULUS",
+                "LIGHTHOUSE",
+                "NIGHT",
+                "OCEAN",
+                "STRUCTURE",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S21E13",
+              "title": "FLORIDA'S GLORY",
+              "count": 5,
+              "score": 29.201598124341867,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "BEACH",
+                "FLORIDA_FRAME",
+                "OCEAN",
+                "PALM_TREES",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S27E05",
+              "title": "WINTER AT THE FARM",
+              "count": 8,
+              "score": 28.692397688334317,
+              "percentile": 0.9920424403183024,
+              "motifs": [
+                "CONIFER",
+                "FARM",
+                "FENCE",
+                "SNOW",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "WINTER"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S17E08",
+              "title": "VIEW FROM THE PARK",
+              "count": 9,
+              "score": 24.63476596602829,
+              "percentile": 0.9893899204244032,
+              "motifs": [
+                "APPLE_FRAME",
+                "BRIDGE",
+                "BUILDING",
+                "DECIDUOUS",
+                "FRAMED",
+                "LAKE",
+                "STRUCTURE",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S24E10",
+              "title": "ROWBOAT ON THE BEACH",
+              "count": 10,
+              "score": 24.535338607633733,
+              "percentile": 0.986737400530504,
+              "motifs": [
+                "BEACH",
+                "BOAT",
+                "CLOUDS",
+                "FRAMED",
+                "GRASS",
+                "HILLS",
+                "OCEAN",
+                "OVAL_FRAME",
+                "SUN",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S14E05",
+              "title": "MOUNTAIN RIVER",
+              "count": 13,
+              "score": 24.357416460856914,
+              "percentile": 0.9840848806366048,
+              "motifs": [
+                "BUSHES",
+                "CLOUDS",
+                "CONIFER",
+                "CUMULUS",
+                "FOG",
+                "FRAMED",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "RIVER",
+                "ROCKS",
+                "TOMB_FRAME",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S02E09",
+              "title": "BLACK & WHITE SEASCAPE",
+              "count": 9,
+              "score": 23.530285073595035,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "CIRRUS",
+                "CUMULUS",
+                "DECIDUOUS",
+                "OCEAN",
+                "ROCKS",
+                "SUN",
+                "TREE",
+                "TREES",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S31E10",
+              "title": "BALMY BEACH",
+              "count": 7,
+              "score": 22.93511832435589,
+              "percentile": 0.9787798408488063,
+              "motifs": [
+                "BEACH",
+                "FRAMED",
+                "OCEAN",
+                "PALM_TREES",
+                "ROCKS",
+                "SEASHELL_FRAME",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S05E10",
+              "title": "THE WINDMILL",
+              "count": 7,
+              "score": 22.488170968037135,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "BARN",
+                "CLOUDS",
+                "DECIDUOUS",
+                "PATH",
+                "STRUCTURE",
+                "TREE",
+                "WINDMILL"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "jaccard5": {
+          "count_spearman": 0.15923704986869477,
+          "top10": [
+            {
+              "episode": "S06E10",
+              "title": "COUNTRY LIFE",
+              "count": 5,
+              "score": 0.7057142857142857,
+              "percentile": 1.0,
+              "motifs": [
+                "BARN",
+                "CIRRUS",
+                "CLOUDS",
+                "FENCE",
+                "GRASS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S08E10",
+              "title": "CACTUS AT SUNSET",
+              "count": 4,
+              "score": 0.6142857142857142,
+              "percentile": 0.9973474801061007,
+              "motifs": [
+                "CACTUS",
+                "CLOUDS",
+                "PATH",
+                "ROCKS"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S21E11",
+              "title": "DESERT GLOW",
+              "count": 6,
+              "score": 0.5606060606060608,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "CACTUS",
+                "CLOUDS",
+                "FRAMED",
+                "MOUNTAIN",
+                "OVAL_FRAME",
+                "PATH"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E08",
+              "title": "NIGHT LIGHT",
+              "count": 8,
+              "score": 0.5477777777777778,
+              "percentile": 0.9920424403183024,
+              "motifs": [
+                "CLIFF",
+                "CLOUDS",
+                "CUMULUS",
+                "LIGHTHOUSE",
+                "NIGHT",
+                "OCEAN",
+                "STRUCTURE",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S07E12",
+              "title": "DOCK SCENE",
+              "count": 8,
+              "score": 0.5334498834498834,
+              "percentile": 0.9893899204244032,
+              "motifs": [
+                "BOAT",
+                "CLOUDS",
+                "CUMULUS",
+                "DECIDUOUS",
+                "DOCK",
+                "LAKE",
+                "STRUCTURE",
+                "TREE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S13E12",
+              "title": "OVAL ESSENCE",
+              "count": 10,
+              "score": 0.531068931068931,
+              "percentile": 0.986737400530504,
+              "motifs": [
+                "CLOUDS",
+                "CONIFER",
+                "FRAMED",
+                "NIGHT",
+                "OCEAN",
+                "OVAL_FRAME",
+                "ROCKS",
+                "TREE",
+                "TREES",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S03E02",
+              "title": "BLUE MOON",
+              "count": 9,
+              "score": 0.5244755244755244,
+              "percentile": 0.9840848806366048,
+              "motifs": [
+                "CLOUDS",
+                "CUMULUS",
+                "MOON",
+                "NIGHT",
+                "OCEAN",
+                "PALM_TREES",
+                "TREE",
+                "TREES",
+                "WAVES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S11E03",
+              "title": "DAISY DELIGHT",
+              "count": 5,
+              "score": 0.5190476190476192,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "CONIFER",
+                "FENCE",
+                "FLOWERS",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S01E09",
+              "title": "SEASCAPE",
+              "count": 4,
+              "score": 0.5142857142857142,
+              "percentile": 0.9787798408488063,
+              "motifs": [
+                "BEACH",
+                "CLOUDS",
+                "FENCE",
+                "OCEAN"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S17E08",
+              "title": "VIEW FROM THE PARK",
+              "count": 9,
+              "score": 0.5058741258741258,
+              "percentile": 0.9761273209549072,
+              "motifs": [
+                "APPLE_FRAME",
+                "BRIDGE",
+                "BUILDING",
+                "DECIDUOUS",
+                "FRAMED",
+                "LAKE",
+                "STRUCTURE",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 1
+            }
+          ]
+        },
+        "count": {
+          "count_spearman": 0.23997177661535687,
+          "top10": [
+            {
+              "episode": "S25E08",
+              "title": "CYPRESS SWAMP",
+              "count": 3,
+              "score": 6.70808408385307,
+              "percentile": 1.0,
+              "motifs": [
+                "DECIDUOUS",
+                "LAKE",
+                "TREE"
+              ],
+              "tied_at_score": 1
+            },
+            {
+              "episode": "S02E04",
+              "title": "SHADES OF GREY",
+              "count": 14,
+              "score": 5.098646171418969,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "BUSHES",
+                "CABIN",
+                "CLOUDS",
+                "CONIFER",
+                "CUMULUS",
+                "DECIDUOUS",
+                "LAKE",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "SNOW",
+                "SNOWY_MOUNTAIN",
+                "STRUCTURE",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S12E12",
+              "title": "MOUNTAIN IN AN OVAL",
+              "count": 14,
+              "score": 5.098646171418969,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "BUSHES",
+                "CLOUDS",
+                "CONIFER",
+                "CUMULUS",
+                "DECIDUOUS",
+                "FRAMED",
+                "GRASS",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "OVAL_FRAME",
+                "RIVER",
+                "SUN",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S15E05",
+              "title": "HIDDEN WINTER MOON OVAL",
+              "count": 14,
+              "score": 5.098646171418969,
+              "percentile": 0.9946949602122016,
+              "motifs": [
+                "CABIN",
+                "CIRRUS",
+                "CLOUDS",
+                "CONIFER",
+                "FRAMED",
+                "LAKE",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "OVAL_FRAME",
+                "SNOWY_MOUNTAIN",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "WINTER"
+              ],
+              "tied_at_score": 3
+            },
+            {
+              "episode": "S01E06",
+              "title": "WINTER MOON",
+              "count": 13,
+              "score": 4.143134726391533,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "CABIN",
+                "CONIFER",
+                "LAKE",
+                "MOON",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "NIGHT",
+                "SNOW",
+                "SNOWY_MOUNTAIN",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "WINTER"
+              ],
+              "tied_at_score": 7
+            },
+            {
+              "episode": "S08E13",
+              "title": "NORTHERN LIGHTS",
+              "count": 13,
+              "score": 4.143134726391533,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "AURORA_BOREALIS",
+                "CABIN",
+                "CONIFER",
+                "DECIDUOUS",
+                "LAKE",
+                "MOUNTAIN",
+                "NIGHT",
+                "SNOW",
+                "SNOWY_MOUNTAIN",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "WINTER"
+              ],
+              "tied_at_score": 7
+            },
+            {
+              "episode": "S10E11",
+              "title": "TRIPLE VIEW",
+              "count": 13,
+              "score": 4.143134726391533,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "CABIN",
+                "CONIFER",
+                "DECIDUOUS",
+                "FRAMED",
+                "GRASS",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "PATH",
+                "SNOWY_MOUNTAIN",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "TRIPLE_FRAME"
+              ],
+              "tied_at_score": 7
+            },
+            {
+              "episode": "S12E06",
+              "title": "STEEP MOUNTAINS",
+              "count": 13,
+              "score": 4.143134726391533,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "BUSHES",
+                "CABIN",
+                "CIRRUS",
+                "CLOUDS",
+                "CONIFER",
+                "DECIDUOUS",
+                "GRASS",
+                "LAKE",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "STRUCTURE",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 7
+            },
+            {
+              "episode": "S13E02",
+              "title": "FROZEN SOLITUDE",
+              "count": 13,
+              "score": 4.143134726391533,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "BUSHES",
+                "CABIN",
+                "CLOUDS",
+                "CONIFER",
+                "LAKE",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "SNOW",
+                "SNOWY_MOUNTAIN",
+                "STRUCTURE",
+                "TREE",
+                "TREES",
+                "WINTER"
+              ],
+              "tied_at_score": 7
+            },
+            {
+              "episode": "S14E05",
+              "title": "MOUNTAIN RIVER",
+              "count": 13,
+              "score": 4.143134726391533,
+              "percentile": 0.9814323607427056,
+              "motifs": [
+                "BUSHES",
+                "CLOUDS",
+                "CONIFER",
+                "CUMULUS",
+                "FOG",
+                "FRAMED",
+                "MOUNTAIN",
+                "MOUNTAINS",
+                "RIVER",
+                "ROCKS",
+                "TOMB_FRAME",
+                "TREE",
+                "TREES"
+              ],
+              "tied_at_score": 7
+            }
+          ]
+        }
+      },
+      "stability": {},
+      "top10_overlap": {
+        "independent/tree": 5,
+        "independent/jaccard5": 3,
+        "independent/count": 0,
+        "tree/jaccard5": 3,
+        "tree/count": 1,
+        "jaccard5/count": 0
+      },
+      "tree_passes": false
+    }
+  },
+  "cross_representation_overlap": {
+    "host_reduced": {
+      "independent": 10,
+      "tree": 8,
+      "jaccard5": 7,
+      "count": 7
+    },
+    "all_reduced": {
+      "independent": 10,
+      "tree": 7,
+      "jaccard5": 7,
+      "count": 3
+    },
+    "clean_raw": {
+      "independent": 4,
+      "tree": 3,
+      "jaccard5": 5,
+      "count": 1
+    }
+  },
+  "tree_promoted": false
+}
