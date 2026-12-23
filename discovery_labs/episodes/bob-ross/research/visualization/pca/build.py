@@ -30,8 +30,14 @@ def close(x,y):
     return math.isclose(x,y,abs_tol=1e-5,rel_tol=1e-5)
 
 
-def validate_bundle(b, *, fixture=False):
-    require(b.get("status") == ("TEST_FIXTURE" if fixture else "MEASURED_REVIEWED"),"Only reviewed evidence or isolated fixtures")
+def validate_bundle(b, *, fixture=False, preview=False):
+    require(not (fixture and preview),"Fixture and preview are distinct modes")
+    expected = "TEST_FIXTURE" if fixture else "MEASURED_PENDING_REVIEW" if preview else "MEASURED_REVIEWED"
+    require(b.get("status") == expected,"Only reviewed evidence, explicit review preview or isolated fixtures")
+    if preview:
+        require(b.get("approval_ref") == "PENDING","Preview cannot carry a review approval")
+        require(all(c.get("interpretation_status") != "REVIEWED_INTERPRETABLE"
+                    for v in b["variants"] for c in v["components"]),"Preview cannot assert reviewed interpretation")
     require(b.get("method")=="PCA","PCA variance cannot be mixed with MCA inertia")
     require(re.fullmatch("[0-9a-f]{40}",b["source_commit"]) and re.fullmatch("[0-9a-f]{64}",b["dataset_hash"]),"Invalid source hashes")
     require(all(text(b.get(k)) for k in ("approval_ref","evidence_ref","code_ref","licence")),"Provenance required")
@@ -148,7 +154,10 @@ def load_reviewed(path):
     return b
 
 
-def render(bundle=None):
+def render(bundle=None, *, preview=False):
+    if bundle is not None:
+        require((bundle.get("status")=="MEASURED_PENDING_REVIEW")==preview,
+                "Pending evidence requires explicit preview mode")
     payload=json.dumps(bundle,ensure_ascii=False,allow_nan=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     return (MODULE/"template.html").read_text().replace("/*__CSS__*/",(MODULE/"style.css").read_text()).replace("/*__JS__*/",(MODULE/"viewer.js").read_text()).replace("__PAYLOAD__",payload)
 

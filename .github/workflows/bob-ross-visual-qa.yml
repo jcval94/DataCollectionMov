@@ -21,13 +21,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Provision frozen numerical dependencies for private PCA review
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
       - name: Local contracts and numerical checks
+        env:
+          OPENBLAS_NUM_THREADS: '1'
         run: bash discovery_labs/episodes/bob-ross/research/visualization/integration/qa/run_contracts.sh
       - name: Provision browser (CI only)
         run: |
           python -m pip install playwright==1.56.0
           python -m playwright install --with-deps chromium
       - name: Browser acceptance (offline pages, both viewports)
+        env:
+          OPENBLAS_NUM_THREADS: '1'
         run: |
           set -o pipefail
           mkdir -p qa-browser-evidence
