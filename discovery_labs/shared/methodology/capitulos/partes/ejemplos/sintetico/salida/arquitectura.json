@@ -1,0 +1,307 @@
+{
+ "schema_version": "capitulos-0.1",
+ "artifact_type": "chapter_architecture",
+ "artifact_id": "demo-bicis:arquitectura",
+ "episode_id": "demo-bicis",
+ "revision": 1,
+ "owner": "capitulos-skill",
+ "synthetic": true,
+ "skill_version": "0.2.0",
+ "status": "draft",
+ "payload": {
+  "pregunta_central": "¿Por qué faltan bicicletas en la estación del mercado cada mañana?",
+  "promesa": "Mostrar qué explica el hueco de la mañana en una ciudad inventada, sin afirmar causas fuera de ella.",
+  "uso": "Borrador privado. No abre la Fase 2 ni autoriza guion, grabación o publicación.",
+  "fase2_abierta": false,
+  "aprobaciones": {
+   "fase1": "PENDING",
+   "referencia": null,
+   "audiovisual": "BLOCKED"
+  },
+  "apertura": {
+   "nodo": "CTX",
+   "texto": "Lucía y Ramón reparten bicicletas; ella quiere llevar más al mercado y él cree que sobran.",
+   "personas": [
+    "Lucía",
+    "Ramón"
+   ],
+   "decision": "Mover o no diez bicicletas antes de las siete.",
+   "mismo_problema": "La decisión de Lucía y Ramón depende de saber cuándo y por qué se vacía la estación.",
+   "estado": "comprobado",
+   "segundos": 40,
+   "visuales": [
+    {
+     "estado": "existe",
+     "descripcion": "Dibujo de la estación"
+    }
+   ]
+  },
+  "capitulos": [
+   {
+    "id": "Q-HUECO",
+    "n": 1,
+    "pregunta": {
+     "id": "Q-HUECO",
+     "texto": "¿A qué hora se vacía la estación del mercado?"
+    },
+    "resultado": {
+     "id": "R-HUECO",
+     "texto": "Se vacía a las 7:40 en 18 de 20 mañanas.",
+     "cifras": [
+      {
+       "valor": 18,
+       "de": 20
+      }
+     ],
+     "signo": "positivo",
+     "estado": "comprobado",
+     "limite": "Veinte mañanas de un mes inventado.",
+     "fuente": "sintético",
+     "tarjeta_e2": "S1"
+    },
+    "funcion": "pista · hallazgo · datos",
+    "inicio_s": 40,
+    "segundos": 140,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Línea de bicicletas por hora",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 5,
+    "tiempos": {
+     "voz_s": 130,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": []
+   },
+   {
+    "id": "Q-LLUVIA",
+    "n": 2,
+    "pregunta": {
+     "id": "Q-LLUVIA",
+     "texto": "¿Se vacía igual los días de lluvia?"
+    },
+    "resultado": {
+     "id": "R-LLUVIA",
+     "texto": "Con lluvia se vacía a la misma hora: 4 de 4 mañanas.",
+     "cifras": [
+      {
+       "valor": 4,
+       "de": 4
+      }
+     ],
+     "signo": "nulo",
+     "estado": "comprobado",
+     "limite": "Solo cuatro mañanas con lluvia.",
+     "fuente": "sintético",
+     "tarjeta_e2": "S2"
+    },
+    "funcion": "nulo útil",
+    "inicio_s": 180,
+    "segundos": 110,
+    "visuales": [
+     {
+      "estado": "por_hacer",
+      "descripcion": "Dos líneas: con y sin lluvia",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 4,
+    "transicion": {
+     "tipo": "por_eso",
+     "fuerza": "registrada",
+     "motivo": "Si el hueco es tan regular, había que ver si la lluvia lo mueve.",
+     "bitacora": "B1",
+     "cita": "probar lluvia"
+    },
+    "tiempos": {
+     "voz_s": 100,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-HUECO",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "por_eso",
+      "bitacora": "B1"
+     }
+    ]
+   },
+   {
+    "id": "Q-ORIGEN",
+    "n": 3,
+    "pregunta": {
+     "id": "Q-ORIGEN",
+     "texto": "¿De dónde vienen las bicicletas que se llevan?"
+    },
+    "resultado": {
+     "id": "R-ORIGEN",
+     "texto": "El 70 % de los viajes empieza en el mercado y termina en la escuela.",
+     "cifras": [
+      {
+       "valor": 70,
+       "unidad": "%"
+      }
+     ],
+     "signo": "positivo",
+     "estado": "provisional",
+     "limite": "Falta revisar viajes de ida y vuelta.",
+     "fuente": "sintético",
+     "tarjeta_e2": "S3"
+    },
+    "funcion": "hallazgo · respuesta",
+    "inicio_s": 290,
+    "segundos": 130,
+    "visuales": [
+     {
+      "estado": "existe",
+      "descripcion": "Mapa de flechas",
+      "ref": null
+     }
+    ],
+    "cambios_visuales_sugeridos": 5,
+    "rotulo": "provisional: no se presenta como resultado confirmado",
+    "transicion": {
+     "tipo": "pero",
+     "fuerza": "registrada",
+     "motivo": "La lluvia no lo explica: hay que seguir a las bicicletas.",
+     "bitacora": "B2",
+     "cita": "seguir viajes"
+    },
+    "tiempos": {
+     "voz_s": 120,
+     "visual_sin_voz_s": 8,
+     "pausa_s": 2
+    },
+    "depende": [
+     {
+      "capitulo": "Q-LLUVIA",
+      "relacion": "documentada",
+      "fuerza": "registrada",
+      "tipo": "pero",
+      "bitacora": "B2"
+     }
+    ]
+   }
+  ],
+  "cierre": {
+   "tipo": "respuesta",
+   "responde": "R-ORIGEN",
+   "vuelve_a": "CTX",
+   "segundos": 60,
+   "texto": "El 70 % de los viajes empieza en el mercado y termina en la escuela.",
+   "limite": "Falta revisar viajes de ida y vuelta.",
+   "rotulo": "provisional"
+  },
+  "laterales": [
+   {
+    "id": "R-CLIMA",
+    "pregunta": "Q-CLIMA",
+    "razon": "su pregunta pertenece a una línea descartada por decisión editorial",
+    "voto": null,
+    "estado": "comprobado"
+   },
+   {
+    "id": "R-PRECIO",
+    "pregunta": "Q-PRECIO",
+    "razon": "bloqueado: no entra a ninguna cadena",
+    "voto": null,
+    "estado": "bloqueado"
+   }
+  ],
+  "cadena": "Preguntamos: ¿A qué hora se vacía la estación del mercado? Encontramos: Se vacía a las 7:40 en 18 de 20 mañanas. Por eso preguntamos: ¿Se vacía igual los días de lluvia? Encontramos: Con lluvia se vacía a la misma hora: 4 de 4 mañanas. Pero entonces preguntamos: ¿De dónde vienen las bicicletas que se llevan? Encontramos: El 70 % de los viajes empieza en el mercado y termina en la escuela.",
+  "eleccion": {
+   "puntaje": 18.4,
+   "desglose": {
+    "conexion": 6,
+    "votos": 4,
+    "interes_bajo": 0,
+    "e2": 2.4000000000000004,
+    "giros": 2,
+    "cierre": 2,
+    "provisional": -1,
+    "apertura": 3,
+    "densidad": 0
+   },
+   "pesos": {
+    "registrada": 3,
+    "inferida": 1.5,
+    "editorial": 0,
+    "voto": 2,
+    "interes_bajo": -3,
+    "giro": 1,
+    "cierre": 2,
+    "provisional": -1,
+    "e2": 1,
+    "densidad": -2,
+    "apertura": 3
+   },
+   "posicion": 1,
+   "alternativas": [
+    {
+     "preguntas": [
+      "Q-HUECO",
+      "Q-LLUVIA"
+     ],
+     "puntaje": 10.6,
+     "desglose": {
+      "conexion": 3,
+      "votos": 4,
+      "interes_bajo": 0,
+      "e2": 1.6,
+      "giros": 1,
+      "cierre": 0,
+      "provisional": 0,
+      "apertura": 3,
+      "densidad": -2
+     }
+    },
+    {
+     "preguntas": [
+      "Q-HUECO"
+     ],
+     "puntaje": 5.9,
+     "desglose": {
+      "conexion": 0,
+      "votos": 4,
+      "interes_bajo": 0,
+      "e2": 0.9,
+      "giros": 0,
+      "cierre": 0,
+      "provisional": 0,
+      "apertura": 3,
+      "densidad": -2
+     }
+    },
+    {
+     "preguntas": [
+      "Q-LLUVIA",
+      "Q-ORIGEN"
+     ],
+     "puntaje": 5.5,
+     "desglose": {
+      "conexion": 3,
+      "votos": 0,
+      "interes_bajo": 0,
+      "e2": 1.5,
+      "giros": 2,
+      "cierre": 2,
+      "provisional": -1,
+      "apertura": 0,
+      "densidad": -2
+     }
+    }
+   ]
+  },
+  "avisos": [
+   "CTX: contexto sin tarjeta E2",
+   "R-CLIMA: sin tarjeta E2; no suma nota al elegir la cadena",
+   "R-PRECIO: sin tarjeta E2; no suma nota al elegir la cadena"
+  ]
+ }
+}

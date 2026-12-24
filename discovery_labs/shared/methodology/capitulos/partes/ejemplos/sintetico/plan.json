@@ -1,0 +1,25 @@
+{
+ "schema_version": "partes-0.1",
+ "revision": 1,
+ "semilla": "bicicletas-sintetico",
+ "fuente": {"entrada": "../../../ejemplos/sintetico/entrada.json"},
+ "fijo": ["evidencia", "orden", "texto", "duración"],
+ "ejemplos": [],
+ "anuncio_s": 3,
+ "titulo_lectura": "La estación vacía",
+ "nota_lectura": "Caso inventado para probar la habilidad.",
+ "partes": [
+  {"titulo": "Antes de las ocho", "capitulos": ["Q-HUECO"], "enlace": "pregunta", "relacion": "responde", "primer_cambio": "De la discusión a la estación."},
+  {"titulo": "Cuatro mañanas mojadas", "capitulos": ["Q-LLUVIA"], "enlace": "pregunta", "relacion": "complica", "primer_cambio": "Empieza a llover."},
+  {"titulo": "Camino a clase", "capitulos": ["Q-ORIGEN"], "enlace": "pregunta", "relacion": "desplaza", "primer_cambio": "Del mercado a la escuela."}
+ ],
+ "reservado": [{"hasta": "Q-ORIGEN", "palabras": ["escuela"]}],
+ "cierre": {"pregunta": "contesta", "retoma": "¿Mueven más bicicletas al mercado?"},
+ "relato": {
+  "apertura": {"se_ve": "dos personas junto a una estación.", "cuenta": ["Lucía quiere llevar más bicicletas al mercado. Ramón cree que sobran."], "deja": "¿A qué hora se vacía la estación?"},
+  "Q-HUECO": {"se_ve": "un reloj y la estación.", "entra": "La estación amanece llena y se vacía antes de las ocho.", "cuenta": ["A las 7:40 ya no queda ninguna, en 18 de 20 mañanas."], "deja": "Fueron mañanas secas. ¿Y cuando llueve?"},
+  "Q-LLUVIA": {"se_ve": "la misma estación con lluvia.", "entra": "Cuando llueve, la hora no cambia.", "cuenta": ["Lo vimos en 4 de 4 mañanas mojadas. Son pocas."], "deja": "Alguien se las lleva aunque llueva. ¿Hacia dónde van?"},
+  "Q-ORIGEN": {"se_ve": "un camino hasta una puerta con mochilas.", "entra": "Aunque llueva, van a un mismo lugar: la escuela.", "cuenta": ["El 70 % de los viajes termina ahí. Es un dato provisional: faltan las vueltas."], "deja": "El mercado se queda sin bicicletas porque hay clase."},
+  "cierre": {"se_ve": "las dos personas otra vez.", "entra": "Lucía y Ramón vuelven a la estación del mercado.", "cuenta": ["¿Mueven más bicicletas al mercado? Sí, antes de clase."]}
+ }
+}
