@@ -29,3 +29,28 @@ for(const row of [...rows,...extra]){
 }
 console.log('Router regressions: '+(extra.length+rows.length))
 assert(route('Convoca el comité creativo').read.includes('forge/committee/protocol.md'))
+
+const guide='../../../.claude/skills/guion/SKILL.md'
+const chapters='capitulos/SKILL.md', parts='capitulos/partes/SKILL.md'
+for(const text of [
+ 'Revisa el guion de vídeo','Mejora el cierre del episodio','Revisa la locución',
+ 'Propón un gancho para este video','Cronometra el libreto','Prepara el teleprompter',
+ 'Ajusta la escaleta','Acorta la apertura del video','Reescribe los guiones'
+]){
+ const r=route(text)
+ assert.equal(r.key,'P05',text)
+ assert(!r.authorize&&!r.execute)
+ assert(r.read.includes(chapters)&&r.read.indexOf(guide)>r.read.indexOf(chapters),text)
+}
+const divide=route('Divide el guion en partes')
+assert.deepEqual(divide.read.filter(p=>[guide,chapters,parts].includes(p)),[chapters,parts,guide])
+for(const item of [guide,chapters,parts])assert(fs.statSync(path.join(__dirname,'..',item)).isFile())
+assert(route('Organiza los capítulos del episodio').read.includes(chapters))
+assert(route('Divide el video en partes').read.includes(parts))
+for(const text of [
+ 'Guion docente de una clase','Explícame el PCA','Publica el video','Revisa un script de Python',
+ 'Aprueba el guion','Revisa el guion con ojos frescos','Locución temporal del animatic',
+ 'Divide el video en partes','Haz el primer corte','Efectos para la escena','P05'
+])assert(!(route(text).read||[]).includes(guide),text)
+for(const text of ['Publica el video','Aprueba el guion'])assert.equal(route(text).key,'stop')
+assert.equal(route('Escribe un guion docente para mi clase').key,'clarify')

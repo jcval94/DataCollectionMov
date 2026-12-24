@@ -23,3 +23,19 @@ node router/test.cjs
 5. Entregar en el relevo la orden, objetivo, fuentes y SHA consultados, archivos propios y protegidos, resultado, evidencia de prueba, límites, revisor distinto, siguiente paso y autorización pendiente. Si se modifica un módulo, repetir la suite de integración y comprobar los enlaces.
 
 Ejemplos. Una duda sobre denominadores llega a P03. Una petición para revisar subtítulos llega a P10. Un pedido de publicación sin aprobación se detiene. «Continúa» sin contexto no basta, consultar primero el último relevo. El enrutador usa reglas del español, con prioridad por especialización. Los IDs mandan salvo señal de suspensión. No es un clasificador de seguridad. Los conjuntos holdout y transfer ya son regresiones públicas. Toda evaluación posterior debe usar solicitudes nuevas.
+
+## Guion, capítulos y partes
+
+Para Claude, Astra y Jake, leer AGENTS.md y las reglas del episodio. Una solicitud concreta de libreto, locución o guion añade a P05 las lecturas de capítulos y guion. Si pide partes, leerlas después de capítulos y antes del guion. Una petición de arquitectura por sí sola no ordena redactar. P05 sin contexto conserva su alcance de planeación. La lectura ciega va por P06 sin ejemplos de JC ni la clave del ensayo. Una guía docente sigue las reglas del producto correspondiente. Montaje queda fuera de esta ruta.
+
+Al preparar una revisión privada del piloto después de instalar #105 y #108, usar el punto de entrada del paquete guion. Si falta, detener la revisión instrumentada. La ruta solo informa de lecturas, no garantiza su ejecución ni registra habilidades como utilizadas.
+
+### Bitácora del 24 de diciembre
+
+Tras #106 y #107, validar en el mismo job que portability_smoke la presencia del adaptador y los vínculos a capítulos y partes. Repetir desde la raíz con Python 3.12, Node 20+ y Git.
+
+```sh
+python -m unittest discover -s discovery_labs/tests -p 'test_narrative_router.py' -v
+```
+
+Se ejecutan los 51 casos previos, positivos y negativos de activación narrativa, y tras #105 los ensayos de ejemplos y orden. El primer intento también ejecutaba catálogo base y partes. Al verificar el PR paralelo #109 se eliminó esa doble ejecución. La prueba con el manifiesto de C4 cubrió las ocho peticiones de narrativa y dejó pasar cero de los cinco negativos a guion. Los dos pedidos de montaje devolvieron aclaración y esperan C3. El catálogo usa el HEAD de Git. Comprobar cambios en un checkout confirmado. Una prueba de enrutamiento no sustituye la observación de una sesión limpia de agente. No hay llamadas a proveedores.
