@@ -171,8 +171,8 @@ def factor(a, b):
             else "example_order"
         )
     if (
-        a["exposure"] == b["exposure"]
-        and left != right
+        left != right
+        and a["consulted"] == b["consulted"]
         and set(left) == set(right)
         and [x["examples"] for x in a["events"]] == [x["examples"] for x in b["events"]]
     ):

@@ -7,7 +7,7 @@ Astra, 24 dic 2026. [Coordinación](https://github.com/jcval94/DataCollectionMov
 Desde la raíz con Python 3.11+, Git y Node 20+. Si el índice de #101 aún no está en main, recuperar su revisión de lectura una vez. Las pruebas posteriores no usan red.
 
 ```sh
-git fetch --depth=1 origin 6412f359725446b7f74f68a46d01d1e7dbe0a422
+# Solo para un checkout anterior a #101: git fetch --depth=1 origin 6412f359725446b7f74f68a46d01d1e7dbe0a422
 R=discovery_labs/shared/methodology/router
 python -m unittest discover -s "$R" -p 'catalog*test.py' -v
 node "$R/test.cjs"
@@ -35,3 +35,5 @@ Identificar los textos con códigos aleatorios, alternar el orden de lectura y r
 - E01. Inventario d5537b6 y ejemplos 6412f35. Tres pruebas de lectura, selección por función y ausencia de fuente. Ninguna apertura atribuida sin cotejar se promueve a cita original.
 - E02. Ensayos sintéticos con orden intercambiado, control vacío de ejemplos y exposición diferida. Se inyectaron una interrupción, referencias desconocidas, coste ausente, voto fuera de rango y lector incompatible. El intento interrumpido conserva el paso previo. La verificación del pedido real controla que el sistema y el texto de trabajo sean idénticos y que solo se agregue el bloque de ejemplos al pedido del usuario.
 - E03. La revisión inicial de Ruff señaló 17 incidencias de estilo. Se corrigieron en el alcance del PR. Las pruebas no evalúan retención ni creatividad. No hay notas nuevas de JC ni costes de generación.
+
+- E04. Integración local con main c79309c tras #106 y #107. 21 pruebas de catálogo, 51 del router y 27 de partes. Si se incluye partes, exige capítulos antes y bloquea guion si falta su salida. El paquete de A4 se inventaría como fuente, solo el adaptador puede entrar al plan. Para intercambiar el primer paso se compara la posición efectiva de los ejemplos, incluidos sus IDs, aunque cambie el nombre de la primera habilidad.

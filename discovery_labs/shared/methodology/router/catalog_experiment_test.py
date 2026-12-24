@@ -63,6 +63,20 @@ class ExperimentTest(unittest.TestCase):
             **kwargs,
         )
 
+    def test_optional_parts(self):
+        if "partes" not in self.ids:
+            self.skipTest("Se requiere C2")
+        c, _, g = self.plan
+        part = self.ids["partes"]
+        with self.assertRaises(ValueError):
+            self.trial("late", [c, g, part])
+        with self.assertRaises(ValueError):
+            self.trial("early", [part, g])
+        blocked = self.trial("blocked", [c, part, g])
+        self.assertEqual(blocked["events"][-1]["status"], "blocked")
+        self.adapters[part] = self.adapters[c]
+        self.assertEqual(self.trial("ok", [c, part, g])["applied"], [c, part, g])
+
     def test_default_control_delayed(self):
         first = self.trial("first")
         self.assertEqual(first["cost"], 0)
@@ -106,6 +120,11 @@ class ExperimentTest(unittest.TestCase):
         a, b, c = self.plan
         other = self.trial("two", order=[a, c, b])
         self.assertEqual(factor(early, other), "skill_order")
+        swapped = self.trial("first-swap", order=[b, a, c])
+        self.assertEqual(factor(early, swapped), "skill_order")
+        delayed = self.trial("both", order=[b, a, c], exposure=a)
+        with self.assertRaises(ValueError):
+            factor(early, delayed)
         for key, value in [
             ("model", "changed"),
             ("reasoning", "high"),

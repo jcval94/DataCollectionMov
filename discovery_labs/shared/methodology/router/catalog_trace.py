@@ -76,6 +76,12 @@ def run(
     if len(set(plan)) != len(plan) or not set(plan) <= set(catalog["episode_order"]):
         raise ValueError("Plan repetido, histórico o externo")
     graph = {key: skills[key]["dependencies"] for key in plan}
+    # C2 is optional. When requested, a skipped grouping blocks the script.
+    parts = next((k for k in plan if k.endswith("/capitulos/partes/SKILL.md")), None)
+    if parts:
+        for key in plan:
+            if key.endswith("/.claude/skills/guion/SKILL.md"):
+                graph[key] = [*graph[key], parts]
     topological(graph)
     if any(plan.index(dep) >= plan.index(key) for key in plan for dep in graph[key]):
         raise ValueError("Orden incompatible con las dependencias")
