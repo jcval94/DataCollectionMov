@@ -1,0 +1,82 @@
+[
+ {
+  "quitado": 1,
+  "pregunta": "Q-OFICIO",
+  "c1": 0.8,
+  "c2": 0,
+  "se_rompen": [],
+  "veredicto": "válida como borrador privado; no abre la Fase 2",
+  "no_criticos": "20/21"
+ },
+ {
+  "quitado": 2,
+  "pregunta": "Q-PERSONAS",
+  "c1": 0.6,
+  "c2": 0,
+  "se_rompen": [
+   "C1: 1→2: por_eso (editorial); 2→3: pero (inferida); 3→4: pero (inferida); 4→5: pero (registrada); 5→6: pero (registrada)"
+  ],
+  "veredicto": "válida como borrador privado; no abre la Fase 2",
+  "no_criticos": "19/21"
+ },
+ {
+  "quitado": 3,
+  "pregunta": "Q-RAREZA",
+  "c1": 0.7,
+  "c2": 0,
+  "se_rompen": [
+   "C1: 1→2: por_eso (inferida); 2→3: por_eso (inferida); 3→4: pero (inferida); 4→5: pero (registrada); 5→6: pero (registrada)"
+  ],
+  "veredicto": "válida como borrador privado; no abre la Fase 2",
+  "no_criticos": "19/21"
+ },
+ {
+  "quitado": 4,
+  "pregunta": "Q-ORDEN",
+  "c1": 0.7,
+  "c2": 1,
+  "se_rompen": [
+   "C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: y luego; 4→5: pero (registrada); 5→6: pero (registrada)",
+   "C2: 1",
+   "C3: 2/3"
+  ],
+  "veredicto": "revisar: menos del 85 % de los criterios",
+  "no_criticos": "17/21"
+ },
+ {
+  "quitado": 5,
+  "pregunta": "Q-T26",
+  "c1": 0.6,
+  "c2": 1,
+  "se_rompen": [
+   "C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: pero (inferida); 4→5: y luego; 5→6: pero (registrada)",
+   "C2: 1",
+   "C3: 2/3"
+  ],
+  "veredicto": "revisar: menos del 85 % de los criterios",
+  "no_criticos": "17/21"
+ },
+ {
+  "quitado": 6,
+  "pregunta": "Q-TRECE",
+  "c1": 0.6,
+  "c2": 0,
+  "se_rompen": [
+   "C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: pero (inferida); 4→5: pero (inferida); 5→6: pero (inferida)"
+  ],
+  "veredicto": "válida como borrador privado; no abre la Fase 2",
+  "no_criticos": "19/21"
+ },
+ {
+  "quitado": 7,
+  "pregunta": "Q-HANKINS",
+  "c1": 0.7,
+  "c2": 0,
+  "se_rompen": [
+   "C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: pero (inferida); 4→5: pero (inferida); 5→6: pero (registrada)",
+   "C4: no"
+  ],
+  "veredicto": "válida como borrador privado; no abre la Fase 2",
+  "no_criticos": "18/21"
+ }
+]

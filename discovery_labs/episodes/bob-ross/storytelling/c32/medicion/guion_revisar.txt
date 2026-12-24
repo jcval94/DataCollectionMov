@@ -1,0 +1,28 @@
+Guion datos · 9 escenas · ≈4.8 min a 2.5 palabras/s
+Pregunta central: Si Bob Ross nos hubiera regalado una temporada más, ¿podríamos adivinar qué pintaría mirando sus 403 episodios?
+Tesis: Siete diseños: en 2024 Nicholas Hankins los volvió a pintar en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.
+
+  s1     apertura         0.0–29.2      73 pal  Bob Ross, Walt Hickey, Annette Kowalski
+  s2     cifra           29.2–57.2      70 pal  ¿Quién pintó esa fogata y dónde aprendió a pintar así?
+  s3     revelacion      57.2–88.8      79 pal  ¿Hay alguien más en los otros 402 cuadros?
+  s4     revelacion      88.8–125.6     92 pal  Si el vaquero es único entre 403 cuadros, ¿es la fogata el cuadro más raro?
+  s5     revelacion     125.6–161.6     90 pal  ¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes?
+  s6     revelacion     161.6–195.2     84 pal  Si ordenar cuadros sueltos falla, ¿se puede anticipar una temporada entera mejor que copiando el pasado?
+  s7     revelacion     195.2–230.4     88 pal  Si no podemos anticiparla, ¿podemos imaginar trece cuadros distintos sin fingir que es un pronóstico?
+  s8     revelacion     230.4–260.8     76 pal  ¿Y qué dejó Bob Ross preparado de verdad para otra temporada?
+  s9     cierre         260.8–287.6     67 pal  Si Bob Ross nos hubiera regalado una temporada más, ¿podríamos adivinar qué pintaría mirando sus 403 episodios?
+
+Bloqueos (1):
+  - no hay llamada a la acción («> cta:»); deja una sola, ligada a lo que se descubrió
+
+Avisos (8):
+  - s2 [cifra] (línea 11): la afirmación «c1» sigue en borrador: no pasará a edición hasta verificarla
+  - s3 [revelacion] (línea 18): la afirmación «c2» sigue en borrador: no pasará a edición hasta verificarla
+  - s4 [revelacion] (línea 25): la afirmación «c3» sigue en borrador: no pasará a edición hasta verificarla
+  - s5 [revelacion] (línea 32): la afirmación «c4» sigue en borrador: no pasará a edición hasta verificarla
+  - s6 [revelacion] (línea 39): la afirmación «c5» sigue en borrador: no pasará a edición hasta verificarla
+  - s7 [revelacion] (línea 46): la afirmación «c6» sigue en borrador: no pasará a edición hasta verificarla
+  - s8 [revelacion] (línea 53): la afirmación «c7» sigue en borrador: no pasará a edición hasta verificarla
+  - dura ≈4.8 min contra 12 min de objetivo
+
+REVISAR

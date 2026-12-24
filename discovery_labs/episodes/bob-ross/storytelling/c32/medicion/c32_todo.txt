@@ -1,0 +1,155 @@
+
+## comprobar
+ok   aprobaciones-registro · registro: approval PENDING, HF02 PENDING, audiovisual BLOCKED
+ok   aprobaciones-estado · CURRENT_STATUS y human_feedback/README
+ok   tabla-403 · 403 filas
+ok   persona-1-de-403 · PERSON=1 en S03E10
+ok   persona-igual-fuego · FIRE y PERSON marcan las mismas fichas
+ok   morning-walk-0 · S17E11 Morning Walk con PERSON=0
+ok   t27-respuesta · research/t27/results/answer.json
+ok   alaska-y-oficio · CONTEXT_BRIEF: servicio, Alaska, técnica y tres versiones
+ok   campfire-fuera-de-16-listas · 16 listas de diez revisadas
+ok   night-light-encabeza-dos · árbol y vecinos: Night Light; independiente: Rowboat; sin promoción
+ok   persona-fuera-de-la-principal · la representación principal de T30 tiene FIRE y no PERSON
+ok   extremos-del-mapa · PC1: Winter Moon ↔ Crimson Tide; PC2 polo bajo: Night Light y Rowboat (auditoría archivada)
+ok   campfire-no-es-extremo · S03E10 no aparece en la auditoría PCA
+ok   orden-falla · orden 50.24 %, 217/225 al centro, MAE 5.51 frente a 7.20
+ok   repertorio-cambia · T28: centros por temporada
+ok   t26-no-pasa · temporada 5.05 % sobre histórico, 12.05 % sobre la anterior; combinado 0.710 frente a 0.687
+ok   trece-hipoteticos · season32: cuotas, variedad y rótulo
+ok   siete-disenos · 7 atribuciones directas en T31
+ok   contraste-pendiente · 203 filas de anotación vacías (7 × 29)
+ok   citas · 8/8 encontradas
+
+## presupuesto
+{
+ "filas": [
+  {
+   "id": "apertura",
+   "segundos": 45,
+   "voz_s": 33,
+   "visual_simultaneo_s": 25,
+   "exclusivo_s": 12,
+   "palabras": 83,
+   "visuales": 3,
+   "problemas": []
+  },
+  {
+   "id": "c1",
+   "segundos": 100,
+   "voz_s": 70,
+   "visual_simultaneo_s": 55,
+   "exclusivo_s": 30,
+   "palabras": 175,
+   "visuales": 4,
+   "problemas": []
+  },
+  {
+   "id": "c2",
+   "segundos": 90,
+   "voz_s": 62,
+   "visual_simultaneo_s": 50,
+   "exclusivo_s": 28,
+   "palabras": 155,
+   "visuales": 4,
+   "problemas": []
+  },
+  {
+   "id": "c3",
+   "segundos": 90,
+   "voz_s": 66,
+   "visual_simultaneo_s": 60,
+   "exclusivo_s": 24,
+   "palabras": 165,
+   "visuales": 4,
+   "problemas": []
+  },
+  {
+   "id": "c4",
+   "segundos": 75,
+   "voz_s": 50,
+   "visual_simultaneo_s": 40,
+   "exclusivo_s": 25,
+   "palabras": 125,
+   "visuales": 4,
+   "problemas": []
+  },
+  {
+   "id": "c5",
+   "segundos": 90,
+   "voz_s": 66,
+   "visual_simultaneo_s": 56,
+   "exclusivo_s": 24,
+   "palabras": 165,
+   "visuales": 3,
+   "problemas": []
+  },
+  {
+   "id": "c6",
+   "segundos": 90,
+   "voz_s": 62,
+   "visual_simultaneo_s": 52,
+   "exclusivo_s": 28,
+   "palabras": 155,
+   "visuales": 4,
+   "problemas": []
+  },
+  {
+   "id": "c7",
+   "segundos": 80,
+   "voz_s": 56,
+   "visual_simultaneo_s": 46,
+   "exclusivo_s": 24,
+   "palabras": 140,
+   "visuales": 3,
+   "problemas": []
+  },
+  {
+   "id": "cierre",
+   "segundos": 60,
+   "voz_s": 40,
+   "visual_simultaneo_s": 25,
+   "exclusivo_s": 20,
+   "palabras": 100,
+   "visuales": 3,
+   "problemas": []
+  }
+ ],
+ "total": {
+  "segundos": 720,
+  "voz_s": 505,
+  "visual_simultaneo_s": 409,
+  "exclusivo_s": 215,
+  "palabras": 1263
+ },
+ "ancla_s": 509.99,
+ "diferencia_voz_ancla_s": -4.99,
+ "pasa": true,
+ "faltan": []
+}
+
+## quitar
+sin cap 1 (Q-OFICIO): C1 0.8, «y luego» 0, 20/21 · se rompe: nada medible
+sin cap 2 (Q-PERSONAS): C1 0.6, «y luego» 0, 19/21 · se rompe: C1: 1→2: por_eso (editorial); 2→3: pero (inferida); 3→4: pero (inferida); 4→5: pero (registrada); 5→6: pero (registrada)
+sin cap 3 (Q-RAREZA): C1 0.7, «y luego» 0, 19/21 · se rompe: C1: 1→2: por_eso (inferida); 2→3: por_eso (inferida); 3→4: pero (inferida); 4→5: pero (registrada); 5→6: pero (registrada)
+sin cap 4 (Q-ORDEN): C1 0.7, «y luego» 1, 17/21 · se rompe: C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: y luego; 4→5: pero (registrada); 5→6: pero (registrada) | C2: 1 | C3: 2/3
+sin cap 5 (Q-T26): C1 0.6, «y luego» 1, 17/21 · se rompe: C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: pero (inferida); 4→5: y luego; 5→6: pero (registrada) | C2: 1 | C3: 2/3
+sin cap 6 (Q-TRECE): C1 0.6, «y luego» 0, 19/21 · se rompe: C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: pero (inferida); 4→5: pero (inferida); 5→6: pero (inferida)
+sin cap 7 (Q-HANKINS): C1 0.7, «y luego» 0, 18/21 · se rompe: C1: 1→2: por_eso (inferida); 2→3: por_eso (registrada); 3→4: pero (inferida); 4→5: pero (inferida); 5→6: pero (registrada) | C4: no
+
+## variante
+{
+ "dir": "storytelling/c32/variante-89",
+ "veredicto": "válida como borrador privado; no abre la Fase 2",
+ "no_criticos": "20/21",
+ "criticos_ok": true,
+ "cadena": [
+  "Q-OFICIO",
+  "Q-PERSONAS",
+  "Q-RAREZA",
+  "Q-ORDEN",
+  "Q-T26",
+  "Q-TRECE",
+  "Q-HANKINS"
+ ]
+}

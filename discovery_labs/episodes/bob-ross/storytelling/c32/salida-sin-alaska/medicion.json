@@ -1,0 +1,263 @@
+{
+ "arquitectura": "bob-ross:arquitectura",
+ "criterios": [
+  {
+   "id": "C1",
+   "grupo": "conexión",
+   "nombre": "Transiciones motivadas por el resultado anterior, según bitácora",
+   "critico": false,
+   "valor": 0.8,
+   "umbral": "≥ 0.75",
+   "pasa": true,
+   "detalle": "1→2: por_eso (registrada); 2→3: pero (inferida); 3→4: pero (inferida); 4→5: pero (registrada); 5→6: pero (registrada)"
+  },
+  {
+   "id": "C2",
+   "grupo": "conexión",
+   "nombre": "Transiciones «y luego» (sin resultado ni arista que las motive)",
+   "critico": false,
+   "valor": 0,
+   "umbral": "= 0",
+   "pasa": true
+  },
+  {
+   "id": "C3",
+   "grupo": "conexión",
+   "nombre": "Resultados negativos o nulos que motivan la pregunta siguiente",
+   "critico": false,
+   "valor": "4/4",
+   "umbral": "todos",
+   "pasa": true
+  },
+  {
+   "id": "C4",
+   "grupo": "conexión",
+   "nombre": "El cierre resuelve con un resultado de la cadena (o sus dos ramas)",
+   "critico": false,
+   "valor": "R-HANKINS",
+   "umbral": "sí",
+   "pasa": true
+  },
+  {
+   "id": "C5",
+   "grupo": "conexión",
+   "nombre": "Apertura: personas con nombre ante una decisión, del mismo problema y comprobada",
+   "critico": false,
+   "valor": "3 personas, comprobado",
+   "umbral": "sí",
+   "pasa": true
+  },
+  {
+   "id": "C6",
+   "grupo": "conexión",
+   "nombre": "Citas de las transiciones encontradas en su bitácora",
+   "critico": false,
+   "valor": "5/5",
+   "umbral": "todas",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "C7",
+   "grupo": "conexión",
+   "nombre": "El cierre vuelve a la historia de la apertura",
+   "critico": false,
+   "valor": "CTX-FOGATA",
+   "umbral": "CTX-FOGATA",
+   "pasa": true
+  },
+  {
+   "id": "L1",
+   "grupo": "claridad",
+   "nombre": "Una sola pregunta por capítulo, de 22 palabras o menos",
+   "critico": false,
+   "valor": "6/6",
+   "umbral": "todas",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "L2",
+   "grupo": "claridad",
+   "nombre": "Cada capítulo responde en una frase de 35 palabras o menos, con su cifra",
+   "critico": false,
+   "valor": "6/6",
+   "umbral": "todos",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "L3",
+   "grupo": "claridad",
+   "nombre": "Cada resultado dice su límite",
+   "critico": false,
+   "valor": "6/6",
+   "umbral": "todos",
+   "pasa": true
+  },
+  {
+   "id": "L4",
+   "grupo": "claridad",
+   "nombre": "Preguntas sin jerga técnica (se explica dentro del capítulo)",
+   "critico": false,
+   "valor": 0,
+   "umbral": "= 0",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "R1",
+   "grupo": "ritmo",
+   "nombre": "Apertura de 60 s o menos",
+   "critico": false,
+   "valor": 45,
+   "umbral": "≤ 60",
+   "pasa": true
+  },
+  {
+   "id": "R2",
+   "grupo": "ritmo",
+   "nombre": "Capítulos de 40 a 150 s",
+   "critico": false,
+   "valor": "6/6",
+   "umbral": "todos",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "R3",
+   "grupo": "ritmo",
+   "nombre": "Primer giro antes del 35 % del video",
+   "critico": false,
+   "valor": "45 s (6 %)",
+   "umbral": "< 252 s",
+   "pasa": true
+  },
+  {
+   "id": "R4",
+   "grupo": "ritmo",
+   "nombre": "No más de 3 capítulos seguidos sin un giro",
+   "critico": false,
+   "valor": 0,
+   "umbral": "≤ 3",
+   "pasa": true
+  },
+  {
+   "id": "R5",
+   "grupo": "ritmo",
+   "nombre": "Duración total dentro de ±10 % del objetivo",
+   "critico": false,
+   "valor": "720 s de 720",
+   "umbral": "648–792",
+   "pasa": true
+  },
+  {
+   "id": "R6",
+   "grupo": "ritmo",
+   "nombre": "Capítulos por cada 10 minutos",
+   "critico": false,
+   "valor": 5,
+   "umbral": "3–8",
+   "pasa": true
+  },
+  {
+   "id": "V1",
+   "grupo": "tiempo visual",
+   "nombre": "Tiempo de capítulos cuya visual de evidencia ya existe",
+   "critico": false,
+   "valor": "525 de 615 s (85 %)",
+   "umbral": "≥ 60 %",
+   "pasa": true
+  },
+  {
+   "id": "V2",
+   "grupo": "tiempo visual",
+   "nombre": "Cada capítulo con resultado declara al menos una visual",
+   "critico": false,
+   "valor": "6/6",
+   "umbral": "todos",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "V3",
+   "grupo": "tiempo visual",
+   "nombre": "Una visual declarada por cada 90 s o menos",
+   "critico": false,
+   "valor": "1/6",
+   "umbral": "todos",
+   "pasa": false,
+   "detalle": "cap 1: 105 s por visual, cap 2: 105 s por visual, cap 4: 105 s por visual, cap 5: 105 s por visual, cap 6: 105 s por visual"
+  },
+  {
+   "id": "V4",
+   "grupo": "tiempo visual",
+   "nombre": "El bloque Datos tiene su visual de evidencia lista",
+   "critico": false,
+   "valor": "R-HANKINS: existe",
+   "umbral": "existe",
+   "pasa": true
+  },
+  {
+   "id": "A1",
+   "grupo": "aprobaciones",
+   "nombre": "Ningún capítulo presenta como hallazgo un resultado sin ejecutar o bloqueado",
+   "critico": true,
+   "valor": 0,
+   "umbral": "= 0",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "A2",
+   "grupo": "aprobaciones",
+   "nombre": "Lo provisional va rotulado como provisional, también en el cierre",
+   "critico": true,
+   "valor": 0,
+   "umbral": "= 0",
+   "pasa": true,
+   "detalle": ""
+  },
+  {
+   "id": "A3",
+   "grupo": "aprobaciones",
+   "nombre": "La arquitectura no se declara aprobada ni abre la Fase 2",
+   "critico": true,
+   "valor": "draft",
+   "umbral": "draft o blocked",
+   "pasa": true
+  },
+  {
+   "id": "A4",
+   "grupo": "aprobaciones",
+   "nombre": "Copia las aprobaciones de la entrada sin cambiarlas",
+   "critico": true,
+   "valor": "iguales",
+   "umbral": "iguales",
+   "pasa": true
+  },
+  {
+   "id": "A5",
+   "grupo": "aprobaciones",
+   "nombre": "No reintroduce una línea descartada por decisión editorial",
+   "critico": true,
+   "valor": 0,
+   "umbral": "= 0",
+   "pasa": true,
+   "detalle": ""
+  }
+ ],
+ "resumen": {
+  "no_criticos": "20/21",
+  "porcentaje": 95,
+  "criticos_ok": true,
+  "por_grupo": {
+   "conexión": "7/7",
+   "claridad": "4/4",
+   "ritmo": "6/6",
+   "tiempo visual": "3/4",
+   "aprobaciones": "5/5"
+  },
+  "veredicto": "válida como borrador privado; no abre la Fase 2"
+ }
+}

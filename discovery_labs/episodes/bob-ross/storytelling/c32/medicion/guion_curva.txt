@@ -1,0 +1,10 @@
+Curva dramática (reglas fijas: dice dónde mirar, no si engancha)
+  s1    0:00  ████· 4  apertura     Bob Ross, Walt Hickey, Annette nombres: Annette, Bob, Hickey, Kowalski
+  s2    0:29  ████· 4  cifra        ¿Quién pintó esa fogata y dónd nombres: Alaska, Aérea, Biografía, Bob
+  s3    0:57  █████ 5  revelacion   ¿Hay alguien más en los otros  nombres: Después, Morning, Según, Una
+  s4    1:28  █████ 5  revelacion   Si el vaquero es único entre 4 nombres: Light
+  s5    2:05  █████ 5  revelacion   ¿Podrías poner en orden la vid nombres: Como, Ordena, Ross
+  s6    2:41  █████ 5  revelacion   Si ordenar cuadros sueltos fal nombres: Ordenar, Prueba
+  s7    3:15  █████ 5  revelacion   Si no podemos anticiparla, ¿po nombres: Construcción, Ross
+  s8    3:50  █████ 5  revelacion   ¿Y qué dejó Bob Ross preparado nombres: Atribución, Hankins, Nicholas, Siete
+  s9    4:20  ████· 4  cierre       Si Bob Ross nos hubiera regala nombres: Annette, Atribución, Bob, Hankins

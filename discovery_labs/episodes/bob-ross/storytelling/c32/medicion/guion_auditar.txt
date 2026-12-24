@@ -1,0 +1,51 @@
+Auditoría de evidencia · 8 preguntas
+
+1. ¿Le creemos a la tabla o a la memoria para imaginar una temporada más?
+   A MEDIAS · 1 de 2 afirmaciones verificadas · 1 pendiente(s)
+   Respuesta: La tabla de Walt Hickey marca persona en 1 de 403 episodios, Campfire; Annette Kowalski recordaba dos escenas con gente.
+   - la afirmación «c2» sigue en borrador
+   - pendiente: La frase de Kowalski sobre las dos escenas sale de la misma copia espejo; J32 la contrasta con una fuente primaria o la apertura se queda con Hickey y el reportaje de 2019.
+   Lo que aprendí: En los episodios sin invitado, la columna persona y la columna fuego son idénticas: la tabla no puede separar al vaquero de su fogata.
+
+2. ¿Quién pintó esa fogata y dónde aprendió a pintar así?
+   A MEDIAS · 1 de 3 afirmaciones verificadas · 1 pendiente(s)
+   Respuesta: Bob Ross, que sirvió 20 años en la Fuerza Aérea, aprendió a pintar destinado en Alaska y pintaba húmedo sobre húmedo; su programa tuvo 403 episodios y un título podía existir en tres lienzos.
+   - la afirmación «c3» sigue en borrador
+   - la afirmación «c5» sigue en borrador
+   - pendiente: J32 confirma VA, Bob Ross Inc. y las tres fichas del Smithsonian con la fecha de consulta.
+   Lo que aprendí: Un episodio no es un cuadro: On a Clear Day (S14E08) tiene versión de estudio, de televisión y de libro en el Smithsonian.
+
+3. ¿Hay alguien más en los otros 402 cuadros?
+   A MEDIAS · 1 de 2 afirmaciones verificadas · 1 pendiente(s)
+   Respuesta: Según la tabla, nadie: persona aparece en 1 de 403 fichas; pero Morning Walk (S17E11) vale 0 y un reportaje de 2019 describe dos caminantes.
+   - la afirmación «c7» sigue en borrador
+   - pendiente: Minuto exacto y versión de Morning Walk por visionado autorizado (T23 dejó timestamp en null).
+   Lo que aprendí: La recompensa de la fogata ya estaba calculada en T23; T27 la puso primero y dejó la auditoría de omisiones como anexo.
+
+4. Si el vaquero es único entre 403 cuadros, ¿es la fogata el cuadro más raro?
+   SOSTENIDA · 3 de 3 afirmaciones verificadas
+   Respuesta: No: Campfire no aparece en ninguna de las 16 listas de los diez más raros; Night Light encabeza dos métodos y el primer lugar del polo bajo de la segunda dirección del mapa archivado.
+   Lo que aprendí: En el árbol de dependencias el fuego aporta 6.6 de los 12.2 nats de Campfire; cuando el fuego ya está, la persona cuesta 0.69 nats, lo de una moneda.
+
+5. ¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes?
+   SOSTENIDA · 2 de 2 afirmaciones verificadas
+   Respuesta: Como lanzar una moneda: 50.24 % de pares de temporadas bien ordenados frente a una meta de 60 %, y 217 de 225 predicciones caen en el periodo central.
+   Lo que aprendí: Predecir siempre la media del entrenamiento da 5.527 temporadas de error frente a 5.515 del modelo: el error bajo no era aprender el orden.
+
+6. Si ordenar cuadros sueltos falla, ¿se puede anticipar una temporada entera mejor que copiando el pasado?
+   SOSTENIDA · 1 de 1 afirmaciones verificadas
+   Respuesta: No lo suficiente: el modelo de temporada mejora 5.05 % al promedio histórico (meta 10 %) y combinarlo con el de episodio empeora, 0.710 frente a 0.687.
+   Lo que aprendí: Sí gana 12.05 % a copiar la temporada anterior; lo que falla es la regla doble que se fijó antes de mirar.
+
+7. Si no podemos anticiparla, ¿podemos imaginar trece cuadros distintos sin fingir que es un pronóstico?
+   SOSTENIDA · 1 de 1 afirmaciones verificadas
+   Respuesta: Sí, como ficción rotulada: 62 apariciones de 21 motivos en 13 escenas de 3 a 6, con variedad 0.765 frente a 0.739 de la mediana histórica.
+   Lo que aprendí: El borrador de T26 dejaba un cuadro vacío y otro con 12 motivos; el máximo histórico fue 8.
+
+8. ¿Y qué dejó Bob Ross preparado de verdad para otra temporada?
+   A MEDIAS · 1 de 1 afirmaciones verificadas · 1 pendiente(s)
+   Respuesta: Siete diseños que Nicholas Hankins volvió a pintar en 2024 en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.
+   - pendiente: J32 revisa PBS 101–107 y la distinción de siete diseños de Ross; nadie ha anotado los originales, así que la atribución no valida ningún pronóstico.
+   Lo que aprendí: La emisión no es material nuevo de Ross: Hankins pinta otra versión de cada diseño.
+
+REVISAR
