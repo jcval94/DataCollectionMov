@@ -29,6 +29,12 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - run: python discovery_labs/tests/dashboard_browser.py
       - run: python discovery_labs/tests/research_browser.py
+      - name: Lote 1A · red histórica OpenFlights
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python discovery_labs/scripts/run_batch1.py
+      - run: python discovery_labs/tests/batch1_browser.py
       - name: Evidencia de navegador
         if: always()
         uses: actions/upload-artifact@v4
