@@ -25,6 +25,10 @@ detalle está en `references/`; aquí va el camino. Escribe siempre en español,
 | Dejarlo listo para editar | paso 6 |
 | Trabajar un guion que salió de otro repo | `$G importar` (ver abajo) y luego paso 5 |
 
+**Estilo de los episodios.** Todo episodio de AI Discovery Labs se escribe al estilo de Futuro en Construcción, por
+decisión de JC del 24 de diciembre de 2026. Lee `references/futuro-en-construccion.md` antes de la primera línea y pon
+`estilo: partes` en el encabezado. Se toma su construcción, no sus frases. Para otros videos, solo si él lo pide.
+
 Elige el formato (`ensayo`, `datos`, `suelto`, `short`, `intro`) con `references/formatos.md`. Ahí también está lo
 que **no** es de esta skill: sus sketches de comedia son un trabajo aparte, los guiones docentes del curso se quedan
 en mvp-ds-course, y un episodio de datos no se redacta antes de su aprobación científica. **Un episodio de datos parte
