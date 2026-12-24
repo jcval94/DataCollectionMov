@@ -1,0 +1,34 @@
+{
+ "contrato": "escenas/0",
+ "revision": "ejemplo-r1",
+ "video": "crudo_cortado.mp4",
+ "tema": "mediana",
+ "nombre": "José Carlos",
+ "rol": "Ciencia de datos",
+ "duracion_video": 584.9,
+ "claims": {
+  "c1": {"texto": "El 73 % de los pedidos está por debajo del promedio", "estado": "aprobado"},
+  "c2": {"texto": "Un solo pedido grande mueve el promedio", "estado": "aprobado"},
+  "c3": {"texto": "Frase de George Box", "estado": "verificado"}
+ },
+ "recursos": {
+  "r1": {"ruta": "medios/sueldos.png", "permiso": "autorizado", "credito": "ficticio", "opcional": true},
+  "r2": {"ruta": "medios/fila.mp4", "permiso": "incierto", "opcional": true}
+ },
+ "escenas": [
+  {"id": "e1", "intencion": "apertura", "gancho": [312, 320], "titulo": "LA MEDIANA", "promesa": "el promedio que no se deja engañar"},
+  {"id": "e2", "intencion": "seccion", "inicio": 60, "titulo": "EL PROBLEMA", "subtitulo": "un sueldo que lo cambia todo"},
+  {"id": "e3", "intencion": "cifra", "inicio": 95.4, "valor": 73, "sufijo": " %", "claims": ["c1"],
+   "grafico": {"tipo": "barras", "titulo": "Casi tres de cada cuatro, debajo del promedio",
+               "tabla": [["Pedido", "Pesos"], ["Típico", "180"], ["Promedio", "260"], ["El grande", "2400"]],
+               "acento": "#2e8b57"}},
+  {"id": "e4", "intencion": "explicacion", "inicio": 125, "fin": 200, "recursos": ["r1", "r2"]},
+  {"id": "e5", "intencion": "definicion", "inicio": 196, "termino": "Mediana",
+   "definicion": "El valor que queda justo en medio cuando ordenas los datos"},
+  {"id": "e6", "intencion": "cita", "inicio": 240, "texto": "Todos los modelos están mal, pero algunos son útiles",
+   "autor": "George Box", "anunciada": false, "claims": ["c3"]},
+  {"id": "e7", "intencion": "revelacion", "inicio": 250, "frase": "Un *solo* pedido mueve el promedio", "claims": ["c2"]},
+  {"id": "e8", "intencion": "revelacion", "inicio": 300, "frase": "Los datos no *deciden*: te ayudan a *decidir*", "claims": ["c2"]},
+  {"id": "e9", "intencion": "cierre", "inicio": 580, "frase": "La mediana no se deja *engañar*"}
+ ]
+}
