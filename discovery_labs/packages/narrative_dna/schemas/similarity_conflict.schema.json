@@ -1,0 +1,97 @@
+{
+  "$defs": {
+    "ConflictExplanationType": {
+      "enum": [
+        "likely_inconsistency",
+        "context_explains_difference",
+        "allowed_by_taxonomy",
+        "needs_human_review"
+      ],
+      "title": "ConflictExplanationType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "conflict_id": {
+      "minLength": 1,
+      "title": "Conflict Id",
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "title": "Run Id",
+      "type": "string"
+    },
+    "unit_id_a": {
+      "minLength": 1,
+      "title": "Unit Id A",
+      "type": "string"
+    },
+    "unit_id_b": {
+      "minLength": 1,
+      "title": "Unit Id B",
+      "type": "string"
+    },
+    "similarity": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Similarity",
+      "type": "number"
+    },
+    "notation_distance": {
+      "default": 0,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Notation Distance",
+      "type": "number"
+    },
+    "conflict_score": {
+      "default": 0,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Conflict Score",
+      "type": "number"
+    },
+    "conflict_explanation_type": {
+      "$ref": "#/$defs/ConflictExplanationType",
+      "default": "needs_human_review"
+    },
+    "differing_fields": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Differing Fields",
+      "type": "array"
+    },
+    "explanation": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Explanation"
+    },
+    "needs_review": {
+      "default": true,
+      "title": "Needs Review",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "conflict_id",
+    "run_id",
+    "unit_id_a",
+    "unit_id_b",
+    "similarity",
+    "differing_fields"
+  ],
+  "title": "SimilarityConflict",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
