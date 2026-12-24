@@ -5,7 +5,7 @@ import subprocess
 import tempfile
 import unittest
 
-from catalog import D, GUION, HERE, PINNED, inventory, origin, topological
+from catalog import D, GUION, HERE, PACKAGE, PINNED, inventory, local_guion, origin, snapshot, topological
 from catalog_trace import PILOT, run, validate_refs
 
 ROOT = HERE.parents[3]
@@ -51,6 +51,15 @@ class CatalogTest(unittest.TestCase):
         self.assertFalse(any('research-question-architect' in s for s in self.data['episode_order']))
 
     def test_drift(self):
+        revision, files, read_blob = snapshot(ROOT)
+        if PACKAGE + 'SKILL.md' in files:
+            bundle = {p[len(GUION):]: b for p, b in files.items() if p.startswith(GUION)}
+            with self.assertRaisesRegex(ValueError, 'Divergencia'):
+                local_guion({**bundle, 'SKILL.md': 'broken'}, files, read_blob, revision)
+            with self.assertRaisesRegex(ValueError, 'Manifiesto'):
+                local_guion(bundle, files, lambda p: read_blob(p) + b'x' if p.endswith('guion.py')
+                            else read_blob(p), revision)
+            return
         bundle = {p[len(GUION):]: v for p, v in PINNED['harness-video']['files'].items()
                   if p.startswith(GUION)}
         read = lambda p: (ROOT / p).read_bytes().replace(b'\r\n', b'\n')

@@ -37,3 +37,4 @@ Identificar los textos con códigos aleatorios, alternar el orden de lectura y r
 - E03. La revisión inicial de Ruff señaló 17 incidencias de estilo. Se corrigieron en el alcance del PR. Las pruebas no evalúan retención ni creatividad. No hay notas nuevas de JC ni costes de generación.
 
 - E04. Integración local con main c79309c tras #106 y #107. 21 pruebas de catálogo, 51 del router y 27 de partes. Si se incluye partes, exige capítulos antes y bloquea guion si falta su salida. El paquete de A4 se inventaría como fuente, solo el adaptador puede entrar al plan. Para intercambiar el primer paso se compara la posición efectiva de los ejemplos, incluidos sus IDs, aunque cambie el nombre de la primera habilidad.
+- E05. Al simular #108, la prueba de deriva seguía exigiendo la procedencia antigua. Ahora se inyecta una divergencia y una alteración de manifiesto contra la procedencia que corresponda al checkout.
