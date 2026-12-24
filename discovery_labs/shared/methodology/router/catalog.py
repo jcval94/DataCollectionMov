@@ -16,6 +16,7 @@ H = 'harness-video'
 ROLES = json.loads((HERE / 'catalog_roles.json').read_text('utf8'))
 PINNED = json.loads((HERE / 'catalog_remote.json').read_text('utf8'))
 GUION = '.claude/skills/guion/'
+PACKAGE = 'discovery_labs/packages/guion/skill/'
 ORDERS = [f'P{i:02}' for i in range(14)] + ['context']
 RELATED_TESTS = {
     'guion': ['guion', 'guion_orden', 'contrato_t13'],
@@ -139,6 +140,19 @@ def origin(bundle, read):
     return dict(repo=H, **pin, verified_files=len(expected))
 
 
+def local_guion(bundle, files, read, revision):
+    source = {p[len(PACKAGE):]: b for p, b in files.items() if p.startswith(PACKAGE)}
+    if source != {p: b for p, b in bundle.items() if p != 'ORIGEN.md'}:
+        raise ValueError('Divergencia entre paquete y adaptador de guion')
+    declaration = read(GUION + 'ORIGEN.md').decode('utf8')
+    if 'jcval94/DataCollectionMov' not in declaration or PACKAGE not in declaration:
+        raise ValueError('Falta la procedencia local de guion')
+    hashes = dict(re.findall(r'\| `([^`]+)` \| `([a-f0-9]{64})`', declaration))
+    if hashes != {p: sha256(read(PACKAGE + p)).hexdigest() for p in source}:
+        raise ValueError('Manifiesto local de guion incompleto o alterado')
+    return dict(repo=D, revision=revision, path=PACKAGE, verified_files=len(source))
+
+
 def inventory(roots, snapshots=False):
     sources = {}
     for root in map(lambda p: Path(p).resolve(), roots):
@@ -166,7 +180,8 @@ def inventory(roots, snapshots=False):
             if PurePosixPath(path).name != 'SKILL.md':
                 continue
             folder = path[:-len('SKILL.md')]
-            slug = PurePosixPath(folder).name
+            package = repo == D and folder == PACKAGE
+            slug = 'guion' if package else PurePosixPath(folder).name
             bundle = {p[len(folder):]: b for p, b in files.items() if p.startswith(folder)}
             doc = cached(path).decode('utf-8-sig') if read else ''
             header = doc.split('---', 2)[1] if doc.startswith('---') else ''
@@ -182,7 +197,11 @@ def inventory(roots, snapshots=False):
                     raise ValueError(f'Revisar pruebas de {slug}')
             source = dict(repo=repo, revision=rev)
             if folder == GUION and repo != H:
-                source = origin(bundle, cached)
+                if repo == D and PACKAGE + 'SKILL.md' in files:
+                    source = local_guion(bundle, files, cached, rev)
+                    tests += sorted(p for p in files if p.startswith('discovery_labs/tests/test_guion'))
+                else:
+                    source = origin(bundle, cached)
             gaps = [k for k, v in dict(function=role, activation=refs, tests=tests,
                                        semantic_version=version).items() if not v]
             examples = [folder + p for p in bundle if re.search(r'(^|/)(examples?|ejemplos?)[./]', p)]
@@ -191,12 +210,12 @@ def inventory(roots, snapshots=False):
                                function=role, inputs=inputs, outputs=outputs, owner_repo=source['repo'],
                                source=source, consumers=[repo], activation=refs, tests=sorted(tests),
                                examples=sorted(examples), cost=None, gaps=gaps, dependencies=[],
-                               scope='historical' if historical else repo, authorize=False))
+                               scope='historical' if historical else 'package' if package else repo, authorize=False))
     # Explicit prerequisites for a data episode. Router order IDs remain a separate graph.
     by_name = {s['id'].split('/')[-2]: s['id'] for s in skills
                if s['scope'] == D and s['id'].startswith((D + '/discovery_labs/shared/', D + '/.claude/'))}
     requires = {'primer-espectador': ['lenguaje-de-los-datos'],
-                'story': ['capitulos'], 'guion': ['capitulos'],
+                'partes': ['capitulos'], 'story': ['capitulos'], 'guion': ['capitulos'],
                 'video-retention-review': ['guion'], 'fresh-eyes-audience': ['guion']}
     for skill in skills:
         if skill['scope'] == D:
@@ -204,7 +223,8 @@ def inventory(roots, snapshots=False):
             skill['dependencies'] = [by_name[n] for n in requires.get(name, [])]
         if skill['id'] == H + '/' + GUION + 'SKILL.md':
             skill['consumers'] = sorted(s['id'].split('/')[0] for s in skills
-                                        if s['id'].endswith('/' + GUION + 'SKILL.md'))
+                                        if s['id'].endswith('/' + GUION + 'SKILL.md')
+                                        and s['source']['repo'] == H)
     graph = {s['id']: s['dependencies'] for s in skills if s['scope'] == D}
 
     def groups(key):
