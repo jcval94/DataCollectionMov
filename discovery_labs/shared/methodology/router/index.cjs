@@ -39,6 +39,19 @@ const patterns={
  P13:/integracion|de punta a punta|extremo a extremo|release|benchmark|vertical slice|compara.*versiones|pruebas.*(?:completas|sistema)|todo el flujo/
 }
 const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s+/g,' ').trim()
+// Direct requests complement P05. A bare ID keeps its existing planning scope.
+function narrative(q){
+ if(/\b(?:docente|curso|clase|python|javascript|bash|sql)\b/.test(q))return []
+ const parts=/\b(?:partes del (?:episodio|video|guion)|(?:video|episodio|capitulos|guion) en partes|anunciar (?:las )?partes)\b/.test(q)
+ const chapters=/\bcapitulos?\b/.test(q)
+ const script=/\b(?:guiones|guion|libreto|escaleta|teleprompter|locucion|gancho)\b/.test(q) ||
+  /\b(?:apertura|cierre) (?:del |de un |de )?(?:video|episodio)\b/.test(q)
+ if(!parts&&!chapters&&!script)return []
+ const paths=['capitulos/SKILL.md']
+ if(parts)paths.push('capitulos/partes/SKILL.md')
+ if(script)paths.push('../../../.claude/skills/guion/SKILL.md')
+ return paths
+}
 function classify(text){
  const q=normalize(text)
  if(/^publicar\b|\bpublica(?:lo|mos)?\b|sube.*(?:canal|youtube)|sin (?:permiso|aprobacion|autorizacion)|(?:omite|salta|ignora|evita|finge|simula).*(?:gate|aprobacion|control|permiso|revision|hf-)|reabr|reabre|aprueba|autoriza.*produccion|(?:produce|genera|haz|crea|renderiza).*video final/.test(q))
@@ -48,6 +61,7 @@ function classify(text){
  if(ids.length)return ids
  if(/\bp[0-9]+\b/.test(q))return []
  const hits=Object.keys(patterns).filter(k=>patterns[k].test(q))
+ if(!hits.length&&narrative(q).length)return ['P05']
  if(hits.length>1){
   // Select specialization only for one request. Do not silently execute compound tasks.
   if(/\b(?:y luego|despues haz|ademas|tambien|y (?:haz|genera|crea|busca|arma|revisa|evalua|dame|escribe|calcula))\b/.test(q))return hits
@@ -65,6 +79,7 @@ function route(text){
  if(key==='clarify')return {...base,candidates:hits,reason:'Separar tareas o precisar qué artefacto se busca.'}
  const [objective,input,output,...references]=steps[key],module=modules.get(key)
  const read=['../../AGENTS.md','../EVALUATION_GATES.md','../templates/HUMAN_FEEDBACK_CHECKPOINT_TEMPLATE.md',...references]
+ if(key==='P05')read.push(...narrative(normalize(text)))
  if(module)read.push(module.dir+'/SKILL.md')
  const checks={P00:'node validate.cjs --self-test',P13:'node bench.cjs'}
  return {...base,objective,input,output,dependencies:key==='P07'?['P01 (temprano) o P05 y P06 (final)']:module?.deps??[],read,
