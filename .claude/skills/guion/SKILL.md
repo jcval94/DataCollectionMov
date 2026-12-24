@@ -139,11 +139,17 @@ se exporta, pero `contrato_t13` en modo edit la rechaza hasta que esté verifica
 
 ## En otros repos
 
-Esta carpeta es la fuente de verdad. AI-News-Daily, DataCollectionMov y mvp-ds-course llevan una copia con
-`ORIGEN.md`; se actualizan con `python .claude/skills/guion/scripts/copiar.py ../OTRO_REPO` y se revisan con
-`--revisar`. Si estás en uno de esos repos, sus reglas propias mandan sobre esta skill (gates científicos,
-continuidad del curso, jueces del escritor automático) y su `editorial/voice_profile.md`, si existe, manda sobre
-`references/voz.md`.
+La fuente es `jcval94/DataCollectionMov`, carpeta `discovery_labs/packages/guion/skill/`.
+La instalación en `.claude/skills/guion/` se verifica con `sincronizar.py --revisar` desde el paquete.
+Los productos conservan sus versiones fijadas y sus reglas locales. No sobrescribas otra instalación.
+
+En AI Discovery Labs lee primero AGENTS.md y la guía del episodio. Aplica capítulos y, si se piden,
+partes antes del guion. Para preparar una revisión de Bob Ross usa siempre
+`python discovery_labs/packages/guion/preparar.py borrador.md intento.json`. Consulta los originales
+verificados de JC por función y registra una traza. Si falta el índice, detente. Reserva el control
+sin ejemplos para un contraste declarado. La voz personal no aporta evidencia científica. No atribuyas
+a JC reconstrucciones, referencias externas, guiones generados ni valoraciones. Conserva T10 y los
+permisos de ciencia, guion, voz y publicación. La CLI genérica sigue disponible para controles técnicos.
 
 ## Al entregar
 
