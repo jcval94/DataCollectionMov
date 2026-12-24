@@ -1,0 +1,31 @@
+{
+  "pilot": "bob-ross",
+  "index": "https://github.com/jcval94/DataCollectionMov/blob/6412f359725446b7f74f68a46d01d1e7dbe0a422/discovery_labs/shared/editorial/README.md",
+  "references": {
+    "jc_original": ["JC-001", "JC-002"],
+    "attributed_unverified": ["JC-003", "JC-004"],
+    "reconstruction": ["discovery_labs/episodes/bob-ross/storytelling/APRENDIZAJE_03_DECISION.md"],
+    "external": ["ytb_history@93012658925e783544fd0ca9d527ef4eba90ed57"],
+    "channel": ["CAN-01", "CAN-02"]
+  },
+  "generated_scripts": [
+    {"id":"R0", "locator":null},
+    {"id":"R1-01", "locator":"Ross_Cinco_guiones.md#01"},
+    {"id":"R1-02", "locator":"Ross_Cinco_guiones.md#02"},
+    {"id":"R1-03", "locator":"Ross_Cinco_guiones.md#03"},
+    {"id":"R1-04", "locator":"Ross_Cinco_guiones.md#04"},
+    {"id":"R1-05", "locator":"Ross_Cinco_guiones.md#05"}
+  ],
+  "human_ratings": {
+    "source": "JC, encargo de consolidación del 24 de diciembre de 2026 y ronda R1 del índice",
+    "scale_max": 10,
+    "scores": {"R0":6, "R1-01":7, "R1-02":6, "R1-03":6.5, "R1-04":7, "R1-05":7.2},
+    "forgot_evaluation_in_round_one": ["R1-05"],
+    "observation": "La quinta apertura presenta a Nicholas Hankins mirando fuera de cámara."
+  },
+  "experiments": [
+    {"id":"R0", "actual_order":null},
+    {"id":"R1", "actual_order":null, "confounds":["tema","tratamiento"], "causal":false}
+  ],
+  "tts": {"preferred_if_available":"Sound","enabled":false}
+}
