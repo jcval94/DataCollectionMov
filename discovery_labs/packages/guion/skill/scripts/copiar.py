@@ -1,8 +1,8 @@
 """Interfaz heredada de solo lectura. La distribución se hace desde el paquete."""
 
 import argparse
-from pathlib import Path
 import sys
+from pathlib import Path
 
 
 def main():

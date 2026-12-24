@@ -1,11 +1,11 @@
 """Exportar una instalación nueva y comprobar la existente. Nunca borra el destino."""
 
 import argparse
-from hashlib import sha256
-from pathlib import Path
+import os
 import subprocess
 import tempfile
-import os
+from hashlib import sha256
+from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]

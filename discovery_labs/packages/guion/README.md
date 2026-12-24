@@ -1,0 +1,37 @@
+# Guion de AI Discovery Labs
+
+A4 · [Coordinación](https://github.com/jcval94/DataCollectionMov/issues/102). La fuente está en skill/. La copia instalada se compara con el árbol Git de la fuente. Para cualquier encargo de Jake o Astra, leer AGENTS.md, discovery_labs/AGENTS.md y la guía del episodio antes de abrir la skill. Claude usa su descripción y CLAUDE.md. Las reglas del episodio y T10 tienen prioridad. Una revisión de texto no aprueba la investigación, T19 ni la producción.
+
+## Uso y recuperación
+
+Desde la raíz con Git, Python 3.12 y Node 20 o posterior (probado en Linux con 3.12.16 y 24.24). Sin instalaciones Python externas. El adaptador de guion es único y el router del catálogo es el existente. Integrar [#105](https://github.com/jcval94/DataCollectionMov/pull/105) antes de A4. Sin el coordinador el pedido falla de manera explícita. El control requiere el mismo coordinador.
+
+```sh
+P=discovery_labs/packages/guion
+python "$P/sincronizar.py" --revisar
+python -m unittest discover -s discovery_labs/tests -p 'test_guion_adl.py' -v
+node discovery_labs/shared/methodology/capitulos/test.cjs
+python -m unittest discover -s discovery_labs/shared/methodology/router -p 'catalog*test.py'
+```
+
+Ensayo privado de revisión con un texto sintético. El pedido completo sale por la salida estándar. Evita registrarlo en Actions. La traza guarda identificadores y huellas. Para cada intento conserva en Git la traza revisada y la bitácora, y mantén el borrador y el pedido fuera del repositorio. No sobrescribir trazas ni mezclar votos y guiones. Para otro intento usar una ruta nueva.
+
+```sh
+tmp=$(mktemp -d)
+echo "Texto sintético." > "$tmp/borrador.md"
+python "$P/preparar.py" "$tmp/borrador.md" "$tmp/A.json" > "$tmp/pedido-A.json"
+python "$P/preparar.py" "$tmp/borrador.md" "$tmp/B.json" --control > "$tmp/pedido-B.json"
+```
+
+La revisión predeterminada consulta JC-001 y JC-002 en el índice fijado de #101. Ni el control ni el pedido personal consultan notas para decidir el texto. No inferir imitación, creatividad o retención a partir de una consulta. El comando genérico guion.py prompt permanece disponible para los consumidores históricos y por sí solo no instrumenta la revisión. Para un estudio de orden usar [el protocolo](../../shared/methodology/router/catalog_experiment.md).
+
+### Instalación y reversión
+
+Tras confirmar cambios en la fuente, generar con `python "$P/sincronizar.py" --exportar "$tmp/nueva"`. Comparar contra la instalación anterior y su constancia antes de aplicar un diff revisado. El exportador solo acepta una ruta inexistente y escribe desde objetos Git de esta distribución, con revisión del árbol independiente del checkout. El copiador anterior queda en el historial y en el origen. Aquí solo admite comparar. No actualizar otros productos. Para volver a la versión anterior abrir un worktree separado en c79309ca48af85f65f373caa593e7fe2797e6afd y usar su CLI instalada. Sin borrar ni reemplazar trabajo local.
+
+## Bitácora del 24 de diciembre
+
+- A4.1. Desde la instalación pública de c79309c se recuperaron 11 archivos idénticos. El [primer commit](https://github.com/jcval94/DataCollectionMov/commit/46fd301c3c5e4d370a954cf9c594090200301b49) conserva el árbol 4b37df7050ead41c37ebd4de48091a792386ee3e. 39/39 casos idénticos, incluyendo 8 salidas distintas de cero. La paridad conserva incluso los fallos previos de plantilla y no es certificación editorial.
+- A4.2. [C4 en origen](https://github.com/jcval94/harness-video/pull/30) fijado a 0ec590045935472133911a6001e33cbd49becf9b. Para repetir, desde ese checkout ejecutar `python docs/transferencia-adl/paridad_guion.py --destino ../DataCollectionMov/discovery_labs/packages/guion/skill`. En el árbol final cambiaron solo SKILL.md y scripts/copiar.py. 34/39 iguales contra origen y cinco cambios previstos de salida en prompt al incluir la guía. Al comparar con la instalación local mediante --origen se esperan 39/39. Sin alterar el editor ni el contrato T13.
+- A4.3. En una copia temporal con tests/datos/guion del origen, exponer la carpeta skill como .claude/skills/guion. Ejecutar test_guion y test_guion_orden excluyendo test_exporta_contrato_t13_valido_y_lo_lee_contrato_t13 y test_copia_del_contrato_es_la_fijada, que necesitan al editor. Primer intento 33/34 por omitir dos insumos de ensayo_ani. Con episode_plan.json y production_script.md, 34/34 antes y después. Los insumos privados se quedan en origen.
+- A4.4. Las cinco pruebas públicas cubren instalación, deriva, protección de edición local, descubrimiento documental y pedido. El descubrimiento comprueba las instrucciones que reciben Claude, Astra y Jake. Falta observar sesiones reales independientes. La prueba de pedido comprueba bloqueo sin #105 y compara control y tratamiento al instalarlo. Prueba local conjunta con #105 sobre c79309c, 5/5 y 21/21 del catálogo tras corregir la prueba de procedencia en #105. Capítulos 22/22. Ruff señaló imports y check explícito en subprocess, ya corregidos. No se ejecutaron modelos, voz ni publicación.
