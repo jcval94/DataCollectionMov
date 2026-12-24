@@ -1,0 +1,13 @@
+{
+ "video": "persona.mp4",
+ "marca": "senal",
+ "momentos": [
+  {"receta": "cortes.cold_open", "inicio": 0, "duracion": 1.5,
+   "args": {"desde": 9.0, "hasta": 10.5, "efecto": "directo"}, "nota": "el momento más fuerte primero"},
+  {"receta": "texto.contador", "inicio": 3.0, "duracion": 2.0, "args": {"hasta": 73, "sufijo": " %"}},
+  {"receta": "texto.lower_third", "inicio": 5.5, "duracion": 2.5, "args": {"nombre": "José Carlos", "rol": "Ciencia de datos"}},
+  {"receta": "transiciones.fundido_negro", "inicio": 9.5, "duracion": 0.8, "nota": "cambio de sección"},
+  {"receta": "texto.frase_destacada", "inicio": 11.0, "duracion": 2.5, "args": {"frase": "Menos *ruido*, más *señal*"}},
+  {"receta": "audio.efectos_de_sonido", "inicio": 0, "args": {"_pos": ["persona.mp4"], "whoosh": [9.75], "impacto": [3.0]}}
+ ]
+}

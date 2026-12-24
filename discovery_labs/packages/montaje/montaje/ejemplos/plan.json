@@ -1,0 +1,23 @@
+{
+ "video": "crudo_cortado.mp4",
+ "marca": "senal",
+ "ancho": 1920, "alto": 1080,
+ "subtitulos": "crudo_cortado.srt",
+ "momentos": [
+  {"receta": "color.look_desde_referencia", "inicio": 0, "args": {"referencia": "referencia.jpg"}},
+  {"receta": "combinaciones.titulo_letras_raya", "inicio": 0, "duracion": 3.8,
+   "args": {"texto": "DATOS", "abajo": "lo que nadie revisa"}},
+  {"receta": "cortes.voz_antes_del_clip", "inicio": 3.8, "duracion": 0.6},
+  {"receta": "texto.lower_third", "inicio": 5.5, "duracion": 4, "args": {"nombre": "José Carlos", "rol": "Ciencia de datos"}},
+  {"receta": "encuadre.zoom_enfasis", "inicio": 18.2, "duracion": 0.6},
+  {"receta": "transiciones.tarjetas", "inicio": 60, "duracion": 1.0},
+  {"receta": "texto.texto_linea_revela", "inicio": 61.4, "duracion": 3.5, "args": {"texto": "PARTE 2", "abajo": "la mediana"}},
+  {"receta": "texto.definicion_tarjeta", "inicio": 75, "duracion": 5.5,
+   "args": {"termino": "Mediana", "definicion": "El valor que queda en medio cuando ordenas los datos", "imagen": "foto.jpg"}},
+  {"receta": "graficos.histograma", "inicio": 92, "duracion": 9, "args": {"csv": "pedidos.csv", "titulo": "Tacos por pedido"}},
+  {"receta": "texto.cita", "inicio": 140, "duracion": 4.5,
+   "args": {"texto": "Todos los modelos están mal, algunos son útiles", "autor": "George Box"}},
+  {"receta": "texto.frase_destacada", "inicio": 175, "args": {"frase": "La mediana no se deja *engañar*", "palabras": "crudo_cortado.palabras.json"}, "duracion": 3.2},
+  {"receta": "transiciones.fundido_negro", "inicio": 190, "duracion": 0.8}
+ ]
+}

@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "bikes-synthetic",
+  "revision": 1,
+  "language": "es-MX",
+  "synthetic": true,
+  "kind": "script",
+  "claims": [
+    {
+      "id": "bikes:c1",
+      "revision": 1,
+      "text": "Solo dos de las tres estaciones ficticias tienen bicicleta.",
+      "evidence_id": "bikes:e1",
+      "evidence_revision": 1,
+      "source": "example/stations.csv",
+      "limitations": [
+        "Tres estaciones inventadas, no representan una ciudad."
+      ],
+      "status": "verified",
+      "allowed_use": "editorial"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "bikes:s1",
+      "narration": "¿Encontrarías bicicleta en todas las estaciones?",
+      "anchor": "¿Encontrarías bicicleta",
+      "intention": "apertura",
+      "visual_purpose": "Abrir la pregunta.",
+      "times": {
+        "estimated": [
+          0,
+          4
+        ]
+      },
+      "claims": [],
+      "cues": [
+        {
+          "id": "bikes:opening",
+          "role": "context",
+          "required": false,
+          "purpose": "Ilustrar la pregunta",
+          "claims": [],
+          "alternative_cue_id": null
+        }
+      ]
+    },
+    {
+      "id": "bikes:s2",
+      "narration": "Solo dos de las tres estaciones ficticias tienen bicicleta.",
+      "anchor": "Solo dos de las tres estaciones",
+      "intention": "cifra",
+      "visual_purpose": "Mostrar las tres filas.",
+      "times": {
+        "estimated": [
+          4,
+          10
+        ]
+      },
+      "claims": [
+        {
+          "id": "bikes:c1",
+          "revision": 1
+        }
+      ],
+      "cues": [
+        {
+          "id": "bikes:table",
+          "role": "evidence",
+          "required": true,
+          "purpose": "Datos originales de prueba",
+          "claims": [
+            {
+              "id": "bikes:c1",
+              "revision": 1
+            }
+          ],
+          "alternative_cue_id": null
+        },
+        {
+          "id": "bikes:chart",
+          "role": "chart",
+          "required": true,
+          "purpose": "Comparar estaciones",
+          "claims": [
+            {
+              "id": "bikes:c1",
+              "revision": 1
+            }
+          ],
+          "alternative_cue_id": null
+        }
+      ],
+      "chart": {
+        "tipo": "barras",
+        "tabla": [
+          [
+            "Estacion",
+            "Bicicleta"
+          ],
+          [
+            "A",
+            1
+          ],
+          [
+            "B",
+            0
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "titulo": "Estaciones ficticias"
+      },
+      "editorial": {
+        "value": 2
+      }
+    },
+    {
+      "id": "bikes:s3",
+      "narration": "Verifica tu estación antes de salir.",
+      "anchor": "Verifica tu estación",
+      "intention": "cierre",
+      "visual_purpose": "Cerrar con una acción.",
+      "times": {
+        "estimated": [
+          10,
+          14
+        ]
+      },
+      "claims": [],
+      "cues": [],
+      "editorial": {
+        "phrase": "Verifica tu estación"
+      }
+    }
+  ],
+  "budget": {
+    "mode": "offline",
+    "max_api_calls": 0,
+    "max_attempts": 1,
+    "currency": "MXN",
+    "cost_actual": 0,
+    "cost_limit": 0,
+    "stop_rule": "Detener si falta evidencia o permiso."
+  }
+}

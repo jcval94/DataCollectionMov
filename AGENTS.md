@@ -36,3 +36,8 @@ Para formato `datos`, cuando esté disponible `mapa`, usa `mapa guion.md --mapa 
 con la arquitectura de esa revisión. Si falta, indica el bloqueo. Distingue voz, visual sin voz y pausas.
 Al importar texto suelto señala qué metadatos se perdieron. No confundas esa pérdida con un fallo editorial.
 Interpreta la curva según el formato, sin exigir drama a un ensayo.
+
+## Montaje
+
+Para planear o revisar efectos, transiciones, textos, gráficos o sonidos de un episodio, o ensayar su ritmo antes de grabar,
+lee y aplica [planear-montaje](.claude/skills/planear-montaje/SKILL.md). No edita ni renderiza video.

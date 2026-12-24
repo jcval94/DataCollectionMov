@@ -1,0 +1,107 @@
+{
+ "contrato": "escenas/0",
+ "revision": "ejemplo-alineacion-1",
+ "video": "corte.mp4",
+ "tema": "mediana",
+ "claims": {
+  "c1": {
+   "texto": "Pedidos de ejemplo (ficticios)",
+   "estado": "aprobado"
+  },
+  "c2": {
+   "texto": "Un valor extremo mueve el promedio",
+   "estado": "aprobado"
+  },
+  "c3": {
+   "texto": "Cita de George Box",
+   "estado": "verificado"
+  }
+ },
+ "escenas": [
+  {
+   "id": "e1",
+   "intencion": "apertura",
+   "gancho_ancla": "Un solo pedido mueve el promedio",
+   "titulo": "LA MEDIANA",
+   "promesa": "el promedio que no se deja engañar"
+  },
+  {
+   "id": "e2",
+   "intencion": "seccion",
+   "ancla": "Empecemos por el problema",
+   "titulo": "EL PROBLEMA"
+  },
+  {
+   "id": "e3",
+   "intencion": "cifra",
+   "ancla": "El 73 % de los pedidos queda por debajo del promedio",
+   "valor": 73,
+   "sufijo": " %",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "e4",
+   "intencion": "explicacion",
+   "ancla": "Imagina una taquería que vende tacos todos los días"
+  },
+  {
+   "id": "e5",
+   "intencion": "definicion",
+   "ancla": "A ese valor de en medio se le llama mediana",
+   "termino": "Mediana",
+   "definicion": "El valor que queda justo en medio cuando ordenas los datos"
+  },
+  {
+   "id": "e6",
+   "intencion": "cita",
+   "ancla": "Como decía George Box, todos los modelos están mal",
+   "texto": "Todos los modelos están mal, pero algunos son útiles",
+   "autor": "George Box",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "e7",
+   "intencion": "revelacion",
+   "ancla": "Un solo pedido mueve el promedio",
+   "frase": "Un *solo* pedido mueve el promedio",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "e8",
+   "intencion": "revelacion",
+   "ancla": "Los datos no deciden: te ayudan a decidir",
+   "frase": "Los datos no *deciden*: te ayudan a *decidir*",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "e9",
+   "intencion": "seccion",
+   "ancla": "¿Y qué pasó después?",
+   "titulo": "DESPUÉS"
+  },
+  {
+   "id": "e10",
+   "intencion": "cifra",
+   "ancla": "El pedido grande fue de 2,400 pesos",
+   "valor": 2400,
+   "prefijo": "$",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "e11",
+   "intencion": "cierre",
+   "ancla": "La mediana no se deja engañar",
+   "frase": "La mediana no se deja *engañar*"
+  }
+ ]
+}

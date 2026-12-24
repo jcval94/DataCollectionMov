@@ -1,0 +1,34 @@
+{
+ "fuente": "Revisión a ciegas del orden de los efectos, José Carlos, 19 de diciembre de 2026 (12 pruebas)",
+ "pagina": "https://claude.ai/artifact/KZU68DBS92WNGj6TCwNADD",
+ "elecciones": {
+  "ap01": {"eligio": "gancho primero, título después", "nota": "Hay que comenzar fuerte, y más que un título, lo veo como una primera sección, donde el resto de secciones tengan la misma animación"},
+  "ap02": {"eligio": "tu voz entra bajo el final del título", "nota": "Me gusta el efecto de mi voz antes de que yo aparezca"},
+  "ap03": {"eligio": "montaje al ritmo primero, título después", "nota": "Me impresionó mucho como introducción; cada vez que cambie el efecto también debe cambiar la multimedia de fondo, y que esta sea sobre el tema que estamos viendo"},
+  "se01": {"eligio": "tarjetas y luego el título que sale de la raya", "nota": "Me encantó como transición de cambio de sección"},
+  "ex01": {"eligio": "explicar primero, nombrar después", "nota": "Primero explicar algo y luego darle el nombre funciona mejor; en formato largo, porque las explicaciones serán largas; mantener la forma en que se muestra el nombre del concepto"},
+  "da01": {"eligio": "zoom un instante antes de la cifra", "nota": "Sin duda"},
+  "ci01": {"eligio": "da igual", "nota": "Depende de lo que diga el guion: conservar las dos"},
+  "ci02": {"eligio": "la frase se escribe mientras la dices", "nota": "La otra es redundante"},
+  "pe01": {"eligio": "desenfoque y texto detrás a la vez", "nota": ""},
+  "cr01": {"eligio": "fundido a negro y la conclusión sola sobre el negro", "nota": ""},
+  "sh01": {"eligio": "gancho grande sin subtítulos y luego subtítulos", "nota": ""},
+  "so01": {"eligio": "da igual", "nota": ""}
+ },
+ "reglas": {
+  "apertura_es_seccion": "La apertura es la primera sección: empieza con el momento más fuerte y su título usa la misma animación que el resto de las secciones.",
+  "titulo_de_seccion": "combinaciones.titulo_letras_raya",
+  "titulo_de_seccion_sin_broll": "texto.texto_linea_revela",
+  "transicion_de_seccion": "transiciones.tarjetas",
+  "voz_antes_de_aparecer": true,
+  "montaje_medio_por_cambio": "En un montaje, cada cambio (cada golpe) trae un medio distinto, y todos sobre el tema del video o de la sección.",
+  "concepto": "Primero la explicación (puede durar minutos), al final el nombre con la tarjeta de definición.",
+  "zoom_antes_de_cifra": 0.25,
+  "cita": "Si el guion la anuncia («como dijo…», «según…»), la cita entra en la pausa siguiente; si no, la cita va primero y luego la comentas.",
+  "frase_destacada": "Se escribe mientras la dices, sin subtítulos encima; nunca repetida después en silencio.",
+  "profundidad": "Desenfoque de fondo y texto detrás de la persona entran a la vez.",
+  "cierre": "Fundido a negro, la conclusión sola sobre el negro (con tu voz si quieres) y la pantalla final.",
+  "short": "Gancho escrito en grande sin subtítulos los primeros 2 a 3 s; después, subtítulos.",
+  "whoosh": "Antes o en medio de la transición, da igual."
+ }
+}

@@ -1,0 +1,16 @@
+{"video": "crudo_cortado.mp4", "tema": "mediana", "musica": "musica.mp3",
+ "nombre": "José Carlos", "rol": "Ciencia de datos",
+ "medios": [{"ruta": "broll/mercado.mp4", "tema": "mediana"}, {"ruta": "broll/tacos.mp4", "tema": "mediana"},
+            {"ruta": "broll/sueldos.png", "tema": "mediana"}, {"ruta": "broll/fila.mp4", "tema": "mediana"},
+            {"ruta": "broll/playa.mp4", "tema": "vacaciones"}],
+ "momentos": [
+  {"tipo": "apertura", "gancho": [312, 320], "titulo": "LA MEDIANA", "promesa": "el promedio que no se deja engañar"},
+  {"tipo": "seccion", "inicio": 60, "titulo": "EL PROBLEMA", "subtitulo": "un sueldo que lo cambia todo"},
+  {"tipo": "dato", "inicio": 95.4, "valor": 73, "sufijo": " %"},
+  {"tipo": "concepto", "inicio": 120, "fin": 200, "termino": "Mediana", "definicion": "El valor que queda justo en medio cuando ordenas los datos",
+   "medios": ["broll/sueldos.png@0", "broll/fila.mp4@25"]},
+  {"tipo": "cita", "inicio": 240, "texto": "Todos los modelos están mal, pero algunos son útiles", "autor": "George Box", "anunciada": false},
+  {"tipo": "seccion", "inicio": 270, "titulo": "EN LA PRÁCTICA", "broll": false},
+  {"tipo": "frase", "inicio": 300, "frase": "Los datos no *deciden*: te ayudan a *decidir*"},
+  {"tipo": "profundidad", "inicio": 340, "fin": 345, "texto": "MEDIANA"},
+  {"tipo": "cierre", "inicio": 580, "frase": "La mediana no se deja *engañar*"}]}

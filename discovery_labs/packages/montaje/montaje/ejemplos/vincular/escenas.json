@@ -1,0 +1,12 @@
+{
+ "contrato": "escenas/0", "revision": "ejemplo-vincular-1", "video": "corte.mp4", "tema": "mediana",
+ "duracion_video": 30.0,
+ "claims": {"c1": {"texto": "Pedidos de ejemplo (ficticios)", "estado": "aprobado"}},
+ "escenas": [
+  {"id": "e1", "intencion": "seccion", "tiempos": {"primer_corte": [1.0, 6.0]}, "titulo": "EL PROBLEMA"},
+  {"id": "e2", "intencion": "cifra", "tiempos": {"primer_corte": [8.0, 13.0]}, "valor": 2400, "prefijo": "$",
+   "claims": ["c1"], "grafico": {"tipo": "barras", "titulo": "Un pedido muy grande", "datos": "d1"}},
+  {"id": "e3", "intencion": "explicacion", "tiempos": {"primer_corte": [14.0, 24.0]}},
+  {"id": "e4", "intencion": "cierre", "tiempos": {"primer_corte": [25.0, 30.0]}, "frase": "La mediana no se deja *engañar*"}
+ ]
+}

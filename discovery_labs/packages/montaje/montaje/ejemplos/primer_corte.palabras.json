@@ -1,0 +1,922 @@
+[
+ {
+  "palabra": "Bueno,",
+  "inicio": 0.417,
+  "fin": 0.682
+ },
+ {
+  "palabra": "empecemos",
+  "inicio": 0.959,
+  "fin": 1.383
+ },
+ {
+  "palabra": "por",
+  "inicio": 1.502,
+  "fin": 1.803
+ },
+ {
+  "palabra": "el",
+  "inicio": 1.837,
+  "fin": 1.969
+ },
+ {
+  "palabra": "problema.",
+  "inicio": 2.016,
+  "fin": 2.403
+ },
+ {
+  "palabra": "Cuando",
+  "inicio": 2.925,
+  "fin": 3.367
+ },
+ {
+  "palabra": "sacamos",
+  "inicio": 3.522,
+  "fin": 3.817
+ },
+ {
+  "palabra": "el",
+  "inicio": 3.93,
+  "fin": 4.097
+ },
+ {
+  "palabra": "promedio",
+  "inicio": 4.195,
+  "fin": 4.783
+ },
+ {
+  "palabra": "de",
+  "inicio": 4.726,
+  "fin": 4.904
+ },
+ {
+  "palabra": "algo",
+  "inicio": 5.052,
+  "fin": 5.331
+ },
+ {
+  "palabra": "creemos",
+  "inicio": 5.357,
+  "fin": 5.736
+ },
+ {
+  "palabra": "que",
+  "inicio": 5.803,
+  "fin": 6.018
+ },
+ {
+  "palabra": "vemos",
+  "inicio": 6.063,
+  "fin": 6.381
+ },
+ {
+  "palabra": "lo",
+  "inicio": 6.524,
+  "fin": 6.6
+ },
+ {
+  "palabra": "típico,",
+  "inicio": 6.63,
+  "fin": 6.987
+ },
+ {
+  "palabra": "y",
+  "inicio": 7.268,
+  "fin": 7.318
+ },
+ {
+  "palabra": "casi",
+  "inicio": 7.409,
+  "fin": 7.703
+ },
+ {
+  "palabra": "nunca",
+  "inicio": 7.75,
+  "fin": 7.973
+ },
+ {
+  "palabra": "es",
+  "inicio": 8.098,
+  "fin": 8.259
+ },
+ {
+  "palabra": "así.",
+  "inicio": 8.432,
+  "fin": 8.501
+ },
+ {
+  "palabra": "El",
+  "inicio": 10.29,
+  "fin": 10.558
+ },
+ {
+  "palabra": "setenta",
+  "inicio": 10.567,
+  "fin": 11.067
+ },
+ {
+  "palabra": "y",
+  "inicio": 11.096,
+  "fin": 11.246
+ },
+ {
+  "palabra": "tres",
+  "inicio": 11.396,
+  "fin": 11.565
+ },
+ {
+  "palabra": "por",
+  "inicio": 11.72,
+  "fin": 11.948
+ },
+ {
+  "palabra": "ciento",
+  "inicio": 11.926,
+  "fin": 12.314
+ },
+ {
+  "palabra": "de",
+  "inicio": 12.372,
+  "fin": 12.576
+ },
+ {
+  "palabra": "los",
+  "inicio": 12.587,
+  "fin": 12.811
+ },
+ {
+  "palabra": "pedidos",
+  "inicio": 12.904,
+  "fin": 13.396
+ },
+ {
+  "palabra": "queda",
+  "inicio": 13.464,
+  "fin": 13.744
+ },
+ {
+  "palabra": "por",
+  "inicio": 13.738,
+  "fin": 13.994
+ },
+ {
+  "palabra": "debajo",
+  "inicio": 14.112,
+  "fin": 14.512
+ },
+ {
+  "palabra": "del",
+  "inicio": 14.509,
+  "fin": 14.725
+ },
+ {
+  "palabra": "promedio.",
+  "inicio": 14.739,
+  "fin": 15.28
+ },
+ {
+  "palabra": "Casi",
+  "inicio": 15.873,
+  "fin": 16.108
+ },
+ {
+  "palabra": "tres",
+  "inicio": 16.252,
+  "fin": 16.392
+ },
+ {
+  "palabra": "de",
+  "inicio": 16.537,
+  "fin": 16.753
+ },
+ {
+  "palabra": "cada",
+  "inicio": 16.87,
+  "fin": 17.085
+ },
+ {
+  "palabra": "cuatro.",
+  "inicio": 17.147,
+  "fin": 17.557
+ },
+ {
+  "palabra": "Imagina,",
+  "inicio": 18.935,
+  "fin": 19.372
+ },
+ {
+  "palabra": "no",
+  "inicio": 19.618,
+  "fin": 19.736
+ },
+ {
+  "palabra": "sé,",
+  "inicio": 19.831,
+  "fin": 19.969
+ },
+ {
+  "palabra": "una",
+  "inicio": 20.337,
+  "fin": 20.502
+ },
+ {
+  "palabra": "taquería",
+  "inicio": 20.599,
+  "fin": 21.083
+ },
+ {
+  "palabra": "que",
+  "inicio": 21.091,
+  "fin": 21.338
+ },
+ {
+  "palabra": "vende",
+  "inicio": 21.402,
+  "fin": 21.806
+ },
+ {
+  "palabra": "tacos",
+  "inicio": 21.774,
+  "fin": 22.177
+ },
+ {
+  "palabra": "todos",
+  "inicio": 22.241,
+  "fin": 22.519
+ },
+ {
+  "palabra": "los",
+  "inicio": 22.538,
+  "fin": 22.808
+ },
+ {
+  "palabra": "días.",
+  "inicio": 22.809,
+  "fin": 23.195
+ },
+ {
+  "palabra": "¿Y",
+  "inicio": 23.455,
+  "fin": 23.542
+ },
+ {
+  "palabra": "qué",
+  "inicio": 23.602,
+  "fin": 23.825
+ },
+ {
+  "palabra": "pasó",
+  "inicio": 23.939,
+  "fin": 24.246
+ },
+ {
+  "palabra": "después?",
+  "inicio": 24.312,
+  "fin": 24.861
+ },
+ {
+  "palabra": "Eso",
+  "inicio": 25.537,
+  "fin": 25.668
+ },
+ {
+  "palabra": "me",
+  "inicio": 25.636,
+  "fin": 25.891
+ },
+ {
+  "palabra": "preguntaron",
+  "inicio": 25.856,
+  "fin": 26.664
+ },
+ {
+  "palabra": "en",
+  "inicio": 26.635,
+  "fin": 26.877
+ },
+ {
+  "palabra": "clase.",
+  "inicio": 26.942,
+  "fin": 27.225
+ },
+ {
+  "palabra": "La",
+  "inicio": 27.611,
+  "fin": 27.804
+ },
+ {
+  "palabra": "mayoría",
+  "inicio": 27.758,
+  "fin": 28.203
+ },
+ {
+  "palabra": "pide",
+  "inicio": 28.323,
+  "fin": 28.56
+ },
+ {
+  "palabra": "dos",
+  "inicio": 28.572,
+  "fin": 28.849
+ },
+ {
+  "palabra": "o",
+  "inicio": 28.897,
+  "fin": 28.947
+ },
+ {
+  "palabra": "tres",
+  "inicio": 29.025,
+  "fin": 29.203
+ },
+ {
+  "palabra": "tacos,",
+  "inicio": 29.324,
+  "fin": 29.652
+ },
+ {
+  "palabra": "y",
+  "inicio": 29.863,
+  "fin": 29.932
+ },
+ {
+  "palabra": "de",
+  "inicio": 30.035,
+  "fin": 30.168
+ },
+ {
+  "palabra": "vez",
+  "inicio": 30.198,
+  "fin": 30.477
+ },
+ {
+  "palabra": "en",
+  "inicio": 30.456,
+  "fin": 30.601
+ },
+ {
+  "palabra": "cuando",
+  "inicio": 30.76,
+  "fin": 31.079
+ },
+ {
+  "palabra": "llega",
+  "inicio": 31.225,
+  "fin": 31.451
+ },
+ {
+  "palabra": "alguien",
+  "inicio": 31.584,
+  "fin": 32.074
+ },
+ {
+  "palabra": "con",
+  "inicio": 32.152,
+  "fin": 32.428
+ },
+ {
+  "palabra": "un",
+  "inicio": 32.469,
+  "fin": 32.562
+ },
+ {
+  "palabra": "pedido",
+  "inicio": 32.707,
+  "fin": 33.094
+ },
+ {
+  "palabra": "para",
+  "inicio": 33.055,
+  "fin": 33.347
+ },
+ {
+  "palabra": "toda",
+  "inicio": 33.437,
+  "fin": 33.723
+ },
+ {
+  "palabra": "la",
+  "inicio": 33.792,
+  "fin": 33.911
+ },
+ {
+  "palabra": "oficina.",
+  "inicio": 33.998,
+  "fin": 34.5
+ },
+ {
+  "palabra": "A",
+  "inicio": 35.905,
+  "fin": 35.975
+ },
+ {
+  "palabra": "ese",
+  "inicio": 36.057,
+  "fin": 36.23
+ },
+ {
+  "palabra": "valor",
+  "inicio": 36.232,
+  "fin": 36.684
+ },
+ {
+  "palabra": "de",
+  "inicio": 36.715,
+  "fin": 36.894
+ },
+ {
+  "palabra": "en",
+  "inicio": 36.973,
+  "fin": 37.22
+ },
+ {
+  "palabra": "medio",
+  "inicio": 37.226,
+  "fin": 37.6
+ },
+ {
+  "palabra": "se",
+  "inicio": 37.668,
+  "fin": 37.765
+ },
+ {
+  "palabra": "le",
+  "inicio": 37.827,
+  "fin": 38.049
+ },
+ {
+  "palabra": "llama",
+  "inicio": 38.082,
+  "fin": 38.389
+ },
+ {
+  "palabra": "la",
+  "inicio": 38.418,
+  "fin": 38.552
+ },
+ {
+  "palabra": "mediana.",
+  "inicio": 38.687,
+  "fin": 39.063
+ },
+ {
+  "palabra": "Ordenas",
+  "inicio": 39.526,
+  "fin": 40.025
+ },
+ {
+  "palabra": "los",
+  "inicio": 40.104,
+  "fin": 40.31
+ },
+ {
+  "palabra": "pedidos",
+  "inicio": 40.381,
+  "fin": 40.705
+ },
+ {
+  "palabra": "y",
+  "inicio": 40.858,
+  "fin": 41.028
+ },
+ {
+  "palabra": "te",
+  "inicio": 41.114,
+  "fin": 41.194
+ },
+ {
+  "palabra": "quedas",
+  "inicio": 41.285,
+  "fin": 41.7
+ },
+ {
+  "palabra": "con",
+  "inicio": 41.839,
+  "fin": 41.976
+ },
+ {
+  "palabra": "el",
+  "inicio": 42.075,
+  "fin": 42.31
+ },
+ {
+  "palabra": "de",
+  "inicio": 42.335,
+  "fin": 42.455
+ },
+ {
+  "palabra": "en",
+  "inicio": 42.59,
+  "fin": 42.803
+ },
+ {
+  "palabra": "medio.",
+  "inicio": 42.84,
+  "fin": 43.181
+ },
+ {
+  "palabra": "Como",
+  "inicio": 44.442,
+  "fin": 44.845
+ },
+ {
+  "palabra": "decia",
+  "inicio": 44.887,
+  "fin": 45.162
+ },
+ {
+  "palabra": "Jorge",
+  "inicio": 45.262,
+  "fin": 45.629
+ },
+ {
+  "palabra": "Box",
+  "inicio": 45.676,
+  "fin": 45.911
+ },
+ {
+  "palabra": "todos",
+  "inicio": 45.974,
+  "fin": 46.319
+ },
+ {
+  "palabra": "los",
+  "inicio": 46.394,
+  "fin": 46.592
+ },
+ {
+  "palabra": "modelos",
+  "inicio": 46.645,
+  "fin": 46.98
+ },
+ {
+  "palabra": "estan",
+  "inicio": 47.07,
+  "fin": 47.466
+ },
+ {
+  "palabra": "mal,",
+  "inicio": 47.488,
+  "fin": 47.801
+ },
+ {
+  "palabra": "pero",
+  "inicio": 47.998,
+  "fin": 48.296
+ },
+ {
+  "palabra": "algunos",
+  "inicio": 48.384,
+  "fin": 48.806
+ },
+ {
+  "palabra": "son",
+  "inicio": 48.852,
+  "fin": 49.01
+ },
+ {
+  "palabra": "útiles.",
+  "inicio": 49.135,
+  "fin": 49.524
+ },
+ {
+  "palabra": "Un",
+  "inicio": 51.047,
+  "fin": 51.097
+ },
+ {
+  "palabra": "solo",
+  "inicio": 51.214,
+  "fin": 51.525
+ },
+ {
+  "palabra": "pedido",
+  "inicio": 51.591,
+  "fin": 51.973
+ },
+ {
+  "palabra": "mueve",
+  "inicio": 52.02,
+  "fin": 52.305
+ },
+ {
+  "palabra": "el",
+  "inicio": 52.367,
+  "fin": 52.579
+ },
+ {
+  "palabra": "pro...",
+  "inicio": 52.579,
+  "fin": 52.871
+ },
+ {
+  "palabra": "Un",
+  "inicio": 53.219,
+  "fin": 53.438
+ },
+ {
+  "palabra": "solo",
+  "inicio": 53.358,
+  "fin": 53.721
+ },
+ {
+  "palabra": "pedido",
+  "inicio": 53.76,
+  "fin": 54.245
+ },
+ {
+  "palabra": "mueve",
+  "inicio": 54.21,
+  "fin": 54.665
+ },
+ {
+  "palabra": "el",
+  "inicio": 54.812,
+  "fin": 54.862
+ },
+ {
+  "palabra": "promedio.",
+  "inicio": 54.976,
+  "fin": 55.424
+ },
+ {
+  "palabra": "Uno",
+  "inicio": 56.005,
+  "fin": 56.15
+ },
+ {
+  "palabra": "solo.",
+  "inicio": 56.169,
+  "fin": 56.564
+ },
+ {
+  "palabra": "Los",
+  "inicio": 57.89,
+  "fin": 58.047
+ },
+ {
+  "palabra": "datos",
+  "inicio": 58.15,
+  "fin": 58.431
+ },
+ {
+  "palabra": "no",
+  "inicio": 58.617,
+  "fin": 58.832
+ },
+ {
+  "palabra": "deciden,",
+  "inicio": 58.818,
+  "fin": 59.205
+ },
+ {
+  "palabra": "te",
+  "inicio": 59.461,
+  "fin": 59.628
+ },
+ {
+  "palabra": "ayudan",
+  "inicio": 59.696,
+  "fin": 60.134
+ },
+ {
+  "palabra": "a",
+  "inicio": 60.091,
+  "fin": 60.305
+ },
+ {
+  "palabra": "decidir.",
+  "inicio": 60.345,
+  "fin": 60.741
+ },
+ {
+  "palabra": "Y",
+  "inicio": 61.229,
+  "fin": 61.325
+ },
+ {
+  "palabra": "eso",
+  "inicio": 61.383,
+  "fin": 61.597
+ },
+ {
+  "palabra": "cambia",
+  "inicio": 61.669,
+  "fin": 62.11
+ },
+ {
+  "palabra": "cómo",
+  "inicio": 62.207,
+  "fin": 62.425
+ },
+ {
+  "palabra": "lees",
+  "inicio": 62.463,
+  "fin": 62.668
+ },
+ {
+  "palabra": "cualquier",
+  "inicio": 62.843,
+  "fin": 63.382
+ },
+ {
+  "palabra": "reporte.",
+  "inicio": 63.436,
+  "fin": 63.938
+ },
+ {
+  "palabra": "¿Y",
+  "inicio": 65.408,
+  "fin": 65.458
+ },
+ {
+  "palabra": "qué",
+  "inicio": 65.495,
+  "fin": 65.715
+ },
+ {
+  "palabra": "pasó",
+  "inicio": 65.785,
+  "fin": 65.999
+ },
+ {
+  "palabra": "después?",
+  "inicio": 66.022,
+  "fin": 66.487
+ },
+ {
+  "palabra": "La",
+  "inicio": 66.847,
+  "fin": 67.058
+ },
+ {
+  "palabra": "taquería",
+  "inicio": 67.171,
+  "fin": 67.704
+ },
+ {
+  "palabra": "dejó",
+  "inicio": 67.707,
+  "fin": 68.024
+ },
+ {
+  "palabra": "de",
+  "inicio": 68.119,
+  "fin": 68.207
+ },
+ {
+  "palabra": "mirar",
+  "inicio": 68.29,
+  "fin": 68.571
+ },
+ {
+  "palabra": "el",
+  "inicio": 68.699,
+  "fin": 68.832
+ },
+ {
+  "palabra": "promedio",
+  "inicio": 68.976,
+  "fin": 69.419
+ },
+ {
+  "palabra": "y",
+  "inicio": 69.508,
+  "fin": 69.603
+ },
+ {
+  "palabra": "empezó",
+  "inicio": 69.76,
+  "fin": 70.019
+ },
+ {
+  "palabra": "a",
+  "inicio": 70.148,
+  "fin": 70.236
+ },
+ {
+  "palabra": "mirar",
+  "inicio": 70.394,
+  "fin": 70.66
+ },
+ {
+  "palabra": "la",
+  "inicio": 70.631,
+  "fin": 70.866
+ },
+ {
+  "palabra": "mediana.",
+  "inicio": 70.949,
+  "fin": 71.436
+ },
+ {
+  "palabra": "El",
+  "inicio": 73.013,
+  "fin": 73.199
+ },
+ {
+  "palabra": "pedido",
+  "inicio": 73.292,
+  "fin": 73.643
+ },
+ {
+  "palabra": "grande",
+  "inicio": 73.665,
+  "fin": 74.017
+ },
+ {
+  "palabra": "fue",
+  "inicio": 74.19,
+  "fin": 74.346
+ },
+ {
+  "palabra": "de",
+  "inicio": 74.486,
+  "fin": 74.65
+ },
+ {
+  "palabra": "pesos,",
+  "inicio": 74.683,
+  "fin": 75.018
+ },
+ {
+  "palabra": "muchísimo",
+  "inicio": 75.18,
+  "fin": 75.809
+ },
+ {
+  "palabra": "más",
+  "inicio": 75.809,
+  "fin": 76.044
+ },
+ {
+  "palabra": "que",
+  "inicio": 76.077,
+  "fin": 76.222
+ },
+ {
+  "palabra": "los",
+  "inicio": 76.368,
+  "fin": 76.55
+ },
+ {
+  "palabra": "demás.",
+  "inicio": 76.583,
+  "fin": 76.945
+ },
+ {
+  "palabra": "La",
+  "inicio": 77.849,
+  "fin": 78.056
+ },
+ {
+  "palabra": "mediana",
+  "inicio": 78.086,
+  "fin": 78.614
+ },
+ {
+  "palabra": "no",
+  "inicio": 78.673,
+  "fin": 78.764
+ },
+ {
+  "palabra": "se",
+  "inicio": 78.855,
+  "fin": 79.016
+ },
+ {
+  "palabra": "deja",
+  "inicio": 78.927,
+  "fin": 79.371
+ },
+ {
+  "palabra": "engañar.",
+  "inicio": 79.374,
+  "fin": 79.784
+ },
+ {
+  "palabra": "Nos",
+  "inicio": 80.275,
+  "fin": 80.468
+ },
+ {
+  "palabra": "vemos",
+  "inicio": 80.633,
+  "fin": 80.835
+ },
+ {
+  "palabra": "en",
+  "inicio": 80.929,
+  "fin": 81.132
+ },
+ {
+  "palabra": "el",
+  "inicio": 81.16,
+  "fin": 81.419
+ },
+ {
+  "palabra": "siguiente.",
+  "inicio": 81.461,
+  "fin": 82.031
+ }
+]

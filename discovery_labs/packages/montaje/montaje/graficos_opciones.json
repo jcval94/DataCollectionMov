@@ -1,0 +1,4750 @@
+{
+ "area": {
+  "ficha": {
+   "datos": "x,serie1,serie2,... (la primera fila con nombres; la primera serie va abajo).",
+   "nombre": "Área apilada con línea de lectura",
+   "para": "Totales que se componen de partes en el tiempo: qué parte aporta más y cuál creció más.",
+   "resumen": "Área apilada que avanza con una línea de lectura: cada franja es una serie y el borde de arriba es el total."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "no_apilar": {
+    "ayuda": "áreas encimadas, no apiladas",
+    "bandera": "--no-apilar",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "porcentaje": {
+    "ayuda": "cada punto suma 100%",
+    "bandera": "--porcentaje",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "barras": {
+  "ficha": {
+   "datos": "etiqueta,valor (con o sin encabezado), o etiqueta y 2–4 series numéricas con sus nombres.",
+   "nombre": "Barras editoriales (destacar, promedio, mediana)",
+   "para": "Compara categorías: crece en cascada, resalta la mayor y explica promedio vs mediana en pantalla.",
+   "resumen": "Barras editoriales: crecen en cascada contando su cifra, se destaca la mayor y entran promedio y mediana."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "destacar": {
+    "ayuda": "etiqueta a resaltar, 'mayor', 'menor' o 'ninguna'",
+    "bandera": "--destacar",
+    "defecto": "mayor",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "orden": {
+    "ayuda": "orden de las barras: como vienen, de mayor a menor (desc) o de menor a mayor (asc)",
+    "bandera": "--orden",
+    "defecto": "datos",
+    "opciones": [
+     "datos",
+     "desc",
+     "asc"
+    ],
+    "propia": true,
+    "tipo": "str"
+   },
+   "orientacion": {
+    "ayuda": "barras verticales u horizontales (auto: horizontales si las etiquetas son largas)",
+    "bandera": "--orientacion",
+    "defecto": "auto",
+    "opciones": [
+     "auto",
+     "vertical",
+     "horizontal"
+    ],
+    "propia": true,
+    "tipo": "str"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "referencias": {
+    "ayuda": "líneas de referencia: promedio, mediana o ''",
+    "bandera": "--referencias",
+    "defecto": "promedio,mediana",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "caja": {
+  "ficha": {
+   "datos": "grupo,valor (una fila por dato) o una sola columna de números.",
+   "nombre": "Diagrama de caja paso a paso",
+   "para": "Comparar distribuciones entre grupos y enseñar cómo se lee una caja: cuartiles, IQR, atípicos.",
+   "resumen": "Diagrama de caja que se construye paso a paso: datos, orden, cuartiles, caja, bigotes y atípicos."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "destacar": {
+    "ayuda": "grupo que explica la nota (por defecto el primero)",
+    "bandera": "--destacar",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "carrera": {
+  "ficha": {
+   "datos": "periodo,categoría1,categoría2,... (una fila por periodo, como en la línea).",
+   "nombre": "Carrera de barras (bar chart race)",
+   "para": "Rankings que cambian en el tiempo: las barras se rebasan, el periodo avanza y gana la de arriba.",
+   "resumen": "Carrera de barras: las categorías compiten periodo a periodo, se reordenan solas y gana la que termina arriba."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "top": {
+    "ayuda": "cuántas barras se ven",
+    "bandera": "--top",
+    "defecto": 8,
+    "opciones": null,
+    "propia": true,
+    "tipo": "int"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "cascada": {
+  "ficha": {
+   "datos": "etiqueta,valor (la primera fila es el inicio; las demás, cambios +/-).",
+   "nombre": "Cascada: qué sumó y qué restó",
+   "para": "Explicar un cambio total por partes: subidas y bajadas colgadas una de otra hasta el total nuevo.",
+   "resumen": "Cascada (waterfall): de dónde viene un cambio. Arranca un total, cada barra sube o baja desde donde quedó la anterior y al final llega el total nuevo."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "total": {
+    "ayuda": "nombre de la barra final",
+    "bandera": "--total",
+    "defecto": "Total",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "clustering": {
+  "ficha": {
+   "datos": "x,y (dos columnas numéricas; se normalizan para el k-means).",
+   "nombre": "Clustering k-means en vivo",
+   "para": "Segmentar: muestra cómo k-means agrupa los datos, iteración por iteración, y nombra los segmentos.",
+   "resumen": "Clustering que se ve pensar: k-means en vivo, de puntos grises a segmentos con su centroide y su óvalo."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "k": {
+    "ayuda": "número de grupos",
+    "bandera": "--k",
+    "defecto": 3,
+    "opciones": null,
+    "propia": true,
+    "tipo": "int"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "nombres": {
+    "ayuda": "nombres de los segmentos, del más grande al más chico",
+    "bandera": "--nombres",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "semilla": {
+    "ayuda": "cambia el arranque de los centroides",
+    "bandera": "--semilla",
+    "defecto": 0,
+    "opciones": null,
+    "propia": true,
+    "tipo": "int"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "dispersion": {
+  "ficha": {
+   "datos": "x,y[,etiqueta].",
+   "nombre": "Dispersión con recta de tendencia y banda",
+   "para": "Relación entre dos variables: aparecen los puntos, se traza la tendencia y se explica r y la pendiente.",
+   "resumen": "Dispersión con tendencia: los puntos aparecen, se traza la recta, sale su banda de confianza y la r."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "etiquetas": {
+    "ayuda": "nombres de puntos a rotular (tercera columna), separados por coma",
+    "bandera": "--etiquetas",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marginales": {
+    "ayuda": "histogramas de cada eje en los bordes",
+    "bandera": "--marginales",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "dona": {
+  "ficha": {
+   "datos": "etiqueta,valor (valores o porcentajes; se normalizan a 100%).",
+   "nombre": "Dona de proporciones con porcentaje que cuenta",
+   "para": "Partes de un todo: cuánto pesa cada parte, con la que importa destacada y contando en el centro.",
+   "resumen": "Dona de proporciones: los arcos se llenan uno tras otro y en el centro cuenta el porcentaje que importa."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "colores": {
+    "ayuda": "cada parte con su color en vez de tonos apagados",
+    "bandera": "--colores",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "destacar": {
+    "ayuda": "parte a resaltar (por defecto la mayor)",
+    "bandera": "--destacar",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "histograma": {
+  "ficha": {
+   "datos": "una columna de números (o elige cuál con --columna).",
+   "nombre": "Histograma que se arma solo (charolitas)",
+   "para": "Distribuciones: cada dato cae en su intervalo, las pilas se vuelven barras y se explica la forma.",
+   "resumen": "Histograma que se arma solo: cada dato cae como un punto en su intervalo (las \"charolitas\") y las pilas se vuelven barras."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho_bin": {
+    "ayuda": "ancho de cada intervalo",
+    "bandera": "--ancho-bin",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": true,
+    "tipo": "float"
+   },
+   "bins": {
+    "ayuda": "número de intervalos (por defecto, Sturges)",
+    "bandera": "--bins",
+    "defecto": 0,
+    "opciones": null,
+    "propia": true,
+    "tipo": "int"
+   },
+   "columna": {
+    "ayuda": "columna del CSV (nombre o número)",
+    "bandera": "--columna",
+    "defecto": null,
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "curva": {
+    "ayuda": "añade la curva de densidad",
+    "bandera": "--curva",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "unidad": {
+    "ayuda": "qué es cada dato, en plural: pedidos, personas, días",
+    "bandera": "--unidad",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "linea": {
+  "ficha": {
+   "datos": "x,serie1,serie2,... (la primera fila con nombres).",
+   "nombre": "Línea que se dibuja (varias series, eventos)",
+   "para": "Tendencias en el tiempo: la línea avanza contando, destaca una serie y marca máximos y eventos.",
+   "resumen": "Línea que se dibuja sola: una o varias series avanzan con un punto en la punta que va contando su cifra."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "anotar": {
+    "ayuda": "eventos 'x:texto,x:texto' (x como en la primera columna)",
+    "bandera": "--anotar",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "destacar": {
+    "ayuda": "serie a resaltar (por defecto la primera)",
+    "bandera": "--destacar",
+    "defecto": "",
+    "opciones": null,
+    "propia": true,
+    "tipo": "str"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "mapa_calor": {
+  "ficha": {
+   "datos": "primera columna = filas, primera fila = columnas, el resto cifras (una tabla tal cual).",
+   "nombre": "Mapa de calor que se llena en ola",
+   "para": "Cruces de dos categorías (día × hora, correlaciones): dónde se concentra lo alto, de un vistazo.",
+   "resumen": "Mapa de calor: una matriz de cifras que se llena en ola; lo más alto, lo más oscuro."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "centro": {
+    "ayuda": "valor neutro para --divergente (p. ej. 0)",
+    "bandera": "--centro",
+    "defecto": null,
+    "opciones": null,
+    "propia": true,
+    "tipo": "float"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "divergente": {
+    "ayuda": "dos colores alrededor de --centro",
+    "bandera": "--divergente",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ },
+ "ridgeline": {
+  "ficha": {
+   "datos": "grupo,valor (una fila por dato), en el orden en que quieres las curvas de arriba abajo.",
+   "nombre": "Ridgeline (distribuciones por grupo)",
+   "para": "Comparar la forma de muchas distribuciones: centro, ancho y colas, grupo por grupo.",
+   "resumen": "Ridgeline: una curva de distribución por grupo, apiladas como cordillera, que se dibujan en cascada."
+  },
+  "opciones": {
+   "acento": {
+    "ayuda": "color de acento #rrggbb",
+    "bandera": "--acento",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "alto": {
+    "ayuda": "alto del cuadro si no hay video",
+    "bandera": "--alto",
+    "defecto": 1080,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "alturas_reales": {
+    "ayuda": "no normalizar cada curva a su pico",
+    "bandera": "--alturas-reales",
+    "defecto": false,
+    "opciones": null,
+    "propia": true,
+    "tipo": "bool"
+   },
+   "ancho": {
+    "ayuda": "ancho del cuadro si no hay video",
+    "bandera": "--ancho",
+    "defecto": 1920,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "columnas": {
+    "ayuda": "nombres de columnas para --datos sin encabezado: 'x,Serie A,Serie B'",
+    "bandera": "--columnas",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "compacto": {
+    "ayuda": "cifras grandes como 98.6k o 1.2M",
+    "bandera": "--compacto",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "con_notas": {
+    "ayuda": "muestra abajo la nota que explica cada paso (por defecto no hay cuadro de texto debajo)",
+    "bandera": "--con-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "corte": {
+    "ayuda": "valor para el corte vertical",
+    "bandera": "--corte",
+    "defecto": null,
+    "opciones": null,
+    "propia": true,
+    "tipo": "float"
+   },
+   "csv": {
+    "ayuda": "archivo CSV (con o sin encabezado; coma, punto y coma o tabulador)",
+    "bandera": "--csv",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "datos": {
+    "ayuda": "datos en línea (mira el ejemplo de cada receta)",
+    "bandera": "--datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "decimales": {
+    "ayuda": "decimales de las cifras (vacío: automático)",
+    "bandera": "--decimales",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "int"
+   },
+   "diseno": {
+    "ayuda": "apilado: título arriba, gráfico, nota abajo; lateral: título y nota en una columna a la izquierda",
+    "bandera": "--diseno",
+    "defecto": "apilado",
+    "opciones": [
+     "apilado",
+     "lateral"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "duracion": {
+    "ayuda": "segundos en pantalla (vacío: automático)",
+    "bandera": "--duracion",
+    "defecto": 0.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "eje_x": {
+    "ayuda": "nombre del eje horizontal",
+    "bandera": "--eje-x",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "eje_y": {
+    "ayuda": "nombre del eje vertical",
+    "bandera": "--eje-y",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "escala": {
+    "ayuda": "tamaño de la tarjeta (0.6 a 1.2)",
+    "bandera": "--escala",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fondo": {
+    "ayuda": "video detrás: oscuro (sólo --oscurecer), desenfocado (además lo desenfoca) o normal",
+    "bandera": "--fondo",
+    "defecto": "oscuro",
+    "opciones": [
+     "oscuro",
+     "desenfocado",
+     "normal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "fps": {
+    "ayuda": "cuadros por segundo",
+    "bandera": "--fps",
+    "defecto": 30,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "fuente_datos": {
+    "ayuda": "nota de fuente al pie: 'INEGI 2024', 'Datos ilustrativos'",
+    "bandera": "--fuente-datos",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_texto": {
+    "ayuda": "ruta a un .ttf/.otf para el resto",
+    "bandera": "--fuente-texto",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "fuente_titulo": {
+    "ayuda": "ruta a un .ttf/.otf para el título",
+    "bandera": "--fuente-titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "inicio": {
+    "ayuda": "segundo del video donde entra el gráfico",
+    "bandera": "--inicio",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "kicker": {
+    "ayuda": "texto pequeño de arriba (por defecto: número · tipo de gráfico)",
+    "bandera": "--kicker",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "marca": {
+    "ayuda": "aplica tu marca (nombre en marca/, p. ej. senal, o ruta a marca.json); también con la variable RECETAS_MARCA",
+    "bandera": "--marca",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "notas": {
+    "ayuda": "notas didácticas propias, una por paso, separadas por '|'",
+    "bandera": "--notas",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "numero": {
+    "ayuda": "número de la serie, como en tus HTML: '04' -> '04 · HISTOGRAMA'",
+    "bandera": "--numero",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "opacidad": {
+    "ayuda": "opacidad del papel de la tarjeta (0.75 por defecto; los datos y textos siempre opacos)",
+    "bandera": "--opacidad",
+    "defecto": null,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "oscurecer": {
+    "ayuda": "oscurece el video detrás mientras está el gráfico (0-1)",
+    "bandera": "--oscurecer",
+    "defecto": 0.15,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "paleta": {
+    "ayuda": "colores separados por coma para las series",
+    "bandera": "--paleta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "pantalla_completa": {
+    "ayuda": "el gráfico ocupa todo el cuadro",
+    "bandera": "--pantalla-completa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "papel": {
+    "ayuda": "color de la tarjeta #rrggbb",
+    "bandera": "--papel",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "posicion": {
+    "ayuda": "auto: al centro; si hay una persona en el video, la gráfica va a la derecha y el video se recorre para dejar a la persona a la izquierda (en vertical: gráfica abajo, persona arriba). También centro, arriba, abajo, izquierda, derecha, pantalla o 'x,y' (0-1)",
+    "bandera": "--posicion",
+    "defecto": "auto",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "prefijo": {
+    "ayuda": "antes de cada cifra: $",
+    "bandera": "--prefijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "proporcion": {
+    "ayuda": "forma del gráfico (el área de datos), p. ej. 16:9; por defecto 16:9 en horizontal. El título va arriba y la nota abajo",
+    "bandera": "--proporcion",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sin_marcar": {
+    "ayuda": "sin el círculo a mano alrededor del dato clave",
+    "bandera": "--sin-marcar",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sin_notas": {
+    "ayuda": "sin la nota de abajo (ya es lo normal; se deja por compatibilidad)",
+    "bandera": "--sin-notas",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "solo_capa": {
+    "ayuda": "sólo genera la capa .mov con transparencia para Resolve",
+    "bandera": "--solo-capa",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "sonidos": {
+    "ayuda": "efectos de sonido: entrada, cada barra/punto, cada paso y el dato clave",
+    "bandera": "--sonidos",
+    "defecto": false,
+    "opciones": null,
+    "propia": false,
+    "tipo": "bool"
+   },
+   "subtitulo": {
+    "ayuda": "línea bajo el título",
+    "bandera": "--subtitulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "sufijo": {
+    "ayuda": "después de cada cifra: %, ' M', ' min'",
+    "bandera": "--sufijo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "tema": {
+    "ayuda": "senal (por defecto: la marca del canal, negro y ámbar con Plus Jakarta Sans), editorial (tus HTML), claro",
+    "bandera": "--tema",
+    "defecto": null,
+    "opciones": [
+     "claro",
+     "editorial",
+     "senal"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "tinta": {
+    "ayuda": "color del texto #rrggbb",
+    "bandera": "--tinta",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "titulo": {
+    "ayuda": "título grande; mejor si dice la conclusión",
+    "bandera": "--titulo",
+    "defecto": "",
+    "opciones": null,
+    "propia": false,
+    "tipo": "str"
+   },
+   "volumen_sonidos": {
+    "ayuda": "volumen de los efectos de sonido (0-1)",
+    "bandera": "--volumen-sonidos",
+    "defecto": 0.5,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   },
+   "zoom": {
+    "ayuda": "acercamiento de cámara a velocidad constante: a la tarjeta al entrar y, en su paso, al dato clave (primero quita el zoom, vuelve al cuadro original y luego se acerca); 'tarjeta' sólo a la tarjeta; 'no'",
+    "bandera": "--zoom",
+    "defecto": "dato",
+    "opciones": [
+     "dato",
+     "tarjeta",
+     "no"
+    ],
+    "propia": false,
+    "tipo": "str"
+   },
+   "zoom_fuerza": {
+    "ayuda": "cuánto se acerca (1 normal, 0.5 suave, 1.5 fuerte)",
+    "bandera": "--zoom-fuerza",
+    "defecto": 1.0,
+    "opciones": null,
+    "propia": false,
+    "tipo": "float"
+   }
+  }
+ }
+}

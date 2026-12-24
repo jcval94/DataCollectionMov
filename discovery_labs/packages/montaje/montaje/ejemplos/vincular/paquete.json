@@ -1,0 +1,22 @@
+{
+ "contrato": "paquete/0",
+ "episodio": "ejemplo-sintetico",
+ "nota": "Medios sintéticos hechos con Pillow para probar el vínculo; no son de ningún video real.",
+ "recursos": [
+  {"id": "m1", "escena": "e3", "archivo": "medios/paisaje_4x3.png", "tipo": "imagen",
+   "sha256": "7e1756fb9702d8c6e1ea419ca6220343596eab0d693cecbe993bd14ab8c9397a",
+   "uso": "contexto", "permiso": "propio", "estado": "listo", "licencia": "Propia", "autor": "Ejemplo sintético",
+   "opcional": true, "alternativa": "m2"},
+  {"id": "m2", "archivo": "medios/vertical_3x4.png", "tipo": "imagen",
+   "sha256": "2004710de7be39779a4d37964f7e80533a6ea108ddcb7955aa854717494850f2",
+   "uso": "contexto", "permiso": "propio", "estado": "listo", "licencia": "Propia", "autor": "Ejemplo sintético",
+   "opcional": true},
+  {"id": "m3", "escena": "e3", "archivo": "medios/vertical_3x4.png", "tipo": "imagen",
+   "sha256": "2004710de7be39779a4d37964f7e80533a6ea108ddcb7955aa854717494850f2",
+   "uso": "contexto", "permiso": "licenciado", "estado": "listo", "licencia": "CC BY 4.0", "autor": "Ana Ejemplo",
+   "proveedor": "Banco ficticio", "requiere_atribucion": true, "opcional": false},
+  {"id": "d1", "archivo": "datos/pedidos.csv", "tipo": "datos",
+   "sha256": "141625ed6388e6203491adb838ecebca0f6e5fb56ebd6cb1b9fe2e77ea033b45",
+   "uso": "evidencia", "permiso": "propio", "estado": "listo", "licencia": "Propia", "autor": "Ejemplo sintético"}
+ ]
+}
