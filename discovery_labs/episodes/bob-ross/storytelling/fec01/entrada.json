@@ -1,0 +1,532 @@
+{
+ "schema_version": "capitulos-entrada-0.1",
+ "episode_id": "bob-ross",
+ "revision": 3,
+ "synthetic": false,
+ "titulo": "Hacia donde miraba Bob Ross",
+ "nota": "Variante de C32 con la estructura de Futuro en Construcción. Cambia la apertura y añade fuentes sobre los tres lienzos. Los resultados de datos son los de C32.",
+ "pregunta_central": "Si tienes todo lo que una persona hizo, ¿puedes saber qué iba a hacer después?",
+ "promesa": "Ver qué aprendió una tabla de 403 programas sobre Bob Ross, qué no podía ver y dónde estaba la respuesta.",
+ "duracion_objetivo_s": 720,
+ "aprobaciones": {
+  "fase1": "PENDING",
+  "referencia": "research/CURRENT_STATUS.md (corte 22 dic 2026, releído el 23 dic en cde111a): Fase 1 no aprobada; HF-02 pendiente; HF-03 y HF-04 sin iniciar",
+  "hf02": "PENDING",
+  "hf04": "NOT_STARTED",
+  "registro": "research/execution_registry.json: approval PENDING, audiovisual BLOCKED, O2_future_activation BLOCKED_PENDING_HF02",
+  "audiovisual": "BLOCKED",
+  "guion": "Sin RESEARCH_APPROVED ni STORY_APPROVED en el repositorio (T19 #71 bloqueado)"
+ },
+ "bitacoras": [
+  {
+   "id": "CTX",
+   "fecha": "2026-11-25",
+   "ruta": "research/CONTEXT_BRIEF.md",
+   "descripcion": "Contexto con fuentes: Alaska, técnica, periodo, episodios y tres versiones de On a Clear Day."
+  },
+  {
+   "id": "ALCANCE",
+   "fecha": "2026-12-22",
+   "ruta": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+   "descripcion": "T23: la fogata y los caminantes, persona marcada frente a persona descrita."
+  },
+  {
+   "id": "R02",
+   "fecha": "2026-12-22",
+   "ruta": "storytelling/APRENDIZAJE_03_MONTAJE_R02.md",
+   "descripcion": "Montaje de 12 minutos con los votos de la segunda ronda."
+  },
+  {
+   "id": "T27",
+   "fecha": "2026-12-22",
+   "ruta": "research/t27/README.md",
+   "descripcion": "Único PERSON=1: Campfire, 1 de 403."
+  },
+  {
+   "id": "R03",
+   "fecha": "2026-12-22",
+   "ruta": "research/t26/PENDIENTES_EDITORIALES.md",
+   "descripcion": "Próximas acciones y feedback R03 de JC: profundizar fogata y cronología."
+  },
+  {
+   "id": "ATLAS",
+   "fecha": "2026-12-23",
+   "ruta": "research/atlas_visual/BITACORA.md",
+   "descripcion": "Bitácora visual del atlas: qué parte de la sorpresa de Campfire recupera cada algoritmo."
+  },
+  {
+   "id": "T30",
+   "fecha": "2026-12-23",
+   "ruta": "research/t30/README.md",
+   "descripcion": "Rareza con tres métodos y cuatro variantes; no hay un ganador único y falla la puerta."
+  },
+  {
+   "id": "PCAAUD",
+   "fecha": "2026-12",
+   "ruta": "research/visualization/pca/audit/README.md",
+   "descripcion": "Auditoría archivística del PCA de #20: extremos por polo y límites."
+  },
+  {
+   "id": "T28",
+   "fecha": "2026-12-23",
+   "ruta": "research/t28/README.md",
+   "descripcion": "Ordenar emisiones: 50.24 % de orden frente a meta 60 %; el giro para el mapa."
+  },
+  {
+   "id": "T26",
+   "fecha": "2026-12-22",
+   "ruta": "research/t26/README.md",
+   "descripcion": "Pronóstico a dos escalas y combinación: ninguno supera sus referencias con los umbrales fijados."
+  },
+  {
+   "id": "T26P",
+   "fecha": "2026-12-22",
+   "ruta": "research/t26/PROTOCOL.md",
+   "descripcion": "Protocolo congelado de T26, con lo que se hace si no se cumple."
+  },
+  {
+   "id": "S32",
+   "fecha": "2026-12-23",
+   "ruta": "research/season32/BITACORA.md",
+   "descripcion": "Trece cuadros hipotéticos con control de diversidad (#93)."
+  },
+  {
+   "id": "T31",
+   "fecha": "2026-12-22",
+   "ruta": "research/t31/README.md",
+   "descripcion": "Siete diseños preparados por Ross y continuación de Hankins; contraste pendiente."
+  },
+  {
+   "id": "APR11",
+   "fecha": "2026-12-22",
+   "ruta": "storytelling/APRENDIZAJE_11_TEMPORADA_QUE_EXISTE.md",
+   "descripcion": "La temporada que casi existió: propuesta para el final."
+  }
+ ],
+ "decisiones_editoriales": [
+  {
+   "id": "D-VOTO-FOGATA",
+   "tipo": "voto",
+   "objeto": "Q-PERSONAS",
+   "valor": 5,
+   "fuente": "storytelling/votos_r02.json (06); T27 confirma que la recompensa es el único PERSON=1"
+  },
+  {
+   "id": "D-VOTO-T32",
+   "tipo": "voto",
+   "objeto": "Q-TRECE",
+   "valor": 4.8,
+   "fuente": "storytelling/votos_r02.json (05); Q-HANKINS paga el mismo voto y no se cuenta dos veces"
+  },
+  {
+   "id": "D-VOTO-ORDEN",
+   "tipo": "voto",
+   "objeto": "Q-ORDEN",
+   "valor": 4.5,
+   "fuente": "storytelling/votos_r02.json (08)"
+  },
+  {
+   "id": "D-VOTO-RAREZA",
+   "tipo": "voto",
+   "objeto": "Q-RAREZA",
+   "valor": 4.4,
+   "fuente": "storytelling/votos_r02.json (11); el mapa (4.5, primera ronda) entra dentro del mismo capítulo"
+  },
+  {
+   "id": "D-REPETICION",
+   "tipo": "interes_bajo",
+   "objeto": "Q-BR14",
+   "valor": null,
+   "fuente": "research/REFOCUS_2026-11-25.md: JC considera poco atractiva la pregunta sobre repeticiones consecutivas"
+  },
+  {
+   "id": "D-LAGO",
+   "tipo": "descarte",
+   "objeto": [
+    "Q-AGUA",
+    "Q-DESCRIBIR"
+   ],
+   "valor": null,
+   "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md: No retomamos el relato descartado del lago; research/CURRENT_STATUS.md: la propuesta del lago fue descartada"
+  }
+ ],
+ "nodos": [
+  {
+   "id": "CTX-MIRADA",
+   "tipo": "contexto",
+   "estado": "comprobado",
+   "texto": "Bob Ross pinta en televisión y mira hacia un lado. Murió en julio de 1995, mientras preparaba la temporada 32.",
+   "personas": [
+    "Bob Ross",
+    "Annette Kowalski",
+    "Walt Hickey"
+   ],
+   "decision": "Con 403 programas en una tabla, ¿buscamos la temporada que falta en lo que ya salió al aire o en lo que la cámara no enseñó?",
+   "fuente": "https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://www.kqed.org/arts/13957624/bob-ross-joy-of-painting-nicholas-hankins-new-series-pbs-streaming",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Bob Ross pinta y mira hacia un lado. Falta el minuto exacto y el permiso; alternativa, un caballete dibujado."
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-OFICIO",
+   "tipo": "pregunta",
+   "texto": "¿Quién era ese hombre y cómo acabó convertido en una tabla de 403 programas?",
+   "fuente": "research/CONTEXT_BRIEF.md; AGENTS.md del episodio (contexto antes que resultados)"
+  },
+  {
+   "id": "R-OFICIO",
+   "tipo": "resultado",
+   "responde": "Q-OFICIO",
+   "estado": "comprobado",
+   "signo": "positivo",
+   "texto": "Bob Ross sirvió 20 años en la Fuerza Aérea y aprendió a pintar destinado en Alaska; pintaba húmedo sobre húmedo, su programa tuvo 403 episodios y un título podía existir en tres lienzos.",
+   "cifras": [
+    {
+     "valor": 20,
+     "unidad": "años de servicio"
+    },
+    {
+     "valor": 403,
+     "unidad": "episodios en 31 temporadas"
+    },
+    {
+     "valor": 3,
+     "unidad": "versiones de On a Clear Day (S14E08)"
+    }
+   ],
+   "limite": "Biografía del VA y relato de la empresa; las tres versiones están documentadas para un título, no para los 403, y la tabla describe una imagen por episodio, no cada lienzo.",
+   "fuente": "research/CONTEXT_BRIEF.md",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/visualization/atlas/index.html",
+    "descripcion": "Atlas local de las 403 fichas: la fila de Campfire entre las demás (Alaska y las tres versiones solo con enlace y permiso)"
+   },
+   "tarjeta_e2": {
+    "id": "ALA",
+    "nota": 74,
+    "criterios": {
+     "E": 2,
+     "N": 2,
+     "V": 1,
+     "A": 0,
+     "B": 2
+    }
+   }
+  },
+  {
+   "id": "Q-PERSONAS",
+   "tipo": "pregunta",
+   "texto": "¿Hay alguien más en los otros 402 cuadros?",
+   "fuente": "storytelling/votos_r02.json (06)"
+  },
+  {
+   "id": "R-PERSONAS",
+   "tipo": "resultado",
+   "responde": "Q-PERSONAS",
+   "estado": "comprobado",
+   "signo": "negativo",
+   "texto": "Según la tabla, nadie: la marca de persona aparece en 1 de 403 fichas. Annette Kowalski recordaba también a dos caminantes, y Morning Walk vale 0. Ella aseguró que nunca hubo una chimenea, y Hickey encontró una.",
+   "cifras": [
+    {
+     "valor": 1,
+     "de": 403,
+     "unidad": "fichas con PERSON=1"
+    }
+   ],
+   "limite": "Una etiqueta no es un censo: los caminantes están documentados por texto, sin minuto ni fotograma verificado ni permiso de reproducción.",
+   "fuente": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md; research/t27/README.md; https://fivethirtyeight.com/features/a-qa-with-the-steward-of-bob-ross; https://fivethirtyeight.com/features/happy-bob-ross-visualizations/; https://www.wral.com/archive/18506890/",
+   "visual": {
+    "estado": "existe",
+    "ref": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+    "descripcion": "Las dos fichas lado a lado: marcas de Campfire y de Morning Walk"
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-RAREZA",
+   "tipo": "pregunta",
+   "texto": "Si el vaquero es único entre 403 cuadros, ¿es la fogata el cuadro más raro?",
+   "fuente": "storytelling/votos_r02.json (11); research/atlas_visual/BITACORA.md"
+  },
+  {
+   "id": "R-RAREZA",
+   "tipo": "resultado",
+   "responde": "Q-RAREZA",
+   "estado": "provisional",
+   "signo": "negativo",
+   "texto": "No: no está en ninguna de las 16 listas de los diez más raros. Night Light, con faro, noche y olas, encabeza dos métodos y además un extremo del mapa.",
+   "cifras": [
+    {
+     "valor": 0,
+     "de": 16,
+     "unidad": "listas de diez con Campfire (4 variantes × 3 métodos y el conteo)"
+    },
+    {
+     "valor": 6.6,
+     "de": 12.2,
+     "unidad": "nats de sorpresa del árbol en Campfire que aporta el fuego, variante principal"
+    }
+   ],
+   "limite": "T30 está aislado y sin revisión científica: ningún método pasó su puerta y el orden cambia con la representación. El mapa es la auditoría archivada de #20 (segunda dirección, 15.9 %), no un eje aceptado.",
+   "fuente": "research/t30/README.md; research/t30/results/report.json; research/atlas_visual/BITACORA.md; research/visualization/pca/audit/README.md",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/atlas_visual/BITACORA.md",
+    "descripcion": "Desglose del atlas: sorpresa por motivo de Campfire frente a Night Light y sus cinco vecinos"
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-ORDEN",
+   "tipo": "pregunta",
+   "texto": "¿Podrías poner en orden la vida de un pintor mirando solo sus paisajes?",
+   "fuente": "storytelling/votos_r02.json (08)"
+  },
+  {
+   "id": "R-ORDEN",
+   "tipo": "resultado",
+   "responde": "Q-ORDEN",
+   "estado": "comprobado",
+   "signo": "mixto",
+   "texto": "Como lanzar una moneda: al ordenar pares de temporadas acierta 50.24 % (meta 60 %) y 217 de 225 predicciones caen en el periodo central. El repertorio sí cambia entre temporadas.",
+   "cifras": [
+    {
+     "valor": 50.24,
+     "frente_a": 60,
+     "unidad": "% de pares de temporadas bien ordenados"
+    },
+    {
+     "valor": 217,
+     "de": 225,
+     "unidad": "predicciones en el periodo central (temporadas 8 a 25)"
+    }
+   ],
+   "limite": "Ordena emisiones, no fechas de creación ni la vida de Ross; solo tres bloques interiores y sin revisión científica. Fallar al ordenar cuadros sueltos no prueba que sea imposible pronosticar.",
+   "fuente": "research/t28/README.md; research/t28/results/report.json",
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Dos fichas mezcladas para que el espectador elija; luego la matriz de épocas y los centros por temporada"
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-T26",
+   "tipo": "pregunta",
+   "texto": "Si ordenar cuadros sueltos falla, ¿se puede anticipar una temporada entera mejor que copiando el pasado?",
+   "fuente": "research/t26/README.md"
+  },
+  {
+   "id": "R-T26",
+   "tipo": "resultado",
+   "responde": "Q-T26",
+   "estado": "comprobado",
+   "signo": "negativo",
+   "texto": "No lo suficiente: con 20 temporadas ocultas, el modelo de temporada mejora 5.05 % al promedio histórico (meta 10 %) y combinarlo con el de episodio empeora: 0.710 frente a 0.687.",
+   "cifras": [
+    {
+     "valor": 5.05,
+     "frente_a": 10,
+     "unidad": "% de mejora en error de recuentos"
+    },
+    {
+     "valor": 0.71,
+     "frente_a": 0.687,
+     "unidad": "error medio por motivo, combinación frente a temporada sola"
+    }
+   ],
+   "limite": "Prueba retrospectiva de etiquetas, no de cuadros; sí gana 12 % a copiar la temporada anterior. Ningún predictor pasó su puerta y falta revisión científica.",
+   "fuente": "research/t26/README.md; research/t26/results/summary.json",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/t26/figures/comparacion.svg",
+    "descripcion": "Tres comparaciones de error: episodio, temporada y combinación frente a sus referencias"
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-TRECE",
+   "tipo": "pregunta",
+   "texto": "Si no podemos anticiparla, ¿podemos imaginar trece cuadros distintos sin fingir que es un pronóstico?",
+   "fuente": "storytelling/votos_r02.json (05); research/season32/BITACORA.md"
+  },
+  {
+   "id": "R-TRECE",
+   "tipo": "resultado",
+   "responde": "Q-TRECE",
+   "estado": "provisional",
+   "signo": "positivo",
+   "texto": "Sí, como ficción rotulada: 62 apariciones de 21 motivos en 13 escenas de 3 a 6, con variedad 0.765 frente a 0.739 de la mediana histórica.",
+   "cifras": [
+    {
+     "valor": 13,
+     "unidad": "cuadros hipotéticos"
+    },
+    {
+     "valor": 0.765,
+     "frente_a": 0.739,
+     "unidad": "distancia media entre cuadros de una temporada"
+    }
+   ],
+   "limite": "Construcción editorial con cuotas de un pronóstico que no pasó su puerta; tres escenas repiten etiquetas de episodios previos. Sin imágenes, sin atribución a Ross y sin validar como predicción.",
+   "fuente": "research/season32/BITACORA.md; research/season32/Temporada_32_Bob_Ross.md",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/season32/Temporada_32_Bob_Ross.md",
+    "descripcion": "Tabla de cuotas: 29 motivos, recuento esperado y los cuadros que lo cumplen"
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-HANKINS",
+   "tipo": "pregunta",
+   "texto": "¿Y qué dejó Bob Ross preparado de verdad para otra temporada?",
+   "fuente": "research/t31/README.md"
+  },
+  {
+   "id": "R-HANKINS",
+   "tipo": "resultado",
+   "responde": "Q-HANKINS",
+   "estado": "comprobado",
+   "signo": "positivo",
+   "responde_central": true,
+   "texto": "Siete cuadros. Bob pintaba uno antes de cada programa y lo dejaba fuera de cámara como guía. En 2024 Nicholas Hankins pintó ante el público los siete que quedaron, en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.",
+   "cifras": [
+    {
+     "valor": 7,
+     "de": 13,
+     "unidad": "episodios de la continuación con diseño de Ross"
+    }
+   ],
+   "limite": "Atribución por transcripciones de PBS y AP, no por imágenes ni originales. Las 203 casillas para compararlos con el pronóstico siguen vacías: la atribución no valida ninguna predicción. Un reportaje local habla de ocho obras, no de siete.",
+   "fuente": "research/t31/README.md; storytelling/APRENDIZAJE_11_TEMPORADA_QUE_EXISTE.md; https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/",
+   "visual": {
+    "estado": "existe",
+    "ref": "research/t31/README.md",
+    "descripcion": "Siete tarjetas de texto con título y enlace a PBS, sin imágenes"
+   },
+   "tarjeta_e2": null
+  },
+  {
+   "id": "Q-CONTRASTE",
+   "tipo": "pregunta",
+   "texto": "¿Se parecen los siete diseños a lo que imaginó el modelo?",
+   "fuente": "research/t31/README.md"
+  },
+  {
+   "id": "R-CONTRASTE",
+   "tipo": "resultado",
+   "responde": "Q-CONTRASTE",
+   "estado": "pendiente",
+   "signo": "pendiente",
+   "texto": "Sin ejecutar: falta la doble anotación de los siete originales (7 × 29 casillas vacías).",
+   "limite": "Solo describe compatibilidad de recuentos; no rehabilita ni invalida la puerta de T26 ni da un orden.",
+   "fuente": "research/t31/README.md",
+   "ramas": {
+    "si_positivo": {
+     "lleva_a": "Mostrar los motivos compatibles con su intervalo, sin llamarlo acierto de orden ni de composición.",
+     "motivo": "Paso 3 del contraste de T31.",
+     "bitacora": "T31"
+    },
+    "si_negativo": {
+     "lleva_a": "Mostrar las diferencias como límite de las etiquetas y conservar la temporada como ficción rotulada.",
+     "motivo": "Paso 3 del contraste de T31.",
+     "bitacora": "T31"
+    }
+   },
+   "visual": {
+    "estado": "por_hacer",
+    "descripcion": "Rejilla de 7 × 29 casillas vacías"
+   },
+   "tarjeta_e2": null
+  }
+ ],
+ "aristas": [
+  {
+   "de": "R-OFICIO",
+   "a": "Q-PERSONAS",
+   "tipo": "por_eso",
+   "fuerza": "inferida",
+   "bitacora": "R02",
+   "motivo": "Después de ver quién pintaba y cómo, el espectador busca por su cuenta señales de vida en los demás cuadros.",
+   "cita": "Ross le da compañía a un árbol. El espectador busca señales de vida por su cuenta."
+  },
+  {
+   "de": "R-PERSONAS",
+   "a": "Q-RAREZA",
+   "tipo": "por_eso",
+   "fuerza": "registrada",
+   "bitacora": "ATLAS",
+   "motivo": "Si el vaquero es la única persona, la bitácora del atlas pregunta cuánta de esa sorpresa recupera cada algoritmo.",
+   "cita": "En Campfire un vaquero junto al fuego cambia lo que parece un paisaje habitual. ¿Qué parte de la sorpresa puede recuperar cada algoritmo?"
+  },
+  {
+   "de": "R-RAREZA",
+   "a": "Q-ORDEN",
+   "tipo": "pero",
+   "fuerza": "inferida",
+   "bitacora": "T28",
+   "motivo": "La rareza y el mapa dicen dónde cae cada cuadro, no cuándo; el mismo mapa se usa en T28 para seguir las temporadas.",
+   "cita": "Proyectamos las doce familias a tres dimensiones mediante análisis de componentes principales (PCA). El centro de cada temporada es el promedio de sus puntos."
+  },
+  {
+   "de": "R-ORDEN",
+   "a": "Q-T26",
+   "tipo": "pero",
+   "fuerza": "inferida",
+   "bitacora": "T28",
+   "motivo": "Ordenar cuadros sueltos falla, pero el repertorio sí cambia de una temporada a otra; eso pide probar la escala de temporada.",
+   "cita": "El catálogo de Bob Ross permite seguir cambios en el repertorio de una temporada a la siguiente. Adivinar el orden de dos paisajes individuales fue mucho más difícil."
+  },
+  {
+   "de": "R-T26",
+   "a": "Q-TRECE",
+   "tipo": "pero",
+   "fuerza": "registrada",
+   "bitacora": "T26P",
+   "motivo": "El protocolo congelado dice qué hacer si el pronóstico no cumple: fichas solo ilustrativas, con aviso de escenario y sin atribución a Ross.",
+   "cita": "Si no cumple, conservar el baseline simple/curaduría; no seleccionar resultados a posteriori ni gastar en difusión. S32 fichas sólo ilustrativas con semilla y prominente aviso de escenario, sin atribución a Ross."
+  },
+  {
+   "de": "R-TRECE",
+   "a": "Q-HANKINS",
+   "tipo": "pero",
+   "fuerza": "registrada",
+   "bitacora": "APR11",
+   "motivo": "La bitácora propone explícitamente pasar de la temporada hipotética a revelar las siete pinturas documentadas.",
+   "cita": "Propuesta para el final: pasar del mapa a la predicción hipotética y revelar las siete pinturas documentadas."
+  },
+  {
+   "de": "R-PERSONAS",
+   "a": "Q-ORDEN",
+   "tipo": "por_eso",
+   "fuerza": "inferida",
+   "bitacora": "R03",
+   "motivo": "JC pidió profundizar la fogata y la cronología antes de cerrar el enfoque.",
+   "cita": "Pide profundizar fogata y cronología antes de cerrar su enfoque."
+  },
+  {
+   "de": "R-T26",
+   "a": "Q-HANKINS",
+   "tipo": "pero",
+   "fuerza": "inferida",
+   "bitacora": "T31",
+   "motivo": "Sin un pronóstico que pase, la temporada que sí existe solo puede servir de contraste externo posterior.",
+   "cita": "Los resultados T25 y T26 están congelados; fallaron el criterio de mejora temporal. No reentrenar ni cambiar sus umbrales mirando los siete diseños conocidos."
+  },
+  {
+   "de": "R-OFICIO",
+   "a": "Q-RAREZA",
+   "tipo": "por_eso",
+   "fuerza": "editorial",
+   "motivo": "Puente directo del oficio a la rareza sin pasar por los caminantes; nadie lo registró."
+  }
+ ],
+ "apertura": {
+  "nodo": "CTX-MIRADA",
+  "segundos": 60,
+  "pregunta": "Q-PERSONAS",
+  "mismo_problema": "Para adivinar la temporada que falta hay que decidir dónde buscarla."
+ }
+}
