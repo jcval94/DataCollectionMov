@@ -1,0 +1,996 @@
+{
+  "$defs": {
+    "Certainty": {
+      "enum": [
+        "none",
+        "strong",
+        "tentative",
+        "uncertain"
+      ],
+      "title": "Certainty",
+      "type": "string"
+    },
+    "EmotionCode": {
+      "enum": [
+        "N",
+        "A",
+        "L",
+        "C",
+        "S",
+        "E",
+        "M",
+        "T",
+        "D",
+        "F",
+        "I"
+      ],
+      "title": "EmotionCode",
+      "type": "string"
+    },
+    "EvidenceSpan": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "char_start": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Char Start"
+        },
+        "char_end": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Char End"
+        },
+        "start_ms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Ms"
+        },
+        "end_ms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End Ms"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "EvidenceSpan",
+      "type": "object"
+    },
+    "FunctionCode": {
+      "enum": [
+        "A",
+        "K",
+        "O",
+        "F",
+        "Y",
+        "D",
+        "Q",
+        "P",
+        "R",
+        "E",
+        "H",
+        "G",
+        "C",
+        "B",
+        "X",
+        "T",
+        "M",
+        "L",
+        "Z",
+        "S",
+        "I",
+        "U",
+        "V",
+        "N"
+      ],
+      "title": "FunctionCode",
+      "type": "string"
+    },
+    "HeuristicCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "$ref": "#/$defs/FunctionCode"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "confidence",
+        "reason"
+      ],
+      "title": "HeuristicCandidate",
+      "type": "object"
+    },
+    "InheritedFunction": {
+      "additionalProperties": false,
+      "properties": {
+        "function": {
+          "$ref": "#/$defs/FunctionCode"
+        },
+        "inherited_from": {
+          "$ref": "#/$defs/FunctionCode"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "function",
+        "inherited_from",
+        "reason"
+      ],
+      "title": "InheritedFunction",
+      "type": "object"
+    },
+    "LLMVote": {
+      "additionalProperties": false,
+      "properties": {
+        "model": {
+          "minLength": 1,
+          "title": "Model",
+          "type": "string"
+        },
+        "label": {
+          "$ref": "#/$defs/FunctionCode"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rationale"
+        }
+      },
+      "required": [
+        "model",
+        "label",
+        "confidence"
+      ],
+      "title": "LLMVote",
+      "type": "object"
+    },
+    "Method": {
+      "enum": [
+        "none",
+        "heuristic",
+        "llm",
+        "adjudicated",
+        "synthetic",
+        "derived",
+        "manual"
+      ],
+      "title": "Method",
+      "type": "string"
+    },
+    "NarrativeChain": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "default": "run_unknown",
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "chain_id": {
+          "minLength": 1,
+          "title": "Chain Id",
+          "type": "string"
+        },
+        "document_id": {
+          "minLength": 1,
+          "title": "Document Id",
+          "type": "string"
+        },
+        "chain_type": {
+          "minLength": 1,
+          "title": "Chain Type",
+          "type": "string"
+        },
+        "unit_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Unit Ids",
+          "type": "array"
+        },
+        "relation_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Relation Ids",
+          "type": "array"
+        },
+        "notation_sequence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notation Sequence",
+          "type": "array"
+        },
+        "start_unit_id": {
+          "minLength": 1,
+          "title": "Start Unit Id",
+          "type": "string"
+        },
+        "end_unit_id": {
+          "minLength": 1,
+          "title": "End Unit Id",
+          "type": "string"
+        },
+        "score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Score",
+          "type": "number"
+        },
+        "narrative_function": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Narrative Function"
+        },
+        "evidence_spans": {
+          "items": {
+            "$ref": "#/$defs/EvidenceSpan"
+          },
+          "title": "Evidence Spans",
+          "type": "array"
+        },
+        "evidence_summary": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence Summary"
+        },
+        "validator_flags": {
+          "items": {
+            "$ref": "#/$defs/ValidatorFlag"
+          },
+          "title": "Validator Flags",
+          "type": "array"
+        },
+        "needs_review": {
+          "default": false,
+          "title": "Needs Review",
+          "type": "boolean"
+        },
+        "taxonomy_version_effective": {
+          "default": "v1_0",
+          "minLength": 1,
+          "title": "Taxonomy Version Effective",
+          "type": "string"
+        },
+        "prompt_version_effective": {
+          "default": "v1_0",
+          "minLength": 1,
+          "title": "Prompt Version Effective",
+          "type": "string"
+        },
+        "validator_version_effective": {
+          "default": "v1_0",
+          "minLength": 1,
+          "title": "Validator Version Effective",
+          "type": "string"
+        }
+      },
+      "required": [
+        "chain_id",
+        "document_id",
+        "chain_type",
+        "unit_ids",
+        "start_unit_id",
+        "end_unit_id",
+        "score"
+      ],
+      "title": "NarrativeChain",
+      "type": "object"
+    },
+    "NarrativeRelation": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "default": "run_unknown",
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "relation_id": {
+          "minLength": 1,
+          "title": "Relation Id",
+          "type": "string"
+        },
+        "document_id": {
+          "minLength": 1,
+          "title": "Document Id",
+          "type": "string"
+        },
+        "source_unit_id": {
+          "minLength": 1,
+          "title": "Source Unit Id",
+          "type": "string"
+        },
+        "target_unit_id": {
+          "minLength": 1,
+          "title": "Target Unit Id",
+          "type": "string"
+        },
+        "relation_type": {
+          "$ref": "#/$defs/RelationType"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "method": {
+          "$ref": "#/$defs/Method"
+        },
+        "evidence_spans": {
+          "items": {
+            "$ref": "#/$defs/EvidenceSpan"
+          },
+          "title": "Evidence Spans",
+          "type": "array"
+        },
+        "rejected_relation_types": {
+          "items": {
+            "$ref": "#/$defs/RelationType"
+          },
+          "title": "Rejected Relation Types",
+          "type": "array"
+        },
+        "validator_flags": {
+          "items": {
+            "$ref": "#/$defs/ValidatorFlag"
+          },
+          "title": "Validator Flags",
+          "type": "array"
+        },
+        "needs_review": {
+          "default": false,
+          "title": "Needs Review",
+          "type": "boolean"
+        },
+        "taxonomy_version_effective": {
+          "default": "v1_0",
+          "minLength": 1,
+          "title": "Taxonomy Version Effective",
+          "type": "string"
+        },
+        "prompt_version_effective": {
+          "default": "v1_0",
+          "minLength": 1,
+          "title": "Prompt Version Effective",
+          "type": "string"
+        },
+        "validator_version_effective": {
+          "default": "v1_0",
+          "minLength": 1,
+          "title": "Validator Version Effective",
+          "type": "string"
+        }
+      },
+      "required": [
+        "relation_id",
+        "document_id",
+        "source_unit_id",
+        "target_unit_id",
+        "relation_type",
+        "confidence",
+        "method"
+      ],
+      "title": "NarrativeRelation",
+      "type": "object"
+    },
+    "NarrativeUnit": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "minLength": 1,
+          "title": "Document Id",
+          "type": "string"
+        },
+        "unit_id": {
+          "minLength": 1,
+          "title": "Unit Id",
+          "type": "string"
+        },
+        "sequence_index": {
+          "minimum": 0,
+          "title": "Sequence Index",
+          "type": "integer"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "normalized_text": {
+          "minLength": 1,
+          "title": "Normalized Text",
+          "type": "string"
+        },
+        "start_ms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Ms"
+        },
+        "end_ms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End Ms"
+        },
+        "char_start": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Char Start"
+        },
+        "char_end": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Char End"
+        },
+        "previous_unit_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Previous Unit Id"
+        },
+        "next_unit_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Next Unit Id"
+        },
+        "functions": {
+          "items": {
+            "$ref": "#/$defs/FunctionCode"
+          },
+          "minItems": 1,
+          "title": "Functions",
+          "type": "array"
+        },
+        "primary_function": {
+          "$ref": "#/$defs/FunctionCode"
+        },
+        "secondary_functions": {
+          "items": {
+            "$ref": "#/$defs/FunctionCode"
+          },
+          "title": "Secondary Functions",
+          "type": "array"
+        },
+        "inherited_functions": {
+          "items": {
+            "$ref": "#/$defs/InheritedFunction"
+          },
+          "title": "Inherited Functions",
+          "type": "array"
+        },
+        "certainty": {
+          "$ref": "#/$defs/Certainty"
+        },
+        "emotion_expressed": {
+          "$ref": "#/$defs/EmotionCode"
+        },
+        "emotion_intensity": {
+          "maximum": 3,
+          "minimum": 0,
+          "title": "Emotion Intensity",
+          "type": "integer"
+        },
+        "emotions_mentioned": {
+          "items": {
+            "$ref": "#/$defs/EmotionCode"
+          },
+          "title": "Emotions Mentioned",
+          "type": "array"
+        },
+        "stance": {
+          "$ref": "#/$defs/Stance"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target"
+        },
+        "speech_act": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Speech Act"
+        },
+        "logic": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Logic"
+        },
+        "evidence_spans": {
+          "items": {
+            "$ref": "#/$defs/EvidenceSpan"
+          },
+          "title": "Evidence Spans",
+          "type": "array"
+        },
+        "rejected_labels": {
+          "items": {
+            "$ref": "#/$defs/RejectedLabel"
+          },
+          "title": "Rejected Labels",
+          "type": "array"
+        },
+        "validator_flags": {
+          "items": {
+            "$ref": "#/$defs/ValidatorFlag"
+          },
+          "title": "Validator Flags",
+          "type": "array"
+        },
+        "heuristic_candidates": {
+          "items": {
+            "$ref": "#/$defs/HeuristicCandidate"
+          },
+          "title": "Heuristic Candidates",
+          "type": "array"
+        },
+        "llm_votes": {
+          "items": {
+            "$ref": "#/$defs/LLMVote"
+          },
+          "title": "Llm Votes",
+          "type": "array"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "method": {
+          "$ref": "#/$defs/Method"
+        },
+        "needs_review": {
+          "title": "Needs Review",
+          "type": "boolean"
+        },
+        "review_reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Review Reasons",
+          "type": "array"
+        },
+        "review_status": {
+          "$ref": "#/$defs/ReviewStatus",
+          "default": "pending"
+        },
+        "final_notation": {
+          "minLength": 1,
+          "title": "Final Notation",
+          "type": "string"
+        },
+        "taxonomy_version": {
+          "minLength": 1,
+          "title": "Taxonomy Version",
+          "type": "string"
+        },
+        "prompt_version": {
+          "minLength": 1,
+          "title": "Prompt Version",
+          "type": "string"
+        },
+        "validator_version": {
+          "minLength": 1,
+          "title": "Validator Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id",
+        "unit_id",
+        "sequence_index",
+        "text",
+        "normalized_text",
+        "functions",
+        "primary_function",
+        "certainty",
+        "emotion_expressed",
+        "emotion_intensity",
+        "stance",
+        "confidence",
+        "method",
+        "needs_review",
+        "final_notation",
+        "taxonomy_version",
+        "prompt_version",
+        "validator_version"
+      ],
+      "title": "NarrativeUnit",
+      "type": "object"
+    },
+    "RejectedLabel": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "required": [
+        "label",
+        "reason"
+      ],
+      "title": "RejectedLabel",
+      "type": "object"
+    },
+    "RelationType": {
+      "enum": [
+        "ANS",
+        "SUP",
+        "EXPL",
+        "ELAB",
+        "EXMP",
+        "ANLG",
+        "CONTR",
+        "REFUT",
+        "RISK",
+        "SOLV",
+        "SEQ",
+        "SUM",
+        "CALL",
+        "CAUSE",
+        "COND"
+      ],
+      "title": "RelationType",
+      "type": "string"
+    },
+    "ReviewStatus": {
+      "enum": [
+        "accepted",
+        "needs_review",
+        "rejected",
+        "pending"
+      ],
+      "title": "ReviewStatus",
+      "type": "string"
+    },
+    "SegmentationInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "strategy": {
+          "minLength": 1,
+          "title": "Strategy",
+          "type": "string"
+        },
+        "unit_count": {
+          "minimum": 0,
+          "title": "Unit Count",
+          "type": "integer"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "strategy",
+        "unit_count"
+      ],
+      "title": "SegmentationInfo",
+      "type": "object"
+    },
+    "SourceType": {
+      "enum": [
+        "txt",
+        "json",
+        "jsonl",
+        "unknown"
+      ],
+      "title": "SourceType",
+      "type": "string"
+    },
+    "Stance": {
+      "enum": [
+        "positive",
+        "negative",
+        "mixed",
+        "neutral"
+      ],
+      "title": "Stance",
+      "type": "string"
+    },
+    "ValidatorFlag": {
+      "additionalProperties": false,
+      "properties": {
+        "rule_id": {
+          "minLength": 1,
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "severity": {
+          "$ref": "#/$defs/ValidatorSeverity"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        },
+        "field": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Field"
+        }
+      },
+      "required": [
+        "rule_id",
+        "severity",
+        "message"
+      ],
+      "title": "ValidatorFlag",
+      "type": "object"
+    },
+    "ValidatorSeverity": {
+      "enum": [
+        "info",
+        "warning",
+        "error"
+      ],
+      "title": "ValidatorSeverity",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "document_id": {
+      "minLength": 1,
+      "title": "Document Id",
+      "type": "string"
+    },
+    "source_path": {
+      "minLength": 1,
+      "title": "Source Path",
+      "type": "string"
+    },
+    "source_type": {
+      "$ref": "#/$defs/SourceType"
+    },
+    "language": {
+      "maxLength": 16,
+      "minLength": 2,
+      "title": "Language",
+      "type": "string"
+    },
+    "metadata": {
+      "additionalProperties": true,
+      "title": "Metadata",
+      "type": "object"
+    },
+    "segmentation": {
+      "$ref": "#/$defs/SegmentationInfo"
+    },
+    "units": {
+      "items": {
+        "$ref": "#/$defs/NarrativeUnit"
+      },
+      "title": "Units",
+      "type": "array"
+    },
+    "relations": {
+      "items": {
+        "$ref": "#/$defs/NarrativeRelation"
+      },
+      "title": "Relations",
+      "type": "array"
+    },
+    "chains": {
+      "items": {
+        "$ref": "#/$defs/NarrativeChain"
+      },
+      "title": "Chains",
+      "type": "array"
+    },
+    "document_metrics": {
+      "additionalProperties": true,
+      "title": "Document Metrics",
+      "type": "object"
+    },
+    "audit_summary": {
+      "additionalProperties": true,
+      "title": "Audit Summary",
+      "type": "object"
+    }
+  },
+  "required": [
+    "document_id",
+    "source_path",
+    "source_type",
+    "language",
+    "segmentation"
+  ],
+  "title": "NarrativeDocument",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
