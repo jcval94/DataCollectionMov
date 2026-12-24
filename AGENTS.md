@@ -16,3 +16,23 @@ Antes de solicitar revisión, incluye esta lista en el PR. Marca solo lo comprob
 - [ ] Confirmé que el PR no activa gastos, publicación, migraciones o despliegues fuera del alcance aprobado.
 
 Para transferir AI Discovery Labs, empieza en [su README](discovery_labs/README.md) y sigue el [runbook de portabilidad](discovery_labs/PORTABILIDAD.md).
+
+## Guiones de video
+
+Primero lee [las instrucciones locales](discovery_labs/AGENTS.md) y las del episodio.
+Después de E2 y antes de P05 y del guion, aplica [capítulos](discovery_labs/shared/methodology/capitulos/SKILL.md).
+En revisión comprueba esa arquitectura. Prevalecen las aprobaciones científicas y las reglas locales.
+No redactes el guion formal sin aprobación científica ni sustituyas el exportador T10.
+Al escribir, reescribir, potenciar, acortar, cronometrar o revisar un guion de video, lee y aplica
+[guion](.claude/skills/guion/SKILL.md) aunque el pedido diga solo libreto, escaleta, gancho, apertura,
+cierre, locución o teleprompter. Sigue el flujo de la skill según el encargo.
+Al responder preguntas, audita la evidencia antes de redactar. Para revisar un borrador completo,
+ejecuta por separado desde la raíz `python .claude/skills/guion/scripts/guion.py` con
+`revisar guion.md`, `auditar guion.md` y `curva guion.md` sobre el archivo correspondiente.
+Informa el resultado de cada prueba o qué no pudiste ejecutar. El GO de revisar no valida la evidencia.
+Si la versión instalada ofrece `orden`, ejecuta también `orden guion.md`. Si acepta todos los órdenes,
+comprueba las dependencias contra la evidencia antes de proponer cambios. No inventes vínculos para pasar la prueba.
+Para formato `datos`, cuando esté disponible `mapa`, usa `mapa guion.md --mapa arquitectura.json`
+con la arquitectura de esa revisión. Si falta, indica el bloqueo. Distingue voz, visual sin voz y pausas.
+Al importar texto suelto señala qué metadatos se perdieron. No confundas esa pérdida con un fallo editorial.
+Interpreta la curva según el formato, sin exigir drama a un ensayo.
