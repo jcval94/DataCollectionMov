@@ -24,3 +24,17 @@ def test_synthetic_parity() -> None:
     expected = json.loads((root / "origin.json").read_text(encoding="utf8"))
     out = subprocess.check_output([sys.executable, "parity.py", "--probe"], cwd=root)
     assert json.loads(out) == expected["synthetic_sha256"]
+
+
+def test_pin_ignores_new_segment_backfills() -> None:
+    import importlib.util
+    from pathlib import Path
+
+    module = Path(__file__).resolve().parents[1] / "corpus.py"
+    spec = importlib.util.spec_from_file_location("adl_corpus", module)
+    corpus = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(corpus)
+    assert corpus.resolve("iShwCkbqWyY")[1] == "transcript.txt"
+    assert corpus.resolve("-1wOnr7JsS4")[1] == "transcript_segments.jsonl"
+    with pytest.raises(KeyError):
+        corpus.resolve("../unknown")

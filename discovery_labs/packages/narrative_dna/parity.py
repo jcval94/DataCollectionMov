@@ -157,9 +157,13 @@ if __name__ == "__main__":
         parser = argparse.ArgumentParser(description=__doc__)
         parser.add_argument("origin", type=Path)
         parser.add_argument("corpus", type=Path)
-        result = report(**vars(parser.parse_args()))
+        args = vars(parser.parse_args())
+        result = report(**args)
         if result != json.loads((ROOT / "origin.json").read_text("utf8")):
             raise SystemExit("Diferencia respecto de origin.json")
+        from corpus import verify_units
+
+        verify_units(**args)
         print(
             f"Iguales {len(FILES) * len(FIXTURES)} archivos y {len(result['videos'])} referencias"
         )
