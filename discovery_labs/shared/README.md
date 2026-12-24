@@ -4,6 +4,8 @@ Para iniciar un episodio desde cero, sigue la [receta completa de AI Discovery L
 
 **Objetivo:** mantener UNA sola infraestructura reutilizable para las 86 fuentes y futuros episodios. Nada de 86 copias de skills, catálogos, validadores o plantillas. Los casos individuales conservan sus datos, fuentes, prompts específicos, investigación, hallazgos y visualizaciones.
 
+Para preparar guiones, consultar el [índice de ejemplos de JC](editorial/README.md).
+
 ## Componentes canónicos
 
 | Área | Archivo | Uso |
