@@ -1,0 +1,62 @@
+{
+ "schema_version": "partes-registro-0.1",
+ "artifact_type": "parts_experiment",
+ "artifact_id": "demo-bicis:partes",
+ "episode_id": "demo-bicis",
+ "revision": 1,
+ "owner": "partes-skill",
+ "status": "draft",
+ "synthetic": true,
+ "factor": "anuncio explícito: rótulo numerado y título dichos en voz alta",
+ "fijo": [
+  "evidencia",
+  "orden",
+  "texto",
+  "duración"
+ ],
+ "ejemplos": [],
+ "planeado": [
+  "capitulos",
+  "partes",
+  "lectura independiente",
+  "abrir la clave"
+ ],
+ "aplicado": [
+  "capitulos",
+  "partes"
+ ],
+ "pasos": [
+  {
+   "habilidad": "capitulos",
+   "version": "0.2.0",
+   "lee": {
+    "entrada": "28bbcd4d8eb73e4b275e9556ef8034ce591b65b6b3bbb0e6832db86934f45a95"
+   },
+   "entrega": {
+    "arquitectura": "2a956ff134ece88743a63755c593ce129ebbf38085233fc4024e386164422b87"
+   }
+  },
+  {
+   "habilidad": "partes",
+   "version": "0.1.0",
+   "lee": {
+    "arquitectura": "2a956ff134ece88743a63755c593ce129ebbf38085233fc4024e386164422b87",
+    "plan": "2ccf63137ad73b07f13f06d9d6ab79e9d4f312d614170ac444d922c3d0944534"
+   },
+   "entrega": {
+    "lectura/8705.md": "ffddffc8642eb8c6b2b329c90a99cab00fe18b2d07c606cb27154831ab9e4f23",
+    "lectura/AA82.md": "61cc14084eb539558386db5c847edd682921629ed3f2996a5e792912bca2745b",
+    "tecnica/8705.md": "7292a5ddb58510559a67fd84a573a21ac586f8b6924f42a82a0ca6d461318183",
+    "tecnica/AA82.md": "0d511ad7e960bce03e2778a6a7b745bc96567c0f83ec2be5b7346cd18d6659fc"
+   }
+  }
+ ],
+ "evaluacion": null,
+ "costo_usd": 0,
+ "aprobaciones": {
+  "fase1": "PENDING",
+  "referencia": null,
+  "audiovisual": "BLOCKED"
+ },
+ "fase2_abierta": false
+}

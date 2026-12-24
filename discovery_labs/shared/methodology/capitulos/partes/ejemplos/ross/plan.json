@@ -1,0 +1,93 @@
+{
+ "schema_version": "partes-0.1",
+ "revision": 1,
+ "semilla": "ross-c2-2026-12-24",
+ "fuente": {
+  "entrada": "../../../../../../episodes/bob-ross/storytelling/c32/entrada.json",
+  "presupuesto": "../../../../../../episodes/bob-ross/storytelling/c32/presupuesto.json",
+  "alternativa": 1
+ },
+ "fijo": ["evidencia", "orden de capítulos", "apertura", "texto de cada bloque", "duración total y de cada bloque", "cierre", "ejemplos de JC", "mirada de Hankins"],
+ "ejemplos": [
+  {"id": "JC-001", "clase": "palabras de JC", "donde": "Q-RAREZA", "uso": "entender los ejes nuevos antes de oír su nombre técnico; paráfrasis, no cita"},
+  {"id": "JC-002", "clase": "palabras de JC", "donde": "Q-ORDEN", "uso": "pregunta que nace del fracaso; adaptada a orden de emisión, como pide el índice"},
+  {"id": "R1-05", "clase": "guion generado con nota de JC", "donde": "Q-HANKINS", "uso": "el gesto antes del secreto; no es su voz"},
+  {"id": "FEC", "clase": "corpus externo, solo estructura", "donde": "partes", "uso": "Polarización y El negocio del odio como referencias, Perros como complemento, Internet como control"}
+ ],
+ "anuncio_s": 3,
+ "titulo_lectura": "Una temporada más de Bob Ross",
+ "nota_lectura": "Borrador privado de un video de 12 minutos. No es la locución final: cuenta qué se ve y qué se dice en cada momento.",
+ "por_comprobar": ["La mirada de Hankins fuera de cámara es una intención visual: falta confirmar el minuto y el permiso. Si no se puede usar, un caballete dibujado y el mismo silencio.", "El resultado de los rasgos raros y el de la temporada imaginada siguen sin revisión científica."],
+ "partes": [
+  {"titulo": "Compañía para un vaquero", "capitulos": ["Q-OFICIO", "Q-PERSONAS"], "enlace": "pregunta", "relacion": "desplaza", "primer_cambio": "De la tabla de 2014 a Alaska y a la persona que pintaba."},
+  {"titulo": "Un mapa sin fechas", "capitulos": ["Q-RAREZA", "Q-ORDEN"], "enlace": "pregunta", "relacion": "complica", "primer_cambio": "De un cuadro de día junto al fuego a un faro de noche."},
+  {"titulo": "Trece marcos vacíos", "capitulos": ["Q-T26", "Q-TRECE"], "enlace": "pregunta", "relacion": "desplaza", "primer_cambio": "De cuadros sueltos a una temporada entera escondida."},
+  {"titulo": "Otra mano", "capitulos": ["Q-HANKINS"], "enlace": "pregunta", "relacion": "complica", "primer_cambio": "De marcos dibujados a una persona frente a un caballete."}
+ ],
+ "reservado": [{"hasta": "Q-HANKINS", "palabras": ["Hankins", "Nicholas", "siete", "2024", "PBS"]}],
+ "conceptos": [{"termino": "componentes principales", "explicacion": "movimos los ejes"}],
+ "cierre": {"pregunta": "contesta", "retoma": "¿Le creemos a la tabla o a la memoria?"},
+ "relato": {
+  "apertura": {
+   "se_ve": "una rejilla de 403 fichas con una sola casilla encendida. Es el cuadro de un vaquero junto a una fogata.",
+   "cuenta": ["En la temporada 3, Bob Ross pinta a un vaquero junto a una fogata.", "En 2014, Walt Hickey convierte los 403 episodios en una tabla de sí y no. Solo en ese cuadro marca que hay una persona.", "Annette Kowalski, socia de Ross, recordaba dos escenas con gente.", "¿Le creemos a la tabla o a la memoria? Con esa tabla queremos imaginar una temporada más."],
+   "deja": "Antes hay que saber si el vaquero está solo. ¿Quién más hay en esos cuadros?",
+   "mirar": "la tabla avanza hasta la fila de la fogata"
+  },
+  "Q-OFICIO": {
+   "se_ve": "un mapa de Alaska dibujado, una ficha que se abre en tres lienzos y una espátula que convierte una mancha en montaña.",
+   "entra": "Para saber quién hay en los cuadros, primero hay que conocer a quien los pintó.",
+   "cuenta": ["Bob Ross sirvió 20 años en la Fuerza Aérea. Destinado en Alaska tomó clases y empezó a pintar ese paisaje.", "Más tarde aprendió a pintar sobre pintura todavía húmeda, y eso enseñaba en su programa.", "De un paisaje, On a Clear Day, se conocen tres versiones. La tabla le guarda una sola fila."],
+   "deja": "Ross le daba compañía a un árbol para que no estuviera solo. ¿Y al vaquero?",
+   "mirar": "la mancha se vuelve montaña y luego aparece la tabla completa"
+  },
+  "Q-PERSONAS": {
+   "se_ve": "las 403 fichas caen una por una hasta que queda la fogata. Después, dos fichas lado a lado.",
+   "entra": "Buscamos compañía para el vaquero en los otros 402 cuadros.",
+   "cuenta": ["Según la tabla, no hay nadie: la marca de persona aparece en 1 de 403 fichas.", "Pero un reportaje describe a dos caminantes en Morning Walk, de la temporada 17. Ahí la tabla marca 0.", "No revisamos el fotograma. Sabemos que una casilla vacía no prueba que el cuadro esté vacío."],
+   "deja": "El vaquero sigue siendo el único marcado. ¿Eso convierte a su cuadro en el más raro?",
+   "mirar": "el filtro vacía la rejilla y queda tiempo para comparar las dos fichas"
+  },
+  "Q-RAREZA": {
+   "se_ve": "un faro de noche descrito con palabras. Luego, una nube de puntos que gira.",
+   "entra": "El cuadro que sale más raro no tiene vaquero. Es un faro de noche.",
+   "cuenta": ["Se llama Night Light: faro, noche y olas en el mismo cuadro. Medimos la sorpresa de tres maneras y encabeza dos.", "La fogata no entra en ninguna de las 16 listas de los diez más raros.", "Para ver dónde vive cada cuadro, movimos los ejes hasta que siguieran a los cuadros. El nombre técnico es análisis de componentes principales.", "Es un resultado provisional: cambia según qué marcas se usen."],
+   "deja": "El mapa dice dónde cae cada cuadro. No dice cuándo salió al aire.",
+   "mirar": "las marcas del faro se encienden y la nube gira"
+  },
+  "Q-ORDEN": {
+   "se_ve": "dos fichas sin fecha. Después, muchas fichas vuelan hacia una línea del tiempo y se amontonan en el centro.",
+   "entra": "Hicimos otra prueba: darle al modelo dos cuadros sin fecha y preguntarle cuál salió primero.",
+   "cuenta": ["Fue como lanzar una moneda. Acertó 50.24 % de los pares de temporadas; la meta era 60 %.", "217 de 225 predicciones cayeron en el centro. El repertorio sí cambia de una temporada a otra, pero un cuadro suelto no alcanza para verlo."],
+   "deja": "Si después de estudiar cientos de cuadros apenas distinguimos cuál salió primero, ¿cómo pretendemos adivinar cuál habría pintado después?",
+   "mirar": "el espectador elige una ficha antes de ver la respuesta"
+  },
+  "Q-T26": {
+   "se_ve": "una ventana avanza por las temporadas. Lo que queda delante está tapado.",
+   "entra": "Para adivinar lo que venía después, dejamos el cuadro suelto y escondimos una temporada entera.",
+   "cuenta": ["Lo repetimos con 20 temporadas. El modelo solo podía mirar el pasado.", "Mejoró 5.05 % al promedio histórico. Nos habíamos exigido 10 %. Juntarlo con el modelo de cuadros sueltos lo empeoró.", "No demuestra que sea imposible. Demuestra que con esta tabla no alcanzó."],
+   "deja": "El plan ya decía qué hacer si fallaba: imaginar la temporada sin llamarla pronóstico.",
+   "mirar": "la ventana se desliza y aparecen tres barras de error"
+  },
+  "Q-TRECE": {
+   "se_ve": "trece marcos vacíos con el letrero «temporada hipotética». Van cayendo fichas de colores, nunca pinturas.",
+   "entra": "Colgamos trece marcos vacíos para una temporada imaginada.",
+   "cuenta": ["Repartimos en ellos 62 apariciones de 21 motivos, cuidando que no se parecieran demasiado.", "Es un ejercicio provisional y nuestro. Ross no pintó nada de esto y nadie puede llamarlo acierto."],
+   "deja": "Los trece son inventados. ¿Qué dejó Bob Ross preparado de verdad?",
+   "mirar": "los marcos se llenan y se ve cuántas veces aparece cada motivo"
+  },
+  "Q-HANKINS": {
+   "se_ve": "un hombre frente a un caballete mira fuera de cámara. Todavía no se dice quién es.",
+   "entra": "Alguien sí tenía algo que Bob Ross dejó preparado.",
+   "cuenta": ["Se llama Nicholas Hankins. En 2024 volvió a pintar siete diseños que Ross había dejado listos para otra temporada.", "Son los episodios 101 a 107 de una continuación de 13. Los otros seis son de Hankins.", "La idea era de Ross. La mano que la pintó fue otra.", "Nadie ha comparado todavía los siete con nuestra temporada imaginada: las 203 casillas siguen vacías."],
+   "deja": "La temporada que quisimos adivinar ya existía a medias, y no estaba en la tabla.",
+   "mirar": "aparecen siete títulos y después la rejilla vacía"
+  },
+  "cierre": {
+   "se_ve": "otra vez la fogata, en silencio. Al final, la frase sola sobre negro.",
+   "entra": "Volvemos a la fogata y a la primera duda.",
+   "cuenta": ["¿Le creemos a la tabla o a la memoria?", "La tabla guardó al vaquero. No guardó a los caminantes que alguien describió ni los diseños que Ross dejó listos.", "Con ella no pudimos adivinar la temporada. Sí pudimos saber dónde dejaba de ver."],
+   "mirar": "la fogata antes de hablar y el negro al final"
+  }
+ }
+}

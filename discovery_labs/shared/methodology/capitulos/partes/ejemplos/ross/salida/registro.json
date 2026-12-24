@@ -1,0 +1,95 @@
+{
+ "schema_version": "partes-registro-0.1",
+ "artifact_type": "parts_experiment",
+ "artifact_id": "bob-ross:partes",
+ "episode_id": "bob-ross",
+ "revision": 1,
+ "owner": "partes-skill",
+ "status": "draft",
+ "synthetic": false,
+ "factor": "anuncio explícito: rótulo numerado y título dichos en voz alta",
+ "fijo": [
+  "evidencia",
+  "orden de capítulos",
+  "apertura",
+  "texto de cada bloque",
+  "duración total y de cada bloque",
+  "cierre",
+  "ejemplos de JC",
+  "mirada de Hankins"
+ ],
+ "ejemplos": [
+  {
+   "id": "JC-001",
+   "clase": "palabras de JC",
+   "donde": "Q-RAREZA",
+   "uso": "entender los ejes nuevos antes de oír su nombre técnico; paráfrasis, no cita"
+  },
+  {
+   "id": "JC-002",
+   "clase": "palabras de JC",
+   "donde": "Q-ORDEN",
+   "uso": "pregunta que nace del fracaso; adaptada a orden de emisión, como pide el índice"
+  },
+  {
+   "id": "R1-05",
+   "clase": "guion generado con nota de JC",
+   "donde": "Q-HANKINS",
+   "uso": "el gesto antes del secreto; no es su voz"
+  },
+  {
+   "id": "FEC",
+   "clase": "corpus externo, solo estructura",
+   "donde": "partes",
+   "uso": "Polarización y El negocio del odio como referencias, Perros como complemento, Internet como control"
+  }
+ ],
+ "planeado": [
+  "capitulos",
+  "partes",
+  "lectura independiente",
+  "abrir la clave"
+ ],
+ "aplicado": [
+  "capitulos",
+  "partes"
+ ],
+ "pasos": [
+  {
+   "habilidad": "capitulos",
+   "version": "0.2.0",
+   "lee": {
+    "entrada": "2d85d9e89621a982eed6054a5d70bb15d9455063565a4e21c703522ec17ff1e3"
+   },
+   "entrega": {
+    "arquitectura": "86986bcc26ea5396c0de10c907f640c8f195b5e60d606c3cc89d8bb0abce834b"
+   }
+  },
+  {
+   "habilidad": "partes",
+   "version": "0.1.0",
+   "lee": {
+    "arquitectura": "86986bcc26ea5396c0de10c907f640c8f195b5e60d606c3cc89d8bb0abce834b",
+    "plan": "ce404307bfaf9c349f472fbee5fe5156531289d35f7b8394530fe9a8417568d9"
+   },
+   "entrega": {
+    "lectura/70E9.md": "9a9857041f109de7e1c80704e3e17091268fd30d6dafe0046b99a8260bdcac2d",
+    "lectura/B069.md": "aea88c5c3fb3341ded89f7a9280fc8802ebe4205429318b778e8004524caca0d",
+    "tecnica/70E9.md": "4f6a953b0030ec4eb1a03622a824841115a02009f6e3ef8cf32a230b38e8ae58",
+    "tecnica/B069.md": "af6f6582c1138445aeaf0a1955932e81be8bc54c0fd213d0a51f84dea37c4337"
+   }
+  }
+ ],
+ "evaluacion": null,
+ "costo_usd": 0,
+ "aprobaciones": {
+  "fase1": "PENDING",
+  "referencia": "research/CURRENT_STATUS.md (corte 22 dic 2026, releído el 23 dic en cde111a): Fase 1 no aprobada; HF-02 pendiente; HF-03 y HF-04 sin iniciar",
+  "hf02": "PENDING",
+  "hf04": "NOT_STARTED",
+  "registro": "research/execution_registry.json: approval PENDING, audiovisual BLOCKED, O2_future_activation BLOCKED_PENDING_HF02",
+  "audiovisual": "BLOCKED",
+  "guion": "Sin RESEARCH_APPROVED ni STORY_APPROVED en el repositorio (T19 #71 bloqueado)"
+ },
+ "fase2_abierta": false
+}
