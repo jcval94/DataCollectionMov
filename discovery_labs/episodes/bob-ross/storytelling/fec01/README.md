@@ -31,12 +31,12 @@ De la tabla del episodio: 361 de 403 fichas tienen árbol y 337 de esas 361 tien
 
 | Control | Resultado |
 |---|---|
-| `revisar` | GO, 13.2 minutos |
+| `revisar` | GO, 13.5 minutos |
 | `mapa` contra `salida/arquitectura.json` | GO |
 | `orden` | El orden escrito respeta todas las dependencias. Solo se podría mover un rótulo junto a su escena |
 | `auditar` | REVISAR: ninguna cifra sin respaldo; las 16 afirmaciones siguen en borrador, como corresponde |
 
-Huella del `guion.md` revisado: `7101b0f27dc2a1d357a95302fb28f732461d0808676c8a6552823fa4fe1cd6c8`.
+Huella del `guion.md` revisado: `2225c549365c3653c5a5a35862258d80dbc6eaaa7c5a32d9a21fa8b76b176fb8`.
 
 Para rehacer la arquitectura, desde `discovery_labs/shared/methodology`:
 
