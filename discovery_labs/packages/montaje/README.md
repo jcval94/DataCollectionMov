@@ -46,7 +46,7 @@ python -m montaje.plan trabajo/plan.json --palabras corte.palabras.json --comand
 
 ```bash
 python -m unittest discover -s discovery_labs/packages/montaje/tests
-python discovery_labs/packages/montaje/paridad.py ../harness-video     # necesita un clon del editor
+python discovery_labs/packages/montaje/paridad.py ../harness-video     # necesita un clon del editor y numpy
 ```
 
 ## Límites
