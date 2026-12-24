@@ -63,6 +63,8 @@ Locución…
 
 ## Otras claves
 
+- `estilo: partes` en el encabezado activa las reglas de `futuro-en-construccion.md`. Con él, `> espectador: sí` marca la
+  escena que voltea la historia hacia quien mira.
 - `> ancla:` trozo literal de la locución para alinear con la grabación (por defecto, las primeras 6 palabras).
 - `> medio: evidencia | propósito` (también `contexto`, `grafico`, `decoracion`): un medio previsto; queda como cue.
 - `> hipotetica: sí` obliga a anunciarla («imagina», «supongamos»).

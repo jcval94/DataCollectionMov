@@ -38,7 +38,7 @@ class CatalogTest(unittest.TestCase):
 
     def test_distinct_functions_and_pins(self):
         self.assertEqual(len(self.data['functional_overlap']['preguntas']), 4)
-        self.assertEqual(self.skills['guion']['source']['verified_files'], 11)
+        self.assertEqual(self.skills['guion']['source']['verified_files'], 12)
         self.assertIn(self.skills['guion']['blob'], self.data['identical_skills'])
         packages = [s for s in self.data['skills'] if s['scope'] == 'package']
         if packages:

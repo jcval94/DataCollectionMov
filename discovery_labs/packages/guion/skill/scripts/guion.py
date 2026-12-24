@@ -420,12 +420,59 @@ def revisar(g: Guion, vel=None) -> dict:
         seg = float(objetivo) * 60
         if abs(total - seg) > 0.2 * seg:
             a(None, f"dura ≈{total / 60:.1f} min contra {float(objetivo):g} min de objetivo")
+    if g.meta.get("estilo") == "partes":
+        eb, ea = revisar_partes(g, filas)
+        bloqueos += eb
+        avisos += ea
     return {"formato": formato, "velocidad": vel, "duracion_s": total, "pregunta": g.meta.get("pregunta", ""),
             "tesis": g.meta.get("tesis", ""), "pregunta_final": g.meta.get("pregunta_final", ""),
             "escenas": [{"id": e.id, "intencion": e.intencion, "titulo": e.titulo, "palabras": n,
                          "inicio": i, "fin": f} for e, n, i, f in filas],
             "tiempo": relojes(g, vel), "bloqueos": bloqueos, "avisos": avisos,
             "veredicto": "REVISAR" if bloqueos else "GO", "nota": NOTA_GO}
+
+
+def _raices(s: str) -> set:
+    return {_plano(w)[:5] for w in _palabras(s) if len(w) > 3}
+
+
+def revisar_partes(g: Guion, filas: list) -> tuple:
+    """Reglas de `estilo: partes` (references/futuro-en-construccion.md). Solo lo que se puede comprobar sin leer."""
+    bloqueos, avisos = [], []
+    rotulos = [(i, e, e.meta.get("titulo", e.titulo)) for i, e in enumerate(g.escenas) if e.intencion == "seccion"]
+    numeradas = [r for r in rotulos if re.match(r"parte (\d|un|dos|tres|cuatro|cinco)", _plano(r[2]))]
+    final = [r for r in rotulos if _plano(r[2]).startswith("parte final")]
+    if not 2 <= len(numeradas) <= 5:
+        bloqueos.append(f"estilo partes: hay {len(numeradas)} partes numeradas; usa de 2 a 5 y una «Parte final»")
+    if len(final) != 1 or (rotulos and final and final[0][0] != rotulos[-1][0]):
+        bloqueos.append("estilo partes: falta una «Parte final», y tiene que ser el último rótulo")
+    for i, e, titulo in rotulos:
+        antes = _frases(g.escenas[i - 1].texto) if i else []
+        pendiente = _raices(antes[-1]) if antes else set()
+        nombre = _raices(re.sub(r"^parte\s+\S+\s*[.:·]?\s*", "", titulo, flags=re.I))
+        if not antes:
+            bloqueos.append(f"estilo partes: «{titulo}» llega sin nada pendiente antes")
+        elif nombre and len(nombre & pendiente) / len(nombre) > 0.6:
+            bloqueos.append(f"estilo partes: «{titulo}» repite la frase anterior; que la conteste, la desplace o la "
+                            "complique")
+    espejo = [i for i, e in enumerate(g.escenas) if _plano(e.meta.get("espectador", "")) == "si"]
+    if not espejo:
+        bloqueos.append("estilo partes: ninguna escena voltea la historia hacia quien mira («> espectador: sí»)")
+    for i in espejo:
+        if i and g.escenas[i - 1].intencion == "seccion":
+            bloqueos.append(f"estilo partes: {g.escenas[i].id} voltea hacia el espectador justo después de un rótulo; "
+                            "ese giro va sin anuncio")
+    cierre = " ".join(e.texto for e in g.escenas if final and g.escenas.index(e) > final[0][0])
+    pregunta = _raices(g.meta.get("pregunta", ""))
+    if pregunta and len(pregunta & _raices(cierre)) / len(pregunta) < 0.5:
+        bloqueos.append("estilo partes: después de la parte final no se retoma la pregunta del encabezado")
+    if g.escenas and "bonus" not in _plano(g.escenas[-1].texto + g.escenas[-1].titulo):
+        avisos.append("estilo partes: no hay bonus track; suele ser un ejercicio corto del que sale la acción")
+    for k, (i, e, titulo) in enumerate(rotulos):
+        fin = filas[rotulos[k + 1][0]][2] if k + 1 < len(rotulos) else filas[-1][3]
+        if fin - filas[i][2] > 300:
+            avisos.append(f"estilo partes: «{titulo}» dura ≈{(fin - filas[i][2]) / 60:.1f} min; revisa si son dos")
+    return bloqueos, avisos
 
 
 NOTA_GO = "GO quiere decir que pasan las reglas fijas; no es aprobación editorial ni científica."
