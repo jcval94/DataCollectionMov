@@ -16,3 +16,5 @@ Antes de solicitar revisión, incluye esta lista en el PR. Marca solo lo comprob
 - [ ] Confirmé que el PR no activa gastos, publicación, migraciones o despliegues fuera del alcance aprobado.
 
 Para transferir AI Discovery Labs, empieza en [su README](discovery_labs/README.md) y sigue el [runbook de portabilidad](discovery_labs/PORTABILIDAD.md).
+
+Para escribir, potenciar o revisar un guion de video de YouTube (largo o Short), un gancho, el título o la miniatura, usa la skill [guion](.claude/skills/guion/SKILL.md) (copia fijada desde jcval94/harness-video; escribe videos que enganchan, no ensayos). Si el guion es de un episodio de AI Discovery Labs, manda primero [discovery_labs/AGENTS.md](discovery_labs/AGENTS.md).
