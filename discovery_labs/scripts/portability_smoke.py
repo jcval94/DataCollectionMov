@@ -64,6 +64,8 @@ def exercise(doctor, cache):
         cwd=ROOT / LAB / "shared" / "methodology")
     run("node", "--test", "change-review/test.cjs", cwd=ROOT / LAB / "shared" / "methodology")
     run("node", "capitulos/test.cjs", cwd=ROOT / LAB / "shared" / "methodology")
+    run("node", "capitulos/partes/test.cjs", cwd=ROOT / LAB / "shared" / "methodology")
+    run(PYTHON, f"{LAB}/shared/methodology/router/catalog_test.py", "-v")
     run(PYTHON, "-m", "unittest", "test_video_export", cwd=ROOT / LAB / "shared/methodology/story")
     run("git", "diff", "--exit-code", "HEAD", "--", f"{LAB}/catalog")
 
