@@ -60,6 +60,7 @@ function classify(text){
  const ids=[...new Set([...q.matchAll(/\bp(0[0-9]|1[0-3])\b/g)].map(m=>m[0].toUpperCase()))]
  if(ids.length)return ids
  if(/\bp[0-9]+\b/.test(q))return []
+ if(/\bguion\b/.test(q)&&/\b(?:docente|curso|clase|python|javascript|bash|sql)\b/.test(q))return []
  const hits=Object.keys(patterns).filter(k=>patterns[k].test(q))
  if(!hits.length&&narrative(q).length)return ['P05']
  if(hits.length>1){

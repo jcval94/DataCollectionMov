@@ -53,3 +53,4 @@ for(const text of [
  'Divide el video en partes','Haz el primer corte','Efectos para la escena','P05'
 ])assert(!(route(text).read||[]).includes(guide),text)
 for(const text of ['Publica el video','Aprueba el guion'])assert.equal(route(text).key,'stop')
+assert.equal(route('Escribe un guion docente para mi clase').key,'clarify')

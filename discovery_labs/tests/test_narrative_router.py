@@ -1,4 +1,4 @@
-"""Checks ejecutados por portability_smoke en la suite de integridad de Discovery Labs."""
+"""Pruebas ejecutadas por portability_smoke en la suite de integridad de Discovery Labs."""
 
 import subprocess
 import sys
@@ -10,17 +10,27 @@ METHOD = ROOT / "discovery_labs/shared/methodology"
 
 
 class NarrativeRouter(unittest.TestCase):
-    def test_router_and_parts(self):
-        for name in ("router/test.cjs", "capitulos/partes/test.cjs"):
-            with self.subTest(name=name):
-                subprocess.run(
-                    ["node", str(METHOD / name)], cwd=ROOT, check=True, timeout=90
-                )
+    def test_router(self):
+        subprocess.run(
+            ["node", str(METHOD / "router/test.cjs")], cwd=ROOT, check=True, timeout=90
+        )
 
-    def test_catalog(self):
+    def test_experiment_activation(self):
         router = METHOD / "router"
-        # unittest discover devuelve éxito incluso si no encuentra ninguna prueba.
-        self.assertTrue((router / "catalog_test.py").is_file())
+        # #109 cubre catalog_test.py y partes. Aquí se prueba la consulta automática.
+        if not any(
+            (router / f"catalog_{x}.py").exists()
+            for x in ("prompt", "examples", "experiment")
+        ):
+            self.skipTest("El checkout es anterior a #105")
+        for name in (
+            "prompt",
+            "examples",
+            "experiment",
+            "examples_test",
+            "experiment_test",
+        ):
+            self.assertTrue((router / f"catalog_{name}.py").is_file(), name)
         subprocess.run(
             [
                 sys.executable,
@@ -30,7 +40,7 @@ class NarrativeRouter(unittest.TestCase):
                 "-s",
                 str(router),
                 "-p",
-                "catalog*test.py",
+                "catalog_*_test.py",
             ],
             cwd=ROOT,
             check=True,

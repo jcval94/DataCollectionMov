@@ -38,4 +38,4 @@ Tras #106 y #107, validar en el mismo job que portability_smoke la presencia del
 python -m unittest discover -s discovery_labs/tests -p 'test_narrative_router.py' -v
 ```
 
-Se ejecutan los 51 casos previos, positivos y negativos de activación narrativa, las pruebas de partes y todas las de catálogo. El catálogo usa el HEAD de Git. Comprobar cambios en un checkout confirmado. Una prueba de enrutamiento no sustituye la observación de una sesión limpia de agente. No hay llamadas a proveedores.
+Se ejecutan los 51 casos previos, positivos y negativos de activación narrativa, y tras #105 los ensayos de ejemplos y orden. El primer intento también ejecutaba catálogo base y partes. Al verificar el PR paralelo #109 se eliminó esa doble ejecución. La prueba con el manifiesto de C4 cubrió las ocho peticiones de narrativa y dejó pasar cero de los cinco negativos a guion. Los dos pedidos de montaje devolvieron aclaración y esperan C3. El catálogo usa el HEAD de Git. Comprobar cambios en un checkout confirmado. Una prueba de enrutamiento no sustituye la observación de una sesión limpia de agente. No hay llamadas a proveedores.
