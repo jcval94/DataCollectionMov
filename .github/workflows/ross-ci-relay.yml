@@ -3,6 +3,7 @@ on:
   workflow_run:
     workflows:
       - AI Discovery Labs · integridad y pilotos
+      - AI Discovery Labs · PDF en macOS
       - AI Discovery Labs — shared and Bob Ross contracts
       - Bob Ross — integrated visual acceptance
       - Validar demo de clustering Bob Ross
