@@ -54,6 +54,28 @@ class Montaje(unittest.TestCase):
         (folder / "guion.md").write_text(GUION.replace("ESTADO", state), encoding="utf8")
         return folder / "ensayo", run(PACKAGE / "ensayo.py", folder / "guion.md", "-o", folder / "ensayo", *flags)
 
+    def test_lo_que_se_muestra_sale_cuando_se_dice(self):
+        folder, done = self.rehearse("aprobado")
+        self.assertIn("sincronia", done.stdout)
+        words = json.loads((folder / "palabras.json").read_text("utf8"))
+        said = next(w["inicio"] for w in words if w["palabra"] == "cuarenta")
+        scenes = json.loads((folder / "situadas.json").read_text("utf8"))["escenas"]
+        figure = next(e for e in scenes if e["intencion"] == "cifra")
+        self.assertAlmostEqual(figure["se_dice_en"], said, places=2)
+        self.assertGreater(said, figure["tiempos"]["primer_corte"][0])
+        closing = scenes[-1]
+        self.assertAlmostEqual(closing["se_dice_en"], words[-1]["fin"], places=2)  # el negro espera a la voz
+
+    def test_una_cifra_que_no_se_dice_no_se_adivina(self):
+        sys.path.insert(0, str(PACKAGE))
+        self.addCleanup(sys.path.remove, str(PACKAGE))
+        from montaje import sincronia
+        scene = {"id": "x", "intencion": "cifra", "valor": 77, "tiempos": {"primer_corte": [0, 9]}}
+        report = sincronia.situar({"escenas": [scene]}, [{"palabra": "nada", "inicio": 1, "fin": 2}])
+        self.assertEqual(report[0]["estado"], "no se dice")
+        self.assertNotIn("se_dice_en", scene)
+        self.assertEqual([t for t, _ in sincronia.formas(50.24)], ["50.24", "cincuenta punto veinticuatro", "cincuenta"])
+
     def test_package_suite(self):
         done = run("-m", "unittest", "discover", "-s", "tests")
         self.assertEqual(done.returncode, 0, done.stderr[-1500:])

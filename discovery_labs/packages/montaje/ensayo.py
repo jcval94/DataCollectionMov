@@ -21,7 +21,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
-from montaje import alinear, contrato_t13, intencion, plan  # noqa: E402
+from montaje import alinear, contrato_t13, intencion, plan, sincronia  # noqa: E402
 
 ficha = importlib.util.spec_from_file_location("guion_adl", AQUI.parent / "guion/skill/scripts/guion.py")
 guion = importlib.util.module_from_spec(ficha)
@@ -60,7 +60,8 @@ def ensayar(ruta, destino, suponer=False):
     informe = {"contrato": {"salida": 0, "texto": f"Borrador válido: {resumen['scenes']} escenas, {resumen['cues']} cues, ningún medio listo"}}
     for nombre, orden, args in (
             ("alinear", alinear, [p("escenas.json"), p("palabras.json"), "-o", p("alineadas.json")]),
-            ("intencion", intencion, [p("alineadas.json"), "-o", p("momentos.json"), "--plan", p("plan.json"), "--palabras", p("palabras.json")]),
+            ("sincronia", sincronia, [p("alineadas.json"), p("palabras.json"), "-o", p("situadas.json")]),
+            ("intencion", intencion, [p("situadas.json"), "-o", p("momentos.json"), "--plan", p("plan.json"), "--palabras", p("palabras.json")]),
             ("plan", plan, [p("plan.json"), "--palabras", p("palabras.json")])):
         texto, codigo = io.StringIO(), 0
         with contextlib.redirect_stdout(texto), contextlib.redirect_stderr(texto):

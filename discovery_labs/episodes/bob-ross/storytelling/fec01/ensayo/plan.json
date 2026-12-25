@@ -31,9 +31,9 @@
      593.79
     ],
     "impacto": [
-     141.94,
-     354.14,
-     411.54
+     161.14,
+     367.74,
+     438.34
     ]
    },
    "nota": "unos 9 dB bajo la voz y nunca sobre una palabra"
@@ -56,23 +56,13 @@
   },
   {
    "receta": "graficos.barras",
-   "inicio": 141.94,
+   "inicio": 161.14,
    "args": {
     "csv": "bob-ross_tabla_grafico/tabla.csv",
     "titulo": "De los cuadros con árbol, ¿cuántos tienen más de uno?"
    },
    "duracion": 12.0,
    "nota": "la cifra con su contexto"
-  },
-  {
-   "receta": "texto.frase_destacada",
-   "inicio": 179.54,
-   "args": {
-    "frase": "Cada una estaba ciega a algo distinto.",
-    "palabras": "palabras.json"
-   },
-   "duracion": 3.65,
-   "nota": "mientras la dices (ci02)"
   },
   {
    "receta": "transiciones.tarjetas",
@@ -91,8 +81,18 @@
    "nota": "misma animación que la apertura"
   },
   {
+   "receta": "texto.frase_destacada",
+   "inicio": 290.54,
+   "args": {
+    "frase": "El vaquero es una visita. El faro es otro planeta.",
+    "palabras": "palabras.json"
+   },
+   "duracion": 4.7,
+   "nota": "mientras la dices (ci02)"
+  },
+  {
    "receta": "texto.definicion_tarjeta",
-   "inicio": 300.14,
+   "inicio": 335.34,
    "args": {
     "termino": "PCA",
     "definicion": "Girar los ejes hasta la dirección en que más se separan los datos."
@@ -102,7 +102,7 @@
   },
   {
    "receta": "graficos.barras",
-   "inicio": 354.14,
+   "inicio": 367.74,
    "args": {
     "csv": "bob-ross_moneda_grafico/tabla.csv",
     "titulo": "Pares de temporadas bien ordenados"
@@ -128,7 +128,7 @@
   },
   {
    "receta": "graficos.barras",
-   "inicio": 411.54,
+   "inicio": 438.34,
    "args": {
     "csv": "bob-ross_regla_grafico/tabla.csv",
     "titulo": "Mejora frente a repetir el promedio"
@@ -138,7 +138,7 @@
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 504.74,
+   "inicio": 547.14,
    "args": {
     "frase": "Noventa y tres por ciento.",
     "palabras": "palabras.json"
@@ -164,7 +164,7 @@
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 666.14,
+   "inicio": 689.74,
    "args": {
     "frase": "siete de sus cuadros ya existían",
     "palabras": "palabras.json"
@@ -174,14 +174,14 @@
   },
   {
    "receta": "transiciones.fundido_negro",
-   "inicio": 752.94,
+   "inicio": 812.08,
    "args": {},
    "duracion": 0.8,
    "nota": "cr01"
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 754.09,
+   "inicio": 813.23,
    "args": {
     "frase": "Empieza donde nadie está mirando",
     "fondo": "ninguno"
@@ -191,7 +191,7 @@
   },
   {
    "receta": "canal.pantalla_final",
-   "inicio": 757.84,
+   "inicio": 816.98,
    "args": {},
    "duracion": 20
   }
