@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
  "episode_id": "bob-ross",
- "revision": 1,
+ "revision": 2,
  "language": "es-MX",
  "synthetic": false,
  "kind": "script",
@@ -178,7 +178,8 @@
    "evidence_revision": 1,
    "source": "https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://www.wral.com/archive/18506890/",
    "limitations": [
-    "Lo cuenta Annette Kowalski y lo repite el New York Times",
+    "Las tres versiones las dice la reportera de NPR sin citar a nadie, y el New York Times las confirma también sin fuente",
+    "solo el ensayo nocturno es recuerdo de Annette Kowalski",
     "el gesto de mirar debe comprobarse en un video con minuto"
    ],
    "status": "draft",
@@ -272,14 +273,14 @@
   },
   {
    "id": "bob-ross:annette",
-   "narration": "Annette Kowalski acababa de perder a su hijo mayor en un accidente. Pasaba los días en el sillón. Su esposo, que ya no sabía qué hacer, la inscribió en un curso de pintura a casi mil quinientos kilómetros de su casa.\n\nAnnette iba a conocer a un pintor famoso de la televisión. El famoso ya no daba clases. En su lugar había un señor de pelo esponjado al que nadie conocía. Había pasado veinte años en la Fuerza Aérea y había aprendido a pintar cuando lo mandaron a Alaska. Se llamaba Bob.\n\nFueron cinco días. Annette dice que ese hombre la sacó de la depresión. Y que ella le dijo: hay que embotellar esto y venderlo.\n\nNo lo embotellaron. Lo pusieron en televisión. Un lienzo en blanco, media hora, y al final un paisaje. Cuatrocientas tres veces.",
+   "narration": "Annette Kowalski acababa de perder a su hijo mayor en un accidente. Pasaba los días en el sillón. Su esposo, que ya no sabía qué hacer, la inscribió en un curso de pintura a casi mil quinientos kilómetros de su casa.\n\nAnnette iba a conocer a un pintor famoso de la televisión. El famoso ya no daba clases. En su lugar había un señor de pelo esponjado al que nadie conocía. Había pasado veinte años en la Fuerza Aérea y había aprendido a pintar cuando lo mandaron a Alaska. Se llamaba Bob.\n\nFueron cinco días. Annette dice que ese hombre la sacó de la depresión. Y que ella dijo: hay que embotellar esto y venderlo.\n\nNo lo embotellaron. Lo pusieron en televisión. Un lienzo en blanco, media hora, y al final un paisaje. Cuatrocientas tres veces.",
    "anchor": "Annette Kowalski acababa de perder a",
    "intention": "explicacion",
    "visual_purpose": "Un sillón. Un mapa con novecientas millas de carretera. Un salón de hotel con caballetes. Después, un lienzo en blanco que se vuelve paisaje.",
    "times": {
     "estimated": [
      73.6,
-     138.4
+     138.0
     ]
    },
    "claims": [
@@ -302,8 +303,8 @@
    "visual_purpose": "Los paisajes se vuelven fichas y las fichas, filas de ceros y unos. Se enciende la columna árbol; luego, la del segundo árbol.",
    "times": {
     "estimated": [
-     138.4,
-     176.0
+     138.0,
+     175.6
     ]
    },
    "claims": [
@@ -357,8 +358,8 @@
    "visual_purpose": "A la izquierda, la tabla. A la derecha, un teléfono. Un marcador: 1–0, luego 1–1. Las fichas de Campfire, Morning Walk y Winter Cabin aparecen cuando se nombran.",
    "times": {
     "estimated": [
-     176.0,
-     241.6
+     175.6,
+     241.2
     ]
    },
    "claims": [
@@ -384,8 +385,8 @@
    "visual_purpose": "Rótulo sobre una noche de mar.",
    "times": {
     "estimated": [
-     241.6,
-     249.0
+     241.2,
+     248.6
     ]
    },
    "claims": [],
@@ -402,8 +403,8 @@
    "visual_purpose": "Todas las fichas apagadas. Se enciende la del vaquero, se apaga. Lejos, se enciende un faro. Solo fichas y dibujo propio.",
    "times": {
     "estimated": [
-     249.0,
-     296.6
+     248.6,
+     296.2
     ]
    },
    "claims": [
@@ -425,8 +426,8 @@
    "visual_purpose": "Flechas de montaña, árbol y mar salen de un punto. Los cuadros se acomodan como una nube. La nube se queda quieta y son las flechas las que giran. Aparecen dos costados.",
    "times": {
     "estimated": [
-     296.6,
-     350.6
+     296.2,
+     350.2
     ]
    },
    "claims": [
@@ -449,8 +450,8 @@
    "visual_purpose": "Dos fichas sin fecha y una cuenta de ocho segundos en silencio. Después, una moneda gira junto al 50.24 %.",
    "times": {
     "estimated": [
-     350.6,
-     400.2
+     350.2,
+     399.8
     ]
    },
    "claims": [
@@ -508,8 +509,8 @@
    "visual_purpose": "Rótulo sobre trece marcos vacíos.",
    "times": {
     "estimated": [
-     400.2,
-     408.0
+     399.8,
+     407.6
     ]
    },
    "claims": [],
@@ -526,8 +527,8 @@
    "visual_purpose": "Una cortina tapa la temporada 11, luego la 12, luego la 13. Una línea marcada con 10 %. Una barra sube y se detiene a la mitad.",
    "times": {
     "estimated": [
-     408.0,
-     463.6
+     407.6,
+     463.2
     ]
    },
    "claims": [
@@ -581,8 +582,8 @@
    "visual_purpose": "Trece marcos con el letrero «imaginados, no son de Bob Ross». Caen fichas: doce árboles, cinco montañas, cinco lagos. La casilla de persona se queda en cero. Ninguna imagen imita un cuadro suyo.",
    "times": {
     "estimated": [
-     463.6,
-     501.2
+     463.2,
+     500.8
     ]
    },
    "claims": [
@@ -605,8 +606,8 @@
    "visual_purpose": "Los ceros y unos siguen bajando, pero cambian las columnas: canción repetida, video terminado, compra a las dos de la mañana. Luego, un mapa de noche con puntos que siempre hacen el mismo camino. Al final, JC a cámara.",
    "times": {
     "estimated": [
-     501.2,
-     549.6
+     500.8,
+     549.2
     ]
    },
    "claims": [
@@ -628,8 +629,8 @@
    "visual_purpose": "JC a cámara. Detrás, trece ventanas encendidas de un edificio; una se apaga.",
    "times": {
     "estimated": [
-     549.6,
-     590.4
+     549.2,
+     590.0
     ]
    },
    "claims": [],
@@ -646,8 +647,8 @@
    "visual_purpose": "Rótulo. La cámara empieza a girar muy despacio hacia la izquierda.",
    "times": {
     "estimated": [
-     590.4,
-     597.4
+     590.0,
+     597.0
     ]
    },
    "claims": [],
@@ -658,14 +659,14 @@
   },
   {
    "id": "bob-ross:otro",
-   "narration": "Regresemos por el gesto. Bob pinta. Levanta los ojos. Mira hacia un lado.\n\n¿Qué había ahí?\n\nOtro cuadro. El mismo cuadro. Ya terminado.\n\nAnnette lo contó años después. Para cada programa, Bob pintaba el paisaje tres veces. La primera, antes de grabar, y ese cuadro se quedaba fuera de cámara, como guía. Llevaba una palabra escrita: Kowalski. La segunda vez es la que tú viste. La tercera, con más detalle, era para sus libros.\n\nO sea que no era tan espontáneo como parecía. Annette dice que hasta ensayaba de noche, en la cama, lo que iba a decir.\n\nA mucha gente esto le rompe la magia. A mí me pasó al revés. Toda esa calma no le salía sola. La preparaba para que tú la encontraras hecha.\n\nY ahora piensa en nuestra tabla. La tabla empieza a contar cuando se enciende la cámara. Bob empezaba antes.",
+   "narration": "Regresemos por el gesto. Bob pinta. Levanta los ojos. Mira hacia un lado.\n\n¿Qué había ahí?\n\nOtro cuadro. El mismo cuadro. Ya terminado.\n\nLa radio pública lo contó años después. Para cada programa, Bob pintaba el paisaje tres veces. La primera, antes de grabar, y ese cuadro se quedaba fuera de cámara, como guía. Llevaba una palabra escrita: Kowalski. La segunda vez es la que tú viste. La tercera, con más detalle, era para sus libros.\n\nO sea que no era tan espontáneo como parecía. Annette dice que hasta ensayaba de noche, en la cama, lo que iba a decir.\n\nA mucha gente esto le rompe la magia. A mí me pasó al revés. Toda esa calma no le salía sola. La preparaba para que tú la encontraras hecha.\n\nY ahora piensa en nuestra tabla. La tabla empieza a contar cuando se enciende la cámara. Bob empezaba antes.",
    "anchor": "Regresemos por el gesto.",
    "intention": "revelacion",
    "visual_purpose": "Vuelve el plano de la apertura. Bob levanta los ojos. Esta vez la cámara dibujada sigue su mirada: hay otro caballete, con el mismo paisaje ya terminado.",
    "times": {
     "estimated": [
-     597.4,
-     661.8
+     597.0,
+     662.2
     ]
    },
    "claims": [
@@ -691,8 +692,8 @@
    "visual_purpose": "Siete lienzos de espaldas, contra una pared. Pasan los años: 1995, 2005, 2015. Alguien voltea el primero, pero no lo vemos.",
    "times": {
     "estimated": [
-     661.8,
-     693.8
+     662.2,
+     694.2
     ]
    },
    "claims": [
@@ -718,8 +719,8 @@
    "visual_purpose": "Un hombre frente a un lienzo en blanco. Pinta. Levanta los ojos y mira hacia un lado. La cámara gira y, por primera vez, se ve el otro cuadro. (Falta confirmar el gesto de Hankins, el minuto y el permiso.)",
    "times": {
     "estimated": [
-     693.8,
-     748.6
+     694.2,
+     749.0
     ]
    },
    "claims": [
@@ -741,8 +742,8 @@
    "visual_purpose": "La tabla completa, encendida. La cámara gira hacia un lado: un caballete y un lienzo a medias. En el último segundo, JC termina de hablar, levanta los ojos, mira hacia un lado y se va. Negro.",
    "times": {
     "estimated": [
-     748.6,
-     810.8
+     749.0,
+     811.2
     ]
    },
    "claims": [],

@@ -26,14 +26,14 @@
     ],
     "whoosh": [
      69.59,
-     245.39,
-     403.99,
-     594.19
+     244.99,
+     403.59,
+     593.79
     ],
     "impacto": [
-     142.34,
-     354.54,
-     411.94
+     141.94,
+     354.14,
+     411.54
     ]
    },
    "nota": "unos 9 dB bajo la voz y nunca sobre una palabra"
@@ -56,7 +56,7 @@
   },
   {
    "receta": "graficos.barras",
-   "inicio": 142.34,
+   "inicio": 141.94,
    "args": {
     "csv": "bob-ross_tabla_grafico/tabla.csv",
     "titulo": "De los cuadros con árbol, ¿cuántos tienen más de uno?"
@@ -66,7 +66,7 @@
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 179.94,
+   "inicio": 179.54,
    "args": {
     "frase": "Cada una estaba ciega a algo distinto.",
     "palabras": "palabras.json"
@@ -76,14 +76,14 @@
   },
   {
    "receta": "transiciones.tarjetas",
-   "inicio": 245.54,
+   "inicio": 245.14,
    "args": {},
    "duracion": 1.0,
    "nota": "cambio de sección (se01)"
   },
   {
    "receta": "combinaciones.titulo_letras_raya",
-   "inicio": 246.94,
+   "inicio": 246.54,
    "args": {
     "texto": "Parte 2. Un mapa sin reloj"
    },
@@ -92,7 +92,7 @@
   },
   {
    "receta": "texto.definicion_tarjeta",
-   "inicio": 300.54,
+   "inicio": 300.14,
    "args": {
     "termino": "PCA",
     "definicion": "Girar los ejes hasta la dirección en que más se separan los datos."
@@ -102,7 +102,7 @@
   },
   {
    "receta": "graficos.barras",
-   "inicio": 354.54,
+   "inicio": 354.14,
    "args": {
     "csv": "bob-ross_moneda_grafico/tabla.csv",
     "titulo": "Pares de temporadas bien ordenados"
@@ -112,14 +112,14 @@
   },
   {
    "receta": "transiciones.tarjetas",
-   "inicio": 404.14,
+   "inicio": 403.74,
    "args": {},
    "duracion": 1.0,
    "nota": "cambio de sección (se01)"
   },
   {
    "receta": "combinaciones.titulo_letras_raya",
-   "inicio": 405.54,
+   "inicio": 405.14,
    "args": {
     "texto": "Parte 3. Trece cuadros que nadie pintó"
    },
@@ -128,7 +128,7 @@
   },
   {
    "receta": "graficos.barras",
-   "inicio": 411.94,
+   "inicio": 411.54,
    "args": {
     "csv": "bob-ross_regla_grafico/tabla.csv",
     "titulo": "Mejora frente a repetir el promedio"
@@ -138,7 +138,7 @@
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 505.14,
+   "inicio": 504.74,
    "args": {
     "frase": "Noventa y tres por ciento.",
     "palabras": "palabras.json"
@@ -148,14 +148,14 @@
   },
   {
    "receta": "transiciones.tarjetas",
-   "inicio": 594.34,
+   "inicio": 593.94,
    "args": {},
    "duracion": 1.0,
    "nota": "cambio de sección (se01)"
   },
   {
    "receta": "combinaciones.titulo_letras_raya",
-   "inicio": 595.74,
+   "inicio": 595.34,
    "args": {
     "texto": "Parte final. Hacia un lado"
    },
@@ -164,7 +164,7 @@
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 665.74,
+   "inicio": 666.14,
    "args": {
     "frase": "siete de sus cuadros ya existían",
     "palabras": "palabras.json"
@@ -174,14 +174,14 @@
   },
   {
    "receta": "transiciones.fundido_negro",
-   "inicio": 752.54,
+   "inicio": 752.94,
    "args": {},
    "duracion": 0.8,
    "nota": "cr01"
   },
   {
    "receta": "texto.frase_destacada",
-   "inicio": 753.69,
+   "inicio": 754.09,
    "args": {
     "frase": "Empieza donde nadie está mirando",
     "fondo": "ninguno"
@@ -191,7 +191,7 @@
   },
   {
    "receta": "canal.pantalla_final",
-   "inicio": 757.44,
+   "inicio": 757.84,
    "args": {},
    "duracion": 20
   }

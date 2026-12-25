@@ -13,6 +13,8 @@ Estas instrucciones aplican exclusivamente a investigaciones y entregables cient
 
 Un paso no está terminado hasta que su resultado está en el repositorio, en la carpeta del episodio o del paquete. Aplica a guiones completos (también borradores), planes, informes y el borrador de voz sintética que JC pida. Junto a cada archivo generado va la receta para rehacerlo. No dejar la única copia en un chat, un documento externo o el espacio de trabajo de una IA.
 
+Cada guion lleva un `cadena.json` con lo que entró y salió en cada paso. Sigue el [ejemplo de Bob Ross](episodes/bob-ross/storytelling/fec01/RECETA.md). Al cambiar un entregable registrado, repite los pasos que dependen de él y regístralo con `packages/guion/cadena.py CADENA.json --sellar "motivo"`.
+
 Fuera de Git siguen: audio o video con la voz o la cara de JC, material de terceros sin permiso, modelos pesados, secretos y datos personales. El repositorio es público.
 
 ## Orientación para la metodología experimental
