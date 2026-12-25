@@ -2,9 +2,9 @@ bob-ross:s1 apertura
   bob-ross:parte1 seccion
   bob-ross:annette omitida: explicación sin medios ni nombre que poner: la cuenta tu voz
   bob-ross:tabla grafico
-  bob-ross:empate frase
+  bob-ross:empate omitida: queda a 19.9 s del texto de fondo de bob-ross:parte2; dos fondos tan seguidos se sienten repetidos (mínimo 20 s)
   bob-ross:parte2 seccion
-  bob-ross:faro omitida: queda a 1.8 s del texto de fondo de bob-ross:parte2; dos fondos tan seguidos se sienten repetidos (mínimo 20 s)
+  bob-ross:faro frase
   bob-ross:mapa concepto
   bob-ross:moneda grafico
   bob-ross:parte3 seccion
@@ -13,31 +13,43 @@ bob-ross:s1 apertura
   bob-ross:espejo frase
   bob-ross:otrodia omitida: el texto detrás de ti es de una o dos palabras
   bob-ross:parte4 seccion
-  bob-ross:otro omitida: queda a 1.5 s del texto de fondo de bob-ross:parte4; dos fondos tan seguidos se sienten repetidos (mínimo 20 s)
+  bob-ross:otro omitida: queda a 7.9 s del texto de fondo de bob-ross:parte4; dos fondos tan seguidos se sienten repetidos (mínimo 20 s)
   bob-ross:siete frase
   bob-ross:hankins omitida: el texto detrás de ti es de una o dos palabras
   bob-ross:cierre cierre
 
+Cuándo sale cada pieza:
+  bob-ross:tabla: «337» sale 19.2 s después del inicio de la escena (exacta)
+  bob-ross:empate: «Cada una estaba ciega a algo distinto.» sale 42 s después del inicio de la escena (exacta)
+  bob-ross:faro: «El vaquero es una visita. El faro es otro planeta.» sale 38 s después del inicio de la escena (exacta)
+  bob-ross:mapa: «PCA» sale 35.2 s después del inicio de la escena (exacta)
+  bob-ross:moneda: «50.24» sale 13.6 s después del inicio de la escena (exacta)
+  bob-ross:regla: «5.05» sale 26.8 s después del inicio de la escena (redondeada)
+  bob-ross:espejo: «Noventa y tres por ciento.» sale 42.4 s después del inicio de la escena (exacta)
+  bob-ross:otro: «Otro cuadro. El mismo cuadro. Ya terminado.» sale 6.4 s después del inicio de la escena (exacta)
+  bob-ross:siete: «siete de sus cuadros ya existían» sale 23.6 s después del inicio de la escena (exacta)
+  bob-ross:cierre: «negro final» sale 59.1 s después del inicio de la escena (exacta)
+
 Orden para aplicarlas:
   1 cortes               #1 cortes.cold_open (0–3.94 s)  [base]
   6 textos y gráficos    #4 combinaciones.titulo_letras_raya (71.14–74.94 s)  [fondo]
-  6 textos y gráficos    #5 graficos.barras (141.94–153.94 s)  [rotulo]
-  6 textos y gráficos    #6 texto.frase_destacada (179.54–183.19 s)  [fondo]
-  6 textos y gráficos    #8 combinaciones.titulo_letras_raya (246.54–250.34 s)  [fondo]
-  6 textos y gráficos    #9 texto.definicion_tarjeta (300.14–305.64 s)  [fondo]
-  6 textos y gráficos    #10 graficos.barras (354.14–366.14 s)  [rotulo]
+  6 textos y gráficos    #5 graficos.barras (161.14–173.14 s)  [rotulo]
+  6 textos y gráficos    #7 combinaciones.titulo_letras_raya (246.54–250.34 s)  [fondo]
+  6 textos y gráficos    #8 texto.frase_destacada (290.54–295.24 s)  [fondo]
+  6 textos y gráficos    #9 texto.definicion_tarjeta (335.34–340.84 s)  [fondo]
+  6 textos y gráficos    #10 graficos.barras (367.74–379.74 s)  [rotulo]
   6 textos y gráficos    #12 combinaciones.titulo_letras_raya (405.14–408.94 s)  [fondo]
-  6 textos y gráficos    #13 graficos.barras (411.54–423.54 s)  [rotulo]
-  6 textos y gráficos    #14 texto.frase_destacada (504.74–507.69 s)  [fondo]
+  6 textos y gráficos    #13 graficos.barras (438.34–450.34 s)  [rotulo]
+  6 textos y gráficos    #14 texto.frase_destacada (547.14–550.09 s)  [fondo]
   6 textos y gráficos    #16 combinaciones.titulo_letras_raya (595.34–599.14 s)  [fondo]
-  6 textos y gráficos    #17 texto.frase_destacada (666.14–669.44 s)  [fondo]
-  6 textos y gráficos    #19 texto.frase_destacada (754.09–757.59 s)  [fondo]
+  6 textos y gráficos    #17 texto.frase_destacada (689.74–693.04 s)  [fondo]
+  6 textos y gráficos    #19 texto.frase_destacada (813.23–816.73 s)  [fondo]
   7 transiciones         #3 transiciones.tarjetas (69.74–70.74 s)  [puente]
-  7 transiciones         #7 transiciones.tarjetas (245.14–246.14 s)  [puente]
+  7 transiciones         #6 transiciones.tarjetas (245.14–246.14 s)  [puente]
   7 transiciones         #11 transiciones.tarjetas (403.74–404.74 s)  [puente]
   7 transiciones         #15 transiciones.tarjetas (593.94–594.94 s)  [puente]
-  7 transiciones         #18 transiciones.fundido_negro (752.94–753.74 s)  [puente]
-  9 sonido y música      #2 audio.efectos_de_sonido (0–777.84 s)  [base]
-  10 empaquetar          #20 canal.pantalla_final (757.84–777.84 s)  [base]
+  7 transiciones         #18 transiciones.fundido_negro (812.08–812.88 s)  [puente]
+  9 sonido y música      #2 audio.efectos_de_sonido (0–836.98 s)  [base]
+  10 empaquetar          #20 canal.pantalla_final (816.98–836.98 s)  [base]
 
 ! CUIDADO 5 transiciones o montajes sin integrar en la pista base. Conserva la duración de la pista al colocarlos o recalcula los tiempos. python -m recetas.combinaciones.ejecutar integra las transiciones sin mover el audio.

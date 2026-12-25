@@ -402,15 +402,15 @@
     },
     {
      "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/plan.json",
-     "sha256": "0bb5f1a96407f0059033fba599fcdab98809ba2092e2e247b301c7415a1340ba"
+     "sha256": "fa7eef1bda1558dfedfb9de2dfdd5c6a7fc8a1f076e7770079f8a0538fb750f8"
     },
     {
      "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/RESUMEN.txt",
-     "sha256": "9cba7d50ce47b02cad9d50f2e3bb8d1276e2b89ce4998789e34b430455346c22"
+     "sha256": "5968488884ad27125c53b04008091c07dd074ac65d1f06ee97db55b1156d11c0"
     }
    ],
    "vuelve_a": "guion",
-   "resultado": "Encontró una gráfica encima de un rótulo. Se añadió una pausa de 5 s tras cada rótulo",
+   "resultado": "Encontró una gráfica encima de un rótulo. Se añadió una pausa de 5 s tras cada rótulo. El 25 de diciembre se corrigió otro fallo: frases y cifras salían al empezar la escena, hasta 42 s antes de decirse",
    "comandos": [
     {
      "argv": [
@@ -490,6 +490,22 @@
      "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
      "antes": "2225c549365c3653c5a5a35862258d80dbc6eaaa7c5a32d9a21fa8b76b176fb8",
      "ahora": "ca1f3fe99fbf0895ccbcedf61ca87961845d5caee26fd8b302c444798c6f8625"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "motivo": "Ensayo rehecho: cada pieza sale cuando se dice",
+   "cambios": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/plan.json",
+     "antes": "0bb5f1a96407f0059033fba599fcdab98809ba2092e2e247b301c7415a1340ba",
+     "ahora": "fa7eef1bda1558dfedfb9de2dfdd5c6a7fc8a1f076e7770079f8a0538fb750f8"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/RESUMEN.txt",
+     "antes": "9cba7d50ce47b02cad9d50f2e3bb8d1276e2b89ce4998789e34b430455346c22",
+     "ahora": "5968488884ad27125c53b04008091c07dd074ac65d1f06ee97db55b1156d11c0"
     }
    ]
   }

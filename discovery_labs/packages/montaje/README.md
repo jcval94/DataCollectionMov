@@ -19,7 +19,8 @@ Con el primer corte grabado, desde esta carpeta:
 ```bash
 python -m montaje.contrato_t13 PAQUETE -o trabajo/
 python -m montaje.alinear trabajo/escenas.json corte.palabras.json -o trabajo/alineadas.json
-python -m montaje.vincular trabajo/alineadas.json trabajo/paquete.json -o trabajo/vinculadas.json
+python -m montaje.sincronia trabajo/alineadas.json corte.palabras.json -o trabajo/situadas.json
+python -m montaje.vincular trabajo/situadas.json trabajo/paquete.json -o trabajo/vinculadas.json
 python -m montaje.intencion trabajo/vinculadas.json -o trabajo/momentos.json --plan trabajo/plan.json --palabras corte.palabras.json
 python -m montaje.plan trabajo/plan.json --palabras corte.palabras.json --comandos armar.sh
 ```
@@ -32,6 +33,7 @@ python -m montaje.plan trabajo/plan.json --palabras corte.palabras.json --comand
 |---|---|
 | `montaje/` | El planificador, 67 combinaciones y `preferencias.json`, con las elecciones y notas de JC |
 | `montaje/_base.py`, `_graficos.py`, `graficos_opciones.json` | Lo único que tomaba del editor: ocho utilidades y las opciones de los gráficos |
+| `montaje/sincronia.py` | Muestra cada frase, cifra o término cuando se dice. Nuevo aquí; el editor no lo tiene |
 | `ensayo.py` | Del guion al plan, sin grabación |
 | `traer.py` | De dónde salió cada archivo: harness-video `24a2b28` |
 | `paridad.py` | Compara 169 pedidos con el editor |

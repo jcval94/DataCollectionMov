@@ -262,7 +262,7 @@ class Traductor:
             for n in notas:
                 self.decidir(e, "simplificar", n, "recurso opcional o alternativa")
             f = getattr(self, f"_c_{e['intencion']}")
-            c = f(e, ini, fin, rutas, unidas)
+            c = f(e, float(e.get("se_dice_en", ini)), fin, rutas, unidas)   # sincronia.py: cuando se dice
             try:
                 insertos = self._insertos(e, c, ini, fin) + self._grafico_extra(e, c, ini, fin)
             except Bloqueo as b:
