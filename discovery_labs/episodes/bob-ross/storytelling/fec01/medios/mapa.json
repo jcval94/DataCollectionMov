@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "episode_id": "bob-ross",
+  "script_revision": 1,
+  "mode": "preflight_only",
+  "date": "2026-12-24 CDMX",
+  "script_git_blob": "4480fbed671a7a49f31757bc1f6f6fe87c73004a",
+  "guion_git_blob": "a823f15a7c3e402e830f57c94bc45e082cbebc38",
+  "source_repo": "jcval94/DataCollectionMov",
+  "base_commit": "8c0365a5f9a447e2a1fc59cec8a4463d5ab2a5b7",
+  "benchmark_repo": "jcval94/AI-News-Daily",
+  "benchmark_commit": "ccdf99992b37d5e9adec5cc370a6e3302b62d406",
+  "benchmark_cases_path": "experiments/media_retrieval_stress/ross_reference_20261223/cases.json",
+  "benchmark_git_blob": "44c155c795b03a3ba97fdb76c7e5a77e1b6a7491",
+  "approvals": {
+    "research": false,
+    "story": false,
+    "production": false
+  },
+  "paid_calls": 0,
+  "media_downloaded": 0,
+  "media_generated": 0,
+  "sources": {
+    "R01": {
+      "topic": "Retrato histórico de Bob Ross",
+      "image": "https://commons.wikimedia.org/wiki/File:Bob_Ross_circa_1985.jpg",
+      "video": "https://www.pbs.org/video/the-bob-ross-experience-tm29yh/",
+      "benchmark": true,
+      "image_license": "PD-US (aviso territorial México)",
+      "video_license": "pending",
+      "limit": "Foto publicitaria c.1985; consultar derechos aplicables antes de uso. Documental sobre el estudio, buscar escena con archivo de Ross; minuto no probado.",
+      "status": "reference_only"
+    },
+    "R02": {
+      "topic": "Ross pintando durante su servicio en Alaska, años 70",
+      "image": "https://commons.wikimedia.org/wiki/File:Bob_Ross_Alaska_Painting.jpg",
+      "video": null,
+      "benchmark": true,
+      "image_license": "PD-US (foto Air Force; territorial pendiente)",
+      "video_license": "pending",
+      "limit": "Foto de Dan Saylor, no la foto militar retirada por VA. No se localizó filmación de Ross pintando en esa etapa. PBS appraisal muestra obras de la época, no el acto histórico.",
+      "status": "reference_only"
+    },
+    "R03": {
+      "topic": "Denali, paisaje geográfico real",
+      "image": "https://commons.wikimedia.org/wiki/File:Denali_(Mt_McKinley).jpg",
+      "video": "https://commons.wikimedia.org/wiki/File:Denali_orbit_with_path_names,_PeakNav_3D_terrain_render.webm",
+      "benchmark": true,
+      "image_license": "CC BY-SA 3.0",
+      "video_license": "CC BY 4.0; OSM ODbL crédito",
+      "limit": "Sbork; no corresponde a un punto exacto de vista de un lienzo. Render de terreno, no filmación histórica; 100.62 MiB es grande para pool (usar derivado autorizado en fase final).",
+      "status": "reference_only"
+    },
+    "R04": {
+      "topic": "William (Bill) Alexander demostrando la técnica",
+      "image": "https://www.alexanderart.com/about//the-bill-alexander-story-becoming-a-happy-painter",
+      "video": "https://www.alexanderart.com/go/bill-s-paint",
+      "benchmark": true,
+      "image_license": "pending",
+      "video_license": "All Rights Reserved (sitio titular)",
+      "limit": "Imagen rotulada Bill Alexander on The Magic of Oil Painting; no resolución verificada. Clip de Alexander y pintura; Vimeo embebido, no extracción.",
+      "status": "reference_only"
+    },
+    "R06": {
+      "topic": "Campfire",
+      "image": "https://www.twoinchbrush.com/painting/campfire",
+      "video": "https://www.youtube.com/watch?v=L5bXkI0-pEg",
+      "benchmark": true,
+      "image_license": "pending",
+      "video_license": "pending",
+      "limit": "S03E10; APT describe vaquero; no minuto exacto. Identidad por catálogo, versión física no acreditada. Coinciden título y S/E en catálogo; emisión completa, fragmento exacto sin validar.",
+      "status": "reference_only"
+    },
+    "R07": {
+      "topic": "Morning Walk",
+      "image": "https://www.twoinchbrush.com/painting/morning-walk",
+      "video": "https://www.youtube.com/watch?v=pSvgNkQdR2Y",
+      "benchmark": true,
+      "image_license": "pending",
+      "video_license": "pending",
+      "limit": "S17E11; ficha PERSON=0 y reportaje de caminantes; no recodificación. Identidad por catálogo, versión física no acreditada. Coinciden título y S/E en catálogo; emisión completa, fragmento exacto sin validar.",
+      "status": "reference_only"
+    },
+    "R09": {
+      "topic": "Night Light",
+      "image": "https://www.twoinchbrush.com/painting/night-light",
+      "video": "https://www.youtube.com/watch?v=l141Y0x8om0",
+      "benchmark": true,
+      "image_license": "pending",
+      "video_license": "pending",
+      "limit": "S03E08; faro único anotado. Identidad por catálogo, versión física no acreditada. Coinciden título y S/E en catálogo; emisión completa, fragmento exacto sin validar.",
+      "status": "reference_only"
+    },
+    "R14": {
+      "topic": "On a Clear Day: originales físicos distintos / emisión S14E08",
+      "image": "https://www.americanhistory.si.edu/collections/object/nmah_1934709",
+      "video": "https://www.youtube.com/watch?v=e63Cgln6Yag",
+      "benchmark": true,
+      "image_license": "Smithsonian consulta de derechos pendiente",
+      "video_license": "pending",
+      "limit": "On-air, estudio, libro, tres fichas distintas. No afirmar misma versión del catálogo. Emisión S14E08, no el comparativo de las tres pinturas físicas.",
+      "status": "reference_only"
+    },
+    "R15": {
+      "topic": "Nicholas Hankins y la continuación de 2024",
+      "image": "https://www.kqed.org/arts/13957624/bob-ross-joy-of-painting-nicholas-hankins-new-series-pbs-streaming",
+      "video": "https://www.pbs.org/video/misty-mountain-morning-aE7o4B/",
+      "benchmark": true,
+      "image_license": "Derek Sanford/WDSC-TV via AP; pendiente",
+      "video_license": "pending",
+      "limit": "Imagen del reportaje de nueva serie. No atribuir lienzo específico en foto sin inspección. PBS episodio 101; Hankins atribuye diseño a Ross, pinta versión nueva.",
+      "status": "reference_only"
+    },
+    "X01": {
+      "topic": "Winter Cabin · S07E01",
+      "image": "https://twoinchbrush.com/season/7",
+      "video": "https://tubitv.com/tv-shows/535504/s07-e01-winter-cabin",
+      "benchmark": false,
+      "status": "reference_only",
+      "limit": "Ficha de temporada y emisión identificadas por título y S/E; falta inspeccionar chimenea, minuto, derechos."
+    },
+    "X02": {
+      "topic": "Quiet Stream · S01E05",
+      "image": "https://www.twoinchbrush.com/painting/quiet-stream",
+      "video": "https://www.youtube.com/watch?v=DFSIQNjKRfk",
+      "benchmark": false,
+      "status": "reference_only",
+      "limit": "Ficha y emisión identificadas. No verificado el fotograma final ni derechos."
+    },
+    "X03": {
+      "topic": "Tranquil Wooded Stream · S26E09",
+      "image": "https://twoinchbrush.com/painting/tranquil-wooded-stream",
+      "video": "https://www.youtube.com/watch?v=lSeRrm5ZK9c",
+      "benchmark": false,
+      "status": "reference_only",
+      "limit": "Ficha y emisión identificadas. No verificado el fotograma final ni derechos."
+    },
+    "X04": {
+      "topic": "Testimonio de Annette sobre el oficio de Ross",
+      "url": "https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees",
+      "status": "text_evidence_only",
+      "limit": "Fuente citada por el guion y J32; no acredita un fotograma del gesto."
+    },
+    "X05": {
+      "topic": "93 % de predictibilidad potencial de movilidad",
+      "url": "https://news.northeastern.edu/2010/02/19/network_science-2/",
+      "status": "text_evidence_only",
+      "limit": "Fuente citada por el guion; no es una precisión observada de una app ni de gustos."
+    },
+    "X06": {
+      "topic": "Siete diseños de Ross y seis de Hankins",
+      "url": "https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/",
+      "status": "text_evidence_only",
+      "limit": "J32 y ficha de serie: evidencia textual; no certifica derechos ni muestra siete originales físicos."
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "bob-ross:s1",
+      "estimated_s": [
+        0,
+        65.8
+      ],
+      "anchor": "Hay un gesto de Bob Ross",
+      "role": "documentary",
+      "priority": "P0",
+      "source_refs": [
+        "R01",
+        "R14",
+        "X04"
+      ],
+      "request": "Ver plano auténtico de Ross pintando, levantando la mirada y retomando la acción. Repetir el mismo fragmento en otro, no otro actor. Anotar fuente y tiempo de entrada/salida, verificar gesto en contexto; autorización de imagen y audio por separado.",
+      "fallback": "Caballete y línea de mirada dibujados, rotulado ilustración; narración ajustada al testimonio si no se identifica gesto. No recrear como archivo.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:parte1",
+      "estimated_s": [
+        65.8,
+        73.6
+      ],
+      "anchor": "Parte uno.",
+      "role": "original",
+      "priority": "P2",
+      "source_refs": [],
+      "request": "Rótulo de parte y sillón vacío, sin retrato ni recreación identificable.",
+      "fallback": "Rótulo sobre fondo neutro.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:annette",
+      "estimated_s": [
+        73.6,
+        138.4
+      ],
+      "anchor": "Annette Kowalski acababa de perder a",
+      "role": "mixed",
+      "priority": "P1",
+      "source_refs": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "X04"
+      ],
+      "request": "Mapa esquemático y caballetes; opcional retrato/foto histórica de Alaska como contexto, nunca como evidencia del episodio de Annette. No usar foto militar retirada. Verificar distancia antes de rotularla.",
+      "fallback": "Mapa genérico sin distancia no verificada, sillón y caballetes esquemáticos, JC a cámara.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:tabla",
+      "estimated_s": [
+        138.4,
+        176
+      ],
+      "anchor": "En 2014, el periodista Walt Hickey",
+      "role": "data",
+      "priority": "P0",
+      "source_refs": [],
+      "request": "Visualizar 403 filas y las etiquetas TREE/TREES desde CSV; 361 con árbol y 337 de esas 361 con varios. Resaltar denominador y registrar definición.",
+      "fallback": "Cuadrícula y dos cifras estáticas; no miniaturas no autorizadas.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 1
+    },
+    {
+      "scene_id": "bob-ross:empate",
+      "estimated_s": [
+        176,
+        241.6
+      ],
+      "anchor": "Hickey le llamó por teléfono a",
+      "role": "documentary",
+      "priority": "P0",
+      "source_refs": [
+        "R06",
+        "R07",
+        "X01"
+      ],
+      "request": "Localizar cuadro y fragmento exacto para Campfire S03E10, Morning Walk S17E11, Winter Cabin S07E01; verificar región/personas/chimenea y versión. El contraejemplo requiere inspección independiente.",
+      "fallback": "Fichas con títulos, marcas de la tabla y nota atribuida al testimonio; dibujos esquemáticos solo como explicación, no prueba visual.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:parte2",
+      "estimated_s": [
+        241.6,
+        249
+      ],
+      "anchor": "Parte dos.",
+      "role": "original",
+      "priority": "P2",
+      "source_refs": [],
+      "request": "Rótulo sobre noche de mar esquemática, sin reproducir Night Light.",
+      "fallback": "Tipografía sobre fondo oscuro.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:faro",
+      "estimated_s": [
+        249,
+        296.6
+      ],
+      "anchor": "Empezamos por lo fácil.",
+      "role": "data",
+      "priority": "P1",
+      "source_refs": [
+        "R06",
+        "R09"
+      ],
+      "request": "Visualizar rankings congelados de T30, indicar 0 de 16 listas de diez para Campfire y el extremo Night Light como descriptivo/provisional. Referencias solo para identificación de episodios.",
+      "fallback": "Fichas y símbolo de faro original; no transformar dibujo en evidencia de pintura.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:mapa",
+      "estimated_s": [
+        296.6,
+        350.6
+      ],
+      "anchor": "Entonces quisimos ver el mundo completo.",
+      "role": "data",
+      "priority": "P0",
+      "source_refs": [
+        "R09"
+      ],
+      "request": "Reutilizar los datos y estilo de la auditoría PCA fijada por el guion; rotar ejes para explicar, rotular representación/varianza. No mezclar mapas de 12 familias con atlas de otra revisión.",
+      "fallback": "Dispersión de puntos con títulos; si no se libera evidencia, ejemplo sintético rotulado sin cifras de Ross.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:moneda",
+      "estimated_s": [
+        350.6,
+        400.2
+      ],
+      "anchor": "Haz la prueba conmigo.",
+      "role": "documentary",
+      "priority": "P0",
+      "source_refs": [
+        "X02",
+        "X03"
+      ],
+      "request": "Pareja deliberada Quiet Stream (S01E05) / Tranquil Wooded Stream (S26E09). Misma ficha de 67 valores; no afirmar que está en el test de T28. Ocultar fechas durante 8 s, mostrar orden de emisión después; gráfica 50.24 % vs azar 50 % y meta 60 %, provisional.",
+      "fallback": "Dos fichas anónimas de motivos idénticos y revelar títulos/temporadas; si no hay imagen autorizada, ajustar locución a fichas, no decir que se vieron cuadros.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 1
+    },
+    {
+      "scene_id": "bob-ross:parte3",
+      "estimated_s": [
+        400.2,
+        408
+      ],
+      "anchor": "Parte tres.",
+      "role": "original",
+      "priority": "P2",
+      "source_refs": [],
+      "request": "Rótulo y trece marcos vacíos; reservar imagen real para cierre, no adelantar siete.",
+      "fallback": "Número 13 y marcos esquemáticos.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:regla",
+      "estimated_s": [
+        408,
+        463.6
+      ],
+      "anchor": "Dejamos los cuadros sueltos y nos",
+      "role": "data",
+      "priority": "P0",
+      "source_refs": [],
+      "request": "Diagrama de evaluación temporal y comparación 5.05 % vs 10 % a promedio histórico, reproducir de T26; rotular 20 temporadas ocultas y resultado provisional.",
+      "fallback": "Gráfica estática con umbral claro; no animación de barras decorativa.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 1
+    },
+    {
+      "scene_id": "bob-ross:trece",
+      "estimated_s": [
+        463.6,
+        501.2
+      ],
+      "anchor": "Lo que el modelo sí se",
+      "role": "data",
+      "priority": "P1",
+      "source_refs": [],
+      "request": "Trece tarjetas de propuestas #93, cuotas 12 árboles/5 montañas/5 lagos/0 personas, fichas y formas originales; no atribuir a Ross ni validar predicción.",
+      "fallback": "Marcos vacíos rotulados 'imaginados' y cuenta de motivos.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:espejo",
+      "estimated_s": [
+        501.2,
+        549.6
+      ],
+      "anchor": "Y a lo mejor estás pensando:",
+      "role": "original",
+      "priority": "P1",
+      "source_refs": [
+        "X05"
+      ],
+      "request": "Interfaces ficticias y mapa esquemático, sin datos personales ni marcas reales. Cifra 93 % como límite teórico de movilidad, no como precisión de consumo.",
+      "fallback": "JC a cámara y tipografía; fuente de estudio visible.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:otrodia",
+      "estimated_s": [
+        549.6,
+        590.4
+      ],
+      "anchor": "Es casualidad que sea el mismo",
+      "role": "presenter",
+      "priority": "P2",
+      "source_refs": [],
+      "request": "Priorizar presencia de JC; trece ventanas esquemáticas como metáfora, no datos.",
+      "fallback": "Sin B-roll; respirar.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:parte4",
+      "estimated_s": [
+        590.4,
+        597.4
+      ],
+      "anchor": "Parte final.",
+      "role": "original",
+      "priority": "P2",
+      "source_refs": [],
+      "request": "Rótulo y desplazamiento lateral lento; no revelar segundo lienzo todavía.",
+      "fallback": "Rótulo estático.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:otro",
+      "estimated_s": [
+        597.4,
+        661.8
+      ],
+      "anchor": "Regresemos por el gesto.",
+      "role": "documentary",
+      "priority": "P0",
+      "source_refs": [
+        "R01",
+        "R14",
+        "X04"
+      ],
+      "request": "Reutilizar el mismo plano que s1, no afirmar que la cámara real mostró segundo lienzo si no aparece. Confirmar testimonio y marcar esquema como ilustración; foto del reverso pendiente.",
+      "fallback": "Misma animación de caballete de s1, ahora revelar segundo caballete esquemático. Ajustar literalidad del gesto si no se confirma.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:siete",
+      "estimated_s": [
+        661.8,
+        693.8
+      ],
+      "anchor": "En 1994 empezó a preparar la",
+      "role": "original",
+      "priority": "P1",
+      "source_refs": [
+        "R15",
+        "X06"
+      ],
+      "request": "Siete siluetas de lienzos de espaldas y años; atribución documental J32 de siete diseños, no fotos inventadas de originales ni imágenes antes de revelar.",
+      "fallback": "Siete marcos vacíos con etiqueta de ilustración.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:hankins",
+      "estimated_s": [
+        693.8,
+        748.6
+      ],
+      "anchor": "En 2024 salió al aire un",
+      "role": "documentary",
+      "priority": "P0",
+      "source_refs": [
+        "R15",
+        "X06"
+      ],
+      "request": "PBS 101: localizar tramo donde Hankins menciona consultar el original, comprobar si levanta la mirada y si se ve el cuadro. Anotar tiempo exacto y contexto, no inferir gesto del texto. Derechos por separado.",
+      "fallback": "JC a cámara y esquema con dos caballetes rotulado; si no se verifica gesto/cámara, revisar la frase antes de aprobar.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    },
+    {
+      "scene_id": "bob-ross:cierre",
+      "estimated_s": [
+        748.6,
+        810.8
+      ],
+      "anchor": "Bob Ross nunca grabó la temporada",
+      "role": "presenter",
+      "priority": "P1",
+      "source_refs": [],
+      "request": "JC a cámara y tabla/diagrama propio; gesto final grabado por JC cuando se autorice. No incrustar datos de apps ni recrear originales.",
+      "fallback": "JC a cámara sin B-roll hasta fundido.",
+      "readiness": "plan_only",
+      "permission": "not_granted",
+      "source_window_s": null,
+      "existing_cues": 0
+    }
+  ]
+}
