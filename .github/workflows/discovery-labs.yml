@@ -14,7 +14,7 @@ concurrency:
 jobs:
   offline:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,14 @@ jobs:
             discovery_labs/constraints-ci-py312.txt
       - run: python -m pip install -r discovery_labs/requirements-ci.txt -c discovery_labs/constraints-ci-py312.txt
       - run: python discovery_labs/scripts/portability_smoke.py
-      - run: python -m playwright install --with-deps chromium
+      - name: Instalar Chromium (a veces la descarga se atora; cada intento tiene tope)
+        run: |
+          for intento in 1 2 3; do
+            timeout -k 10 150 python -m playwright install --with-deps chromium && exit 0
+            echo "::warning::Intento $intento sin terminar"
+            sleep 5
+          done
+          exit 1
       - run: python discovery_labs/tests/dashboard_browser.py
       - run: python discovery_labs/tests/research_browser.py
       - name: Evidencia de navegador
@@ -45,7 +52,7 @@ jobs:
   learning-pdf:
     strategy:
       matrix:
-        os: [ubuntu-24.04, windows-latest, macos-15]
+        os: [ubuntu-24.04, windows-latest]  # macOS: learning-pdf-macos.yml
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     env:

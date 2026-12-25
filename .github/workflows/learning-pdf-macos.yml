@@ -1,0 +1,32 @@
+name: AI Discovery Labs · PDF en macOS
+# GitHub cancela el trabajo si en 15 minutos no hay una Mac libre, y eso marcaba en rojo PR que no tocan el PDF.
+# Esta prueba solo lee la carpeta render, así que solo corre cuando cambia esa carpeta o a mano.
+on:
+  pull_request:
+    paths:
+      - 'discovery_labs/shared/methodology/learning/render/**'
+      - '.github/workflows/learning-pdf-macos.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: learning-pdf-macos-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  learning-pdf-macos:
+    runs-on: macos-15
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+    defaults:
+      run:
+        working-directory: discovery_labs/shared/methodology/learning/render
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: discovery_labs/shared/methodology/learning/render
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-pdf.txt -c requirements-py312.lock
+      - run: python smoke_test.py
