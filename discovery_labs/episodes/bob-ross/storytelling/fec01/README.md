@@ -1,6 +1,8 @@
 # «Hacia donde miraba Bob Ross» · evidencia y bitácora
 
-Base del guion escrito el 24 de diciembre de 2026 con la estructura de Futuro en Construcción. El guion completo está con JC, fuera de Git. Aquí queda lo necesario para revisar sus afirmaciones.
+Base del guion escrito el 24 de diciembre de 2026 con la estructura de Futuro en Construcción. Aquí están el [guion completo](guion.md), su [borrador de voz](audio/README.md), el [ensayo de montaje](ensayo/README.md) y lo necesario para revisar sus afirmaciones.
+
+**Es el borrador 1.** JC pidió guardarlo en el repositorio. Guardarlo no lo aprueba ni lo publica como video.
 
 **La idea.** Una tabla de 403 programas no pudo anticipar la temporada 32. Siete cuadros de esa temporada ya existían: Bob pintaba uno antes de cada programa y lo dejaba fuera de cámara. La tabla solo contó lo que salió al aire.
 
