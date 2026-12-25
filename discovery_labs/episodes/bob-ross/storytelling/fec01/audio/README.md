@@ -2,6 +2,8 @@
 
 [Escuchar o descargar](Hacia%20donde%20miraba%20Bob%20Ross%20-%20borrador%201.mp3): 11 min 18 s, cinco capítulos. Es una **voz sintética de prueba** (Kokoro, `em_alex`) para juzgar ritmo e historia. No es la voz de JC ni la del episodio.
 
+**Lee la revisión 1.** La revisión 2 cambia dos frases: ahora dice «La radio pública lo contó años después» en vez de «Annette lo contó años después», y «ella dijo» en vez de «ella le dijo».
+
 ## Rehacerlo
 
 Gratis y en tu equipo. Hace falta ffmpeg y, desde esta carpeta:

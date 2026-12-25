@@ -1,8 +1,8 @@
 # «Hacia donde miraba Bob Ross» · evidencia y bitácora
 
-Base del guion escrito el 24 de diciembre de 2026 con la estructura de Futuro en Construcción. Aquí están el [guion completo](guion.md), su [borrador de voz](audio/README.md), el [ensayo de montaje](ensayo/README.md) y lo necesario para revisar sus afirmaciones.
+Base del guion escrito el 24 de diciembre de 2026 con la estructura de Futuro en Construcción. Aquí están el [guion completo](guion.md), su [borrador de voz](audio/README.md), el [ensayo de montaje](ensayo/README.md), [de dónde salió cada cosa y cómo repetirla](RECETA.md) y lo necesario para revisar sus afirmaciones.
 
-**Es el borrador 1.** JC pidió guardarlo en el repositorio. Guardarlo no lo aprueba ni lo publica como video.
+**Es la revisión 2, todavía en borrador.** Solo corrige dos atribuciones de la revisión 1, que es la que valoró JC. JC pidió guardarlo en el repositorio. Guardarlo no lo aprueba ni lo publica como video.
 
 **La idea.** Una tabla de 403 programas no pudo anticipar la temporada 32. Siete cuadros de esa temporada ya existían: Bob pintaba uno antes de cada programa y lo dejaba fuera de cámara. La tabla solo contó lo que salió al aire.
 
@@ -14,7 +14,7 @@ La cadena de siete capítulos y los resultados son los mismos. Cambian la apertu
 
 | Afirmación | Fuente | Qué falta |
 |---|---|---|
-| Ross pintaba tres versiones por programa. La primera quedaba fuera de cámara y servía de guía | [NPR, 2016](https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees), relato de Annette Kowalski; [New York Times en WRAL, 2019](https://www.wral.com/archive/18506890/) | Encontrar el minuto en que se le ve mirar. Ninguna fuente lo señala |
+| Ross pintaba tres versiones por programa. La primera quedaba fuera de cámara y servía de guía | [NPR, 2016](https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees), en voz de la reportera; [New York Times en WRAL, 2019](https://www.wral.com/archive/18506890/). Ninguno dice quién lo contó | Encontrar el minuto en que se le ve mirar. Ninguna fuente lo señala |
 | Ensayaba de noche lo que iba a decir | NPR, 2016 | Es el recuerdo de su socia |
 | Kowalski recordó dos cuadros con gente y dijo que nunca hubo chimeneas; Hickey encontró una | [Entrevista de FiveThirtyEight, 2014](https://fivethirtyeight.com/features/a-qa-with-the-steward-of-bob-ross) y [nota posterior](https://fivethirtyeight.com/features/happy-bob-ross-visualizations/) | Las páginas redirigen a otro sitio. Se leyeron en extractos del buscador. Un lector señaló una segunda chimenea |
 | En 1994 empezó a preparar la temporada 32, y la serie de Hankins enseña sus lienzos de práctica | [Descripción de la serie, WTTW](https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/) | Ver un episodio y anotar minuto y permiso |
@@ -29,7 +29,9 @@ De la tabla del episodio: 361 de 403 fichas tienen árbol y 337 de esas 361 tien
 
 ## Orden aplicado
 
-`capitulos` 0.2.0 → guía de estilo por partes → `guion` → controles.
+`capitulos` 0.2.0 → `guion`, con el [análisis del canal](https://github.com/jcval94/ytb_history/blob/8e58352bb7cbbdf4fc9c52e96b0621fa153c46d3/docs/editorial/fec/ADN.md) → controles → ensayo de montaje → ajuste de pausas → guía de estilo.
+
+**Corrección del 25 de diciembre.** Aquí decía que la guía de estilo se usó antes del guion. Fue al revés: sus ejemplos salen de este texto.
 
 | Control | Resultado |
 |---|---|
@@ -38,7 +40,7 @@ De la tabla del episodio: 361 de 403 fichas tienen árbol y 337 de esas 361 tien
 | `orden` | El orden escrito respeta todas las dependencias. Solo se podría mover un rótulo junto a su escena |
 | `auditar` | REVISAR: ninguna cifra sin respaldo; las 16 afirmaciones siguen en borrador, como corresponde |
 
-Huella del `guion.md` revisado: `2225c549365c3653c5a5a35862258d80dbc6eaaa7c5a32d9a21fa8b76b176fb8`.
+Las huellas de cada revisión están en [cadena.json](cadena.json).
 
 Para rehacer la arquitectura, desde `discovery_labs/shared/methodology`:
 

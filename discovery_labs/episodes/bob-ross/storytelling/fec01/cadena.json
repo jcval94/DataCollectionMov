@@ -1,0 +1,497 @@
+{
+ "esquema": "adl.cadena.v1",
+ "id": "fec01",
+ "titulo": "Hacia donde miraba Bob Ross",
+ "fecha": "2026-12-25",
+ "carpeta_episodio": "discovery_labs/episodes/bob-ross",
+ "guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+ "revision_guion": 2,
+ "aviso": "Registra de dónde salió el guion. No aprueba la investigación, el guion ni su producción.",
+ "corpus": [
+  {
+   "id": "datos",
+   "que_es": "La tabla de FiveThirtyEight: 403 programas, 67 etiquetas de cero o uno. CC BY 4.0",
+   "uso": "Todas las cifras sobre cuadros",
+   "no_incluye": "Imágenes, transcripciones ni video del programa",
+   "procedencia": "discovery_labs/episodes/bob-ross/data/manifest.json",
+   "archivos": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/data/elements-by-episode.csv",
+     "sha256": "42045c8b8aaa8296095d6b294927fb9d0f73a57259f59b560c375844c0fe01cf"
+    }
+   ]
+  },
+  {
+   "id": "estilo",
+   "que_es": "Futuro en Construcción: 11 episodios que dicen el nombre del programa, de 161 transcritos y 209 registrados. Aquí se fijan los cuatro que cita la guía",
+   "uso": "Cómo está construido un episodio: apertura, cortes, vuelta al inicio",
+   "no_incluye": "Frases, acento o datos del autor. Sus datos científicos no están verificados",
+   "repo": "jcval94/ytb_history",
+   "commit": "9fbb40cfa32931f91ed2ab556fbea6c751ebc38b",
+   "seleccion": "docs/editorial/fec/README.md",
+   "archivos": [
+    {
+     "ruta": "docs/editorial/fec/ADN.md",
+     "sha256": "f1991ea4a96b819714185a40a835485b075d365d78441569381be759e8c35c14"
+    },
+    {
+     "ruta": "docs/editorial/fec/indice_fec.json",
+     "sha256": "46abcc92b48b6dc2b16ca4009614b5738fb66e6730055da1f486985a1bcf52eb"
+    },
+    {
+     "ruta": "data/transcripts/videos/I_KGgQAM1iU/transcript.txt",
+     "sha256": "9c6a76fbb3b3ba9fb7d016085ac0e462060dd6f473142f7cf81177ff33d9d5ad"
+    },
+    {
+     "ruta": "data/transcripts/videos/I_KGgQAM1iU/transcript_segments.jsonl",
+     "sha256": "31e2993b3ce0346c2112bbbf2d214c71529dcf68560b14ad49b770f1bd95fdd8"
+    },
+    {
+     "ruta": "data/transcripts/videos/IRN1524MV00/transcript.txt",
+     "sha256": "35cd6334447b4067c3d9439d04db4682ec957bbdc01464c4d1943f817f07e144"
+    },
+    {
+     "ruta": "data/transcripts/videos/IRN1524MV00/transcript_segments.jsonl",
+     "sha256": "35fdc2052a9af226e3c93468cc98ee8b59b4cc02e1d08fd6f8a235e1ba73625e"
+    },
+    {
+     "ruta": "data/transcripts/videos/OtbHrLODinY/transcript.txt",
+     "sha256": "de8cfa6096b3efdefda6074b1f0c2cf69c281a483addfbe22a7d0fe8a956afa7"
+    },
+    {
+     "ruta": "data/transcripts/videos/OtbHrLODinY/transcript_segments.jsonl",
+     "sha256": "515ff20ba01969d76864a472ec7fd850949961281ca1753746157229feb18737"
+    },
+    {
+     "ruta": "data/transcripts/videos/iShwCkbqWyY/transcript.txt",
+     "sha256": "4070691362f19dfd932decfb3145dcf91940768d0755f15d9d2a6947d5ca4319"
+    },
+    {
+     "ruta": "data/transcripts/videos/iShwCkbqWyY/transcript_segments.jsonl",
+     "sha256": "9541e491f09ed41e723c0310d4b948e82b74cafa9f7e2b0157202c90a37e354e"
+    }
+   ]
+  },
+  {
+   "id": "jc",
+   "que_es": "Lo que JC ha dicho: ejemplos, votos y notas de guiones anteriores",
+   "uso": "Qué contar y con qué voz. R1-05 (7.2, el único que le hizo olvidar que evaluaba) aportó la mirada fuera de cámara; JC-001 y JC-002 están en la parte 2",
+   "no_incluye": "Reconstrucciones que no son palabras suyas",
+   "archivos": [
+    {
+     "ruta": "discovery_labs/shared/editorial/README.md",
+     "sha256": "d71f08aade8983c72c01c54cebcf693db4d43a849fe0726808e9698210d65d93"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/votos_r02.json",
+     "sha256": "7eab37da14851d8f0bef0fc961705eb702298a101b6f6ad10a6b8e2933b1ad34"
+    },
+    {
+     "ruta": "discovery_labs/packages/guion/skill/references/voz.md",
+     "sha256": "9636bd53f1fafa5dc3564941917d540af9079f450864014323e15239466f1ade"
+    },
+    {
+     "ruta": "discovery_labs/packages/guion/skill/references/oficio.md",
+     "sha256": "893297e8faae402f44ba126ab96202d08e0634125b97eb4c1cd194005d5d6134"
+    }
+   ]
+  },
+  {
+   "id": "investigacion",
+   "que_es": "Resultados y bitácoras del episodio que citan el guion o su arquitectura",
+   "uso": "Resultados, límites y orden de los capítulos",
+   "no_incluye": "Trabajo sin fusionar, como #89",
+   "archivos": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/CONTEXT_BRIEF.md",
+     "sha256": "b358e9c89949837bae9946905988790ec31dd44a1544760e4873a0552a102fb5"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/atlas_visual/BITACORA.md",
+     "sha256": "0cc35ada0a1869e7854f74303aafa287c0a63ea4658d9e41764825dfc75d6824"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/season32/BITACORA.md",
+     "sha256": "39e6c7fee9e77c1537a12a39e61a7cba6aeb257189200b97fa3e9c4843f3130f"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/season32/Temporada_32_Bob_Ross.md",
+     "sha256": "9220542a2a8285bbeff89fbb7578d95d5e9ddcedc273c0271ca6979113c34708"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t26/PENDIENTES_EDITORIALES.md",
+     "sha256": "767b68878b61c2adcd4220459537c039610d86ebcd1d77f4678b92dafd4c413c"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t26/PROTOCOL.md",
+     "sha256": "4071fb682c87af5fa90bdcda0c4bdec4a7e9f0f94062360e12f0d484dbe2f97d"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t26/README.md",
+     "sha256": "cd9a6b25a62cb654904ae95ed04d93c16e387eb8de213064fa8ebbaac95f6582"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t26/results/summary.json",
+     "sha256": "e21031b7076462f9cb35586d08c1f4622db82c60e7387dde5f76a9af64db84b3"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t27/README.md",
+     "sha256": "493e1c6ea4f9cc9d3cc0a71b61ba49efeefd0120d2e91bb41ad77516cf21cd27"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t28/README.md",
+     "sha256": "24597b23301ed166cf38818eb7b08e3cde2a574a78e8a857631e96d4d4cb0a9e"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t28/results/report.json",
+     "sha256": "15a7134c6d6924610137ee9f8f1a0bd12a2e6ac4001c29fc9bd8b37b6d73e1aa"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t30/README.md",
+     "sha256": "99ef5ac35184e5ad2aeff829703d3d27851e1822cb9ad86c34a88c30ee19ce4e"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t30/results/report.json",
+     "sha256": "dc2166e3fd30c824a920e581898739adf02d117b34534a7ce33ac53cda0e7994"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/t31/README.md",
+     "sha256": "e519649d14b6079c2d1ed4b72093635bb27c5223bfa3510aed02ee7bd1ecb7be"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/research/visualization/pca/audit/README.md",
+     "sha256": "bd83d0449da4017e68c9d377571ade5f7deafd4e6f1848a360c4a2f611e10d2e"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/APRENDIZAJE_03_MONTAJE_R02.md",
+     "sha256": "729680003515f7d6117179bab05be997fc13c1d68c62dcfbf8b72ceb04ae2f81"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md",
+     "sha256": "60d71dbdd95dbcfc7a5c570d25929eeb99f3575f218472cffa2b0d2e046a459c"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/APRENDIZAJE_11_TEMPORADA_QUE_EXISTE.md",
+     "sha256": "4f4a50361760b0f589ae9b1e878a11902903f810662ac746ff97cc1e72488240"
+    }
+   ]
+  },
+  {
+   "id": "web",
+   "que_es": "Las páginas que citan las afirmaciones del guion",
+   "uso": "Historia de Ross, Annette y Hankins; el estudio de 2010",
+   "no_incluye": "El robo de trece lienzos: varios sitios lo cuentan y ninguno cita su fuente",
+   "revisado": "2026-12-25",
+   "paginas": [
+    {
+     "url": "https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees",
+     "lectura": "página",
+     "sostiene": "Tres versiones, la primera fuera de cámara (lo narra la reportera); el curso, la depresión y el ensayo nocturno (lo cuenta Annette Kowalski)"
+    },
+    {
+     "url": "https://www.wral.com/archive/18506890/",
+     "lectura": "página",
+     "sostiene": "New York Times: tres versiones y la primera como referencia, sin citar a nadie; Morning Walk y Campfire tienen gente"
+    },
+    {
+     "url": "https://fivethirtyeight.com/features/a-qa-with-the-steward-of-bob-ross",
+     "lectura": "extracto del buscador",
+     "sostiene": "Dos cuadros con gente y «nunca una chimenea»; la página original redirige"
+    },
+    {
+     "url": "https://fivethirtyeight.com/features/happy-bob-ross-visualizations/",
+     "lectura": "extracto del buscador",
+     "sostiene": "Hickey encontró una chimenea; la página original redirige"
+    },
+    {
+     "url": "https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/",
+     "lectura": "página",
+     "sostiene": "1994 como inicio de la temporada 32; la serie enseña los lienzos de práctica"
+    },
+    {
+     "url": "https://www.kqed.org/arts/13957624/bob-ross-joy-of-painting-nicholas-hankins-new-series-pbs-streaming",
+     "lectura": "página",
+     "sostiene": "Siete cuadros, casi treinta años guardados; Joan Kowalski dice que trabajaba enfermo; seis cuadros son de Hankins"
+    },
+    {
+     "url": "https://www.yahoo.com/entertainment/event-unveils-bob-ross-works-091925001.html",
+     "lectura": "página",
+     "sostiene": "La idea fue de Ada Hankins, según su esposo; habla de ocho obras, no de siete"
+    },
+    {
+     "url": "https://ui.adsabs.harvard.edu/abs/2010Sci...327.1018S",
+     "lectura": "resumen del artículo",
+     "sostiene": "93 % de predictibilidad potencial en la movilidad"
+    },
+    {
+     "url": "https://news.northeastern.edu/2010/02/19/network_science-2/",
+     "lectura": "extracto del buscador",
+     "sostiene": "Qué significa ese 93 %: el lugar en la próxima hora"
+    },
+    {
+     "url": "https://mymodernmet.com/bob-ross-facts/",
+     "lectura": "página",
+     "sostiene": "La primera versión se llamaba «Kowalski»; no dice dónde estaba escrito"
+    },
+    {
+     "url": "https://www.wikiwand.com/en/Bob_Ross",
+     "lectura": "página",
+     "sostiene": "Las marcas iban al lado o al reverso del lienzo; fuente secundaria"
+    }
+   ]
+  }
+ ],
+ "pasos": [
+  {
+   "id": "encargo",
+   "que": "Pedir el guion de Bob Ross al estilo de Futuro en Construcción",
+   "tipo": "persona",
+   "quien": "JC, 24 de diciembre de 2026",
+   "entra": [
+    "jc"
+   ],
+   "sale": [],
+   "resultado": "«Sí o sí» ese estilo. Fija el estilo; no dicta la historia"
+  },
+  {
+   "id": "adn",
+   "que": "Estudiar cómo divide sus episodios el canal de referencia",
+   "tipo": "criterio",
+   "quien": "Claude Opus 5.6",
+   "entra": [
+    "estilo"
+   ],
+   "sale": [],
+   "resultado": "Reglas FEC-R1 a FEC-R7 en ytb_history (#71)"
+  },
+  {
+   "id": "cartera",
+   "que": "Elegir los siete resultados y ordenarlos con sus puentes",
+   "tipo": "criterio",
+   "quien": "Claude, con los votos de JC",
+   "entra": [
+    "datos",
+    "jc",
+    "investigacion"
+   ],
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/c32/entrada.json",
+     "sha256": "2d85d9e89621a982eed6054a5d70bb15d9455063565a4e21c703522ec17ff1e3"
+    }
+   ],
+   "resultado": "C32: siete capítulos, abre con la fogata (#98)"
+  },
+  {
+   "id": "hilo",
+   "que": "Encontrar la imagen que une todo y comprobarla en fuentes",
+   "tipo": "criterio",
+   "quien": "Claude",
+   "entra": [
+    "cartera",
+    "adn",
+    "jc",
+    "web",
+    "encargo"
+   ],
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/entrada.json",
+     "sha256": "6ae80e3c2a70cfad85eeee85b6df0f418548131c71786c97535cdc37f1ec69c5"
+    }
+   ],
+   "resultado": "La mirada hacia un lado abre y cierra; la fogata pasa a la parte 1. Los resultados de C32 no cambian"
+  },
+  {
+   "id": "arquitectura",
+   "que": "Armar el mapa de capítulos y dependencias",
+   "tipo": "mecánico",
+   "quien": "capitulos 0.2.0",
+   "entra": [
+    "hilo"
+   ],
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/salida/arquitectura.json",
+     "sha256": "d0cae4c5b0122010bf6c3d623f73e6cba1f4cd179261de46ef6ed0b68a2b9afa"
+    }
+   ],
+   "resultado": "Válida como borrador",
+   "comandos": [
+    {
+     "argv": [
+      "node",
+      "discovery_labs/shared/methodology/capitulos/index.cjs",
+      "armar",
+      "discovery_labs/episodes/bob-ross/storytelling/fec01/entrada.json",
+      "--alternativa",
+      "1",
+      "--salida",
+      "{salida}"
+     ],
+     "compara": {
+      "arquitectura.json": "discovery_labs/episodes/bob-ross/storytelling/fec01/salida/arquitectura.json"
+     }
+    }
+   ]
+  },
+  {
+   "id": "guion",
+   "que": "Escribir las 19 escenas",
+   "tipo": "criterio",
+   "quien": "Claude Opus 5.6",
+   "entra": [
+    "arquitectura",
+    "adn",
+    "jc",
+    "investigacion",
+    "web"
+   ],
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+     "sha256": "ca1f3fe99fbf0895ccbcedf61ca87961845d5caee26fd8b302c444798c6f8625"
+    }
+   ],
+   "resultado": "Revisión 1: la que JC leyó y oyó. Revisión 2: corrige dos atribuciones"
+  },
+  {
+   "id": "controles",
+   "que": "Pasar las reglas fijas y cotejar con el mapa",
+   "tipo": "mecánico",
+   "quien": "guion.py",
+   "entra": [
+    "guion",
+    "arquitectura"
+   ],
+   "sale": [],
+   "resultado": "GO en revisar y mapa. auditar queda en REVISAR: 16 afirmaciones siguen en borrador",
+   "comandos": [
+    {
+     "argv": [
+      "{python}",
+      "discovery_labs/packages/guion/skill/scripts/guion.py",
+      "revisar",
+      "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md"
+     ]
+    },
+    {
+     "argv": [
+      "{python}",
+      "discovery_labs/packages/guion/skill/scripts/guion.py",
+      "mapa",
+      "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+      "--mapa",
+      "discovery_labs/episodes/bob-ross/storytelling/fec01/salida/arquitectura.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ensayo",
+   "que": "Simular los efectos con tiempos estimados",
+   "tipo": "mecánico",
+   "quien": "montaje/ensayo.py",
+   "entra": [
+    "guion"
+   ],
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/script.json",
+     "sha256": "6f5c8ba966b11d6fdad0f5bca75e68e8181df0e93697639dda37d853f88bf1e4"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/plan.json",
+     "sha256": "0bb5f1a96407f0059033fba599fcdab98809ba2092e2e247b301c7415a1340ba"
+    },
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/RESUMEN.txt",
+     "sha256": "9cba7d50ce47b02cad9d50f2e3bb8d1276e2b89ce4998789e34b430455346c22"
+    }
+   ],
+   "vuelve_a": "guion",
+   "resultado": "Encontró una gráfica encima de un rótulo. Se añadió una pausa de 5 s tras cada rótulo",
+   "comandos": [
+    {
+     "argv": [
+      "{python}",
+      "discovery_labs/packages/montaje/ensayo.py",
+      "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+      "-o",
+      "{salida}",
+      "--suponer-aprobado"
+     ],
+     "compara": {
+      "script.json": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/script.json",
+      "plan.json": "discovery_labs/episodes/bob-ross/storytelling/fec01/ensayo/plan.json"
+     }
+    }
+   ]
+  },
+  {
+   "id": "guia",
+   "que": "Convertir lo aprendido en guía con ejemplos y reglas",
+   "tipo": "criterio",
+   "quien": "Claude Opus 5.6",
+   "entra": [
+    "adn",
+    "guion"
+   ],
+   "sale": [],
+   "resultado": "futuro-en-construccion.md y estilo: partes (#112). Sus ejemplos salen de este guion: se escribió después, así que todavía no se ha probado con otro"
+  },
+  {
+   "id": "audio",
+   "que": "Leer el guion con una voz sintética gratuita",
+   "tipo": "mecánico",
+   "quien": "audio/voz.py",
+   "entra": [
+    "guion"
+   ],
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/audio/Hacia donde miraba Bob Ross - borrador 1.mp3",
+     "sha256": "88fb4acec25e77f6e75a845083461bdec9360e6b63a2cf59e2391d20eb9a4790"
+    }
+   ],
+   "de_revision": 1,
+   "resultado": "11 min 18 s. Corresponde a la revisión 1. No se rehace en esta comprobación: tarda 7 minutos y no repite el mismo archivo"
+  },
+  {
+   "id": "veredicto",
+   "que": "Valorar el resultado",
+   "tipo": "persona",
+   "quien": "JC, 24 de diciembre de 2026",
+   "entra": [
+    "guion",
+    "audio"
+   ],
+   "sale": [],
+   "resultado": "Un éxito, con la estructura «muy bien» y notas menores por llegar. Sin nota numérica"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-24",
+   "motivo": "Revisión 1, la que valoró JC (#116)",
+   "cambios": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+     "antes": null,
+     "ahora": "2225c549365c3653c5a5a35862258d80dbc6eaaa7c5a32d9a21fa8b76b176fb8"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "motivo": "Revisión 2: NPR no atribuye a Annette lo de los tres cuadros y no dice a quién le habló de embotellarlo",
+   "cambios": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+     "antes": "2225c549365c3653c5a5a35862258d80dbc6eaaa7c5a32d9a21fa8b76b176fb8",
+     "ahora": "ca1f3fe99fbf0895ccbcedf61ca87961845d5caee26fd8b302c444798c6f8625"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 ---
 episodio: bob-ross
-revision: 1
+revision: 2
 idioma: es-MX
 formato: datos
 estilo: partes
@@ -57,7 +57,7 @@ Annette Kowalski acababa de perder a su hijo mayor en un accidente. Pasaba los d
 
 Annette iba a conocer a un pintor famoso de la televisión. El famoso ya no daba clases. En su lugar había un señor de pelo esponjado al que nadie conocía. Había pasado veinte años en la Fuerza Aérea y había aprendido a pintar cuando lo mandaron a Alaska. Se llamaba Bob.
 
-Fueron cinco días. Annette dice que ese hombre la sacó de la depresión. Y que ella le dijo: hay que embotellar esto y venderlo.
+Fueron cinco días. Annette dice que ese hombre la sacó de la depresión. Y que ella dijo: hay que embotellar esto y venderlo.
 
 No lo embotellaron. Lo pusieron en televisión. Un lienzo en blanco, media hora, y al final un paisaje. Cuatrocientas tres veces.
 
@@ -297,7 +297,7 @@ Regresemos por el gesto. Bob pinta. Levanta los ojos. Mira hacia un lado.
 
 Otro cuadro. El mismo cuadro. Ya terminado.
 
-Annette lo contó años después. Para cada programa, Bob pintaba el paisaje tres veces. La primera, antes de grabar, y ese cuadro se quedaba fuera de cámara, como guía. Llevaba una palabra escrita: Kowalski. La segunda vez es la que tú viste. La tercera, con más detalle, era para sus libros.
+La radio pública lo contó años después. Para cada programa, Bob pintaba el paisaje tres veces. La primera, antes de grabar, y ese cuadro se quedaba fuera de cámara, como guía. Llevaba una palabra escrita: Kowalski. La segunda vez es la que tú viste. La tercera, con más detalle, era para sus libros.
 
 O sea que no era tan espontáneo como parecía. Annette dice que hasta ensayaba de noche, en la cama, lo que iba a decir.
 
@@ -387,7 +387,7 @@ Ese no me lo cuentes. Ese déjalo a un lado. Mejor dime qué es lo más equivoca
 - k3: En una entrevista telefónica de 2014 Annette Kowalski recordó dos cuadros con gente y dijo que nunca hubo una chimenea; Hickey encontró una en Winter Cabin | fuente: https://fivethirtyeight.com/features/a-qa-with-the-steward-of-bob-ross | estado: borrador | limites: La página original ya redirige a otro sitio y se leyó en un extracto; un lector señaló una segunda chimenea; no se revisaron los cuadros
 - k4: En un mapa de componentes principales de doce familias de motivos, la primera dirección separa la costa del bosque, la nieve y la montaña | fuente: research/visualization/pca/audit/README.md | estado: borrador | limites: Resume 20.9 % de la variación; cambiar la escala altera el mapa; no mide estilo
 - k5: Para una temporada de 13 programas, las cuentas redondeadas son 12 con árboles, 5 con montañas, 5 con lagos y 0 con personas | fuente: research/season32/Temporada_32_Bob_Ross.md | estado: borrador | limites: Sale del modelo combinado, que no superó su meta
-- k6: Ross pintaba tres versiones por programa y la primera quedaba fuera de cámara como referencia; ensayaba de noche lo que iba a decir | fuente: https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://www.wral.com/archive/18506890/ | estado: borrador | limites: Lo cuenta Annette Kowalski y lo repite el New York Times; el gesto de mirar debe comprobarse en un video con minuto
+- k6: Ross pintaba tres versiones por programa y la primera quedaba fuera de cámara como referencia; ensayaba de noche lo que iba a decir | fuente: https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://www.wral.com/archive/18506890/ | estado: borrador | limites: Las tres versiones las dice la reportera de NPR sin citar a nadie, y el New York Times las confirma también sin fuente; solo el ensayo nocturno es recuerdo de Annette Kowalski; el gesto de mirar debe comprobarse en un video con minuto
 - k7: Ross empezó a preparar la temporada 32 en 1994, siguió trabajando enfermo y murió el 4 de julio de 1995 y dejó siete cuadros terminados que se guardaron casi treinta años | fuente: https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/; https://www.kqed.org/arts/13957624/bob-ross-joy-of-painting-nicholas-hankins-new-series-pbs-streaming; https://www.yahoo.com/entertainment/event-unveils-bob-ross-works-091925001.html | estado: borrador | limites: Un diario local dice ocho obras; que los siete sean lienzos guía sale de la descripción oficial de la serie, que los llama lienzos de práctica
 - k8: Un estudio de Science de 2010 con celulares anónimos encontró una predictibilidad potencial de 93 % en los lugares donde está la gente, con muy poca diferencia entre personas | fuente: https://ui.adsabs.harvard.edu/abs/2010Sci...327.1018S; https://news.northeastern.edu/2010/02/19/network_science-2/ | estado: borrador | limites: Es un límite teórico, no el acierto de un sistema; mide lugares, no decisiones; no se relaciona con la tabla de Ross
 - k9: El primer lienzo de cada programa se marcaba con el nombre Kowalski y el segundo con tv | fuente: https://mymodernmet.com/bob-ross-facts/; https://www.wikiwand.com/en/Bob_Ross | estado: borrador | limites: Fuentes secundarias; buscar una foto del reverso
