@@ -42,7 +42,47 @@ jobs:
           name: discovery-v3-student-candidates
           path: discovery_labs/output/v3/*/student-offline.zip
           if-no-files-found: error
+  pdf-scope:
+    # El smoke de PDF usa exclusivamente el directorio render (sparse checkout).
+    # No ocupar runners de otras plataformas para cambios ajenos a ese contrato.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      required: ${{ steps.scope.outputs.required }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request'
+        with:
+          fetch-depth: 2
+          sparse-checkout: .github/workflows
+          persist-credentials: false
+      - id: scope
+        shell: bash
+        env:
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          # Manual dispatch, lack of a verified merge tree or diff error: full matrix.
+          required=true
+          reason="manual or unverified tree"
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            parent2=$(git rev-parse --verify 'HEAD^2' 2>/dev/null || true)
+            if [[ -n "$PR_HEAD_SHA" && "$parent2" == "$PR_HEAD_SHA" ]] &&
+               git rev-parse --verify 'HEAD^1' >/dev/null 2>&1; then
+              if git diff --quiet HEAD^1 HEAD -- \
+                discovery_labs/shared/methodology/learning/render \
+                .github/workflows/discovery-labs.yml; then
+                required=false
+                reason="verified merge tree: PDF renderer and workflow unchanged"
+              else
+                reason="PDF renderer/workflow changed or diff unavailable"
+              fi
+            fi
+          fi
+          printf 'required=%s\n' "$required" >> "$GITHUB_OUTPUT"
+          printf 'PDF matrix required: %s (%s)\n' "$required" "$reason"
   learning-pdf:
+    needs: pdf-scope
+    if: needs.pdf-scope.outputs.required == 'true'
     strategy:
       matrix:
         os: [ubuntu-24.04, windows-latest, macos-15]
