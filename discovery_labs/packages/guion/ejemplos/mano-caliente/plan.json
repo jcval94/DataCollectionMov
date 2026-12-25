@@ -44,10 +44,10 @@
     "Soy JC, maestro en ciencia de datos, y estos son los datos."
    ],
    "no_digas": [
-    "error",
     "Miller",
     "Sanjurjo",
-    "volado"
+    "volado",
+    "mal contado"
    ],
    "deja": "¿El entrenador era un necio, o vio algo que el estudio no vio?",
    "meta": {

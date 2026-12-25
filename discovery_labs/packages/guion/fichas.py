@@ -118,6 +118,9 @@ def validar(plan):
                 mal.append(f"{e['id']}: usa «{h['claim']}» y no la declara en claims")
         if k + 1 < len(escenas) and escenas[k + 1]["intencion"] == "seccion" and not e.get("deja"):
             mal.append(f"{e['id']}: va antes de un rótulo y no dice qué deja pendiente")
+        if k == 0 and "pregunta del video" in e.get("haz", "") and any(
+                G._plano(x) in G._plano(plan["encabezado"]["pregunta"]) for x in e.get("no_digas", [])):
+            mal.append(f"{e['id']}: pide decir la pregunta del video y prohíbe una de sus palabras")
         for palabra in e.get("no_digas", []):
             if G._plano(palabra) in G._plano(material(e)):
                 mal.append(f"{e['id']}: prohíbe «{palabra}» y a la vez lo trae en la ficha")
@@ -171,7 +174,7 @@ def revisar_escena(plan, ident, textos):
     plano, mal = G._plano(texto), []
     n, meta = len(G._palabras(texto)), e["palabras"]
     if n > meta * (1 + MARGEN):
-        mal.append(f"Tiene {n} palabras y caben {round(meta * (1 + MARGEN))}. Quita {n - meta}; empieza por lo que se repite.")
+        mal.append(f"Tiene {n} palabras y caben {round(meta * (1 + MARGEN))}. Quita al menos {n - round(meta * (1 + MARGEN))}; empieza por lo que se repite.")
     if n < meta * (1 - MARGEN):
         mal.append(f"Tiene {n} palabras y el mínimo es {round(meta * (1 - MARGEN))}. Añade una imagen o una reacción, no datos nuevos.")
     if re.search(r"^\s*(#|>|[-*]\s|\||\[)", texto, re.M):
@@ -228,7 +231,8 @@ def ficha(plan, ident, textos):
     k = next(i for i, e in enumerate(plan["escenas"]) if e["id"] == ident)
     e = plan["escenas"][k]
     ejemplo, porque = ejemplo_de(plan, e)
-    ln = [f"# Escena {k + 1} de {len(plan['escenas'])} · {e['titulo']}", "",
+    pedir = [x["id"] for x in plan["escenas"] if "texto_fijo" not in x]     # los rótulos se ponen solos
+    ln = [f"# Escena {pedir.index(ident) + 1} de {len(pedir)} · {e['titulo']}", "",
           f"**El video** pregunta: {plan['encabezado']['pregunta']}", "", f"**Haz esto.** {e['haz']}", "",
           f"**Largo.** {round(e['palabras'] * (1 - MARGEN))} a {round(e['palabras'] * (1 + MARGEN))} palabras.", ""]
     previo = [textos[x["id"]] for x in plan["escenas"][:k] if x["id"] in textos]
@@ -282,7 +286,19 @@ def siguiente(plan, carpeta):
                                  f"avanzado que revise la ficha.\n\n{lista}\n")
             return "corregir", (f"Corrige {destino} (intento {n} de {INTENTOS}). Cambia solo esto:\n\n{lista}\n\n"
                                 "No reescribas lo que ya está bien. Después repite el comando.\n")
-    return "listo", "Todas las escenas pasan su ficha. Ahora usa «unir».\n"
+    # Lo que solo se ve con el guion entero. Si toca al cierre, lo arregla quien escribe; lo demás es del plan.
+    faltan = revisar_guion(plan, textos)["bloqueos"]
+    cierre = plan["escenas"][-1]["id"]
+    if faltan and all("no se retoma la pregunta" in b for b in faltan):
+        n = contar_intentos(carpeta, "guion completo", textos[cierre])
+        orden = (f"El cierre no contesta con claridad la pregunta del video. Empieza {Path(carpeta) / (cierre + '.txt')} "
+                 f"con la respuesta y usa las palabras de la pregunta: «{plan['encabezado']['pregunta']}»")
+        if n < INTENTOS:
+            return "corregir", f"Las escenas pasan por separado. Falta una cosa (intento {n} de {INTENTOS}):\n\n1. {orden}\n"
+        return "ayuda", f"ALTO. El cierre ya falló {n} veces.\n\n1. {orden}\n"
+    if faltan:
+        return "ayuda", "ALTO. El problema está en el plan, no en tu texto. Pide ayuda:\n\n" + "\n".join(f"- {b}" for b in faltan) + "\n"
+    return "listo", "Todas las escenas pasan su ficha y el guion completo también. Ahora usa «unir».\n"
 
 
 def main():

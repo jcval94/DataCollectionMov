@@ -64,6 +64,16 @@ class Fichas(unittest.TestCase):
             shutil.copy(f, self.carpeta)
         self.assertEqual(fichas.siguiente(self.plan, self.carpeta)[0], "listo")
 
+    def test_el_guion_completo_devuelve_el_cierre_a_quien_escribe(self):
+        for f in (EJEMPLO / "referencia").glob("*.txt"):
+            shutil.copy(f, self.carpeta)
+        cierre = self.textos["cierre"].split("Al final, yo creo", 1)[1]
+        (self.carpeta / "cierre.txt").write_text("Auerbach siguió con lo suyo y nosotros también. Ya sabemos algo más que "
+                                                 "antes y eso basta por hoy. Al final, yo creo" + cierre, encoding="utf-8")
+        estado, texto = fichas.siguiente(self.plan, self.carpeta)
+        self.assertEqual(estado, "corregir")
+        self.assertIn("usa las palabras de la pregunta", texto)
+
     def test_un_plan_flojo_no_deja_empezar(self):
         malo = copy.deepcopy(self.plan)
         escena = next(e for e in malo["escenas"] if e["id"] == "cornell")
