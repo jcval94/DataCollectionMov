@@ -44,12 +44,14 @@ function narrative(q){
  if(/\b(?:docente|curso|clase|python|javascript|bash|sql)\b/.test(q))return []
  const parts=/\b(?:partes del (?:episodio|video|guion)|(?:video|episodio|capitulos|guion) en partes|anunciar (?:las )?partes)\b/.test(q)
  const chapters=/\bcapitulos?\b/.test(q)
- const script=/\b(?:guiones|guion|libreto|escaleta|teleprompter|locucion|gancho)\b/.test(q) ||
+ const fec=/\b(?:episodio|video)\b/.test(q)&&/\b(?:al estilo de |como )futuro en construccion\b/.test(q)
+ const script=fec||/\b(?:guiones|guion|libreto|escaleta|teleprompter|locucion|gancho)\b/.test(q) ||
   /\b(?:apertura|cierre) (?:del |de un |de )?(?:video|episodio)\b/.test(q)
  if(!parts&&!chapters&&!script)return []
  const paths=['capitulos/SKILL.md']
  if(parts)paths.push('capitulos/partes/SKILL.md')
- if(script)paths.push('../../../.claude/skills/guion/SKILL.md')
+ if(script)paths.push('../../../.claude/skills/guion/references/futuro-en-construccion.md',
+                      '../../../.claude/skills/guion/SKILL.md')
  return paths
 }
 function classify(text){
@@ -81,6 +83,8 @@ function route(text){
  const [objective,input,output,...references]=steps[key],module=modules.get(key)
  const read=['../../AGENTS.md','../EVALUATION_GATES.md','../templates/HUMAN_FEEDBACK_CHECKPOINT_TEMPLATE.md',...references]
  if(key==='P05')read.push(...narrative(normalize(text)))
+ if(key==='P09'&&/\b(?:guion|libreto|escaleta|escenas?)\b/.test(normalize(text)))
+  read.push('../../../.claude/skills/planear-montaje/SKILL.md')
  if(module)read.push(module.dir+'/SKILL.md')
  const checks={P00:'node validate.cjs --self-test',P13:'node bench.cjs'}
  return {...base,objective,input,output,dependencies:key==='P07'?['P01 (temprano) o P05 y P06 (final)']:module?.deps??[],read,

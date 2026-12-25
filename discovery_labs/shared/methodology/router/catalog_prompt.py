@@ -1,4 +1,4 @@
-"""Preparar el pedido local de revisión de Ross. Sin escribir guion ni invocar proveedores."""
+"""Preparar el pedido local de revisión de ADL. Sin escribir guion ni invocar proveedores."""
 
 import argparse
 import json
@@ -12,8 +12,8 @@ from catalog_examples import ROOT
 from catalog_experiment import Observation, experiment
 
 CHAPTERS = HERE.parent / "capitulos"
-ENTRY = CHAPTERS / "ejemplos/ross/entrada.json"
-EPISODE = ROOT / "discovery_labs/episodes/bob-ross"
+EPISODES = ROOT / "discovery_labs/episodes"
+ENTRY = EPISODES / "bob-ross/storytelling/fec01/entrada.json"
 GUION = ROOT / ".claude/skills/guion/scripts/guion.py"
 
 
@@ -23,15 +23,26 @@ def prepare(
     trace,
     run_id,
     *,
+    entry=ENTRY,
     exposure="auto",
     functions=("explicacion", "transicion"),
 ):
     """Return a private prompt and save only provenance. This is a rehearsal, not T19."""
     ids = {key.split("/")[-2]: key for key in catalog["episode_order"]}
     plan = [ids["capitulos"], ids["guion"]]
-    material = json.loads(ENTRY.read_text("utf8"))
-    if material["episode_id"] != "bob-ross":
-        raise ValueError("Solo Bob Ross")
+    entry = entry.resolve(strict=True)
+    material = json.loads(entry.read_text("utf8"))
+    episode_id = material["episode_id"]
+    if entry.is_relative_to(EPISODES):
+        episode = EPISODES / entry.relative_to(EPISODES).parts[0]
+        if episode.name != episode_id:
+            raise ValueError("La entrada no corresponde al episodio")
+    elif entry.is_relative_to(CHAPTERS / "ejemplos"):
+        episode = entry.parent
+    else:
+        raise ValueError("Usa una entrada de episodes o capitulos/ejemplos")
+    if entry.name != "entrada.json":
+        raise ValueError("Se requiere entrada.json")
     result = {}
 
     def validate(previous, request, refs):
@@ -40,9 +51,9 @@ def prepare(
                 "node",
                 str(CHAPTERS / "index.cjs"),
                 "validar",
-                str(ENTRY),
+                str(entry),
                 "--raiz",
-                str(EPISODE),
+                str(episode),
             ],
             cwd=ROOT,
         )
@@ -64,6 +75,7 @@ def prepare(
                         str(draft),
                         "--tarea",
                         "revisar",
+                        "--adl",
                     ],
                     cwd=ROOT,
                     timeout=30,
@@ -80,8 +92,12 @@ def prepare(
         {"text": text, "entry_sha256": digest(material)},
         trace,
         run_id=run_id,
-        request="Revisión privada de Bob Ross. Distingue las referencias de voz de los hechos.",
+        request=(
+            f"Revisión privada de {episode_id}. Pregunta de la arquitectura seleccionada: "
+            f"{material['pregunta_central']} Distingue las referencias de voz de los hechos."
+        ),
         result_id=run_id + "/prompt",
+        synthetic=material["synthetic"],
         functions=functions,
         exposure=exposure,
         controls={
@@ -91,9 +107,9 @@ def prepare(
             "adapter_revision": catalog["revisions"]["DataCollectionMov"],
             "evidence_revision": digest(material),
             "voice": "silent",
-            "duration_s": 720,
+            "duration_s": material["duracion_objetivo_s"],
             "budget": 0,
-            "prompt_id": "ross-preflight-1",
+            "prompt_id": "adl-partes-2",
             "attempt": 1,
             "seed": None,
         },

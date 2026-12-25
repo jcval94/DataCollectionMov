@@ -28,6 +28,10 @@ detalle está en `references/`; aquí va el camino. Escribe siempre en español,
 **Estilo de los episodios.** Todo episodio de AI Discovery Labs se escribe al estilo de Futuro en Construcción, por
 decisión de JC del 24 de diciembre de 2026. Lee `references/futuro-en-construccion.md` antes de la primera línea y pon
 `estilo: partes` en el encabezado. Se toma su construcción, no sus frases. Para otros videos, solo si él lo pide.
+En un borrador privado de ADL incluye `proyecto: ADL` y ejecuta `$G revisar guion.md --adl` y
+`$G prompt guion.md --adl` si preparas un pedido técnico. Un encabezado incompleto no exime de la revisión.
+Para vincular escenas con multimedia lee también `.claude/skills/planear-montaje/SKILL.md` y comprueba los permisos
+por recurso. La guía de estilo es independiente del experimento de anunciar los cortes.
 
 Elige el formato (`ensayo`, `datos`, `suelto`, `short`, `intro`) con `references/formatos.md`. Ahí también está lo
 que **no** es de esta skill: sus sketches de comedia son un trabajo aparte, los guiones docentes del curso se quedan
@@ -148,8 +152,8 @@ La instalación en `.claude/skills/guion/` se verifica con `sincronizar.py --rev
 Los productos conservan sus versiones fijadas y sus reglas locales. No sobrescribas otra instalación.
 
 En AI Discovery Labs lee primero AGENTS.md y la guía del episodio. Aplica capítulos y, si se piden,
-partes antes del guion. Para preparar una revisión de Bob Ross usa siempre
-`python discovery_labs/packages/guion/preparar.py borrador.md intento.json`. Consulta los originales
+partes antes del guion. Para preparar una revisión privada de ADL usa
+`python discovery_labs/packages/guion/preparar.py borrador.md intento.json --entrada RUTA/entrada.json`. Consulta los originales
 verificados de JC por función y registra una traza. Si falta el índice, detente. Reserva el control
 sin ejemplos para un contraste declarado. La voz personal no aporta evidencia científica. No atribuyas
 a JC reconstrucciones, referencias externas, guiones generados ni valoraciones. Conserva T10 y los
