@@ -38,8 +38,8 @@ Largo, cantidades y nombres que no están en la ficha, revelaciones adelantadas,
 
 **No detecta** un hecho inventado sin cifra ni nombre. En la primera pasada de la referencia, la herramienta dejó pasar que Auerbach «nunca leyó» el estudio, y ninguna fuente lo dice. Tampoco dice si el texto engancha. Hace falta que lo lea una persona.
 
-## Prueba pendiente
+## Primera prueba
 
 «La mano caliente» es el primer tema que no es Bob Ross. El plan y la [referencia](ejemplos/mano-caliente/referencia) los escribió Claude Opus 5.6 el 25 de diciembre de 2026: 10.5 minutos y GO. JC no los ha revisado.
 
-Falta la prueba que importa: un modelo sencillo escribe el mismo plan sin ver la referencia y JC compara los dos sin saber cuál es cuál. **Pasa si el sencillo queda a medio punto o menos.** Hasta entonces no se sabe si las fichas bastan.
+La [primera prueba](ejemplos/mano-caliente/PRUEBA.md) ya se corrió: un modelo sencillo escribió el mismo plan sin ver la referencia. Falta que JC compare los dos sin saber cuál es cuál. **Pasa si el sencillo queda a medio punto o menos.** Hasta entonces no se sabe si las fichas bastan.
