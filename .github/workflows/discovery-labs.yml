@@ -45,7 +45,7 @@ jobs:
   learning-pdf:
     strategy:
       matrix:
-        os: [ubuntu-24.04, windows-latest, macos-15]
+        os: [ubuntu-24.04, windows-latest]  # macOS: learning-pdf-macos.yml
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     env:
