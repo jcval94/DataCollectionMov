@@ -1,0 +1,15 @@
+Consíguete una moneda y una servilleta. En serio, pausa el video si hace falta.
+
+Vas a echar tres volados. Cada vez que salga águila, te fijas en el volado que sigue y apuntas qué salió. Nada más eso.
+
+A veces no vas a tener nada que apuntar. Si no salió ningún águila, o si salió hasta el último, esa servilleta se hace a un lado.
+
+Nosotros llenamos todas las servilletas posibles. Son ocho. Dos se quedan fuera. En las otras seis sacamos qué parte de lo apuntado fue águila, y luego el promedio.
+
+¿Cuánto debería dar? La mitad, ¿no? Es una moneda.
+
+Cinco de cada doce.
+
+Menos de la mitad. Y la moneda está perfecta. No tiene memoria, no está cargada, nadie hizo trampa. Puedes repetirlo con otra moneda y con otra servilleta.
+
+Lo único raro que hicimos fue la manera de apuntar.

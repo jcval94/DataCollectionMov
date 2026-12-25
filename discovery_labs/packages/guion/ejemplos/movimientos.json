@@ -1,0 +1,12 @@
+{
+ "gesto": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "s1", "porque": "empieza con algo que se ve, no con el tema. La pregunta llega después y nadie explica todavía el gesto."},
+ "persona": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "annette", "porque": "hay alguien con nombre a quien le pasa algo, y los datos entran porque ayudan a contarlo."},
+ "dato": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "tabla", "porque": "primero dice qué se contó, luego una sola cifra y al final algo que no cuadra."},
+ "contraste": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "empate", "porque": "cada lado gana una vez. El público cambia de opinión dos veces y sale con una duda nueva."},
+ "juego": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "moneda", "hasta": "Una moneda acierta cincuenta.", "porque": "el público lo intenta antes de oír el resultado."},
+ "nombrar": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "mapa", "porque": "se entiende la idea completa antes de oír cómo se llama."},
+ "confesion": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "regla", "porque": "dice en voz alta la trampa que sería fácil hacer, y no la hace."},
+ "espejo": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "espejo", "hasta": "Lo que compras a las dos de la mañana.", "porque": "voltea hacia quien mira sin avisar y con cosas que sí hizo esta semana."},
+ "regreso": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "otro", "porque": "vuelve a la primera imagen y ahora significa otra cosa."},
+ "cierre": {"guion": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md", "escena": "cierre", "porque": "contesta la pregunta del inicio, da una opinión y deja un ejercicio pequeño del que sale la única acción."}
+}

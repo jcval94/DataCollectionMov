@@ -1,0 +1,9 @@
+Piénsalo con fichas. Tienes un montón de aciertos y fallos revueltos, y quieres saber qué viene después de una racha buena.
+
+Para encontrar la racha, primero apartas tres aciertos. Ya los usaste. No los puedes volver a contar, porque son justo los que te trajeron hasta aquí.
+
+¿Y qué quedó en el montón? Los mismos fallos de siempre y tres aciertos menos.
+
+Así que metes la mano y sale un fallo un poquito más seguido de lo que esperabas. No porque el jugador se haya enfriado. Porque tú sacaste los aciertos antes de empezar a contar.
+
+Entre más corta la serie y más larga la racha, más se nota. Eso tiene un nombre: sesgo de selección de rachas.
