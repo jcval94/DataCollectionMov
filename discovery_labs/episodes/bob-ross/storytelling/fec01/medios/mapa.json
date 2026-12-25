@@ -1,13 +1,13 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "episode_id": "bob-ross",
-  "script_revision": 1,
+  "script_revision": 2,
   "mode": "preflight_only",
-  "date": "2026-12-24 CDMX",
-  "script_git_blob": "4480fbed671a7a49f31757bc1f6f6fe87c73004a",
-  "guion_git_blob": "a823f15a7c3e402e830f57c94bc45e082cbebc38",
+  "date": "2026-12-25 CDMX",
+  "script_git_blob": "9530d8f248f154658815daaadd32a2a5318165fe",
+  "guion_git_blob": "6e05bd55a70e3d5866b19d066f305b90cadb0c5e",
   "source_repo": "jcval94/DataCollectionMov",
-  "base_commit": "8c0365a5f9a447e2a1fc59cec8a4463d5ab2a5b7",
+  "base_commit": "3ab46fc35423a97c25db62384111b4025a667da1",
   "benchmark_repo": "jcval94/AI-News-Daily",
   "benchmark_commit": "ccdf99992b37d5e9adec5cc370a6e3302b62d406",
   "benchmark_cases_path": "experiments/media_retrieval_stress/ross_reference_20261223/cases.json",
@@ -158,7 +158,7 @@
     {
       "scene_id": "bob-ross:s1",
       "estimated_s": [
-        0,
+        0.0,
         65.8
       ],
       "anchor": "Hay un gesto de Bob Ross",
@@ -166,7 +166,6 @@
       "priority": "P0",
       "source_refs": [
         "R01",
-        "R14",
         "X04"
       ],
       "request": "Ver plano auténtico de Ross pintando, levantando la mirada y retomando la acción. Repetir el mismo fragmento en otro, no otro actor. Anotar fuente y tiempo de entrada/salida, verificar gesto en contexto; autorización de imagen y audio por separado.",
@@ -174,7 +173,46 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Hay un gesto",
+          "estimated_s": 0.0,
+          "visual": "JC a cámara. Reservar la explicación para la cuarta parte.",
+          "refs": []
+        },
+        {
+          "phrase": "levanta los ojos del lienzo",
+          "estimated_s": 12.0,
+          "visual": "Buscar mirada lateral y vuelta al lienzo. Si falta el plano, ilustración rotulada con línea que sale del encuadre.",
+          "refs": [
+            "R01",
+            "X04"
+          ]
+        },
+        {
+          "phrase": "Bob Ross murió",
+          "estimated_s": 22.8,
+          "visual": "Fecha y franja de 31 temporadas. Dejar vacío el lugar siguiente.",
+          "refs": [
+            "R01"
+          ]
+        },
+        {
+          "phrase": "cuatrocientos tres programas",
+          "estimated_s": 45.6,
+          "visual": "La tabla ocupa la pantalla, sin anticipar el desenlace.",
+          "refs": []
+        },
+        {
+          "phrase": "Soy JC",
+          "estimated_s": 56.0,
+          "visual": "Presentación de JC a cámara.",
+          "refs": []
+        }
+      ],
+      "gesture": "unverified",
+      "reveal": "offscreen_only"
     },
     {
       "scene_id": "bob-ross:parte1",
@@ -191,13 +229,21 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Parte uno.",
+          "estimated_s": 65.8,
+          "visual": "Sillón vacío y título de parte.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:annette",
       "estimated_s": [
         73.6,
-        138.4
+        138.0
       ],
       "anchor": "Annette Kowalski acababa de perder a",
       "role": "mixed",
@@ -214,13 +260,54 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Annette Kowalski",
+          "estimated_s": 73.6,
+          "visual": "Sillón vacío. Atribuir el recuerdo a Annette.",
+          "refs": [
+            "X04"
+          ]
+        },
+        {
+          "phrase": "a casi mil quinientos",
+          "estimated_s": 86.8,
+          "visual": "Mapa esquemático de la distancia, sin inventar ruta.",
+          "refs": []
+        },
+        {
+          "phrase": "un pintor famoso",
+          "estimated_s": 92.0,
+          "visual": "Tarjeta de Bill Alexander, sujeta a verificación de la fuente.",
+          "refs": [
+            "R04"
+          ]
+        },
+        {
+          "phrase": "veinte años en la Fuerza",
+          "estimated_s": 102.8,
+          "visual": "Foto de servicio si procede. Denali solo como contexto geográfico.",
+          "refs": [
+            "R02",
+            "R03"
+          ]
+        },
+        {
+          "phrase": "Se llamaba Bob.",
+          "estimated_s": 109.2,
+          "visual": "Presentar el retrato identificado.",
+          "refs": [
+            "R01"
+          ]
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:tabla",
       "estimated_s": [
-        138.4,
-        176
+        138.0,
+        175.6
       ],
       "anchor": "En 2014, el periodista Walt Hickey",
       "role": "data",
@@ -231,13 +318,33 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 1
+      "existing_cues": 1,
+      "moments": [
+        {
+          "phrase": "En 2014",
+          "estimated_s": 138.0,
+          "visual": "Del cuadro a la fila binaria.",
+          "refs": []
+        },
+        {
+          "phrase": "337 tienen",
+          "estimated_s": 157.2,
+          "visual": "Comparar 337 de 361, mantener visible el denominador.",
+          "refs": []
+        },
+        {
+          "phrase": "La de las personas",
+          "estimated_s": 167.6,
+          "visual": "Columna PERSON y una única marca.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:empate",
       "estimated_s": [
-        176,
-        241.6
+        175.6,
+        241.2
       ],
       "anchor": "Hickey le llamó por teléfono a",
       "role": "documentary",
@@ -252,13 +359,51 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Hickey le llamó",
+          "estimated_s": 175.6,
+          "visual": "Dos columnas, memoria y catálogo.",
+          "refs": []
+        },
+        {
+          "phrase": "El del vaquero",
+          "estimated_s": 186.0,
+          "visual": "Campfire. Identificar la figura solo si se comprueba el detalle.",
+          "refs": [
+            "R06"
+          ]
+        },
+        {
+          "phrase": "dos personas caminan por el bosque.",
+          "estimated_s": 188.8,
+          "visual": "Morning Walk. Contrastar con el cero al oír la frase siguiente.",
+          "refs": [
+            "R07"
+          ]
+        },
+        {
+          "phrase": "Hickey encontró una.",
+          "estimated_s": 211.2,
+          "visual": "Winter Cabin. Señalar la chimenea solo tras comprobarla.",
+          "refs": [
+            "X01"
+          ]
+        },
+        {
+          "phrase": "Empate.",
+          "estimated_s": 212.4,
+          "visual": "Marcador empatado, sin atribuir infalibilidad a ninguna fuente.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:parte2",
       "estimated_s": [
-        241.6,
-        249
+        241.2,
+        248.6
       ],
       "anchor": "Parte dos.",
       "role": "original",
@@ -269,13 +414,21 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Parte dos.",
+          "estimated_s": 241.2,
+          "visual": "Título sobre mar esquemático.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:faro",
       "estimated_s": [
-        249,
-        296.6
+        248.6,
+        296.2
       ],
       "anchor": "Empezamos por lo fácil.",
       "role": "data",
@@ -289,13 +442,37 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Empezamos por lo fácil",
+          "estimated_s": 248.6,
+          "visual": "Ficha del vaquero.",
+          "refs": [
+            "R06"
+          ]
+        },
+        {
+          "phrase": "dieciséis listas",
+          "estimated_s": 258.6,
+          "visual": "Comparar los primeros diez de cada lista.",
+          "refs": []
+        },
+        {
+          "phrase": "Se llama Night Light",
+          "estimated_s": 273.4,
+          "visual": "Identificar faro y acantilado. Mostrar provisionalidad.",
+          "refs": [
+            "R09"
+          ]
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:mapa",
       "estimated_s": [
-        296.6,
-        350.6
+        296.2,
+        350.2
       ],
       "anchor": "Entonces quisimos ver el mundo completo.",
       "role": "data",
@@ -308,13 +485,41 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Entonces quisimos",
+          "estimated_s": 296.2,
+          "visual": "Direcciones de los motivos.",
+          "refs": []
+        },
+        {
+          "phrase": "movimos las direcciones",
+          "estimated_s": 317.4,
+          "visual": "Rotación ilustrativa de ejes.",
+          "refs": []
+        },
+        {
+          "phrase": "De un lado, la costa.",
+          "estimated_s": 321.4,
+          "visual": "Situar la ficha del faro y el extremo opuesto.",
+          "refs": [
+            "R09"
+          ]
+        },
+        {
+          "phrase": "PCA, pero",
+          "estimated_s": 331.4,
+          "visual": "Definición breve del método.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:moneda",
       "estimated_s": [
-        350.6,
-        400.2
+        350.2,
+        399.8
       ],
       "anchor": "Haz la prueba conmigo.",
       "role": "documentary",
@@ -328,13 +533,51 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 1
+      "existing_cues": 1,
+      "moments": [
+        {
+          "phrase": "Haz la prueba",
+          "estimated_s": 350.2,
+          "visual": "A y B sin fecha, temporada ni título. Mantener durante la cuenta.",
+          "refs": [
+            "X02",
+            "X03"
+          ]
+        },
+        {
+          "phrase": "Si no supiste",
+          "estimated_s": 365.0,
+          "visual": "Primero A, Quiet Stream S01E05. Después B, Tranquil Wooded Stream S26E09. Pareja elegida a propósito.",
+          "refs": [
+            "X02",
+            "X03"
+          ]
+        },
+        {
+          "phrase": "cincuenta punto veinticuatro",
+          "estimated_s": 371.8,
+          "visual": "Mostrar resultado agregado 50.24 % y distinguirlo del ejemplo elegido.",
+          "refs": []
+        },
+        {
+          "phrase": "Y ahí nos cayó",
+          "estimated_s": 387.4,
+          "visual": "Volver a JC para la pregunta.",
+          "refs": []
+        }
+      ],
+      "proposed_silence_s": [
+        357,
+        365
+      ],
+      "rehearsal_graph_s": 367.74,
+      "proposed_graph_s": 375.74
     },
     {
       "scene_id": "bob-ross:parte3",
       "estimated_s": [
-        400.2,
-        408
+        399.8,
+        407.6
       ],
       "anchor": "Parte tres.",
       "role": "original",
@@ -345,13 +588,21 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Parte tres.",
+          "estimated_s": 399.8,
+          "visual": "Trece marcos vacíos.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:regla",
       "estimated_s": [
-        408,
-        463.6
+        407.6,
+        463.2
       ],
       "anchor": "Dejamos los cuadros sueltos y nos",
       "role": "data",
@@ -362,13 +613,33 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 1
+      "existing_cues": 1,
+      "moments": [
+        {
+          "phrase": "Dejamos los cuadros",
+          "estimated_s": 407.6,
+          "visual": "Ocultar la siguiente temporada y avanzar una por una.",
+          "refs": []
+        },
+        {
+          "phrase": "diez por ciento",
+          "estimated_s": 428.8,
+          "visual": "Fijar el umbral antes del resultado.",
+          "refs": []
+        },
+        {
+          "phrase": "Ganó por cinco.",
+          "estimated_s": 433.6,
+          "visual": "Mostrar mejora de 5.05 % frente al promedio y mantener el umbral.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:trece",
       "estimated_s": [
-        463.6,
-        501.2
+        463.2,
+        500.8
       ],
       "anchor": "Lo que el modelo sí se",
       "role": "data",
@@ -379,13 +650,33 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Lo que el modelo",
+          "estimated_s": 463.2,
+          "visual": "Trece tarjetas imaginadas. Mantener rótulo de hipótesis.",
+          "refs": []
+        },
+        {
+          "phrase": "En doce hay árboles.",
+          "estimated_s": 472.4,
+          "visual": "Distribuir motivos por tarjetas conforme se mencionan.",
+          "refs": []
+        },
+        {
+          "phrase": "Tienen todo",
+          "estimated_s": 484.4,
+          "visual": "Congelar la cuadrícula.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:espejo",
       "estimated_s": [
-        501.2,
-        549.6
+        500.8,
+        549.2
       ],
       "anchor": "Y a lo mejor estás pensando:",
       "role": "original",
@@ -398,13 +689,37 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Tú también tienes",
+          "estimated_s": 505.2,
+          "visual": "Cambiar la tabla por un ejemplo ficticio de hábitos.",
+          "refs": []
+        },
+        {
+          "phrase": "En 2010",
+          "estimated_s": 518.8,
+          "visual": "Mapa conceptual de movilidad y referencia del estudio.",
+          "refs": [
+            "X05"
+          ]
+        },
+        {
+          "phrase": "Noventa y tres por ciento.",
+          "estimated_s": 543.2,
+          "visual": "Límite teórico de movilidad. Evitar extrapolarlo a gustos.",
+          "refs": [
+            "X05"
+          ]
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:otrodia",
       "estimated_s": [
-        549.6,
-        590.4
+        549.2,
+        590.0
       ],
       "anchor": "Es casualidad que sea el mismo",
       "role": "presenter",
@@ -415,13 +730,27 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Es casualidad",
+          "estimated_s": 549.2,
+          "visual": "JC distingue las dos poblaciones.",
+          "refs": []
+        },
+        {
+          "phrase": "El problema es el otro día.",
+          "estimated_s": 564.4,
+          "visual": "Una de las ventanas se apaga.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:parte4",
       "estimated_s": [
-        590.4,
-        597.4
+        590.0,
+        597.0
       ],
       "anchor": "Parte final.",
       "role": "original",
@@ -432,13 +761,21 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Parte final.",
+          "estimated_s": 590.0,
+          "visual": "Rótulo sin revelar la guía.",
+          "refs": []
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:otro",
       "estimated_s": [
-        597.4,
-        661.8
+        597.0,
+        662.2
       ],
       "anchor": "Regresemos por el gesto.",
       "role": "documentary",
@@ -453,13 +790,47 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Regresemos por el gesto.",
+          "estimated_s": 597.0,
+          "visual": "Repetir solo la toma comprobada de apertura o su esquema.",
+          "refs": [
+            "R01"
+          ]
+        },
+        {
+          "phrase": "Otro cuadro.",
+          "estimated_s": 603.4,
+          "visual": "Revelar el segundo caballete mediante ilustración identificada.",
+          "refs": [
+            "X04"
+          ]
+        },
+        {
+          "phrase": "el paisaje tres veces.",
+          "estimated_s": 611.0,
+          "visual": "Distinguir guía, emisión y libro. Usar el caso documentado sin generalizar.",
+          "refs": [
+            "R14",
+            "X04"
+          ]
+        },
+        {
+          "phrase": "Y ahora piensa",
+          "estimated_s": 648.6,
+          "visual": "Mostrar dónde comienza la tabla frente al trabajo previo.",
+          "refs": []
+        }
+      ],
+      "gesture": "unverified"
     },
     {
       "scene_id": "bob-ross:siete",
       "estimated_s": [
-        661.8,
-        693.8
+        662.2,
+        694.2
       ],
       "anchor": "En 1994 empezó a preparar la",
       "role": "original",
@@ -473,13 +844,38 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "En 1994",
+          "estimated_s": 662.2,
+          "visual": "Cronología y atribución a Joan.",
+          "refs": []
+        },
+        {
+          "phrase": "Terminó siete.",
+          "estimated_s": 680.6,
+          "visual": "Contar siete marcos vistos de espaldas.",
+          "refs": [
+            "X06"
+          ]
+        },
+        {
+          "phrase": "siete de sus cuadros",
+          "estimated_s": 685.8,
+          "visual": "Vincular los diseños con la continuación sin presentarlos como fotos.",
+          "refs": [
+            "R15",
+            "X06"
+          ]
+        }
+      ]
     },
     {
       "scene_id": "bob-ross:hankins",
       "estimated_s": [
-        693.8,
-        748.6
+        694.2,
+        749.0
       ],
       "anchor": "En 2024 salió al aire un",
       "role": "documentary",
@@ -493,13 +889,54 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "En 2024",
+          "estimated_s": 694.2,
+          "visual": "Cartela de la continuación y año de emisión.",
+          "refs": [
+            "R15"
+          ]
+        },
+        {
+          "phrase": "Se llama Nicholas Hankins",
+          "estimated_s": 701.4,
+          "visual": "Identificar presentador y episodio.",
+          "refs": [
+            "R15"
+          ]
+        },
+        {
+          "phrase": "Pinta. Levanta los ojos.",
+          "estimated_s": 706.2,
+          "visual": "Verificar gesto y contexto en PBS 101 antes de usar archivo.",
+          "refs": [
+            "R15"
+          ]
+        },
+        {
+          "phrase": "Hankins pintó los siete",
+          "estimated_s": 718.2,
+          "visual": "Distinguir siete diseños de Ross y seis de Hankins.",
+          "refs": [
+            "X06"
+          ]
+        },
+        {
+          "phrase": "¿Se parecen",
+          "estimated_s": 731.4,
+          "visual": "JC reconoce que falta comparar ambas temporadas.",
+          "refs": []
+        }
+      ],
+      "gesture": "unverified"
     },
     {
       "scene_id": "bob-ross:cierre",
       "estimated_s": [
-        748.6,
-        810.8
+        749.0,
+        811.2
       ],
       "anchor": "Bob Ross nunca grabó la temporada",
       "role": "presenter",
@@ -510,7 +947,41 @@
       "readiness": "plan_only",
       "permission": "not_granted",
       "source_window_s": null,
-      "existing_cues": 0
+      "existing_cues": 0,
+      "moments": [
+        {
+          "phrase": "Bob Ross nunca grabó",
+          "estimated_s": 749.0,
+          "visual": "Volver al caballete y la tabla.",
+          "refs": []
+        },
+        {
+          "phrase": "Al final, yo creo",
+          "estimated_s": 770.2,
+          "visual": "JC a cámara.",
+          "refs": []
+        },
+        {
+          "phrase": "Bonus track.",
+          "estimated_s": 783.0,
+          "visual": "Rótulo de cierre.",
+          "refs": []
+        },
+        {
+          "phrase": "Abre la aplicación",
+          "estimated_s": 785.8,
+          "visual": "Interfaz ficticia sin datos reales.",
+          "refs": []
+        },
+        {
+          "phrase": "Ese no me lo cuentes.",
+          "estimated_s": 799.0,
+          "visual": "Cerrar con JC. Esperar al fin de la última palabra para el negro.",
+          "refs": []
+        }
+      ]
     }
-  ]
+  ],
+  "plan_git_blob": "9c327fd18acdc881b4e9de50b994a4dca9d27462",
+  "clock": "script estimates, proposed internal silence in moneda, excludes edit intro and end screen"
 }
