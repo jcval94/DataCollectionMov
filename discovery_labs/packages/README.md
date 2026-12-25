@@ -10,6 +10,7 @@ Desde el 24 de diciembre de 2026 el trabajo de video está en dos repositorios.
 | Analizar la estructura de un discurso | [`narrative_dna`](narrative_dna/README.md) |
 | Los ejemplos y las notas de JC | [`shared/editorial`](../shared/editorial/README.md) |
 | Transcripciones y análisis de otros canales | [ytb_history](https://github.com/jcval94/ytb_history). El corpus de Futuro en Construcción está en [docs/editorial/fec](https://github.com/jcval94/ytb_history/tree/main/docs/editorial/fec) |
+| Escribir un guion con un modelo sencillo, escena por escena | [`guion/FICHAS.md`](guion/FICHAS.md) |
 | Saber de dónde salió un guion y repetirlo | [`guion/cadena.py`](guion/cadena.py), con el [ejemplo de Bob Ross](../episodes/bob-ross/storytelling/fec01/RECETA.md) |
 
 **Lo que se queda en su repositorio.** harness-video corta, dibuja, aplica la marca y manda a Resolve. AI-News-Daily conserva la voz del canal, las noticias y la multimedia. mvp-ds-course conserva el curso.

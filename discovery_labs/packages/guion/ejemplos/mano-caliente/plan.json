@@ -1,0 +1,559 @@
+{
+ "esquema": "adl.plan_escenas.v1",
+ "episodio": "mano-caliente",
+ "titulo": "Me tiene sin cuidado",
+ "decidido_por": "Claude Opus 5.6, 25 de diciembre de 2026. JC no lo ha revisado",
+ "aviso": "Prueba de método con un tema ajeno al laboratorio. No es un episodio ni autoriza producción.",
+ "encabezado": {
+  "episodio": "mano-caliente",
+  "proyecto": "ADL",
+  "revision": 1,
+  "idioma": "es-MX",
+  "formato": "datos",
+  "estilo": "partes",
+  "duracion_objetivo": 11,
+  "velocidad": 2.5,
+  "pregunta": "¿La mano caliente en el básquetbol es una ilusión o un error al medirla?",
+  "promesa": "Mostrar cómo un método para buscar rachas puede esconderlas."
+ },
+ "escenas": [
+  {
+   "id": "s1",
+   "intencion": "apertura",
+   "titulo": "La hoja a un lado",
+   "movimiento": "gesto",
+   "palabras": 130,
+   "haz": "Cuenta la reacción de Auerbach como una escena: le hablan de un estudio y él lo despacha. Explica en una frase qué es una racha: el que acaba de meter varias tiene la mano caliente y hay que pasarle el balón. Di que el estudio decía que eso es una ilusión. Que parezca que el necio es el entrenador. Haz la pregunta del video y cierra con la presentación.",
+   "hechos": [
+    {
+     "dato": "Red Auerbach, antes entrenador legendario, era presidente de los Celtics de Boston, un equipo de básquetbol.",
+     "claim": "k1"
+    },
+    {
+     "dato": "En 1985 salió un estudio que decía que la mano caliente es una ilusión.",
+     "claim": "c1"
+    },
+    {
+     "dato": "Auerbach respondió: «¿Quién es este tipo? Así que hace un estudio. Me tiene sin cuidado».",
+     "claim": "k1",
+     "quien": "Red Auerbach"
+    }
+   ],
+   "debe_decir": [
+    "Me tiene sin cuidado",
+    "Soy JC, maestro en ciencia de datos, y estos son los datos."
+   ],
+   "no_digas": [
+    "Miller",
+    "Sanjurjo",
+    "volado",
+    "mal contado"
+   ],
+   "deja": "¿El entrenador era un necio, o vio algo que el estudio no vio?",
+   "meta": {
+    "visual": "Un puro encendido, una mano que hace a un lado una hoja llena de números. Dibujo propio.",
+    "abre": [
+     "entrenador"
+    ],
+    "motivo": "la hoja a un lado",
+    "claims": "k1, c1",
+    "observar": 3
+   }
+  },
+  {
+   "id": "parte1",
+   "intencion": "seccion",
+   "titulo": "El profesor siempre ganaba",
+   "meta": {
+    "titulo": "Parte 1. El profesor siempre ganaba",
+    "visual": "Rótulo sobre una cancha vacía.",
+    "depende": "s1",
+    "pausa": 5
+   },
+   "texto_fijo": "Parte uno. El profesor siempre ganaba."
+  },
+  {
+   "id": "tversky",
+   "intencion": "explicacion",
+   "titulo": "Mil discusiones",
+   "movimiento": "persona",
+   "palabras": 95,
+   "haz": "Presenta a Amos Tversky, uno de los autores. Era psicólogo y el tema lo perseguía: todos los que juegan básquetbol le discutían. Cuenta su frase de las mil discusiones y deja claro que él tenía números y los demás una sensación.",
+   "hechos": [
+    {
+     "dato": "Amos Tversky, psicólogo, es uno de los tres autores del estudio.",
+     "claim": "k2"
+    },
+    {
+     "dato": "Decía que había ganado mil discusiones sobre esto y no había convencido a nadie.",
+     "claim": "k2",
+     "quien": "Amos Tversky"
+    }
+   ],
+   "debe_decir": [],
+   "no_digas": [
+    "error",
+    "Miller",
+    "Sanjurjo",
+    "volado"
+   ],
+   "meta": {
+    "visual": "Una pizarra llena de marcadores ganados y, enfrente, gente que niega con la cabeza.",
+    "claims": "k2",
+    "depende": "s1"
+   }
+  },
+  {
+   "id": "cornell",
+   "intencion": "cifra",
+   "titulo": "Cien tiros",
+   "movimiento": "dato",
+   "palabras": 140,
+   "haz": "Cuenta cómo lo midieron: llevaron jugadores a una cancha sin defensa. Se fijaron en qué pasaba justo después de tres aciertos y justo después de tres fallos. Da las dos cifras. Explica que cuatro puntos es tan poco que pudo ser suerte, y que por eso dijeron que no hay racha. Suena razonable: que el público les crea.",
+   "hechos": [
+    {
+     "dato": "Fueron 26 jugadores de la universidad de Cornell, con 100 tiros cada uno, sin defensa.",
+     "claim": "c1"
+    },
+    {
+     "dato": "Tras tres aciertos seguidos metían 49 de cada 100. Tras tres fallos, 45 de cada 100.",
+     "claim": "c1"
+    },
+    {
+     "dato": "Son 4 puntos de diferencia. La prueba no los distinguió del azar.",
+     "claim": "c1",
+     "cuidado": "no digas que demostraron que las rachas no existen; dijeron que no las encontraron."
+    }
+   ],
+   "debe_decir": [],
+   "no_digas": [
+    "error",
+    "Miller",
+    "Sanjurjo",
+    "volado"
+   ],
+   "deja": "Cuatro puntos parece casi nada. Pero, ¿casi nada comparado con qué?",
+   "meta": {
+    "visual": "Dos barras casi iguales. Alrededor, cien balones por jugador.",
+    "claims": "c1",
+    "capitulo": "Q-RACHA",
+    "depende": "tversky",
+    "valor": 49,
+    "grafico": "barras | Tiros que entraron, de cada 100",
+    "observar": 8,
+    "pausa": 2
+   },
+   "tabla": [
+    [
+     "Después de",
+     "Entraron"
+    ],
+    [
+     "Tres aciertos",
+     49
+    ],
+    [
+     "Tres fallos",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "parte2",
+   "intencion": "seccion",
+   "titulo": "Tres volados",
+   "meta": {
+    "titulo": "Parte 2. Tres volados",
+    "visual": "Rótulo sobre una moneda en el aire.",
+    "depende": "cornell",
+    "pausa": 5
+   },
+   "texto_fijo": "Parte dos. Tres volados."
+  },
+  {
+   "id": "volados",
+   "intencion": "revelacion",
+   "titulo": "La servilleta",
+   "movimiento": "juego",
+   "palabras": 170,
+   "haz": "Pide al público una moneda y una servilleta. Tres volados. Cada vez que salga águila, apunta qué salió después. Luego di que se hizo con todos los resultados posibles, y que algunos se quedan fuera porque no hay nada que apuntar. Pregunta cuánto debería dar: la mitad, ¿no? Da el resultado y deja que incomode. La moneda no tiene nada raro.",
+   "hechos": [
+    {
+     "dato": "En tres volados hay ocho resultados posibles.",
+     "claim": "k3"
+    },
+    {
+     "dato": "En dos de los ocho no hay nada que apuntar: el águila nunca salió, o salió hasta el último volado.",
+     "claim": "k3"
+    },
+    {
+     "dato": "En los otros seis, el promedio de águilas después de un águila es 5 de cada 12. Menos de la mitad.",
+     "claim": "k3",
+     "cuidado": "es el promedio de cada servilleta por separado. No digas que la moneda recuerda ni que está cargada."
+    }
+   ],
+   "debe_decir": [
+    "Cinco de cada doce"
+   ],
+   "no_digas": [
+    "Miller",
+    "Sanjurjo",
+    "sesgo"
+   ],
+   "meta": {
+    "visual": "Ocho servilletas con tres volados. Dos se apartan a un lado. En las otras se encienden los volados que siguen a un águila.",
+    "claims": "k3",
+    "capitulo": "Q-METODO",
+    "depende": "cornell",
+    "frase": "Cinco de cada doce",
+    "motivo": "la hoja a un lado",
+    "observar": 8,
+    "pausa": 2
+   }
+  },
+  {
+   "id": "sesgo",
+   "intencion": "definicion",
+   "titulo": "Lo que se queda fuera",
+   "movimiento": "nombrar",
+   "palabras": 120,
+   "haz": "Explica por qué pasa con una imagen: al buscar qué hay después de una racha, ya apartaste los aciertos que la formaron. Los sacaste del montón antes de contar, y en el montón quedan más fallos. Primero que se entienda. Hasta el final, di cómo se llama.",
+   "hechos": [
+    {
+     "dato": "Se llama sesgo de selección de rachas.",
+     "claim": "c3"
+    },
+    {
+     "dato": "Pasa en series cortas y con rachas largas pesa más.",
+     "claim": "c3"
+    }
+   ],
+   "debe_decir": [
+    "sesgo de selección de rachas"
+   ],
+   "no_digas": [
+    "Miller",
+    "Sanjurjo"
+   ],
+   "meta": {
+    "visual": "Un montón de fichas de dos colores. Una mano retira tres del mismo color antes de contar el resto.",
+    "claims": "c3",
+    "capitulo": "Q-METODO",
+    "depende": "volados",
+    "termino": "sesgo de selección de rachas",
+    "definicion": "Contar lo que viene después de una racha ya quita parte de los aciertos.",
+    "observar": 4
+   }
+  },
+  {
+   "id": "ocho",
+   "intencion": "cifra",
+   "titulo": "Menos ocho",
+   "movimiento": "dato",
+   "palabras": 110,
+   "haz": "Vuelve a la cancha. Di que simulamos a un tirador sin racha, que mete la mitad, con los mismos cien tiros. Todos esperaríamos cero diferencia. Da el resultado. Termina con la duda que cambia el estudio, sin resolverla.",
+   "hechos": [
+    {
+     "dato": "Simulamos 100,000 series de 100 tiros de alguien que mete la mitad y no tiene racha.",
+     "claim": "c2"
+    },
+    {
+     "dato": "Después de tres aciertos le salen 8 puntos menos que después de tres fallos. No cero.",
+     "claim": "c2",
+     "cuidado": "es un tirador ideal; con otros números el tamaño cambia."
+    }
+   ],
+   "debe_decir": [],
+   "no_digas": [
+    "Miller",
+    "Sanjurjo",
+    "tenía razón"
+   ],
+   "deja": "Si alguien sin racha debería salir ocho puntos abajo, ¿qué significa que los de Cornell salieran cuatro arriba?",
+   "meta": {
+    "visual": "Una regla con el cero al centro. La marca de «sin racha» se corre hasta menos ocho.",
+    "claims": "c2",
+    "capitulo": "Q-METODO",
+    "depende": "sesgo, cornell",
+    "valor": 8,
+    "observar": 6,
+    "pausa": 2
+   }
+  },
+  {
+   "id": "parte3",
+   "intencion": "seccion",
+   "titulo": "Los mismos tiros",
+   "meta": {
+    "titulo": "Parte 3. Los mismos tiros",
+    "visual": "Rótulo sobre las hojas de 1985.",
+    "depende": "ocho",
+    "pausa": 5
+   },
+   "texto_fijo": "Parte tres. Los mismos tiros."
+  },
+  {
+   "id": "treinta",
+   "intencion": "revelacion",
+   "titulo": "Treinta años",
+   "movimiento": "contraste",
+   "palabras": 140,
+   "haz": "Cuenta que el estudio se citó durante treinta años como ejemplo de lo fácil que nos engañamos. Entonces dos investigadores, Joshua Miller y Adam Sanjurjo, volvieron a los mismos tiros. No repitieron el experimento: corrigieron la cuenta. Da la vuelta completa. Recuerda en una frase que Tversky había ganado mil discusiones.",
+   "hechos": [
+    {
+     "dato": "Durante treinta años, quienes estudian cómo decidimos lo dieron por bueno.",
+     "claim": "k4"
+    },
+    {
+     "dato": "Joshua Miller y Adam Sanjurjo documentaron el error en 2015, treinta años después.",
+     "claim": "k4"
+    },
+    {
+     "dato": "Al corregir la cuenta, la conclusión del estudio se invierte: en los mismos tiros sí hay evidencia de rachas.",
+     "claim": "c3",
+     "quien": "Miller y Sanjurjo",
+     "cuidado": "no des un tamaño: las fuentes no coinciden."
+    }
+   ],
+   "debe_decir": [
+    "Los mismos tiros"
+   ],
+   "no_digas": [
+    "Auerbach"
+   ],
+   "meta": {
+    "visual": "Las hojas de 1985 vuelven a la mesa. Los números no cambian; se mueve la marca con la que se comparan.",
+    "claims": "k4, c3",
+    "capitulo": "Q-CORREGIDO",
+    "depende": "ocho, cornell",
+    "frase": "Los mismos tiros",
+    "observar": 8,
+    "pausa": 2
+   }
+  },
+  {
+   "id": "espejo",
+   "intencion": "revelacion",
+   "titulo": "Tu servilleta",
+   "movimiento": "espejo",
+   "palabras": 105,
+   "haz": "Voltea hacia quien mira, sin avisar. Tú también llevas una servilleta: la dieta que siempre falla después de una semana buena, el hijo que se porta mal justo después de que lo felicitas, el proyecto que se cae después de tres semanas perfectas. Pregunta si de verdad pasa o si es la forma en que lo cuentas. No lo llames prueba: son ejemplos cotidianos.",
+   "hechos": [
+    {
+     "dato": "Buscar qué pasa después de una racha ya inclina la cuenta en contra.",
+     "claim": "c3",
+     "cuidado": "no afirmes que explica la dieta ni a los hijos; pregúntalo."
+    }
+   ],
+   "debe_decir": [],
+   "no_digas": [
+    "Auerbach",
+    "tenía razón"
+   ],
+   "meta": {
+    "visual": "JC a cámara. Una servilleta con marcas de una semana cualquiera.",
+    "claims": "c3",
+    "espectador": "sí",
+    "depende": "treinta, volados",
+    "frase": "¿Pasa, o así lo cuentas?",
+    "pausa": 2
+   }
+  },
+  {
+   "id": "partidos",
+   "intencion": "explicacion",
+   "titulo": "Con defensa",
+   "movimiento": "confesion",
+   "palabras": 95,
+   "haz": "Aquí sería fácil terminar con «el entrenador tenía razón». Di que no te alcanza para eso. En partidos de verdad la cosa se enreda, porque al que viene metiendo todas lo marcan más. Reconoce que cuánto vale una racha en un partido no lo sabes.",
+   "hechos": [
+    {
+     "dato": "En los partidos de los 76ers de 1980 el porcentaje bajaba después de varios aciertos. Estudios posteriores lo atribuyen a más defensa y tiros más difíciles.",
+     "claim": "c4"
+    }
+   ],
+   "debe_decir": [],
+   "no_digas": [
+    "Auerbach"
+   ],
+   "meta": {
+    "visual": "Un tirador solo; luego, el mismo tirador con dos defensas encima.",
+    "claims": "c4",
+    "capitulo": "Q-PARTIDO",
+    "depende": "treinta",
+    "pausa": 1
+   }
+  },
+  {
+   "id": "triples",
+   "intencion": "explicacion",
+   "titulo": "Donde nadie defiende",
+   "movimiento": "contraste",
+   "palabras": 70,
+   "haz": "Busca el lugar más parecido a la cancha de Cornell: el concurso de triples, donde nadie defiende. Ahí sí aparecen rachas, y aun ahí hay discusión. Termina con la pregunta por el entrenador.",
+   "hechos": [
+    {
+     "dato": "En el concurso de triples de la NBA, sin defensa, Miller y Sanjurjo reportan rachas.",
+     "claim": "c5",
+     "quien": "Miller y Sanjurjo"
+    },
+    {
+     "dato": "Otro trabajo las encuentra solo en tiros desde el mismo lugar.",
+     "claim": "c5"
+    }
+   ],
+   "debe_decir": [],
+   "no_digas": [
+    "Auerbach"
+   ],
+   "deja": "Entonces, ¿qué fue lo que vio aquel entrenador?",
+   "meta": {
+    "visual": "Cinco puestos de tiro alrededor del arco. Uno se enciende.",
+    "claims": "c5",
+    "capitulo": "Q-CONCURSO",
+    "depende": "partidos",
+    "pausa": 2
+   }
+  },
+  {
+   "id": "parte4",
+   "intencion": "seccion",
+   "titulo": "La hoja de en medio",
+   "meta": {
+    "titulo": "Parte final. La hoja de en medio",
+    "visual": "Rótulo sobre un puro apagado.",
+    "depende": "triples",
+    "pausa": 5
+   },
+   "texto_fijo": "Parte final. La hoja de en medio."
+  },
+  {
+   "id": "regreso",
+   "intencion": "profundidad",
+   "titulo": "Sin cuidado",
+   "movimiento": "regreso",
+   "palabras": 120,
+   "haz": "Regresa a la primera escena: Auerbach hace a un lado la hoja. Ahora sabemos dos cosas: que había algo en esa hoja que estaba mal contado, y que él nunca lo señaló: solo dijo que no le importaba. No digas que no leyó el estudio, porque no lo sabemos. Traía algo de razón y no la explicó. Los que encontraron el error fueron quienes revisaron la hoja con cuidado.",
+   "hechos": [
+    {
+     "dato": "Auerbach dijo: «Me tiene sin cuidado».",
+     "claim": "k1",
+     "quien": "Red Auerbach"
+    },
+    {
+     "dato": "El error lo encontraron Miller y Sanjurjo revisando la cuenta.",
+     "claim": "c3"
+    }
+   ],
+   "debe_decir": [
+    "Me tiene sin cuidado"
+   ],
+   "no_digas": [],
+   "meta": {
+    "visual": "La mano aparta la hoja, como al inicio. La cámara se queda con la hoja.",
+    "claims": "k1, c3",
+    "motivo": "la hoja a un lado",
+    "paga": [
+     "entrenador"
+    ],
+    "depende": "triples, s1",
+    "observar": 4,
+    "pausa": 2
+   }
+  },
+  {
+   "id": "cierre",
+   "intencion": "cierre",
+   "titulo": "Contra qué comparas",
+   "movimiento": "cierre",
+   "palabras": 130,
+   "haz": "Contesta la pregunta del video: en los tiros de aquel estudio, el problema estaba en la medición, no en la cancha; cuánto vale una racha en un partido, todavía no lo sabemos. Nombra a Auerbach una vez. Da tu opinión en primera persona: antes de creerle a un número o de hacerlo a un lado, pregunta contra qué lo comparan. Luego el bonus: un ejercicio de tres volados con alguien que esté cerca. De ahí sale la única acción.",
+   "hechos": [
+    {
+     "dato": "En los tiros del estudio de 1985 sí hay evidencia de rachas cuando se corrige la cuenta.",
+     "claim": "c3"
+    },
+    {
+     "dato": "Auerbach hizo a un lado el estudio.",
+     "claim": "k1"
+    }
+   ],
+   "debe_decir": [
+    "Bonus track."
+   ],
+   "no_digas": [],
+   "meta": {
+    "visual": "JC a cámara. Lanza una moneda; la imagen se corta en el aire.",
+    "claims": "c3, k1",
+    "depende": "regreso",
+    "frase": "¿Comparado con qué?",
+    "cta": "Haz los tres volados y dime cuánto te salió",
+    "pausa": 3
+   }
+  }
+ ],
+ "mapa": [
+  "> fuente: mano-caliente:arquitectura · capitulos 0.2.0 · no lo edites a mano: vuelve a armarlo",
+  "- Q-RACHA: ¿Anota más un jugador justo después de tres aciertos seguidos? | resultado: R-CORNELL | estado: comprobado | signo: nulo | cifras: 0.49 | depende: — | editorial: — | observar: 8 | voz: 95 | pausa: 2",
+  "- Q-METODO: Si nadie tuviera racha, ¿qué diferencia esperaría ver ese mismo método? | resultado: R-SESGO | estado: comprobado | signo: positivo | cifras: 0.46; 5/12 | depende: Q-RACHA | editorial: — | observar: 8 | voz: 120 | pausa: 2",
+  "- Q-CORREGIDO: Si el método espera 8 puntos menos, ¿qué significan los 4 puntos más de Cornell? | resultado: R-REANALISIS | estado: provisional | signo: positivo | cifras: +4 | depende: Q-METODO | editorial: — | observar: 8 | voz: 90 | pausa: 2",
+  "- Q-PARTIDO: ¿Y en partidos de verdad, con defensa? | resultado: R-76ERS | estado: provisional | signo: mixto | cifras: — | depende: — | editorial: Q-CORREGIDO | observar: 0 | voz: 83 | pausa: 2",
+  "- Q-CONCURSO: ¿Aparece la racha donde nadie defiende y todos tiran igual? | resultado: R-TRIPLES | estado: provisional | signo: positivo | cifras: — | depende: Q-PARTIDO | editorial: — | observar: 0 | voz: 68 | pausa: 2"
+ ],
+ "afirmaciones": {
+  "c1": {
+   "texto": "En el experimento de 1985, 26 jugadores de Cornell tiraron 100 veces cada uno. Tras tres aciertos seguidos anotaron .49 (49 de cada 100) y tras tres fallos .45 (45 de cada 100): 4 puntos que la prueba no distinguió del azar.",
+   "fuente": "https://arxiv.org/abs/1902.01265",
+   "limites": "Un equipo universitario, sin defensa; no dice nada de partidos",
+   "estado": "borrador"
+  },
+  "c2": {
+   "texto": "Con 100 tiros al 50 % y sin racha, el método espera 8 puntos menos tras tres aciertos que tras tres fallos, no cero.",
+   "fuente": "discovery_labs/shared/methodology/capitulos/ejemplos/mano-caliente/sesgo_rachas.py",
+   "limites": "Simulación propia de un tirador ideal al 50 %; con otra probabilidad o largo cambia el tamaño",
+   "estado": "borrador"
+  },
+  "c3": {
+   "texto": "Miller y Sanjurjo corrigen ese sesgo y las conclusiones del estudio de 1985 se invierten: hay evidencia de rachas en los mismos tiros.",
+   "fuente": "https://arxiv.org/abs/1902.01265",
+   "limites": "El tamaño exacto del efecto no se da aquí; las fuentes consultadas no coinciden",
+   "estado": "borrador"
+  },
+  "c4": {
+   "texto": "En los 76ers de 1980–81 el porcentaje bajaba tras aciertos seguidos; estudios posteriores lo atribuyen a más defensa y tiros más difíciles.",
+   "fuente": "https://arxiv.org/abs/1902.01265",
+   "limites": "Es el resumen de Miller y Sanjurjo sobre otros trabajos",
+   "estado": "borrador"
+  },
+  "c5": {
+   "texto": "En el concurso de triples de la NBA de 1986 a 2020, Miller y Sanjurjo reportan evidencia considerable de rachas; otro trabajo la limita a tiros desde el mismo lugar.",
+   "fuente": "https://en.wikipedia.org/wiki/Hot_hand",
+   "limites": "Fuente secundaria; falta leer los dos artículos",
+   "estado": "borrador"
+  },
+  "k1": {
+   "texto": "Red Auerbach, antes entrenador y entonces presidente de los Celtics, respondió: «¿Quién es este tipo? Así que hace un estudio. Me tiene sin cuidado».",
+   "fuente": "https://arxiv.org/abs/1706.03442; https://theconversation.com/momentum-isnt-magic-vindicating-the-hot-hand-with-the-mathematics-of-streaks-74786",
+   "limites": "Es una frase célebre contada por otros; no se localizó la entrevista original ni se sabe si leyó el estudio",
+   "estado": "borrador"
+  },
+  "k2": {
+   "texto": "Amos Tversky decía que había ganado mil discusiones sobre el tema y no había convencido a nadie.",
+   "fuente": "https://global.espn.com/nba/story/_/page/presents-19573519/heating-fire-klay-thompson-truth-hot-hand-nba",
+   "limites": "Cita recogida por ESPN",
+   "estado": "borrador"
+  },
+  "k3": {
+   "texto": "En tres volados hay ocho resultados posibles. En seis se puede ver qué salió después de un águila, y el promedio de águilas es 5 de cada 12, no la mitad.",
+   "fuente": "discovery_labs/shared/methodology/capitulos/ejemplos/mano-caliente/sesgo_rachas.py",
+   "limites": "Es el promedio de cada secuencia por separado; si se juntan todos los volados vuelve a ser la mitad",
+   "estado": "borrador"
+  },
+  "k4": {
+   "texto": "Miller y Sanjurjo documentaron el error en 2015, treinta años después. Hasta entonces los especialistas daban por buena la ilusión.",
+   "fuente": "https://www.scientificamerican.com/article/do-the-golden-state-warriors-have-hot-hands/; https://www.scientificamerican.com/article/momentum-isnt-magic-vindicating-the-hot-hand-with-the-mathematics-of-streaks/",
+   "limites": "La versión revisada se publicó en 2018. Unas fuentes los llaman economistas y otras, estadísticos",
+   "estado": "borrador"
+  }
+ }
+}
