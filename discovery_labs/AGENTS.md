@@ -9,6 +9,12 @@ Estas instrucciones aplican exclusivamente a investigaciones y entregables cient
 - Para escribir, potenciar o revisar el guion hablado de un episodio (T19 y siguientes), cargar además la skill general [guion](../.claude/skills/guion/SKILL.md), copia fijada desde jcval94/harness-video. Las skills de video de `shared/skills/` (apertura, desenlace, retención, ojos frescos, primer espectador, lenguaje de los datos), los gates y las aprobaciones del episodio mandan sobre ella. Aporta `guion.py revisar` (reglas fijas, sin red ni modelos) y `importar`/`exportar` al mismo contrato T13 que el exportador T10, que sigue siendo el camino oficial para un guion STORY_APPROVED. No redactar el guion formal antes de la aprobación científica.
 - Usar las rutas y contratos compartidos ya existentes. No introducir dependencias globales ni cambiar fuentes, datos, estados de aprobación o infraestructura sin autorización. No promover O2/O3 ni iniciar audiovisual saltando gates del episodio.
 
+## Guiones y entregables
+
+Un paso no está terminado hasta que su resultado está en el repositorio, en la carpeta del episodio o del paquete. Aplica a guiones completos (también borradores), planes, informes y el borrador de voz sintética que JC pida. Junto a cada archivo generado va la receta para rehacerlo. No dejar la única copia en un chat, un documento externo o el espacio de trabajo de una IA.
+
+Fuera de Git siguen: audio o video con la voz o la cara de JC, material de terceros sin permiso, modelos pesados, secretos y datos personales. El repositorio es público.
+
 ## Orientación para la metodología experimental
 
 Al retomar Skills & Methodology o si no está claro qué módulo corresponde, leer [orientación de agentes](shared/methodology/router/SKILL.md). Desde la raíz, consultar por ejemplo `node discovery_labs/shared/methodology/router/index.cjs P02`. La salida propone lecturas y pruebas. Ninguna ruta autoriza acciones ni reemplaza guías, gates o decisiones del episodio.

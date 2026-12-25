@@ -1,0 +1,764 @@
+{
+ "schema_version": "1.0.0",
+ "episode_id": "bob-ross",
+ "revision": 1,
+ "language": "es-MX",
+ "synthetic": false,
+ "kind": "script",
+ "claims": [
+  {
+   "id": "bob-ross:c1",
+   "revision": 1,
+   "text": "Bob Ross sirvió 20 años en la Fuerza Aérea y aprendió a pintar destinado en Alaska; pintaba húmedo sobre húmedo, su programa tuvo 403 episodios y un título podía existir en tres lienzos.",
+   "evidence_id": "bob-ross:c1:e",
+   "evidence_revision": 1,
+   "source": "research/CONTEXT_BRIEF.md",
+   "limitations": [
+    "Biografía del VA y relato de la empresa",
+    "las tres versiones están documentadas para un título, no para los 403, y la tabla describe una imagen por episodio, no cada lienzo."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:c2",
+   "revision": 1,
+   "text": "Según la tabla, nadie: la marca de persona aparece en 1 de 403 fichas. Annette Kowalski recordaba también a dos caminantes, y Morning Walk vale 0. Ella aseguró que nunca hubo una chimenea, y Hickey encontró una.",
+   "evidence_id": "bob-ross:c2:e",
+   "evidence_revision": 1,
+   "source": "storytelling/APRENDIZAJE_04_ALCANCE_ROSS.md; research/t27/README.md; https://fivethirtyeight.com/features/a-qa-with-the-steward-of-bob-ross; https://fivethirtyeight.com/features/happy-bob-ross-visualizations/; https://www.wral.com/archive/18506890/",
+   "limitations": [
+    "Una etiqueta no es un censo: los caminantes están documentados por texto, sin minuto ni fotograma verificado ni permiso de reproducción."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:c3",
+   "revision": 1,
+   "text": "No: no está en ninguna de las 16 listas de los diez más raros. Night Light, con faro, noche y olas, encabeza dos métodos y además un extremo del mapa.",
+   "evidence_id": "bob-ross:c3:e",
+   "evidence_revision": 1,
+   "source": "research/t30/README.md; research/t30/results/report.json; research/atlas_visual/BITACORA.md; research/visualization/pca/audit/README.md",
+   "limitations": [
+    "T30 está aislado y sin revisión científica: ningún método pasó su puerta y el orden cambia con la representación. El mapa es la auditoría archivada de #20 (segunda dirección, 15.9 %), no un eje aceptado."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:c4",
+   "revision": 1,
+   "text": "Como lanzar una moneda: al ordenar pares de temporadas acierta 50.24 % (meta 60 %) y 217 de 225 predicciones caen en el periodo central. El repertorio sí cambia entre temporadas.",
+   "evidence_id": "bob-ross:c4:e",
+   "evidence_revision": 1,
+   "source": "research/t28/README.md; research/t28/results/report.json",
+   "limitations": [
+    "Ordena emisiones, no fechas de creación ni la vida de Ross",
+    "solo tres bloques interiores y sin revisión científica. Fallar al ordenar cuadros sueltos no prueba que sea imposible pronosticar."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:c5",
+   "revision": 1,
+   "text": "No lo suficiente: con 20 temporadas ocultas, el modelo de temporada mejora 5.05 % al promedio histórico (meta 10 %) y combinarlo con el de episodio empeora: 0.710 frente a 0.687.",
+   "evidence_id": "bob-ross:c5:e",
+   "evidence_revision": 1,
+   "source": "research/t26/README.md; research/t26/results/summary.json",
+   "limitations": [
+    "Prueba retrospectiva de etiquetas, no de cuadros",
+    "sí gana 12 % a copiar la temporada anterior. Ningún predictor pasó su puerta y falta revisión científica."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:c6",
+   "revision": 1,
+   "text": "Sí, como ficción rotulada: 62 apariciones de 21 motivos en 13 escenas de 3 a 6, con variedad 0.765 frente a 0.739 de la mediana histórica.",
+   "evidence_id": "bob-ross:c6:e",
+   "evidence_revision": 1,
+   "source": "research/season32/BITACORA.md; research/season32/Temporada_32_Bob_Ross.md",
+   "limitations": [
+    "Construcción editorial con cuotas de un pronóstico que no pasó su puerta",
+    "tres escenas repiten etiquetas de episodios previos. Sin imágenes, sin atribución a Ross y sin validar como predicción."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:c7",
+   "revision": 1,
+   "text": "Siete cuadros. Bob pintaba uno antes de cada programa y lo dejaba fuera de cámara como guía. En 2024 Nicholas Hankins pintó ante el público los siete que quedaron, en los episodios 101 a 107 de una continuación de 13; los otros seis son suyos.",
+   "evidence_id": "bob-ross:c7:e",
+   "evidence_revision": 1,
+   "source": "research/t31/README.md; storytelling/APRENDIZAJE_11_TEMPORADA_QUE_EXISTE.md; https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/",
+   "limitations": [
+    "Atribución por transcripciones de PBS y AP, no por imágenes ni originales. Las 203 casillas para compararlos con el pronóstico siguen vacías: la atribución no valida ninguna predicción. Un reportaje local habla de ocho obras, no de siete."
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k1",
+   "revision": 1,
+   "text": "Annette Kowalski tomó un curso de cinco días con Ross en Florida tras la muerte de su hijo mayor y dice que él la sacó de la depresión",
+   "evidence_id": "bob-ross:k1:e",
+   "evidence_revision": 1,
+   "source": "https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees",
+   "limitations": [
+    "Lo cuenta ella, décadas después y como socia de la empresa"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k2",
+   "revision": 1,
+   "text": "En la tabla que Walt Hickey publicó en 2014, de 403 fichas, 361 tienen al menos un árbol y 337 de esas 361 tienen más de uno (93 %)",
+   "evidence_id": "bob-ross:k2:e",
+   "evidence_revision": 1,
+   "source": "data/elements-by-episode.csv",
+   "limitations": [
+    "Cuenta etiquetas de la tabla de Hickey, incluidos los programas con invitados"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k3",
+   "revision": 1,
+   "text": "En una entrevista telefónica de 2014 Annette Kowalski recordó dos cuadros con gente y dijo que nunca hubo una chimenea; Hickey encontró una en Winter Cabin",
+   "evidence_id": "bob-ross:k3:e",
+   "evidence_revision": 1,
+   "source": "https://fivethirtyeight.com/features/a-qa-with-the-steward-of-bob-ross",
+   "limitations": [
+    "La página original ya redirige a otro sitio y se leyó en un extracto",
+    "un lector señaló una segunda chimenea",
+    "no se revisaron los cuadros"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k4",
+   "revision": 1,
+   "text": "En un mapa de componentes principales de doce familias de motivos, la primera dirección separa la costa del bosque, la nieve y la montaña",
+   "evidence_id": "bob-ross:k4:e",
+   "evidence_revision": 1,
+   "source": "research/visualization/pca/audit/README.md",
+   "limitations": [
+    "Resume 20.9 % de la variación",
+    "cambiar la escala altera el mapa",
+    "no mide estilo"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k5",
+   "revision": 1,
+   "text": "Para una temporada de 13 programas, las cuentas redondeadas son 12 con árboles, 5 con montañas, 5 con lagos y 0 con personas",
+   "evidence_id": "bob-ross:k5:e",
+   "evidence_revision": 1,
+   "source": "research/season32/Temporada_32_Bob_Ross.md",
+   "limitations": [
+    "Sale del modelo combinado, que no superó su meta"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k6",
+   "revision": 1,
+   "text": "Ross pintaba tres versiones por programa y la primera quedaba fuera de cámara como referencia; ensayaba de noche lo que iba a decir",
+   "evidence_id": "bob-ross:k6:e",
+   "evidence_revision": 1,
+   "source": "https://www.npr.org/2016/08/29/490923502/the-real-bob-ross-meet-the-meticulous-artist-behind-those-happy-trees; https://www.wral.com/archive/18506890/",
+   "limitations": [
+    "Lo cuenta Annette Kowalski y lo repite el New York Times",
+    "el gesto de mirar debe comprobarse en un video con minuto"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k7",
+   "revision": 1,
+   "text": "Ross empezó a preparar la temporada 32 en 1994, siguió trabajando enfermo y murió el 4 de julio de 1995 y dejó siete cuadros terminados que se guardaron casi treinta años",
+   "evidence_id": "bob-ross:k7:e",
+   "evidence_revision": 1,
+   "source": "https://schedule.wttw.com/series/39568/Joy-of-Painting-with-Nicholas-Hankins-Bob-Ross--Unfinished-Season/; https://www.kqed.org/arts/13957624/bob-ross-joy-of-painting-nicholas-hankins-new-series-pbs-streaming; https://www.yahoo.com/entertainment/event-unveils-bob-ross-works-091925001.html",
+   "limitations": [
+    "Un diario local dice ocho obras",
+    "que los siete sean lienzos guía sale de la descripción oficial de la serie, que los llama lienzos de práctica"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k8",
+   "revision": 1,
+   "text": "Un estudio de Science de 2010 con celulares anónimos encontró una predictibilidad potencial de 93 % en los lugares donde está la gente, con muy poca diferencia entre personas",
+   "evidence_id": "bob-ross:k8:e",
+   "evidence_revision": 1,
+   "source": "https://ui.adsabs.harvard.edu/abs/2010Sci...327.1018S; https://news.northeastern.edu/2010/02/19/network_science-2/",
+   "limitations": [
+    "Es un límite teórico, no el acierto de un sistema",
+    "mide lugares, no decisiones",
+    "no se relaciona con la tabla de Ross"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  },
+  {
+   "id": "bob-ross:k9",
+   "revision": 1,
+   "text": "El primer lienzo de cada programa se marcaba con el nombre Kowalski y el segundo con tv",
+   "evidence_id": "bob-ross:k9:e",
+   "evidence_revision": 1,
+   "source": "https://mymodernmet.com/bob-ross-facts/; https://www.wikiwand.com/en/Bob_Ross",
+   "limitations": [
+    "Fuentes secundarias",
+    "buscar una foto del reverso"
+   ],
+   "status": "draft",
+   "allowed_use": "internal"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "bob-ross:s1",
+   "narration": "Hay un gesto de Bob Ross que casi nadie nota.\n\nEstá pintando. Habla bajito. Le pone un amigo a un árbol para que no se quede solo. Y de pronto levanta los ojos del lienzo y mira hacia un lado. Es un segundo. Luego sigue, como si nada.\n\nGuárdate ese gesto, porque vamos a regresar por él.\n\nBob Ross murió el 4 de julio de 1995. Había hecho treinta y una temporadas y estaba preparando la siguiente. Nunca la grabó.\n\nHoy damos por hecho que si alguien tiene todo lo que hiciste, puede saber lo que vas a hacer. Qué vas a comprar. Qué vas a ver esta noche. Pues de Bob Ross tenemos cuatrocientos tres programas, árbol por árbol, en una tabla.\n\n¿Podemos saber qué iba a pintar?\n\nLo intentamos. Y terminamos descubriendo algo incómodo, y no sobre Bob.\n\nSoy JC, maestro en ciencia de datos, y estos son los datos.",
+   "anchor": "Hay un gesto de Bob Ross",
+   "intention": "apertura",
+   "visual_purpose": "Bob Ross pinta, levanta los ojos del lienzo, mira hacia un lado y vuelve a pintar. Se repite una vez, más lento. (Falta el minuto y el permiso; si no, un caballete dibujado.)",
+   "times": {
+    "estimated": [
+     0.0,
+     65.8
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:k7",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "hook_anchor": "Hay un gesto de Bob Ross que casi nadie nota."
+   }
+  },
+  {
+   "id": "bob-ross:parte1",
+   "narration": "Parte uno. La señora contra la tabla.",
+   "anchor": "Parte uno.",
+   "intention": "seccion",
+   "visual_purpose": "Rótulo sobre un sillón vacío.",
+   "times": {
+    "estimated": [
+     65.8,
+     73.6
+    ]
+   },
+   "claims": [],
+   "cues": [],
+   "editorial": {
+    "title": "Parte 1. La señora contra la tabla"
+   }
+  },
+  {
+   "id": "bob-ross:annette",
+   "narration": "Annette Kowalski acababa de perder a su hijo mayor en un accidente. Pasaba los días en el sillón. Su esposo, que ya no sabía qué hacer, la inscribió en un curso de pintura a casi mil quinientos kilómetros de su casa.\n\nAnnette iba a conocer a un pintor famoso de la televisión. El famoso ya no daba clases. En su lugar había un señor de pelo esponjado al que nadie conocía. Había pasado veinte años en la Fuerza Aérea y había aprendido a pintar cuando lo mandaron a Alaska. Se llamaba Bob.\n\nFueron cinco días. Annette dice que ese hombre la sacó de la depresión. Y que ella le dijo: hay que embotellar esto y venderlo.\n\nNo lo embotellaron. Lo pusieron en televisión. Un lienzo en blanco, media hora, y al final un paisaje. Cuatrocientas tres veces.",
+   "anchor": "Annette Kowalski acababa de perder a",
+   "intention": "explicacion",
+   "visual_purpose": "Un sillón. Un mapa con novecientas millas de carretera. Un salón de hotel con caballetes. Después, un lienzo en blanco que se vuelve paisaje.",
+   "times": {
+    "estimated": [
+     73.6,
+     138.4
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c1",
+     "revision": 1
+    },
+    {
+     "id": "bob-ross:k1",
+     "revision": 1
+    }
+   ],
+   "cues": []
+  },
+  {
+   "id": "bob-ross:tabla",
+   "narration": "En 2014, el periodista Walt Hickey se puso a contar. Convirtió cada cuadro en una fila de ceros y unos. ¿Hay montaña? Uno. ¿Hay lago? Cero.\n\nY la tabla funciona. ¿Te acuerdas del amigo que le ponía al árbol? Está en los datos. De 361 cuadros con árbol, 337 tienen más de uno. Noventa y tres de cada cien. Apréndete ese número, porque va a volver.\n\nPero hay una columna que está casi vacía. La de las personas. En todos esos programas la tabla vio a una sola: un vaquero junto a una fogata.",
+   "anchor": "En 2014, el periodista Walt Hickey",
+   "intention": "cifra",
+   "visual_purpose": "Los paisajes se vuelven fichas y las fichas, filas de ceros y unos. Se enciende la columna árbol; luego, la del segundo árbol.",
+   "times": {
+    "estimated": [
+     138.4,
+     176.0
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:k2",
+     "revision": 1
+    }
+   ],
+   "cues": [
+    {
+     "id": "bob-ross:tabla:grafico",
+     "role": "chart",
+     "required": true,
+     "purpose": "Gráfico del guion",
+     "claims": [
+      {
+       "id": "bob-ross:k2",
+       "revision": 1
+      }
+     ],
+     "alternative_cue_id": null
+    }
+   ],
+   "chart": {
+    "tipo": "barras",
+    "tabla": [
+     [
+      "Cuadros",
+      "Total"
+     ],
+     [
+      "Con más de un árbol",
+      337
+     ],
+     [
+      "Con uno solo",
+      24
+     ]
+    ],
+    "titulo": "De los cuadros con árbol, ¿cuántos tienen más de uno?"
+   },
+   "editorial": {
+    "value": 337
+   }
+  },
+  {
+   "id": "bob-ross:empate",
+   "narration": "Hickey le llamó por teléfono a Annette. Ella no tenía ninguna tabla. Tenía memoria.\n\nY Annette le dijo que se acordaba de dos cuadros con gente. El del vaquero, sí. Y otro donde dos personas caminan por el bosque.\n\nEn la tabla, ese paseo tiene un cero.\n\nUno a cero, gana la señora.\n\nPero Annette también le contó el gran secreto de Bob. Que nunca pintó una chimenea. Nunca. Porque una chimenea significa que adentro hay alguien. Y le advirtió: seguro mañana me hablas para decirme que encontraste una.\n\nHickey encontró una.\n\nEmpate.\n\nLa tabla no vio a dos personas. La memoria borró una chimenea. Cada una estaba ciega a algo distinto.\n\nNosotros le creímos a la tabla. Así que la pregunta se quedó ahí, dando vueltas: si no vio a dos personas caminando, ¿qué más no estaba viendo?",
+   "anchor": "Hickey le llamó por teléfono a",
+   "intention": "revelacion",
+   "visual_purpose": "A la izquierda, la tabla. A la derecha, un teléfono. Un marcador: 1–0, luego 1–1. Las fichas de Campfire, Morning Walk y Winter Cabin aparecen cuando se nombran.",
+   "times": {
+    "estimated": [
+     176.0,
+     241.6
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c2",
+     "revision": 1
+    },
+    {
+     "id": "bob-ross:k3",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "phrase": "Cada una estaba ciega a algo distinto."
+   }
+  },
+  {
+   "id": "bob-ross:parte2",
+   "narration": "Parte dos. Un mapa sin reloj.",
+   "anchor": "Parte dos.",
+   "intention": "seccion",
+   "visual_purpose": "Rótulo sobre una noche de mar.",
+   "times": {
+    "estimated": [
+     241.6,
+     249.0
+    ]
+   },
+   "claims": [],
+   "cues": [],
+   "editorial": {
+    "title": "Parte 2. Un mapa sin reloj"
+   }
+  },
+  {
+   "id": "bob-ross:faro",
+   "narration": "Empezamos por lo fácil. El vaquero es la única persona de la tabla. Tenía que ser el cuadro más raro de todos.\n\nPues no. Hicimos dieciséis listas de los diez más raros, y el vaquero no aparece en ninguna.\n\nEl que se lleva dos de nuestras tres formas de medirlo es otro. Es de noche. Hay olas, un acantilado y un faro. Se llama Night Light, y en toda la tabla no hay otro faro.\n\n¿Por qué él y no el vaquero? Porque alrededor del vaquero todo es lo de siempre: árboles, arbustos, un lago. El vaquero es una visita. El faro es otro planeta.\n\nOjo, esto es provisional. Si cambias la forma de medir, puede cambiar el ganador.",
+   "anchor": "Empezamos por lo fácil.",
+   "intention": "revelacion",
+   "visual_purpose": "Todas las fichas apagadas. Se enciende la del vaquero, se apaga. Lejos, se enciende un faro. Solo fichas y dibujo propio.",
+   "times": {
+    "estimated": [
+     249.0,
+     296.6
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c3",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "phrase": "El vaquero es una visita. El faro es otro planeta."
+   }
+  },
+  {
+   "id": "bob-ross:mapa",
+   "narration": "Entonces quisimos ver el mundo completo. Imagínate que cada cosa que pintaba es una dirección. Caminas hacia la montaña. Caminas hacia el árbol. Caminas hacia el mar. El problema es que son demasiadas direcciones y nadie puede dibujar eso.\n\nAsí que hicimos algo raro. En vez de acomodar los cuadros a nuestras direcciones, movimos las direcciones hasta acomodarlas a los cuadros.\n\nY apareció. De un lado, la costa. Del otro, el bosque, la nieve y la montaña. El universo de Bob Ross, visto desde arriba. Algunos le llaman PCA, pero eso será para otro momento.\n\nEra un mapa precioso. Sabías dónde vivía cada cuadro. Lo que no sabías era cuándo.",
+   "anchor": "Entonces quisimos ver el mundo completo.",
+   "intention": "definicion",
+   "visual_purpose": "Flechas de montaña, árbol y mar salen de un punto. Los cuadros se acomodan como una nube. La nube se queda quieta y son las flechas las que giran. Aparecen dos costados.",
+   "times": {
+    "estimated": [
+     296.6,
+     350.6
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:k4",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "term": "PCA",
+    "definition": "Girar los ejes hasta la dirección en que más se separan los datos."
+   }
+  },
+  {
+   "id": "bob-ross:moneda",
+   "narration": "Haz la prueba conmigo. Son dos cuadros de Bob. ¿Cuál salió primero en televisión? Tienes ocho segundos.\n\nSi no supiste, tranquilo. Escondimos temporadas completas y le pusimos la misma prueba a un modelo. Acertó cincuenta punto veinticuatro por ciento de las veces.\n\nUna moneda acierta cincuenta.\n\nY no es que Bob fuera siempre igual. Si juntas temporadas enteras, sí se nota que va cambiando. Pero un cuadro solo no trae la fecha escrita.\n\nY ahí nos cayó el veinte. Si después de estudiar cientos de cuadros apenas podemos distinguir cuál salió primero, ¿cómo pretendemos adivinar cuál habría pintado después?",
+   "anchor": "Haz la prueba conmigo.",
+   "intention": "cifra",
+   "visual_purpose": "Dos fichas sin fecha y una cuenta de ocho segundos en silencio. Después, una moneda gira junto al 50.24 %.",
+   "times": {
+    "estimated": [
+     350.6,
+     400.2
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c4",
+     "revision": 1
+    }
+   ],
+   "cues": [
+    {
+     "id": "bob-ross:moneda:grafico",
+     "role": "chart",
+     "required": true,
+     "purpose": "Gráfico del guion",
+     "claims": [
+      {
+       "id": "bob-ross:c4",
+       "revision": 1
+      }
+     ],
+     "alternative_cue_id": null
+    }
+   ],
+   "chart": {
+    "tipo": "barras",
+    "tabla": [
+     [
+      "Quién",
+      "%"
+     ],
+     [
+      "Una moneda",
+      50
+     ],
+     [
+      "Nuestro modelo",
+      50.24
+     ],
+     [
+      "La meta",
+      60
+     ]
+    ],
+    "titulo": "Pares de temporadas bien ordenados"
+   },
+   "editorial": {
+    "value": 50.24
+   }
+  },
+  {
+   "id": "bob-ross:parte3",
+   "narration": "Parte tres. Trece cuadros que nadie pintó.",
+   "anchor": "Parte tres.",
+   "intention": "seccion",
+   "visual_purpose": "Rótulo sobre trece marcos vacíos.",
+   "times": {
+    "estimated": [
+     400.2,
+     408.0
+    ]
+   },
+   "claims": [],
+   "cues": [],
+   "editorial": {
+    "title": "Parte 3. Trece cuadros que nadie pintó"
+   }
+  },
+  {
+   "id": "bob-ross:regla",
+   "narration": "Dejamos los cuadros sueltos y nos fuimos por temporadas completas. Al modelo le enseñas de la uno a la diez, le tapas la once y le preguntas qué trae. Luego destapas la once y le tapas la doce. Así, veinte veces.\n\nAntes de empezar pusimos una regla. Para creerle, tenía que ganarle por diez por ciento a algo muy tonto: repetir el promedio de siempre.\n\nGanó por cinco.\n\nY aquí podría hacerte trampa. Podría decirte que cinco es mejor que nada. Podría mover la regla tantito y este video tendría un final más bonito. Pero la regla la pusimos antes, justo para no poder hacer eso.\n\nAsí que no. Con esta tabla, no pudimos.",
+   "anchor": "Dejamos los cuadros sueltos y nos",
+   "intention": "cifra",
+   "visual_purpose": "Una cortina tapa la temporada 11, luego la 12, luego la 13. Una línea marcada con 10 %. Una barra sube y se detiene a la mitad.",
+   "times": {
+    "estimated": [
+     408.0,
+     463.6
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c5",
+     "revision": 1
+    }
+   ],
+   "cues": [
+    {
+     "id": "bob-ross:regla:grafico",
+     "role": "chart",
+     "required": true,
+     "purpose": "Gráfico del guion",
+     "claims": [
+      {
+       "id": "bob-ross:c5",
+       "revision": 1
+      }
+     ],
+     "alternative_cue_id": null
+    }
+   ],
+   "chart": {
+    "tipo": "barras",
+    "tabla": [
+     [
+      "Qué",
+      "%"
+     ],
+     [
+      "Lo que logramos",
+      5.05
+     ],
+     [
+      "Lo que nos exigimos",
+      10
+     ]
+    ],
+    "titulo": "Mejora frente a repetir el promedio"
+   },
+   "editorial": {
+    "value": 5.05
+   }
+  },
+  {
+   "id": "bob-ross:trece",
+   "narration": "Lo que el modelo sí se aprendió fueron las costumbres. Le pedimos una temporada de trece cuadros y la llenó a su manera. En doce hay árboles. En cinco, montañas. En cinco, un lago. ¿Personas? Cero.\n\nCon esas cuentas armamos trece cuadros imaginados. Es un ejercicio nuestro, y provisional. Bob no pintó ninguno.\n\nTienen todo lo de siempre. Y ese es justo el problema: son puro lo de siempre.",
+   "anchor": "Lo que el modelo sí se",
+   "intention": "explicacion",
+   "visual_purpose": "Trece marcos con el letrero «imaginados, no son de Bob Ross». Caen fichas: doce árboles, cinco montañas, cinco lagos. La casilla de persona se queda en cero. Ninguna imagen imita un cuadro suyo.",
+   "times": {
+    "estimated": [
+     463.6,
+     501.2
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c6",
+     "revision": 1
+    },
+    {
+     "id": "bob-ross:k5",
+     "revision": 1
+    }
+   ],
+   "cues": []
+  },
+  {
+   "id": "bob-ross:espejo",
+   "narration": "Y a lo mejor estás pensando: pobre Bob, lo hicieron tabla.\n\nTú también tienes una.\n\nLa tuya no la llenó un periodista. La llenas tú. La canción que repites. El video que sí terminas. Lo que compras a las dos de la mañana.\n\nEscucha esto. En 2010, un equipo de la Universidad Northeastern tomó el rastro de miles de celulares, sin nombres. Querían saber qué tan predecible puede llegar a ser una persona. Dónde va a estar en la próxima hora, sabiendo solo dónde ha estado antes. Buscaron a los impredecibles, a los que viajan mucho, a los espontáneos. Casi no aparecieron.\n\n¿El límite que encontraron? Noventa y tres por ciento.\n\nComo los árboles de Bob.",
+   "anchor": "Y a lo mejor estás pensando:",
+   "intention": "revelacion",
+   "visual_purpose": "Los ceros y unos siguen bajando, pero cambian las columnas: canción repetida, video terminado, compra a las dos de la mañana. Luego, un mapa de noche con puntos que siempre hacen el mismo camino. Al final, JC a cámara.",
+   "times": {
+    "estimated": [
+     501.2,
+     549.6
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:k8",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "phrase": "Noventa y tres por ciento."
+   }
+  },
+  {
+   "id": "bob-ross:otrodia",
+   "narration": "Es casualidad que sea el mismo número, y uno habla de árboles y el otro de lugares. Pero la idea se parece: casi todos los días nos parecemos a nosotros mismos. Por eso una máquina puede atinarnos tanto.\n\nEl problema es el otro día. El día del vaquero. El día del faro. El día en que dejas un trabajo, o le marcas a alguien.\n\nEse día tampoco sale de la nada. Alguien lo venía preparando.\n\nEntonces, ¿qué le faltaba a nuestra tabla para ver venir la temporada treinta y dos? No le faltaban columnas. Le faltaba voltear.",
+   "anchor": "Es casualidad que sea el mismo",
+   "intention": "profundidad",
+   "visual_purpose": "JC a cámara. Detrás, trece ventanas encendidas de un edificio; una se apaga.",
+   "times": {
+    "estimated": [
+     549.6,
+     590.4
+    ]
+   },
+   "claims": [],
+   "cues": [],
+   "editorial": {
+    "phrase": "Voltear"
+   }
+  },
+  {
+   "id": "bob-ross:parte4",
+   "narration": "Parte final. Hacia un lado.",
+   "anchor": "Parte final.",
+   "intention": "seccion",
+   "visual_purpose": "Rótulo. La cámara empieza a girar muy despacio hacia la izquierda.",
+   "times": {
+    "estimated": [
+     590.4,
+     597.4
+    ]
+   },
+   "claims": [],
+   "cues": [],
+   "editorial": {
+    "title": "Parte final. Hacia un lado"
+   }
+  },
+  {
+   "id": "bob-ross:otro",
+   "narration": "Regresemos por el gesto. Bob pinta. Levanta los ojos. Mira hacia un lado.\n\n¿Qué había ahí?\n\nOtro cuadro. El mismo cuadro. Ya terminado.\n\nAnnette lo contó años después. Para cada programa, Bob pintaba el paisaje tres veces. La primera, antes de grabar, y ese cuadro se quedaba fuera de cámara, como guía. Llevaba una palabra escrita: Kowalski. La segunda vez es la que tú viste. La tercera, con más detalle, era para sus libros.\n\nO sea que no era tan espontáneo como parecía. Annette dice que hasta ensayaba de noche, en la cama, lo que iba a decir.\n\nA mucha gente esto le rompe la magia. A mí me pasó al revés. Toda esa calma no le salía sola. La preparaba para que tú la encontraras hecha.\n\nY ahora piensa en nuestra tabla. La tabla empieza a contar cuando se enciende la cámara. Bob empezaba antes.",
+   "anchor": "Regresemos por el gesto.",
+   "intention": "revelacion",
+   "visual_purpose": "Vuelve el plano de la apertura. Bob levanta los ojos. Esta vez la cámara dibujada sigue su mirada: hay otro caballete, con el mismo paisaje ya terminado.",
+   "times": {
+    "estimated": [
+     597.4,
+     661.8
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:k6",
+     "revision": 1
+    },
+    {
+     "id": "bob-ross:k9",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "phrase": "Otro cuadro. El mismo cuadro. Ya terminado."
+   }
+  },
+  {
+   "id": "bob-ross:siete",
+   "narration": "En 1994 empezó a preparar la temporada treinta y dos. Joan, la hija de Annette, cuenta que estaba muy enfermo y seguía trabajando, porque quería poder continuar.\n\nAsí que hizo lo que hacía siempre. Pintó primero los de al lado. Los que nadie iba a ver.\n\nTerminó siete.\n\nMientras nosotros buscábamos la temporada treinta y dos en una tabla, siete de sus cuadros ya existían. Llevaban casi treinta años guardados.",
+   "anchor": "En 1994 empezó a preparar la",
+   "intention": "revelacion",
+   "visual_purpose": "Siete lienzos de espaldas, contra una pared. Pasan los años: 1995, 2005, 2015. Alguien voltea el primero, pero no lo vemos.",
+   "times": {
+    "estimated": [
+     661.8,
+     693.8
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c7",
+     "revision": 1
+    },
+    {
+     "id": "bob-ross:k7",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "phrase": "siete de sus cuadros ya existían"
+   }
+  },
+  {
+   "id": "bob-ross:hankins",
+   "narration": "En 2024 salió al aire un programa nuevo. Un hombre se para frente a un lienzo en blanco. Se llama Nicholas Hankins, y da clases con el método de Bob.\n\nPinta. Levanta los ojos. Mira hacia un lado.\n\nY esta vez tú ya sabes qué hay ahí.\n\nLa idea de llevar esos cuadros al estudio fue de Ada, su esposa. Hankins pintó los siete de Bob, y otros seis suyos para completar la temporada. Y el programa hizo algo que cambia toda esta historia: le enseñó al público el cuadro de al lado.\n\n¿Se parecen a nuestros trece? No lo sé. Todavía no los hemos comparado, y no te voy a decir que sí para cerrar bonito.",
+   "anchor": "En 2024 salió al aire un",
+   "intention": "profundidad",
+   "visual_purpose": "Un hombre frente a un lienzo en blanco. Pinta. Levanta los ojos y mira hacia un lado. La cámara gira y, por primera vez, se ve el otro cuadro. (Falta confirmar el gesto de Hankins, el minuto y el permiso.)",
+   "times": {
+    "estimated": [
+     693.8,
+     748.6
+    ]
+   },
+   "claims": [
+    {
+     "id": "bob-ross:c7",
+     "revision": 1
+    }
+   ],
+   "cues": [],
+   "editorial": {
+    "phrase": "Ya sabes"
+   }
+  },
+  {
+   "id": "bob-ross:cierre",
+   "narration": "Bob Ross nunca grabó la temporada treinta y dos. Pero sí la empezó.\n\nAsí que, si tienes todo lo que una persona hizo, ¿puedes saber qué iba a hacer después? Puedes saber sus costumbres. Árboles, casi siempre con un amigo. Lo siguiente estaba en otro lado, en siete lienzos que ninguna tabla contó.\n\nAl final, yo creo que la tabla de cada quien es solo la parte que hicimos con la cámara prendida. Lo que vamos a hacer casi siempre empieza donde nadie está mirando.\n\nBonus track. Tu cuadro de al lado.\n\nAbre la aplicación que mejor te conoce y mira lo primero que te recomienda. Esos son tus árboles. Ahora piensa en algo que estés preparando y que ella no tenga manera de saber.\n\nEse no me lo cuentes. Ese déjalo a un lado. Mejor dime qué es lo más equivocado que una aplicación cree de ti.",
+   "anchor": "Bob Ross nunca grabó la temporada",
+   "intention": "cierre",
+   "visual_purpose": "La tabla completa, encendida. La cámara gira hacia un lado: un caballete y un lienzo a medias. En el último segundo, JC termina de hablar, levanta los ojos, mira hacia un lado y se va. Negro.",
+   "times": {
+    "estimated": [
+     748.6,
+     810.8
+    ]
+   },
+   "claims": [],
+   "cues": [],
+   "editorial": {
+    "phrase": "Empieza donde nadie está mirando"
+   }
+  }
+ ],
+ "budget": {
+  "mode": "offline",
+  "max_api_calls": 0,
+  "max_attempts": 1,
+  "currency": "MXN",
+  "cost_actual": 0,
+  "cost_limit": 0,
+  "stop_rule": "Detener si falta evidencia o permiso."
+ }
+}

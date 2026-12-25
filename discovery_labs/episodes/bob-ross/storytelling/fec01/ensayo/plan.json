@@ -1,0 +1,200 @@
+{
+ "nota": "ENSAYO: tiempos estimados y afirmaciones sin aprobar",
+ "video": "crudo_cortado.mp4",
+ "marca": "senal",
+ "momentos": [
+  {
+   "receta": "cortes.cold_open",
+   "inicio": 0,
+   "args": {
+    "_pos": [
+     "crudo_cortado.mp4"
+    ],
+    "desde": 0.0,
+    "hasta": 3.94,
+    "efecto": "directo"
+   },
+   "duracion": 3.94,
+   "nota": "el momento más fuerte primero (tu elección en ap01)"
+  },
+  {
+   "receta": "audio.efectos_de_sonido",
+   "inicio": 0,
+   "args": {
+    "_pos": [
+     "crudo_cortado.mp4"
+    ],
+    "whoosh": [
+     69.59,
+     245.39,
+     403.99,
+     594.19
+    ],
+    "impacto": [
+     142.34,
+     354.54,
+     411.94
+    ]
+   },
+   "nota": "unos 9 dB bajo la voz y nunca sobre una palabra"
+  },
+  {
+   "receta": "transiciones.tarjetas",
+   "inicio": 69.74,
+   "args": {},
+   "duracion": 1.0,
+   "nota": "cambio de sección (se01)"
+  },
+  {
+   "receta": "combinaciones.titulo_letras_raya",
+   "inicio": 71.14,
+   "args": {
+    "texto": "Parte 1. La señora contra la tabla"
+   },
+   "duracion": 3.8,
+   "nota": "misma animación que la apertura"
+  },
+  {
+   "receta": "graficos.barras",
+   "inicio": 142.34,
+   "args": {
+    "csv": "bob-ross_tabla_grafico/tabla.csv",
+    "titulo": "De los cuadros con árbol, ¿cuántos tienen más de uno?"
+   },
+   "duracion": 12.0,
+   "nota": "la cifra con su contexto"
+  },
+  {
+   "receta": "texto.frase_destacada",
+   "inicio": 179.94,
+   "args": {
+    "frase": "Cada una estaba ciega a algo distinto.",
+    "palabras": "palabras.json"
+   },
+   "duracion": 3.65,
+   "nota": "mientras la dices (ci02)"
+  },
+  {
+   "receta": "transiciones.tarjetas",
+   "inicio": 245.54,
+   "args": {},
+   "duracion": 1.0,
+   "nota": "cambio de sección (se01)"
+  },
+  {
+   "receta": "combinaciones.titulo_letras_raya",
+   "inicio": 246.94,
+   "args": {
+    "texto": "Parte 2. Un mapa sin reloj"
+   },
+   "duracion": 3.8,
+   "nota": "misma animación que la apertura"
+  },
+  {
+   "receta": "texto.definicion_tarjeta",
+   "inicio": 300.54,
+   "args": {
+    "termino": "PCA",
+    "definicion": "Girar los ejes hasta la dirección en que más se separan los datos."
+   },
+   "duracion": 5.5,
+   "nota": "el nombre al final, con la tarjeta de siempre (ex01)"
+  },
+  {
+   "receta": "graficos.barras",
+   "inicio": 354.54,
+   "args": {
+    "csv": "bob-ross_moneda_grafico/tabla.csv",
+    "titulo": "Pares de temporadas bien ordenados"
+   },
+   "duracion": 12.0,
+   "nota": "la cifra con su contexto"
+  },
+  {
+   "receta": "transiciones.tarjetas",
+   "inicio": 404.14,
+   "args": {},
+   "duracion": 1.0,
+   "nota": "cambio de sección (se01)"
+  },
+  {
+   "receta": "combinaciones.titulo_letras_raya",
+   "inicio": 405.54,
+   "args": {
+    "texto": "Parte 3. Trece cuadros que nadie pintó"
+   },
+   "duracion": 3.8,
+   "nota": "misma animación que la apertura"
+  },
+  {
+   "receta": "graficos.barras",
+   "inicio": 411.94,
+   "args": {
+    "csv": "bob-ross_regla_grafico/tabla.csv",
+    "titulo": "Mejora frente a repetir el promedio"
+   },
+   "duracion": 12.0,
+   "nota": "la cifra con su contexto"
+  },
+  {
+   "receta": "texto.frase_destacada",
+   "inicio": 505.14,
+   "args": {
+    "frase": "Noventa y tres por ciento.",
+    "palabras": "palabras.json"
+   },
+   "duracion": 2.95,
+   "nota": "mientras la dices (ci02)"
+  },
+  {
+   "receta": "transiciones.tarjetas",
+   "inicio": 594.34,
+   "args": {},
+   "duracion": 1.0,
+   "nota": "cambio de sección (se01)"
+  },
+  {
+   "receta": "combinaciones.titulo_letras_raya",
+   "inicio": 595.74,
+   "args": {
+    "texto": "Parte final. Hacia un lado"
+   },
+   "duracion": 3.8,
+   "nota": "misma animación que la apertura"
+  },
+  {
+   "receta": "texto.frase_destacada",
+   "inicio": 665.74,
+   "args": {
+    "frase": "siete de sus cuadros ya existían",
+    "palabras": "palabras.json"
+   },
+   "duracion": 3.3,
+   "nota": "mientras la dices (ci02)"
+  },
+  {
+   "receta": "transiciones.fundido_negro",
+   "inicio": 752.54,
+   "args": {},
+   "duracion": 0.8,
+   "nota": "cr01"
+  },
+  {
+   "receta": "texto.frase_destacada",
+   "inicio": 753.69,
+   "args": {
+    "frase": "Empieza donde nadie está mirando",
+    "fondo": "ninguno"
+   },
+   "duracion": 3.5,
+   "nota": "sobre negro (cr01); como capa sobre un clip negro"
+  },
+  {
+   "receta": "canal.pantalla_final",
+   "inicio": 757.44,
+   "args": {},
+   "duracion": 20
+  }
+ ],
+ "preferencias": "Revisión a ciegas del orden de los efectos, José Carlos, 19 de diciembre de 2026 (12 pruebas)"
+}
