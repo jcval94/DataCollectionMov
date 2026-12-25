@@ -26,7 +26,7 @@ Ejemplos. Una duda sobre denominadores llega a P03. Una petición para revisar s
 
 ## Guion, capítulos y partes
 
-Para Claude, Astra y Jake, leer AGENTS.md y las reglas del episodio. Una solicitud concreta de libreto, locución o guion añade a P05 las lecturas de capítulos y guion. Si pide partes, leerlas después de capítulos y antes del guion. Una petición de arquitectura por sí sola no ordena redactar. P05 sin contexto conserva su alcance de planeación. La lectura ciega va por P06 sin ejemplos de JC ni la clave del ensayo. Una guía docente sigue las reglas del producto correspondiente. Montaje queda fuera de esta ruta.
+Para Claude, Astra y Jake, leer AGENTS.md y las reglas del episodio. Una solicitud concreta de libreto, locución o guion añade a P05 las lecturas de capítulos, estructura de Futuro en Construcción y guion, en ese orden. También se reconoce un pedido de episodio al estilo de Futuro en Construcción. Si pide partes, leerlas después de capítulos y antes del guion. Una petición de arquitectura por sí sola no ordena redactar. P05 sin contexto conserva su alcance de planeación. La lectura ciega va por P06 sin ejemplos de JC ni la clave del ensayo. Una guía docente sigue las reglas del producto correspondiente. Vincular el guion o las escenas con multimedia corresponde a P09 y añade la consulta de montaje en modo de planificación. No autoriza usar recursos.
 
 Al preparar una revisión privada del piloto después de instalar #105 y #108, usar el punto de entrada del paquete guion. Si falta, detener la revisión instrumentada. La ruta solo informa de lecturas, no garantiza su ejecución ni registra habilidades como utilizadas.
 

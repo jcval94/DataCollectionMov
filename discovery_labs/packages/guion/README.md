@@ -35,3 +35,43 @@ Tras confirmar cambios en la fuente, generar con `python "$P/sincronizar.py" --e
 - A4.2. [C4 en origen](https://github.com/jcval94/harness-video/pull/30) fijado a 0ec590045935472133911a6001e33cbd49becf9b. Para repetir, desde ese checkout ejecutar `python docs/transferencia-adl/paridad_guion.py --destino ../DataCollectionMov/discovery_labs/packages/guion/skill`. En el árbol final cambiaron solo SKILL.md y scripts/copiar.py. 34/39 iguales contra origen y cinco cambios previstos de salida en prompt al incluir la guía. Al comparar con la instalación local mediante --origen se esperan 39/39. Sin alterar el editor ni el contrato T13.
 - A4.3. En una copia temporal con tests/datos/guion del origen, exponer la carpeta skill como .claude/skills/guion. Ejecutar test_guion y test_guion_orden excluyendo test_exporta_contrato_t13_valido_y_lo_lee_contrato_t13 y test_copia_del_contrato_es_la_fijada, que necesitan al editor. Primer intento 33/34 por omitir dos insumos de ensayo_ani. Con episode_plan.json y production_script.md, 34/34 antes y después. Los insumos privados se quedan en origen.
 - A4.4. Las cinco pruebas públicas cubren instalación, deriva, protección de edición local, descubrimiento documental y pedido. El descubrimiento comprueba las instrucciones que reciben Claude, Astra y Jake. Falta observar sesiones reales independientes. La prueba de pedido comprueba bloqueo sin #105 y compara control y tratamiento al instalarlo. Prueba local conjunta con #105 sobre c79309c, 5/5 y 21/21 del catálogo tras corregir la prueba de procedencia en #105. Capítulos 22/22. Ruff señaló imports y check explícito en subprocess, ya corregidos. No se ejecutaron modelos, voz ni publicación.
+
+## Activación por episodio · 24 de diciembre de 2026
+
+El pedido privado sin entrada explícita usa la arquitectura de Ross FEC01. Para otros temas declara
+`episodio` en el encabezado y pasa la entrada correspondiente. La ruta debe estar en
+`discovery_labs/episodes/<id>/` o en los ejemplos de capítulos. Se valida la entrada y se transmite
+su pregunta central. La verificación del texto contra el mapa completo sigue siendo un paso aparte.
+
+```sh
+D=discovery_labs
+G=.claude/skills/guion/scripts/guion.py
+tmp=$(mktemp -d)
+printf '%s\n' '---' 'episodio: demo-bicis' '---' 'Ejemplo inventado.' > "$tmp/ejemplo.md"
+python "$D/packages/guion/preparar.py" "$tmp/ejemplo.md" "$tmp/demo.json" \
+  --entrada "$D/shared/methodology/capitulos/ejemplos/sintetico/entrada.json" > "$tmp/pedido.json"
+python "$G" revisar "$tmp/ejemplo.md" --adl --json  # se espera REVISAR, faltan las partes
+python -m unittest discover -s discovery_labs/tests -p 'test_guion*'
+node discovery_labs/shared/methodology/router/test.cjs
+```
+
+El coordinador envía la guía completa, incluso en el contraste sin originales de JC. El control
+técnico `prompt --sin-skill` conserva el aislamiento. La CLI activa la revisión de ADL por
+`proyecto: ADL`, por ubicación en `discovery_labs/episodes/` o mediante `--adl`. Un archivo
+privado sin esas señales necesita `estilo: partes` para activar los controles de forma voluntaria.
+No se infiere el proyecto por el tema. El experimento de anunciar cada rótulo sigue siendo opcional.
+
+### Bitácora de activación
+
+- En d0b98db, las nueve pruebas de guion pasaban aunque faltaba el contenido de la referencia en el
+  pedido, el coordinador fijaba el ejemplo de Ross y la revisión podía omitir las reglas sin encabezado.
+- Con la nueva ruta, bicicletas y rachas de básquetbol conservan su pregunta y duración. Un borrador
+  con otro identificador se rechaza antes de crear traza. El caso de panadería detecta numeración
+  repetida, saltos y pregunta ausente. Una petición de episodio por el nombre del estilo inicialmente
+  pedía aclaración. Se incorporó al enrutamiento con prueba de regresión.
+- La comprobación del catálogo rechazó correctamente un cambio local sin confirmar en el router.
+  Repetir desde un checkout limpio de la revisión que se mide.
+- Entorno Linux, Python 3.12.16 y Node 24.24.0. Pruebas locales sobre archivos versionados,
+  13 de guion, 21 del catálogo, 22 de capítulos, 27 de partes y 66 de montaje. Sin proveedores.
+  Esto mide enrutamiento, entrega de contexto y estructura. Quedan fuera la adopción por un modelo,
+  la calidad de la historia, el ensayo del guion privado y la revisión independiente de JC.

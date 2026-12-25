@@ -19,6 +19,23 @@ Pon `estilo: partes` en el encabezado de `guion.md` y `revisar` comprobará lo q
 
 Una sola pregunta empuja todo el video. Si un dato no la mueve, sobra, aunque sea bueno.
 
+## Cambiar de tema
+
+Antes de escribir, identifica la pregunta, una imagen que pueda cambiar de significado, una prueba que
+el público pueda intentar y un resultado que cambie su primera explicación. Si falta evidencia para
+un giro, conserva la incertidumbre. Cada parte puede contener varios capítulos. Los números del rótulo
+siguen el orden de visionado, aunque el material trate de épocas distintas.
+
+| Caso de prueba | Apertura y primera apuesta | Lo que vuelve al final |
+|---|---|---|
+| Bicicletas, ejemplo ficticio | Ves una estación vacía. ¿Cuántos viajes empiezan ahí? | La misma estación con alguien que se va a pie. Los viajes registrados dejan fuera a quien no encontró bici |
+| Rachas de básquetbol, ejemplo metodológico | Elige el siguiente tiro después de tres aciertos | Se ilumina qué tiros podían entrar al cálculo. Cambiar la comparación puede cambiar la lectura de la racha |
+
+Son preguntas de ensayo. No prueban hechos del episodio. Antes de reutilizar algo de la tabla siguiente,
+quita los nombres, cifras y objetos de Ross. Conserva únicamente la función que cumple. Una investigación
+sin persona identificada puede empezar por una acción observable. Nunca agregues un estudio ajeno solo
+para imitar un recurso.
+
 ## Diez movimientos
 
 Los ejemplos son del guion de Bob Ross que se escribió con esta guía. No son frases del canal de referencia. La

@@ -54,3 +54,17 @@ for(const text of [
 ])assert(!(route(text).read||[]).includes(guide),text)
 for(const text of ['Publica el video','Aprueba el guion'])assert.equal(route(text).key,'stop')
 assert.equal(route('Escribe un guion docente para mi clase').key,'clarify')
+
+const fec='../../../.claude/skills/guion/references/futuro-en-construccion.md'
+const montage='../../../.claude/skills/planear-montaje/SKILL.md'
+for(const item of [fec,montage])assert(fs.statSync(path.join(__dirname,'..',item)).isFile())
+for(const text of ['Prepara el guion del episodio de bicicletas','Acorta el libreto de básquetbol',
+ 'Haz el siguiente episodio al estilo de Futuro en Construcción']){
+ const r=route(text)
+ assert(r.read.indexOf(fec)>r.read.indexOf(chapters)&&r.read.indexOf(guide)>r.read.indexOf(fec))
+}
+const media=route('Relaciona el guión con la multimedia necesaria')
+assert(media.key==='P09'&&media.read.includes(montage)&&!media.execute&&!media.authorize)
+for(const text of ['Guion docente de una clase','Aprueba el guion','P05','Revisa un script de Python']){
+ assert(!(route(text).read||[]).includes(fec))
+}
