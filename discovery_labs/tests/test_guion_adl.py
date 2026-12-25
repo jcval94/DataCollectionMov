@@ -62,6 +62,11 @@ class GuionADL(unittest.TestCase):
             self.assertIn(
                 ".claude/skills/guion/SKILL.md", (ROOT / name).read_text("utf8")
             )
+        local = (ROOT / "discovery_labs/AGENTS.md").read_text("utf8")
+        self.assertIn("packages/guion/skill/SKILL.md", local)
+        self.assertNotIn("copia fijada desde jcval94/harness-video", local)
+        self.assertIn("discovery_labs/packages/guion/preparar.py", local)
+        self.assertIn("lector ciego (P06)", local)
         self.assertIn("AGENTS.md", (PACKAGE / "README.md").read_text("utf8"))
 
     def test_cli_prompt(self):
