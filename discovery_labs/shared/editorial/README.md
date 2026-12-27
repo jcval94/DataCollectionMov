@@ -51,6 +51,30 @@ Valoraciones directas de JC. Guiones generados, conservados en Biblioteca como R
 | R1-04 | 7 | Tal vez | Conservar la búsqueda visual. Recuperar el amigo del árbol. |
 | R1-05 | 7.2 | Sí | La mirada de Hankins fuera de cámara fue la única que le hizo olvidar que evaluaba. Mostrar el gesto antes de explicar el secreto. |
 
+## Aperturas de Bob Ross · 27 de diciembre de 2026
+
+Selección de JC en una ronda de cinco propuestas del asistente para el video de los 403 programas. Se conservan solo las dos mejor valoradas, con su número original. Las notas son de JC y se refieren al interés por seguir viendo el video.
+
+### R2-03 · Intriga · 5/5
+
+> En 1995 murió Bob Ross. Pero casi treinta años después, en 2024, ocurrió algo que nos dio una oportunidad extraordinaria para poner a prueba una idea bastante ambiciosa. ¿Se puede predecir la creatividad de una persona?
+
+**Nota de JC** — «excelente, así (guarda esto), me dejaste super intrigado, (y dime qué fue)»
+
+**Qué conservar.** El salto entre fechas deja una pregunta concreta abierta. ¿Qué pasó en 2024 que permitiría poner a prueba una predicción sobre alguien que murió en 1995? La reacción de JC señala dónde está la intriga.
+
+**Límite.** En la [serie de 2024](https://www.pbs.org/video/misty-mountain-morning-aE7o4B/), Nicholas Hankins retoma diseños que Ross preparó para la temporada 32. [PBS ya mostraba a Hankins pintando el mismo paisaje en 2023](https://www.pbs.org/video/misty-mountain-morning-J6841d/). Evitar presentar 2024 como el descubrimiento de las obras. Sigue pendiente comparar los diseños con las predicciones. Acertar motivos tampoco demostraría que se puede predecir la creatividad.
+
+### R2-04 · Desafiar una intuición · 4/5
+
+> Si te dijera que Bob Ross se pasó once años pintando prácticamente el mismo cuadro, ¿estarías de acuerdo? Bueno, resulta que hay una manera bastante curiosa de intentar responder esa pregunta.
+
+**Nota de JC** — «También muy bien porque es algo en lo que la mayoría estaría en desacuerdo y lo desafío»
+
+**Qué conservar.** Invitar a tomar postura antes de mostrar la evidencia. Quien discrepa ya tiene un motivo para examinar los cuadros y defender su respuesta.
+
+**Límite.** El desacuerdo mayoritario es una intuición de JC. La repetición es una hipótesis para discutir. Dos fichas con los mismos motivos pueden corresponder a composiciones distintas.
+
 ## Mantenimiento
 
 Una entrada por ejemplo. Para añadir otra, guardar ID estable, procedencia, autoría, fecha si consta, función, texto o enlace canónico, efecto y límites. Si reaparece en otro documento, enlazarlo desde su entrada. Si se recupera un original previo, conservar ambas versiones con fecha. No borrar fuentes históricas ni editar las copias fijadas de guion. Para replicar una prueba, mantener tema, duración y voz constantes y variar un solo factor.
