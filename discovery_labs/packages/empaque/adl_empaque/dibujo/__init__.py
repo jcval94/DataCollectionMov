@@ -1,19 +1,23 @@
-"""De fichas.json a cinco miniaturas: SVG editable, JPG de 1280×720 y vistas de 320 y 168 px."""
+"""De fichas.json a varias miniaturas: SVG editable, JPG de 1280×720 y vistas de 320 y 168 px."""
 import copy
 import tempfile
 from pathlib import Path
 
 from .. import VERSION
 from ..comun import ErrorEmpaque, aplanar, escribir_json, huella, leer_json
+from ..entrada import abrir as _entrada
+from ..fotos import registro, usadas
+from ..rondas import cargar, revisar_reparto
 from . import estilos, medir
 from .motivos import CATALOGO, catalogo as _dibujos
 
 PARECIDO_MAX = 0.8
-PROPIOS = ("A", "B", "C", "D")
+PROPIOS = ("A", "B", "C", "D", "F")
 
 
 def catalogo():
-    return {"dibujos": _dibujos(), "papeles": estilos.PAPELES}
+    return {"dibujos": _dibujos(), "papeles": estilos.PAPELES,
+            "fotos": {i: {"medida": r["medida"], "cuidado": r.get("cuidado", "")} for i, r in registro().items()}}
 
 
 def componer(ficha, estilo):
@@ -22,8 +26,8 @@ def componer(ficha, estilo):
     for e in ficha.get("elementos") or []:
         if e.get("dibujo") not in CATALOGO:
             raise ErrorEmpaque(f"{estilo}: no existe el dibujo «{e.get('dibujo')}»; hay: {', '.join(CATALOGO)}")
-    if not ficha.get("elementos"):
-        raise ErrorEmpaque(f"{estilo}: la ficha no trae elementos")
+    if not ficha.get("foto" if estilo == "F" else "elementos"):
+        raise ErrorEmpaque(f"{estilo}: la ficha no trae {'foto' if estilo == 'F' else 'elementos'}")
     try:
         cuerpo, cajas = estilos.ESTILOS[estilo](ficha)
     except (TypeError, KeyError, ValueError) as error:
@@ -55,7 +59,7 @@ def _pieza(ficha, estilo, nombre, destino, hay, hechas):
         return {**previa, "idea": ficha.get("idea")}
     errores, avisos = medir.revisar_svg(svg, cajas)
     pieza = {"id": nombre, "estilo": estilo, "idea": ficha.get("idea"), "svg": f"{nombre}.svg", "jpg": None, "chica": None, "mini": None,
-             "sha256": huella(svg), "contraste": None, "cajas": cajas}
+             "sha256": huella(svg), "contraste": None, "cajas": cajas, "fotos": usadas(ficha)}
     if not hay:
         return {**pieza, "errores": [*errores, "falta un conversor de SVG: instala librsvg (rsvg-convert) o Chrome"], "avisos": avisos}
     from PIL import Image
@@ -84,7 +88,7 @@ def _repetidas(piezas, destino):
     return juntas
 
 
-def dibujar_bocetos(bocetos, pares, destino):
+def dibujar_bocetos(bocetos, pares, destino, gustos=None):
     """Una miniatura por par, para votar título e imagen juntos. Cada una con su idea y el estilo que mejor la cuenta."""
     destino, hay = Path(destino), medir.conversor()
     destino.mkdir(parents=True, exist_ok=True)
@@ -99,33 +103,39 @@ def dibujar_bocetos(bocetos, pares, destino):
         if aplanar(" ".join(ficha["texto"])) != aplanar(par["texto"]):
             raise ErrorEmpaque(f"{par['id']}: el boceto cambió el texto; el par dice «{par['texto']}»")
         piezas.append(_pieza({"acento": len(ficha["texto"]), **ficha}, ficha["estilo"], par["id"], destino, hay, hechas))
-    if len({p["estilo"] for p in piezas}) < min(4, len(pares)):
-        errores.append("usa los cuatro estilos entre las opciones del episodio")
+    errores += revisar_reparto([p["estilo"] for p in piezas], gustos or {"pedidos": [], "votos": []})
     salida = {"version": VERSION, "conversor": hay, "piezas": piezas, "errores": errores + _repetidas(piezas, destino), "avisos": []}
     escribir_json(destino / "bocetos.json", salida)
     return salida
 
 
-def dibujar_fichas(fichas, texto_elegido, titulo, destino):
-    """Los cuatro estilos y la plantilla Señal para el par que ya eligió JC."""
+def dibujar_fichas(fichas, texto_elegido, titulo, destino, gustos=None):
+    """Varias imágenes para el mismo título y el mismo texto: la plantilla Señal y cuatro o más piezas.
+
+    Sin votos previos, una por estilo. Con votos, al menos la mitad en lo que ha funcionado. Si un estilo se repite, la pieza
+    lleva su propia clave y dice su estilo: "C2": {"estilo": "C", ...}."""
     destino, hay = Path(destino), medir.conversor()
     destino.mkdir(parents=True, exist_ok=True)
     if aplanar(" ".join(fichas["texto"])) != aplanar(texto_elegido):
         raise ErrorEmpaque(f"las fichas cambiaron el texto: JC eligió «{texto_elegido}»")
-    faltan = [e for e in estilos.ESTILOS if e not in fichas["piezas"]]
-    if faltan:
-        raise ErrorEmpaque(f"faltan fichas: {', '.join(faltan)}")
+    propias = [f.get("estilo", c) for c, f in fichas["piezas"].items() if c != "senal"]
+    if "senal" not in fichas["piezas"] or len(propias) < 4:
+        raise ErrorEmpaque("faltan fichas: hacen falta la plantilla «senal» y al menos cuatro piezas más")
     hechas, piezas = _hechas(destino, "piezas.json", hay), []
-    for estilo in estilos.ESTILOS:
-        ficha = {"texto": fichas["texto"], "acento": fichas.get("acento", len(fichas["texto"])), **fichas["piezas"][estilo]}
+    for clave, ficha in fichas["piezas"].items():
+        estilo = ficha.get("estilo", clave)
+        if estilo not in estilos.ESTILOS or not clave.isalnum():
+            raise ErrorEmpaque(f"{clave}: no sé con qué estilo dibujarla; agrega \"estilo\"")
+        ficha = {"texto": fichas["texto"], "acento": fichas.get("acento", len(fichas["texto"])), **ficha}
         if aplanar(" ".join(ficha["texto"])) != aplanar(texto_elegido):
-            raise ErrorEmpaque(f"{estilo}: el texto tiene que ser el mismo en las cinco piezas")
-        piezas.append(_pieza(ficha, estilo, f"m-{estilo.lower()}", destino, hay, hechas))
-    ideas, avisos = [fichas["piezas"][e].get("idea") for e in PROPIOS], []
-    if None in ideas or len(set(ideas)) < 4:
-        avisos.append("cada estilo necesita su propia idea escrita, no la misma repetida")
+            raise ErrorEmpaque(f"{clave}: el texto tiene que ser el mismo en todas las piezas")
+        piezas.append(_pieza(ficha, estilo, f"m-{clave.lower()}", destino, hay, hechas))
+    ideas, avisos = [f.get("idea") for c, f in fichas["piezas"].items() if c != "senal"], []
+    if None in ideas or len(set(ideas)) < len(ideas):
+        avisos.append("cada pieza necesita su propia idea escrita, no la misma repetida")
     salida = {"version": VERSION, "titulo": titulo, "texto": texto_elegido, "conversor": hay, "piezas": piezas,
-              "errores": _repetidas([p for p in piezas if p["estilo"] != "senal"], destino), "avisos": avisos}
+              "errores": revisar_reparto(propias, gustos or {"pedidos": [], "votos": []}) + _repetidas([p for p in piezas if p["estilo"] != "senal"], destino),
+              "avisos": avisos}
     escribir_json(destino / "piezas.json", salida)
     return salida
 
@@ -135,12 +145,13 @@ def bocetar(carpeta):
     elegidos = leer_json(carpeta / "revision.json")["elegidos"]
     if not elegidos:
         raise ErrorEmpaque("todavía no hay pares elegidos: corrige propuestas.json")
-    return dibujar_bocetos(leer_json(carpeta / "bocetos.json"), [p for g in ("sistema", "base") for p in elegidos[g]], carpeta / "bocetos")
+    return dibujar_bocetos(leer_json(carpeta / "bocetos.json"), [p for g in ("sistema", "base") for p in elegidos[g]], carpeta / "bocetos",
+                           cargar(_entrada(carpeta)[0]))
 
 
 def dibujar(carpeta):
     carpeta = Path(carpeta)
     if not (carpeta / "eleccion_titulos.json").is_file():
-        raise ErrorEmpaque("los cuatro estilos se dibujan después de que JC elija el par")
+        raise ErrorEmpaque("las miniaturas finales se dibujan después de que JC elija el par")
     par = leer_json(carpeta / "eleccion_titulos.json")["par"]
-    return dibujar_fichas(leer_json(carpeta / "fichas.json"), par["texto"], par["titulo"], carpeta / "piezas")
+    return dibujar_fichas(leer_json(carpeta / "fichas.json"), par["texto"], par["titulo"], carpeta / "piezas", cargar(_entrada(carpeta)[0]))

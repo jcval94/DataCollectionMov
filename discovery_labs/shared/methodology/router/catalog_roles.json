@@ -21,6 +21,8 @@
   "planear-montaje": ["plan de efectos", "guion o corte alineado y preferencias de JC", "plan revisado y avisos"],
   "empaque": ["título y proceso de empaque", "guion congelado, vetos y elección de JC", "par elegido, informe y contrato P07"],
   "miniaturas": ["miniatura", "par elegido y límites del episodio", "SVG, JPG y medidas"],
+  "fotos-reales": ["miniatura", "idea visual y página de la foto", "foto registrada y ficha de estilo F"],
+  "segunda-ronda": ["aprendizaje de votos", "votos cerrados de JC", "gustos.json y votación nueva"],
   "production": ["montaje", "storyboard sintético", "simulacro y control técnico"],
   "learning": ["aprendizaje posterior", "corte y eventos sintéticos", "métricas por escena"],
   "editar-video": ["montaje", "crudo o paquete aprobado", "ruta de edición y revisión"],

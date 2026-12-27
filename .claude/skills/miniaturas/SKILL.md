@@ -1,7 +1,7 @@
 ---
 name: miniaturas
-description: Diseña y dibuja las miniaturas de un episodio de AI Discovery Labs o AI News (arte contemporáneo, meme original, cinemático y cartel de propaganda) como SVG editable y JPG, con medidas automáticas de lectura, contraste y color. Úsala cuando pida dibujar, componer, variar o corregir una miniatura o thumbnail, o cuando `empaque` llegue a ese paso. No la uses para elegir el título ni para piezas con la cara de JC, que salen de harness-video.
-version: 0.1.0
+description: Diseña y dibuja las miniaturas de un episodio de AI Discovery Labs o AI News (foto real con luz de cine, cinemático, arte contemporáneo, meme original y cartel de propaganda) como SVG editable y JPG, con medidas automáticas de lectura, contraste y color. Úsala cuando pida dibujar, componer, variar o corregir una miniatura o thumbnail, o cuando `empaque` llegue a ese paso. No la uses para elegir el título ni para piezas con la cara de JC, que salen de harness-video.
+version: 0.2.0
 ---
 
 # Miniaturas
@@ -17,7 +17,7 @@ Se usa dos veces por episodio:
 | Bocetos | cinco pares de título y texto | `bocetos.json` y `bocetos/` | todo: cada par lleva su idea y el estilo que mejor la cuenta |
 | Final | el par que ganó (`eleccion_titulos.json`) | `fichas.json` y `piezas/` | la idea y el estilo; título y texto quedan fijos |
 
-Cada pieza sale como SVG, JPG de 1280×720 y vistas de 320 y 168 px. En la ronda de bocetos usa los cuatro estilos entre las cinco opciones y no digas cuál viene de la línea base.
+Cada pieza sale como SVG, JPG de 1280×720 y vistas de 320 y 168 px. El pedido trae lo que JC ha votado y pedido. Mientras no haya un estilo a favor, la ronda de bocetos usa cuatro distintos; cuando lo hay, ocupa al menos la mitad. No digas cuál viene de la línea base.
 
 ## Cómo pensar cada una
 
@@ -34,6 +34,7 @@ Lo que cambia de una pieza a otra es la **idea**, no el color.
 | A. Contemporáneo | un objeto solo, recortado, con mucho aire | contar una escena |
 | B. Meme | alguien que reacciona a algo que está del otro lado | explicar el chiste; humor sobre lo que la entrada marca en `sin_humor` |
 | C. Cinemático | algo pequeño frente a algo enorme; el segundo antes | llenar el cuadro |
+| F. Foto real | el objeto exacto de la promesa, con una sola luz. Se hace con [fotos-reales](../fotos-reales/SKILL.md) | fotos genéricas de tecnología, caras conocidas |
 | D. Cartel | un gesto que manda, en diagonal | estrellas, puños, banderas, soles con rayos, partidos o consignas |
 | Señal | la plantilla de hoy, con el dibujo más obvio | mejorarla: es la línea base |
 
@@ -44,7 +45,7 @@ Lo que cambia de una pieza a otra es la **idea**, no el color.
   "a1": {"estilo": "C", "idea": "…", "papel": "noche", "luz": [890, 60], "texto": ["¿CUÁL", "VISTE TÚ?"], "elementos": [{"dibujo": "caballete", "x": 890, "y": 420, "escala": 1.1}]}}}
 ```
 
-Una entrada por id de par, con su `estilo` (A, B, C o D). Los demás campos son los de abajo.
+Una entrada por id de par, con su `estilo` (A, B, C, D o F). Los demás campos son los de abajo.
 
 ## fichas.json
 
@@ -58,6 +59,7 @@ Una entrada por id de par, con su `estilo` (A, B, C o D). Los demás campos son 
   "senal": {"idea": "Plantilla actual.", "elementos": [{"dibujo": "moneda"}]}}}
 ```
 
+- Hacen falta `senal` y al menos cuatro piezas más. Para repetir un estilo usa otra clave: `"C2": {"estilo": "C", …}`.
 - El lienzo mide 1280×720 y cada dibujo vive en una caja de 400×400 centrada en su (x, y). Con `escala` 1.5 mide 600.
 - El texto va: A arriba a la izquierda, B arriba y centrado, C y D abajo a la izquierda. Deja ese lugar libre. `texto_en` (x, y, ancho, alto, tope) lo mueve.
 - `espejo: true` voltea un dibujo. `colores` cambia los de uno solo.
@@ -65,12 +67,12 @@ Una entrada por id de par, con su `estilo` (A, B, C o D). Los demás campos son 
 
 ## Dibujar y corregir
 
-`$E bocetar CARPETA` y `$E dibujar CARPETA` rechazan la pieza si el texto no se lee a 168 px, se pierde contra el fondo, tapa la esquina de la duración o se sale del margen; si hay verde, imágenes o enlaces de fuera; o si dos estilos comparten composición. Corrige la ficha, no la regla.
+`$E bocetar CARPETA` y `$E dibujar CARPETA` rechazan la pieza si el texto no se lee a 168 px, se pierde contra el fondo, tapa la esquina de la duración o se sale del margen; si hay verde, enlaces de fuera o una foto sin registrar; o si dos estilos comparten composición. Corrige la ficha, no la regla.
 
 Después **míralas todas**, grandes y a 168 px. Las medidas no ven si un dedo parece martillo, si dos cosas se tocan feo o si el chiste no se entiende. Dos rondas de corrección como máximo; luego di qué no salió.
 
 ## Alto
 
 - Nada de la cara o los cuadros de Bob Ross, personajes, logos ni plantillas de memes ajenas. Tampoco «al estilo de» un artista vivo.
-- Un recurso de fuera necesita licencia anotada y el visto bueno de JC. Por defecto todo es propio y cuesta $0.
+- Una foto de fuera entra solo por `recursos.json`, con autor, página y licencia. Todo cuesta $0.
 - Quien dibuja no califica: la rúbrica y las lecturas las hace otro.

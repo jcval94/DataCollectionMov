@@ -5,7 +5,7 @@ import shutil
 import zlib
 from pathlib import Path
 
-from . import VERSION, pedidos, votacion
+from . import VERSION, pedidos, rondas, votacion
 from .comun import RAIZ, ErrorEmpaque, aplanar, canonico, escribir_json, huella, leer_json
 from .entrada import abrir
 from .reglas import elegir, revisar, revisar_angulos, titulos_reales
@@ -16,9 +16,30 @@ META, LECTURAS, ENTIENDEN = 80, 4, 3
 INTENTOS = 2
 
 
+def _revisar_ronda(carpeta, corpus):
+    """Segunda ronda en adelante: opciones nuevas y las que gustaron, sin otra línea base."""
+    entrada, g = abrir(carpeta)
+    propuestas, arrastre = leer_json(carpeta / "propuestas.json"), leer_json(carpeta / "arrastre.json")
+    pares = propuestas["pares"]
+    por_par, generales = rondas.revisar_pares(pares, arrastre)
+    filas = revisar(entrada, g, pares, titulos_reales(corpus) if corpus else [])
+    for f in filas:
+        f["errores"] += por_par.get(f["id"], [])
+    linaje = {v["id"]: v["origen"] for v in arrastre["votados"]}
+    grupo = {p["id"]: linaje.get(p.get("viene_de"), "sistema") for p in pares}
+    errores = generales + [f"{f['id']}: {e}" for f in filas for e in f["errores"]]
+    escribir = {"entrada_sha256": entrada["sha256"], "ronda": arrastre["ronda"], "autores": {"sistema": propuestas.get("autor")}, "angulos": generales,
+                **{o: [f for f in filas if grupo[f["id"]] == o] for o in ("sistema", "base")},
+                "elegidos": None if errores else {o: [p for p in pares if grupo[p["id"]] == o] for o in ("sistema", "base")}}
+    escribir_json(carpeta / "revision.json", escribir)
+    return escribir, errores
+
+
 def revisar_titulos(carpeta, corpus=None):
     """Aplica las reglas a los dos grupos y escribe revision.json. Devuelve (revision, errores que hay que corregir)."""
     carpeta = Path(carpeta)
+    if (carpeta / "arrastre.json").is_file():
+        return _revisar_ronda(carpeta, corpus)
     entrada, g = abrir(carpeta)
     sistema, base = leer_json(carpeta / "propuestas.json"), leer_json(carpeta / "base.json")
     reales = titulos_reales(corpus) if corpus else []
@@ -62,14 +83,19 @@ def _titulos(carpeta, modelo, corpus):
         return [] if revision["elegidos"] else errores  # con tres pares buenos no hace falta otra llamada
 
     entrada, g = abrir(carpeta)
-    faltan = []
-    for nombre, destino, pedido in (("base", "base.json", pedidos.pedido_base), ("titulos", "propuestas.json", pedidos.pedido_titulos)):
+    faltan, gustos = [], rondas.en_palabras(rondas.cargar(entrada))
+    if (carpeta / "arrastre.json").is_file():
+        arrastre = leer_json(carpeta / "arrastre.json")
+        pasos = [("ronda", "propuestas.json", lambda e, g: pedidos.pedido_ronda(e, g, arrastre, gustos))]
+    else:  # la línea base se pide sin lo aprendido
+        pasos = [("base", "base.json", pedidos.pedido_base), ("titulos", "propuestas.json", lambda e, g: pedidos.pedido_titulos(e, g, gustos))]
+    for nombre, destino, pedido in pasos:
         if (carpeta / destino).is_file():
             continue
         p = pedido(entrada, g)
         if modelo:
             _con_modelo(carpeta, modelo, nombre, p, destino,
-                        corregir if nombre == "titulos" else None)
+                        corregir if nombre != "base" else None)
         else:
             faltan.append((pedidos.guardar(carpeta, nombre, p), destino))
     return faltan
@@ -79,7 +105,7 @@ def _bocetos(carpeta, modelo):
     from . import dibujo
     entrada, _ = abrir(carpeta)
     elegidos = leer_json(carpeta / "revision.json")["elegidos"]
-    p = pedidos.pedido_bocetos(entrada, elegidos["sistema"] + elegidos["base"], dibujo.catalogo())
+    p = pedidos.pedido_bocetos(entrada, elegidos["sistema"] + elegidos["base"], dibujo.catalogo(), rondas.en_palabras(rondas.cargar(entrada)))
     if not modelo:
         return pedidos.guardar(carpeta, "bocetos", p)
     _con_modelo(carpeta, modelo, "bocetos", p, "bocetos.json", lambda: _errores(dibujo.bocetar(carpeta)))
@@ -94,7 +120,7 @@ def _fichas(carpeta, modelo):
     entrada, g = abrir(carpeta)
     par = leer_json(carpeta / "eleccion_titulos.json")["par"]
     boceto = leer_json(carpeta / "bocetos.json")["piezas"].get(par["id"])
-    p = pedidos.pedido_fichas(entrada, g, par, dibujo.catalogo(), boceto)
+    p = pedidos.pedido_fichas(entrada, g, par, dibujo.catalogo(), boceto, rondas.en_palabras(rondas.cargar(entrada)))
     if not modelo:
         return pedidos.guardar(carpeta, "fichas", p)
     _con_modelo(carpeta, modelo, "fichas", p, "fichas.json",
@@ -171,7 +197,7 @@ def seguir(carpeta, modelo=None, corpus=None):
     def pagina(ronda):
         return [r for r in [carpeta / f"votacion_{ronda}/index.html"] if r.is_file()]
 
-    if not (existe("propuestas.json") and existe("base.json")):
+    if not (existe("propuestas.json") and (existe("base.json") or existe("arrastre.json"))):
         faltan = _titulos(carpeta, modelo, corpus)
         if faltan:
             return toca("modelo", "contestar los pedidos y guardar " + ", ".join(d for _, d in faltan), [r for r, _ in faltan])
@@ -186,7 +212,7 @@ def seguir(carpeta, modelo=None, corpus=None):
             revision, errores = revisar_titulos(carpeta, corpus)
             if not revision["elegidos"]:
                 return toca("modelo", "corregir propuestas.json: " + " · ".join(errores[:8]), [carpeta / "revision.json"])
-            hechos.append("reglas aplicadas; tres pares y dos de línea base elegidos")
+            hechos.append(f"reglas aplicadas; {sum(len(x) for x in revision['elegidos'].values())} pares van a votación")
             if not existe("bocetos.json"):
                 pedido = _bocetos(carpeta, modelo)
                 if pedido:
@@ -199,17 +225,20 @@ def seguir(carpeta, modelo=None, corpus=None):
             hechos.append("votación de título e imagen armada")
         return toca("JC", "votar título e imagen juntos; publica la página y guarda sus respuestas en votos_titulos.json", pagina("titulos"))
     if not existe("eleccion_titulos.json"):
-        r = votacion.abrir_votos(carpeta, "titulos")
+        try:
+            r = votacion.abrir_votos(carpeta, "titulos")
+        except votacion.SinEleccion as error:
+            return toca("modelo", f"{error}. Corre `aprender {carpeta}` y `ronda {carpeta}` para armar otras opciones", [carpeta / "votos_titulos.json"])
         if r["gana"] == "ninguna":
-            return toca("modelo", "JC no eligió ninguno: lee sus motivos y propón otros en una carpeta nueva", [carpeta / "votos_titulos.json"])
+            return toca("modelo", f"JC no eligió ninguno: corre `aprender {carpeta}` y `ronda {carpeta}`, y propón otros", [carpeta / "votos_titulos.json"])
         grupos = leer_json(carpeta / "revision.json")["elegidos"]
         r["par"] = next(p for p in grupos[r["elegida"]["origen"]] if p["id"] == r["elegida"]["id"])
         escribir_json(carpeta / "eleccion_titulos.json", r)
-        hechos.append(f"clave abierta: JC eligió «{r['par']['titulo']}» ({'línea base' if r['gana'] == 'base' else 'sistema nuevo'})")
+        hechos.append(f"clave abierta: {'el único sí de JC es' if r['deducida'] else 'JC eligió'} «{r['par']['titulo']}» ({'línea base' if r['gana'] == 'base' else 'sistema nuevo'})")
     if not existe("fichas.json"):
         pedido = _fichas(carpeta, modelo)
         if pedido:
-            return toca("modelo", "diseñar las cuatro composiciones y guardar fichas.json", [pedido])
+            return toca("modelo", "diseñar las composiciones y guardar fichas.json", [pedido])
         hechos.append("composiciones pedidas al modelo")
     if not existe("votos_miniaturas.json"):
         from . import dibujo
@@ -264,7 +293,8 @@ def informe(carpeta):
     lineas = [f"# Empaque de {entrada['episodio']}", "", f"Guion `{entrada['ruta']}`, SHA-256 `{entrada['sha256']}`. Estado: {entrada['estado']}.",
               "", "| Criterio | Resultado |", "|---|---|", *[f"| {k} | {marcas[v]} |" for k, v in c.items()], "",
               f"**{'Este episodio cumple los cuatro' if all(v is True for v in c.values()) else 'No está listo para producción'}.** Un episodio y un juez no predicen clics.",
-              "", "## Título e imagen", "", f"Elegido: «{t['par']['titulo']}», con el texto «{t['par']['texto']}».", ""]
+              "", "## Título e imagen", "", f"Elegido: «{t['par']['titulo']}», con el texto «{t['par']['texto']}»."
+              + (" JC no marcó una final; fue su único «sí»." if t.get("deducida") else ""), ""]
     for ronda in ("titulos", "miniaturas"):
         ruta = carpeta / f"eleccion_{ronda}.json"
         if not ruta.is_file():
@@ -280,12 +310,14 @@ def informe(carpeta):
         lineas.append(f"- {'Línea base' if quien == 'base' else 'Sistema'}: {a.get('modelo', 'modelo sin declarar')}, "
                       f"{'sesión limpia' if a.get('aislado') else 'sin aislar de la otra versión'}; costo {a.get('costo_usd') if a.get('costo_usd') is not None else 'sin medir'}.")
     lecturas = leer_json(carpeta / "lecturas.json") if (carpeta / "lecturas.json").is_file() else []
+    fotos = {f["id"]: f for n in ("bocetos/bocetos.json", "piezas/piezas.json") if (carpeta / n).is_file() for p in leer_json(carpeta / n)["piezas"] for f in p.get("fotos") or []}
+    lineas += [f"- Foto {f['id']}: {f['autor']}, {f['licencia']}, {f['pagina']}" for f in fotos.values()]
     if lecturas:
         lineas.append(f"- Lecturas: {sum(x.get('tipo') == 'ia' for x in lecturas)} de IA y {sum(x.get('tipo') == 'persona' for x in lecturas)} de personas.")
     return "\n".join(lineas) + "\n"
 
 
-RESPALDO = ("entrada.json", "propuestas.json", "base.json", "revision.json", "bocetos.json", "clave_titulos.json", "eleccion_titulos.json",
+RESPALDO = ("entrada.json", "arrastre.json", "propuestas.json", "base.json", "revision.json", "bocetos.json", "clave_titulos.json", "eleccion_titulos.json",
             "fichas.json", "lecturas.json", "rubrica.json", "clave_miniaturas.json", "registro.json")
 
 
@@ -318,7 +350,7 @@ def recuperar(respaldo, ruta_guion, carpeta):
     return sorted(archivos)
 
 
-PUBLICOS = ("entrada.json", "base.json", "propuestas.json", "revision.json", "bocetos.json", "eleccion_titulos.json", "fichas.json", "lecturas.json",
+PUBLICOS = ("entrada.json", "arrastre.json", "base.json", "propuestas.json", "revision.json", "bocetos.json", "eleccion_titulos.json", "fichas.json", "lecturas.json",
             "rubrica.json", "eleccion_miniaturas.json", "clave_titulos.json", "clave_miniaturas.json", "registro.json", "informe.md")
 
 
@@ -329,12 +361,12 @@ def contrato_p07(carpeta):
     par = leer_json(carpeta / "eleccion_titulos.json")["par"]
     elegida = leer_json(carpeta / "eleccion_miniaturas.json")["elegida"]
     escena = next(i for i, e in enumerate(g.escenas, 1) if aplanar(par["linea_pago"]) in aplanar(e.texto))
-    ideas = leer_json(carpeta / "fichas.json")["piezas"]
+    ideas = {f"m-{c.lower()}": f for c, f in leer_json(carpeta / "fichas.json")["piezas"].items()}
     return {"schema_version": "1.0.0", "artifact_type": "packaging", "artifact_id": f"{entrada['episodio']}:empaque", "episode_id": entrada["episodio"],
             "owner": "P07", "revision": 1, "status": "draft", "synthetic": entrada["canal"] == "Ejemplo",
             "payload": {"beat_id": f"{entrada['episodio']}:{g.escenas[escena - 1].meta.get('id') or f's{escena}'}",
                         "mode": "early" if entrada["modo"] == "pregunta" else "final", "title": par["titulo"],
-                        "thumbnail_concept": f"{par['texto']} | {ideas[elegida['estilo']]['idea']}" if elegida else par["texto"]}}
+                        "thumbnail_concept": f"{par['texto']} | {ideas[elegida['id']]['idea']}" if elegida else par["texto"]}}
 
 
 def entregar(carpeta, destino=None):

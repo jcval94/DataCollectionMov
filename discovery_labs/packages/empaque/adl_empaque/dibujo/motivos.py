@@ -237,3 +237,23 @@ def globo(p, puntos=True):
     """Un globo de diálogo sin texto."""
     dentro = "".join(f'<circle cx="{x}" cy="-30" r="19" fill="{p["oscuro"]}"/>' for x in (-66, 0, 66)) if puntos else ""
     return _d("M-130 -140H130Q186 -140 186 -84V20Q186 76 130 76H20L-66 156L-52 76H-130Q-186 76 -186 20V-84Q-186 -140 -130 -140Z", p["claro"], p) + dentro
+
+
+@dibujo
+def cadena(p, rota=True):
+    """Tres eslabones en horizontal. rota: el de en medio está abierto."""
+    def eslabon(x, abierto=False):
+        d = (f"M{x - 34} -52H{x - 62}A52 52 0 0 0 {x - 62} 52H{x - 34}M{x + 34} -52H{x + 62}A52 52 0 0 1 {x + 62} 52H{x + 34}" if abierto else
+             f"M{x - 62} -52H{x + 62}A52 52 0 0 1 {x + 62} 52H{x - 62}A52 52 0 0 1 {x - 62} -52Z")
+        color = p["acento"] if abierto else p["base"]
+        borde = f'<path d="{d}" fill="none" stroke="{p["linea"]}" stroke-width="{44 + 2 * p["grosor"]:.1f}" stroke-linecap="round"/>' if p["linea"] else ""
+        return borde + f'<path d="{d}" fill="none" stroke="{color}" stroke-width="44" stroke-linecap="round"/>'
+    return eslabon(-186) + eslabon(186) + eslabon(0, rota)
+
+
+@dibujo
+def abismo(p, hueco=150):
+    """Dos plataformas y un hueco entre ellas. El borde de arriba queda en y = 0."""
+    h = hueco / 2
+    return (_d(f"M-460 0H{-h}L{-h - 26} 70L{-h - 8} 130L{-h - 40} 230H-460Z", p["base"], p) + _d(f"M460 0H{h}L{h + 20} 60L{h + 4} 140L{h + 34} 230H460Z", p["base"], p)
+            + f'<path d="M-460 0H{-h}v16H-460ZM460 0H{h}v16H460Z" fill="{p["claro"]}"/>')

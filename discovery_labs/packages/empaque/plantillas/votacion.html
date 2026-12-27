@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>¿A cuál le darías clic?</title>
-<meta name="claude:search" content="Votación privada de miniaturas con su título para videos. Quien vota dice si le daría clic a cada opción, le pone nota de 0 a 10, escribe un motivo y elige una por episodio. Las notas se guardan solas.">
+<meta name="claude:search" content="Votación privada de miniaturas con su título para videos. Quien vota dice si le daría clic a cada opción, marca su favorita por video y, si quiere, deja un comentario. Todo se guarda solo.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f7f8f8,#050d0a);--caja:light-dark(#fff,#141a17);--ink:light-dark(#141a17,#fff);--suave:light-dark(#454b48,#b4bab7);--linea:light-dark(#d7dbd9,#2a302d);--ambar:#fdaa3e;--foco:light-dark(#94600f,#fdaa3e)}
@@ -28,7 +28,7 @@ header p{margin:12px 0 0;max-width:56ch}
 #avance{white-space:nowrap;flex:none}#guardado{color:var(--suave);text-align:right}
 </style>
 <header><div class="ancho"><h1>¿A cuál le darías clic?</h1><p id="ayuda"></p></div></header>
-<div id="barra"><div class="ancho"><span id="avance"></span><span id="guardado" role="status">Abriendo tus notas…</span></div></div>
+<div id="barra"><div class="ancho"><span id="avance"></span><span id="guardado" role="status">Abriendo tus votos…</span></div></div>
 <style>
 section{padding:34px 0 8px}
 h2{font-size:28px;margin-bottom:20px}
@@ -36,22 +36,20 @@ h2{font-size:28px;margin-bottom:20px}
 .pieza{display:flex;flex-direction:column;gap:12px}
 .cuadro{aspect-ratio:16/9;border-radius:12px;background:#2a302d;width:100%;height:auto;object-fit:cover;display:block}
 .pieza h3{font-size:19px;line-height:1.28;font-weight:700}
-.lista{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.3;color:var(--suave)}
-.lista b{display:block;color:var(--ink);margin-bottom:4px}.lista img{width:168px;height:94px;border-radius:8px;flex:none;object-fit:cover}
 .clic{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.notas{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
 .op{min-height:44px;border:1px solid var(--linea);background:var(--caja);border-radius:10px;cursor:pointer;font-weight:700;padding:6px}
 .op[aria-pressed=true]{background:var(--ambar);border-color:var(--ambar);color:#1a1a1a}
 .etq{font-size:14px;color:var(--suave);margin:0 0 6px}
+.fav{width:100%;margin-top:8px}
+summary{cursor:pointer;color:var(--suave);font-size:15px;min-height:44px;display:flex;align-items:center}summary::before{content:"+";font-weight:800;margin-inline-end:8px}[open]>summary::before{content:"–"}
 textarea{width:100%;min-height:62px;border:1px solid var(--linea);background:var(--caja);border-radius:10px;padding:10px 12px;font-size:16px;resize:vertical}
 .final{scroll-margin-top:64px;margin:34px 0 0;padding:22px 18px;border-radius:16px;background:var(--caja);border:2px solid var(--ambar)}
 .final h3{font-size:22px;margin-bottom:14px}
-.final .op{display:block;width:100%;text-align:start;margin-bottom:8px;padding:11px 14px;line-height:1.3}
-.con-foto{display:flex!important;gap:12px;align-items:center}.con-foto img{width:112px;border-radius:6px;flex:none}
+.final .op{width:100%;margin-bottom:10px}
 footer{padding:30px 0 60px;color:var(--suave)}
 </style>
 <main class="ancho" id="todo"></main>
-<footer><div class="ancho">Cuando termines, dile a Claude «ya voté». Puedes volver y cambiar cualquier respuesta antes de avisar.</div></footer>
+<footer><div class="ancho">Cuando termines, dile a Claude «ya voté». Puedes volver y cambiar cualquier respuesta antes de avisar.<p id="creditos"></p></div></footer>
 <script type="application/json" id="datos">/*DATOS*/</script>
 <script>
 {
@@ -60,8 +58,10 @@ const $=(t,p={},...h)=>{const e=document.createElement(t);for(const k in p)k==='
 const est={votos:{},eleccion:{}},pintar=[],cola={},vuelo={};let db=null,listo=false;
 const aviso=t=>document.getElementById('guardado').textContent=t;
 const piezas=D.episodios.flatMap(e=>e.piezas),K='votos-'+piezas[0].id;
-document.getElementById('ayuda').textContent=mini?'Cinco miniaturas por video con el mismo título. Responde rápido, como si te salieran en el teléfono, y al final quédate con una por video.':'Cinco opciones por video, cada una con su título y su imagen. Responde rápido, como si te salieran en el teléfono, y al final quédate con una por video.';
-function avance(){const n=piezas.filter(p=>est.votos[p.id]?.clic).length,m=D.episodios.filter(e=>est.eleccion[e.id]?.pieza).length;document.getElementById('avance').textContent=`${n} de ${piezas.length} · elegidas ${m}/${D.episodios.length}`}
+const num=['','Una','Dos','Tres','Cuatro','Cinco','Seis','Siete','Ocho'][D.episodios[0].piezas.length]||D.episodios[0].piezas.length;
+document.getElementById('ayuda').textContent=(D.vuelta>1?`Ronda ${D.vuelta}. `:'')+(mini?`${num} miniaturas por video con el mismo título.`:`${num} opciones por video, cada una con su título y su imagen.`)+' Contesta rápido, como si te salieran en el teléfono, y marca tu favorita de cada video.';
+if(D.creditos?.length)document.getElementById('creditos').textContent='Fotos: '+D.creditos.join(', ')+'.';
+function avance(){const n=piezas.filter(p=>est.votos[p.id]?.clic).length,m=D.episodios.filter(e=>est.eleccion[e.id]?.pieza).length;document.getElementById('avance').textContent=`${n} de ${piezas.length} · favoritas ${m}/${D.episodios.length}`}
 const local=()=>{try{localStorage.setItem(K,JSON.stringify({...est,pend:Object.keys(cola)}))}catch{}};
 async function mandar(k){if(!db||vuelo[k])return;vuelo[k]=1;const[c,id]=k.split('/');
  try{while(cola[k]){delete cola[k];aviso('Guardando…');await db.doc(c+'/'+id).set({...est[c][id]})}
@@ -78,13 +78,11 @@ for(const e of D.episodios){
  e.piezas.forEach((p,i)=>{
   const c=$('div',{className:'pieza'});
   c.append($('img',{className:'cuadro',src:p.imagen,alt:`Miniatura ${i+1}, con el texto «${p.texto}»`}),$('h3',{},p.titulo));
-  c.append($('div',{className:'lista'},$('img',{src:p.imagen,alt:''}),$('div',{},$('b',{},p.titulo),'Así se ve en la lista')));
-  c.append($('div',{},$('p',{className:'etq'},'¿Le darías clic?'),$('div',{className:'clic'},...[['Sí','si'],['Tal vez','tal vez'],['No','no']].map(([t,v])=>boton(t,'votos',p.id,'clic',v)))));
-  c.append($('div',{},$('p',{className:'etq'},'Nota de 0 a 10'),$('div',{className:'notas'},...Array.from({length:11},(_,n)=>boton(String(n),'votos',p.id,'nota',n,{'aria-label':'Nota '+n})))));
-  c.append(motivo('votos',p.id,'¿Por qué?','Motivo de la opción '+(i+1)));r.append(c)});
- const f=$('div',{className:'final'},$('h3',{},`Para ${nombre}, me quedo con…`));
- e.piezas.forEach((p,i)=>f.append(boton([$('img',{src:p.imagen,alt:''}),mini?`Opción ${i+1}`:p.titulo],'eleccion',e.id,'pieza',p.id,{className:'op con-foto'})));
- f.append(boton('Ninguna','eleccion',e.id,'pieza','ninguna'),motivo('eleccion',e.id,'¿Qué le cambiarías?','Motivo de la elección'));
+  const fav=$('button',{type:'button',className:'op fav',on:{click:()=>poner('eleccion',e.id,'pieza',est.eleccion[e.id]?.pieza===p.id?null:p.id)}});
+  pintar.push(()=>{const si=est.eleccion[e.id]?.pieza===p.id;fav.setAttribute('aria-pressed',si);fav.textContent=si?'★ Mi favorita':'☆ Es mi favorita'});
+  c.append($('div',{},$('p',{className:'etq'},'¿Le darías clic?'),$('div',{className:'clic'},...[['Sí','si'],['Tal vez','tal vez'],['No','no']].map(([t,v])=>boton(t,'votos',p.id,'clic',v))),fav));
+  c.append($('details',{},$('summary',{},'Dejar un comentario'),motivo('votos',p.id,'¿Qué te gustó o qué le cambiarías?','Comentario de la opción '+(i+1))));r.append(c)});
+ const f=$('div',{className:'final'},$('h3',{},`¿Nada te convence para ${nombre}?`),boton('Ninguna me gusta','eleccion',e.id,'pieza','ninguna'),motivo('eleccion',e.id,'¿Qué te gustaría ver?','Comentario general'));
  s.append(r,f);document.getElementById('todo').append(s)}
 const pinta=()=>{pintar.forEach(f=>f());avance()};
 try{const l=JSON.parse(localStorage.getItem(K)||'null');if(l){Object.assign(est.votos,l.votos);Object.assign(est.eleccion,l.eleccion);(l.pend||[]).forEach(k=>cola[k]=1)}}catch{}
@@ -92,11 +90,11 @@ pinta();
 (async()=>{
  const tope=new Promise(r=>setTimeout(()=>r(null),12000));
  const d=window.claude?.use?await Promise.race([claude.use('db').catch(()=>null),tope]):null;
- if(!d){aviso('Sin conexión: tus notas se quedan solo en este teléfono');return}
+ if(!d){aviso('Sin conexión: tus votos se quedan solo en este teléfono');return}
  try{for(const c of['votos','eleccion']){const s=await d.collection(c).get();for(const x of s.docs)if(!cola[c+'/'+x.id])est[c][x.id]={...x.data()}}}
- catch{aviso('No pude leer tus notas; vuelve a abrir la página');return}
+ catch{aviso('No pude leer tus votos; vuelve a abrir la página');return}
  db=d;pinta();for(const c of['votos','eleccion'])for(const id in est[c])if(cola[c+'/'+id])mandar(c+'/'+id);
- if(!Object.keys(cola).length)aviso(Object.keys(est.votos).length?'Guardado':'Tus notas se guardan solas')
+ if(!Object.keys(cola).length)aviso(piezas.some(p=>est.votos[p.id])?'Guardado':'Tus votos se guardan solos')
 })();
 window.claude?.hot?.snapshot?.(()=>est);
 }

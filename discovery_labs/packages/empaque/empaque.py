@@ -4,6 +4,11 @@
     python discovery_labs/packages/empaque/empaque.py seguir CARPETA [--modelo "COMANDO"] [--corpus titulos.csv]
     python discovery_labs/packages/empaque/empaque.py revisar CARPETA
     python discovery_labs/packages/empaque/empaque.py votar titulos CARPETA [CARPETA ...] -o PAGINA
+    python discovery_labs/packages/empaque/empaque.py aprender CARPETA [CARPETA ...]
+    python discovery_labs/packages/empaque/empaque.py gustos
+    python discovery_labs/packages/empaque/empaque.py ronda CARPETA
+    python discovery_labs/packages/empaque/empaque.py fotos buscar "faro de noche"
+    python discovery_labs/packages/empaque/empaque.py fotos registrar ID ARCHIVO --autor … --licencia … --pagina …
     python discovery_labs/packages/empaque/empaque.py bocetar CARPETA
     python discovery_labs/packages/empaque/empaque.py dibujar CARPETA
     python discovery_labs/packages/empaque/empaque.py estado CARPETA [CARPETA ...]
@@ -13,14 +18,14 @@
     python discovery_labs/packages/empaque/empaque.py demo CARPETA
 
 `seguir` hace todo lo que no necesita criterio y dice a quién le toca lo siguiente. Salidas: 0 terminado o avanzó, 2 hay que
-corregir algo, 3 le toca a alguien. No usa red. Solo llama a un modelo si le das el comando.
+corregir algo, 3 le toca a alguien. Solo `fotos bajar` usa red. Solo llama a un modelo si le das el comando.
 """
 import argparse
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from adl_empaque import entrada, proceso, votacion  # noqa: E402
+from adl_empaque import entrada, fotos, proceso, rondas, votacion  # noqa: E402
 from adl_empaque.comun import PAQUETE, ErrorEmpaque, escribir_json, leer_json  # noqa: E402
 
 
@@ -56,6 +61,24 @@ def main(argv=None):
     x.add_argument("carpetas", nargs="+")
     x.add_argument("-o", "--salida", required=True)
     x.add_argument("--rehacer", action="store_true", help="arma otra aunque ya exista una clave (la anterior se aparta)")
+    x = s.add_parser("aprender", help="pasa los votos de JC a gustos.json")
+    x.add_argument("carpetas", nargs="+")
+    s.add_parser("gustos", help="lo que ha funcionado hasta hoy")
+    x = s.add_parser("ronda", help="archiva la ronda votada y prepara otra")
+    x.add_argument("carpeta")
+    x = s.add_parser("fotos", help="buscar, registrar y revisar fotos reales").add_subparsers(dest="accion", required=True)
+    y = x.add_parser("buscar")
+    y.add_argument("tema")
+    x.add_parser("revisar")
+    x.add_parser("bajar", help="trae de su página las que falten; usa red")
+    y = x.add_parser("registrar")
+    y.add_argument("id")
+    y.add_argument("archivo")
+    for campo in ("autor", "licencia", "pagina"):
+        y.add_argument(f"--{campo}", required=True)
+    for campo in ("imagen", "cuidado"):
+        y.add_argument(f"--{campo}", default="")
+    y.add_argument("--borde", action="store_true", help="quita el marco oscuro de una captura")
     for nombre in ("bocetar", "dibujar", "entregar", "demo"):
         x = s.add_parser(nombre)
         x.add_argument("carpeta")
@@ -105,6 +128,20 @@ def _correr(a):
             print(f"{episodio}: huella de la clave {sha}")
         print(f"Publica {Path(a.salida) / 'index.html'} como página privada con base de datos.")
         return 0
+    if a.orden == "aprender":
+        for c in a.carpetas:
+            print(f"{Path(c).name}: {len(rondas.aprender(c))} votos anotados en gustos.json")
+        print(rondas.en_palabras(rondas.cargar()))
+        return 0
+    if a.orden == "gustos":
+        print(rondas.en_palabras(rondas.cargar()) or "Todavía no hay votos ni pedidos anotados.")
+        return 0
+    if a.orden == "ronda":
+        n, votados = rondas.nueva(a.carpeta)
+        print(f"Ronda {n - 1} archivada. Vuelven a servir: " + (", ".join(v["id"] for v in votados if v["clic"] != "no") or "ninguna"))
+        return _seguir(a.carpeta, None, None)
+    if a.orden == "fotos":
+        return _fotos(a)
     if a.orden in ("bocetar", "dibujar"):
         from adl_empaque import dibujo
         r = getattr(dibujo, a.orden)(a.carpeta)
@@ -131,6 +168,26 @@ def _correr(a):
         print(f"{len(copiados)} archivos en {destino}. Revísalos antes de subirlos: el repo es público.")
         return 0
     return _demo(Path(a.carpeta))
+
+
+def _fotos(a):
+    if a.accion == "buscar":
+        print("Lee la licencia en la página de cada foto antes de bajarla:\n" + "\n".join(fotos.buscar(a.tema)))
+        return 0
+    if a.accion == "bajar":
+        r = fotos.bajar()
+        print("\n".join(f"  {i}: {m}" for i, m in r.items()) or "No falta ninguna.")
+        return 2 if any(m != "ok" for m in r.values()) else 0
+    if a.accion == "registrar":
+        ruta, medida = fotos.registrar(a.id, a.archivo, a.autor, a.licencia, a.pagina, a.imagen, a.cuidado, a.borde)
+        print(f"{a.id}: {medida[0]}×{medida[1]}, anotada en recursos.json. El archivo se queda en {ruta.parent}, fuera de Git.")
+        return 0
+    malas = 0
+    for i, r in fotos.registro().items():
+        e, aqui = fotos.problemas(r), (fotos.carpeta() / r["archivo"]).is_file()
+        malas += bool(e)
+        print(f"  {'NO' if e else 'ok'} {i} · {r['autor']} · {r['licencia']}{'' if aqui else ' · hay que volver a bajarla'}" + "".join(f"\n       {x}" for x in e))
+    return 2 if malas else 0
 
 
 def _demo(carpeta):

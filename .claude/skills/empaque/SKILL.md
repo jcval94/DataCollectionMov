@@ -1,7 +1,7 @@
 ---
 name: empaque
-description: Lleva un guion de AI Discovery Labs o AI News a su título y su miniatura con scripts, desde seis ángulos distintos hasta la votación a ciegas de JC, y se detiene cuando le toca elegir a él. Úsala cuando pida títulos, miniaturas, thumbnails, portada o empaque de un episodio, comparar opciones a ciegas, leer sus votos o seguir un empaque a medias. Para dibujar las piezas usa también `miniaturas`. No publica ni sube nada a YouTube.
-version: 0.1.0
+description: Lleva un guion de AI Discovery Labs o AI News a su título y su miniatura con scripts, desde seis ángulos distintos hasta la votación a ciegas de JC, y se detiene cuando le toca elegir a él. Úsala cuando pida títulos, miniaturas, thumbnails, portada o empaque de un episodio, comparar opciones a ciegas, leer sus votos o seguir un empaque a medias. Para dibujar las piezas usa también `miniaturas`; después de que vote, `segunda-ronda`. No publica ni sube nada a YouTube.
+version: 0.2.0
 ---
 
 # Empaque: título y miniatura
@@ -24,7 +24,8 @@ Un título siembra una pregunta. La miniatura agrega algo que el título no dice
 | Dibujar una miniatura por opción | modelo, con `miniaturas` | `bocetos.json` y `bocetos/` |
 | Armar la votación a ciegas | script | `votacion_titulos/` y la clave |
 | **Elegir título e imagen** | **JC** | `votos_titulos.json` |
-| Proponer cuatro estilos para el par que ganó | modelo, con `miniaturas` | `fichas.json` |
+| Si no se quedó con una: aprender de los votos y armar otra | script y modelo, con [segunda-ronda](../segunda-ronda/SKILL.md) | `gustos.json`, `ronda_N/` |
+| Proponer cuatro piezas o más para el par que ganó | modelo, con `miniaturas` | `fichas.json` |
 | Dibujar y medir | script | `piezas/` |
 | Lecturas y rúbrica | lectores que no lo hicieron | `lecturas.json`, `rubrica.json` |
 | **Elegir la miniatura final** | **JC** | `votos_miniaturas.json` |

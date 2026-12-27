@@ -45,4 +45,5 @@ lee y aplica [planear-montaje](.claude/skills/planear-montaje/SKILL.md). No edit
 ## Título y miniatura
 
 Para proponer, comparar o elegir títulos y miniaturas lee y aplica [empaque](.claude/skills/empaque/SKILL.md); para dibujarlas,
-[miniaturas](.claude/skills/miniaturas/SKILL.md). JC elige a ciegas. Nada de esto publica.
+[miniaturas](.claude/skills/miniaturas/SKILL.md), con fotos de [fotos-reales](.claude/skills/fotos-reales/SKILL.md). Cuando JC ya votó,
+[segunda-ronda](.claude/skills/segunda-ronda/SKILL.md). JC elige a ciegas. Nada de esto publica.

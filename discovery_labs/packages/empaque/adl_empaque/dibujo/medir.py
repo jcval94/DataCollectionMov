@@ -12,7 +12,7 @@ from pathlib import Path
 DURACION = (1090, 610)  # de aquí a la esquina va el tiempo del video en YouTube
 MARGEN = (52, 32)
 MAYUSCULA_MIN = 69      # ≈9 px en una lista de 168 px
-PROHIBIDO = re.compile(r"<(image|script|foreignObject|text|iframe|use)\b|https?://(?!www\.w3\.org)|\bon\w+=|@import|url\((?!#)", re.I)
+PROHIBIDO = re.compile(r"<(script|foreignObject|text|iframe|use)\b|<image\b(?! id=\"foto\" width=\"1280\" height=\"720\" href=\"data:image/jpeg;base64,)|https?://(?!www\.w3\.org)|\bon\w+=|@import|url\((?!#)", re.I)
 
 
 def conversor():

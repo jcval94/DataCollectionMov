@@ -17,6 +17,10 @@ RONDAS = ("titulos", "miniaturas")
 CLIC = ("si", "tal vez", "no")
 
 
+class SinEleccion(ErrorEmpaque):
+    """JC votó, pero no se quedó con una."""
+
+
 def _piezas_titulos(carpeta):
     """Cada par con su imagen: en YouTube nadie ve el título solo (JC, 26 dic 2026)."""
     r, b = leer_json(carpeta / "revision.json"), leer_json(carpeta / "bocetos/bocetos.json")
@@ -26,7 +30,7 @@ def _piezas_titulos(carpeta):
     if malas or b["errores"]:
         raise ErrorEmpaque(f"no se votan opciones sin imagen o con errores: {', '.join(malas) or b['errores'][0]}")
     return [({"titulo": p["titulo"], "texto": p["texto"], "jpg": carpeta / "bocetos" / bocetos[p["id"]]["jpg"]},
-             {"origen": o, "id": p["id"], "estilo": bocetos[p["id"]]["estilo"]}) for o, p in pares]
+             {"origen": o, "id": p["id"], "estilo": bocetos[p["id"]]["estilo"]}, bocetos[p["id"]].get("fotos")) for o, p in pares]
 
 
 def _piezas_miniaturas(carpeta):
@@ -35,7 +39,7 @@ def _piezas_miniaturas(carpeta):
     if malas:
         raise ErrorEmpaque(f"no se votan piezas con errores: {', '.join(malas)}")
     return [({"titulo": r["titulo"], "texto": r["texto"], "jpg": carpeta / "piezas" / p["jpg"]},
-             {"origen": "base" if p["estilo"] == "senal" else "sistema", "id": p["id"], "estilo": p["estilo"]}) for p in r["piezas"]]
+             {"origen": "base" if p["estilo"] == "senal" else "sistema", "id": p["id"], "estilo": p["estilo"]}, p.get("fotos")) for p in r["piezas"]]
 
 
 def armar(carpetas, ronda, destino, semilla=None, rehacer=False):
@@ -47,7 +51,7 @@ def armar(carpetas, ronda, destino, semilla=None, rehacer=False):
         raise ErrorEmpaque(f"ronda desconocida «{ronda}»; usa {' o '.join(RONDAS)}")
     destino, azar = Path(destino), random.Random(semilla) if semilla is not None else random.SystemRandom()
     destino.mkdir(parents=True, exist_ok=True)
-    episodios, huellas = [], {}
+    episodios, huellas, creditos, vuelta = [], {}, set(), 1
     for carpeta in map(Path, carpetas):
         entrada, _ = abrir(carpeta)
         if (carpeta / f"votos_{ronda}.json").exists():
@@ -60,7 +64,8 @@ def armar(carpetas, ronda, destino, semilla=None, rehacer=False):
         piezas = (_piezas_titulos if ronda == "titulos" else _piezas_miniaturas)(carpeta)
         azar.shuffle(piezas)
         visibles, clave = [], {}
-        for visible, origen in piezas:
+        for visible, origen, fotos in piezas:
+            creditos |= {f"{f['autor']} ({f['licencia']})" for f in fotos or []}
             pid = "p" + (f"{azar.getrandbits(32):08x}" if semilla is not None else secrets.token_hex(4))
             if "jpg" in visible:
                 shutil.copyfile(visible.pop("jpg"), destino / f"{pid}.jpg")
@@ -72,7 +77,9 @@ def armar(carpetas, ronda, destino, semilla=None, rehacer=False):
         escribir_json(carpeta / f"clave_{ronda}.json", sellada)
         huellas[entrada["episodio"]] = huella(canonico(sellada))
         episodios.append({"id": entrada["episodio"], "canal": entrada["canal"], "piezas": visibles})
-    datos = json.dumps({"ronda": ronda, "episodios": episodios}, ensure_ascii=False).replace("<", "\\u003c")
+        if (carpeta / "arrastre.json").is_file():
+            vuelta = max(vuelta, leer_json(carpeta / "arrastre.json")["ronda"])
+    datos = json.dumps({"ronda": ronda, "episodios": episodios, "creditos": sorted(creditos), "vuelta": vuelta}, ensure_ascii=False).replace("<", "\\u003c")
     pagina = (PAQUETE / "plantillas/votacion.html").read_text("utf-8").replace("/*DATOS*/", datos)
     (destino / "index.html").write_text(pagina, "utf-8")
     escribir_json(destino.parent / f"{destino.name}_huellas.json", huellas)
@@ -99,8 +106,13 @@ def abrir_votos(carpeta, ronda):
         raise ErrorEmpaque("la clave es de otra versión del guion")
     votos, eleccion = leer_votos(leer_json(carpeta / f"votos_{ronda}.json"))
     elegida = (eleccion.get(entrada["episodio"]) or {}).get("pieza")
+    deducida = False
     if not elegida:
-        raise ErrorEmpaque(f"JC todavía no elige en {entrada['episodio']}")
+        sies = [p for p in clave["piezas"] if (votos.get(p) or {}).get("clic") == "si"]
+        deducida = len(sies) == 1 and all((votos.get(p) or {}).get("clic") for p in clave["piezas"])
+        if not deducida:
+            raise SinEleccion(f"JC todavía no elige en {entrada['episodio']}" + (f"; dijo que sí a {len(sies)}" if len(sies) > 1 else ""))
+        elegida = sies[0]
     if elegida != "ninguna" and elegida not in clave["piezas"]:
         raise ErrorEmpaque(f"la pieza elegida ({elegida}) no es de esta votación")
     filas = []
@@ -114,6 +126,6 @@ def abrir_votos(carpeta, ronda):
         filas.append({**origen, "pieza": pid, "clic": v.get("clic") or None, "nota": nota, "motivo": v.get("motivo") or None})
     ganador = clave["piezas"].get(elegida)
     return {"episodio": entrada["episodio"], "ronda": ronda, "clave_sha256": huella(canonico(clave)),
-            "gana": ganador["origen"] if ganador else "ninguna", "elegida": ganador, "votos": filas,
+            "gana": ganador["origen"] if ganador else "ninguna", "elegida": ganador, "deducida": deducida, "votos": filas,
             "estilos": ESTILOS,
             "motivo": (eleccion.get(entrada["episodio"]) or {}).get("motivo") or None}

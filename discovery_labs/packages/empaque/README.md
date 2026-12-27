@@ -1,8 +1,8 @@
 # Empaque: títulos y miniaturas
 
-Lleva un guion a su título y su miniatura. Los scripts hacen lo mecánico, un modelo propone y JC elige a ciegas dos veces: primero el título con su imagen, después el estilo final.
+Lleva un guion a su título y su miniatura. Los scripts hacen lo mecánico, un modelo propone y JC elige a ciegas: primero el título con su imagen, las rondas que hagan falta, y después la miniatura final.
 
-Las skills son [`empaque`](../../../.claude/skills/empaque/SKILL.md) (títulos y proceso) y [`miniaturas`](../../../.claude/skills/miniaturas/SKILL.md) (dibujo). Amplía lo que ya había: las reglas de [oficio.md §0](../guion/skill/references/oficio.md), los candados de [P07](../../shared/methodology/story/SKILL.md) y la plantilla Señal de harness-video.
+Las skills son [`empaque`](../../../.claude/skills/empaque/SKILL.md) (títulos y proceso) , [`miniaturas`](../../../.claude/skills/miniaturas/SKILL.md) (dibujo), [`fotos-reales`](../../../.claude/skills/fotos-reales/SKILL.md) y [`segunda-ronda`](../../../.claude/skills/segunda-ronda/SKILL.md). Amplía lo que ya había: las reglas de [oficio.md §0](../guion/skill/references/oficio.md), los candados de [P07](../../shared/methodology/story/SKILL.md) y la plantilla Señal de harness-video.
 
 ## Probarlo
 
@@ -33,6 +33,18 @@ Repite `seguir` después de cada paso. Dice qué hizo y a quién le toca: al mod
 
 **Votar varios episodios juntos:** `$E votar titulos CARPETA1 CARPETA2 -o PAGINA`. Publica la carpeta como página privada con base de datos. Las respuestas quedan en las colecciones `votos` y `eleccion`; guárdalas así, tal como salen, en `votos_titulos.json` de cada carpeta.
 
+**Aprender y repetir.** Cada votación cerrada alimenta la siguiente:
+
+```sh
+$E aprender CARPETA    # estilo, ángulo, forma y voto → gustos.json
+$E gustos              # qué va a favor y con cuántos votos
+$E ronda CARPETA       # archiva lo votado y pide opciones nuevas
+```
+
+Con tres votos o más, un estilo que gana ocupa al menos la mitad de las opciones y uno que solo lleva «no» sale una vez como máximo. La línea base se pide sin nada de esto.
+
+**Fotos reales.** `recursos.json` anota autor, licencia, página y huella visual. El archivo no va a Git: `$E fotos bajar` lo trae y comprueba que sea el mismo. Es el único comando que usa red.
+
 ## Qué revisa cada script
 
 | Archivo | Hace |
@@ -41,7 +53,9 @@ Repite `seguir` después de cada paso. Dice qué hizo y a quién le toca: al mod
 | `reglas.py` | Largo, palabras, repetición, etiquetas internas, clichés, palabras de P07, cifras, vetos, copias y que la promesa se toque antes de 30 s y se pague |
 | `pedidos.py` | Escribe cada pedido y, si hay modelo, lo llama y anota duración y huellas |
 | `votacion.py` | Página a ciegas, clave sellada y lectura de votos |
-| `dibujo/` | 19 dibujos propios, cuatro estilos, la plantilla Señal y las medidas de lectura, contraste, color y parecido |
+| `rondas.py` | Aprende de los votos, reparte estilos, archiva una ronda y revisa la siguiente |
+| `fotos.py` | Registro de fotos: licencia, autor, página y huella |
+| `dibujo/` | 21 dibujos propios, cuatro estilos dibujados, la foto con luz de cine, la plantilla Señal y las medidas de lectura, contraste, color y parecido |
 | `proceso.py` | Encadena todo, suma la rúbrica, escribe el informe y prepara la entrega |
 
 Las opciones salen de `bocetos.json` y las piezas finales de `fichas.json`. Para cambiar una, edita su ficha y vuelve a correr `bocetar` o `dibujar`. El texto va convertido en trazos para que se vea igual en cualquier equipo.
@@ -51,7 +65,8 @@ Las opciones salen de `bocetos.json` y las piezas finales de `fichas.json`. Para
 - Las reglas atrapan errores, no eligen buenos títulos. Las medidas no ven si un dibujo es feo.
 - Dos episodios y un juez son un piloto. No predicen clics, y las vistas de ytb_history tampoco.
 - En la primera votación cambian el título y la imagen a la vez: se sabe qué opción gana, no si fue por el título o por el dibujo.
-- Las cuatro miniaturas finales cambian de estilo y de idea a la vez: se sabe qué pieza gana, no qué estilo es mejor.
+- `gustos.json` es el gusto de una persona sobre pocas piezas. Inclina las opciones, no predice clics.
+- Las miniaturas finales cambian de estilo y de idea a la vez: se sabe qué pieza gana, no qué estilo es mejor.
 - El origen se oculta, pero JC puede reconocer la plantilla Señal.
 - La línea base solo es justa si se pide en una sesión limpia. El informe dice si no lo fue.
 - Todo sale en estado `draft`. Aprobar y publicar es de JC.
@@ -60,7 +75,7 @@ Las opciones salen de `bocetos.json` y las piezas finales de `fichas.json`. Para
 
 Las carpetas de trabajo viven en `tmp/`, fuera de Git. `respaldar` guarda lo necesario para seguir en otro equipo y `recuperar` lo rehace; el respaldo trae la clave, así que va a la base privada de la votación, nunca al repo. Después de votar, `$E entregar CARPETA` copia a `resultados/EPISODIO/` las piezas, los votos, la clave ya abierta, `packaging.json` (contrato P07) y sus huellas. El repo es público.
 
-Letra: Plus Jakarta Sans, licencia OFL en `fuentes/`. Los dibujos son originales del proyecto.
+Letra: Plus Jakarta Sans, licencia OFL en `fuentes/`. Los dibujos son originales del proyecto. Las fotos son de sus autores, con la licencia que dice `recursos.json`; el informe de cada episodio las acredita.
 
 ## AI News: adaptador propuesto
 

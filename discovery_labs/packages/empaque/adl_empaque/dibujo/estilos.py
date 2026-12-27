@@ -173,5 +173,7 @@ def senal(ficha):
             + f'<rect x="60" y="646" width="240" height="10" fill="#fdaa3e"/>{texto}'), cajas
 
 
-ESTILOS = {"A": contemporaneo, "B": meme, "C": cinematico, "D": cartel, "senal": senal}
+from .foto import foto  # noqa: E402  (usa _texto y _grano de este archivo)
+
+ESTILOS = {"A": contemporaneo, "B": meme, "C": cinematico, "D": cartel, "F": foto, "senal": senal}
 PAPELES = {"A": list(PAPELES_A), "B": list(PAPELES_B), "C": list(PAPELES_C), "D": list(PAPELES_D)}

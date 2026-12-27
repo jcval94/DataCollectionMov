@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 PAQUETE = ROOT / "discovery_labs/packages/empaque"
@@ -16,7 +17,7 @@ EJEMPLO = PAQUETE / "ejemplos/inventado"
 sys.path.insert(0, str(PAQUETE))
 
 import empaque  # noqa: E402
-from adl_empaque import dibujo, entrada, pedidos, proceso, reglas, votacion  # noqa: E402
+from adl_empaque import dibujo, entrada, fotos, pedidos, proceso, reglas, rondas, votacion  # noqa: E402
 from adl_empaque.comun import ErrorEmpaque, canonico, escribir_json, huella, leer_json  # noqa: E402
 from adl_empaque.dibujo import letra, medir, motivos  # noqa: E402
 
@@ -279,7 +280,8 @@ class Dibujo(Base):
         self.assertEqual([p["estilo"] for p in r["piezas"]], ["A", "B", "C", "D", "senal"])
         for p in r["piezas"]:
             for clave, medida in (("jpg", (1280, 720)), ("chica", (320, 180)), ("mini", (168, 94))):
-                self.assertEqual(Image.open(self.d / "p" / p[clave]).size, medida)
+                with Image.open(self.d / "p" / p[clave]) as im:
+                    self.assertEqual(im.size, medida)
             self.assertLess((self.d / "p" / p["jpg"]).stat().st_size, 2_000_000)
 
     @CON_CONVERSOR
@@ -424,9 +426,164 @@ print("Claro, aquí va:\\n" + json.dumps(r, ensure_ascii=False))
                 proceso.seguir(c, comando)
 
 
+class Fotos(Base):
+    """Con una foto inventada: las de verdad no están en Git."""
+
+    def setUp(self):
+        super().setUp()
+        from PIL import Image, ImageDraw
+        im = Image.radial_gradient("L").resize((1500, 800)).convert("RGB")
+        ImageDraw.Draw(im).rectangle((900, 200, 1200, 640), fill="#c8a06a")
+        self.original = self.d / "original.png"
+        im.save(self.original)
+        registro = self.d / "recursos.json"
+        escribir_json(registro, {"recursos": []})
+        for objeto, valor in ((mock.patch.object(fotos, "REGISTRO", registro), None), (mock.patch.dict("os.environ", EMPAQUE_FOTOS=str(self.d / "fotos")), None)):
+            objeto.start()
+            self.addCleanup(objeto.stop)
+
+    def registrar(self, **cambios):
+        return fotos.registrar(**{"ident": "prueba", "archivo": self.original, "autor": "Nadie", "licencia": "CC0", "pagina": "https://ejemplo.org/1",
+                                  "imagen": "https://ejemplo.org/1.jpg", **cambios})
+
+    def ficha(self, **cambios):
+        return {"texto": ["¿Y ESO?"], "foto": "prueba", "recorte": [100, 20, 1300], "texto_en": {"x": 60, "y": 60, "ancho": 500, "alto": 200}, **cambios}
+
+    def test_sin_registro_o_sin_licencia_no_hay_foto(self):
+        with self.assertRaisesRegex(ErrorEmpaque, "no está en recursos.json"):
+            dibujo.componer(self.ficha(), "F")
+        for cambio, esperado in (({"licencia": "Getty"}, "licencia sin revisar"), ({"autor": ""}, "falta autor"), ({"ident": "Con Espacio"}, "minúsculas")):
+            with self.assertRaisesRegex(ErrorEmpaque, esperado):
+                self.registrar(**cambio)
+        self.assertEqual(fotos.registro(), {})
+
+    def test_la_misma_foto_con_otra_compresion(self):
+        from PIL import Image, ImageOps
+        ruta, medida = self.registrar()
+        self.assertEqual(medida, (1500, 800))
+        with Image.open(self.original) as im:
+            im.resize((1900, 1013)).save(ruta, quality=60)
+            self.assertEqual(fotos.abrir("prueba").size, (1500, 800), "las fichas usan siempre la misma medida")
+            ImageOps.mirror(im).save(ruta)
+        with self.assertRaisesRegex(ErrorEmpaque, "no es la foto registrada"):
+            fotos.abrir("prueba")
+
+    def test_bajar(self):
+        ruta, _ = self.registrar()
+        ruta.unlink()
+        pedidas = []
+        self.assertEqual(fotos.bajar(lambda url: pedidas.append(url) or self.original.open("rb")), {"prueba": "ok"})
+        self.assertEqual(pedidas, ["https://ejemplo.org/1.jpg"])
+        self.assertEqual(fotos.bajar(), {}, "si ya está no usa red")
+        ruta.unlink()
+        self.assertIn("cannot identify", fotos.bajar(lambda url: io.BytesIO(b"<html>"))["prueba"])
+        self.assertFalse(ruta.exists())
+
+    @CON_CONVERSOR
+    def test_pieza_completa(self):
+        self.registrar()
+        ficha = self.ficha(estilo="F", idea="x", haz={"x": 700}, anillo=[900, 360, 60], clonar=[[300, 300, 60, 60, 500, 300]], difuminar=[[600, 100, 50, 50]],
+                           sombras=[{"poligono": [[0, 0], [600, 0], [600, 300], [0, 300]]}],
+                           letreros=[{"cuadro": [[920, 300], [1180, 300], [1180, 400], [920, 400]], "texto": "HOLA"}],
+                           insertar=[{"foto": "prueba", "cuadro": [[920, 420], [1180, 420], [1180, 600], [920, 600]], "efecto": "tele"}])
+        r = dibujo.dibujar_bocetos({"piezas": {"a1": ficha}}, [{"id": "a1", "texto": "¿Y ESO?"}], self.d / "b")
+        self.assertEqual((r["piezas"][0]["errores"], r["errores"]), ([], []))
+        self.assertEqual([f["autor"] for f in r["piezas"][0]["fotos"]], ["Nadie"])
+        with self.assertRaisesRegex(ErrorEmpaque, "se sale de la foto"):
+            dibujo.componer(self.ficha(recorte=[400, 0, 1300]), "F")
+
+    def test_solo_entra_la_foto_incrustada(self):
+        buena = '<image id="foto" width="1280" height="720" href="data:image/jpeg;base64,AAAA"/>'
+        self.assertEqual(medir.revisar_svg(buena, [])[0], [])
+        for mala in ('<image href="https://x.y/a.jpg"/>', '<image id="otra" href="data:image/png;base64,AA"/>'):
+            self.assertIn("sin archivos ni enlaces", medir.revisar_svg(mala, [])[0][0])
+
+
+class Rondas(Base):
+    @staticmethod
+    def votos(*pares, **mas):
+        return {"pedidos": [], "votos": [{"episodio": "e", "ronda": 1, "etapa": "titulos", "estilo": e, "motivo": None, "forma": "pregunta", "clic": c} for e, c in pares], **mas}
+
+    def test_con_pocos_votos_es_una_pista(self):
+        r = rondas.resumen(self.votos(("C", "si"), ("F", "si"), ("B", "no"), ("B", "no"), ("B", "no"), ("D", "tal vez")))["familia"]
+        self.assertEqual({k: v["estado"] for k, v in r.items()}, {"cine": "pista a favor", "B": "en contra", "D": "sin decidir"})
+        self.assertIsNone(rondas.favorita(self.votos(("C", "si"), ("C", "si"))))
+        self.assertIn("1 sí de 1 votos", rondas.en_palabras(self.votos(("C", "si"))))
+        self.assertEqual(rondas.en_palabras({"pedidos": [], "votos": []}), "")
+
+    def test_reparto(self):
+        g = self.votos(("C", "si"), ("C", "si"), ("C", "si"), ("B", "no"), ("B", "no"))
+        self.assertEqual(rondas.revisar_reparto(["C", "F", "A", "B"], g), [])
+        e = " ".join(rondas.revisar_reparto(["C", "B", "A", "B"], g))
+        self.assertIn("al menos la mitad", e)
+        self.assertIn("una opción como máximo", e)
+        self.assertIn("multimedia real", " ".join(rondas.revisar_reparto(["C", "C", "F"], {**g, "pedidos": [{"regla": "foto_real"}]})))
+        self.assertIn("cuatro estilos", rondas.revisar_reparto(["A", "A"], self.votos())[0])
+
+    def test_lo_guardado_no_trae_titulos(self):
+        g = leer_json(rondas.GUSTOS)
+        self.assertTrue(all(set(v) == {"episodio", "ronda", "etapa", "opcion", "estilo", "motivo", "forma", "clic"} for v in g["votos"]))
+        self.assertTrue(all(p["fecha"] and p["dice"] for p in g["pedidos"]))
+        self.assertEqual(rondas.cargar({"canal": "Ejemplo"})["votos"], [])
+
+    @CON_CONVERSOR
+    def test_unico_si(self):
+        c = self.carpeta()
+        proceso.seguir(c)
+        clave = leer_json(c / "clave_titulos.json")["piezas"]
+        bueno = next(k for k, v in clave.items() if v["id"] == "a1")
+        self.votar(c, "titulos", votos={k: {"clic": "si" if k == bueno else "no"} for k in clave}, eleccion={})
+        r = votacion.abrir_votos(c, "titulos")
+        self.assertEqual((r["elegida"]["id"], r["deducida"]), ("a1", True))
+        self.votar(c, "titulos", votos={bueno: {"clic": "si"}}, eleccion={})
+        with self.assertRaises(votacion.SinEleccion):
+            votacion.abrir_votos(c, "titulos")
+
+    @CON_CONVERSOR
+    def test_otra_ronda(self):
+        c, gustos = self.carpeta(), self.d / "gustos.json"
+        proceso.seguir(c)
+        clave = leer_json(c / "clave_titulos.json")["piezas"]
+        voto = {"a1": "si", "b1": "si"}
+        self.votar(c, "titulos", votos={k: {"clic": voto.get(v["id"], "no")} for k, v in clave.items()}, eleccion={})
+        self.assertIn("dijo que sí a 2. Corre `aprender", proceso.seguir(c)[1]["que"])
+        with self.assertRaisesRegex(ErrorEmpaque, "inventado no enseña"):
+            rondas.aprender(c)
+        for _ in range(2):
+            rondas.aprender(c, gustos)
+        self.assertEqual(len(leer_json(gustos)["votos"]), 5, "aprender dos veces no duplica")
+
+        revision = leer_json(c / "revision.json")
+        grupos, limpios = revision["elegidos"], {f["id"] for f in revision["sistema"] if not f["errores"]}
+        vistos, todos = {p["id"]: p for g in grupos.values() for p in g}, leer_json(EJEMPLO / "propuestas.json")["pares"]
+        rechazado = next(p for i, p in vistos.items() if voto.get(i) is None)
+        self.assertEqual(rondas.nueva(c)[0], 2)
+        self.assertTrue((c / "ronda_1/votos_titulos.json").is_file())
+        self.assertFalse((c / "clave_titulos.json").exists())
+        self.assertIn("«no» no vuelven", (proceso.seguir(c), (c / "pedidos/ronda.md").read_text("utf-8"))[1])
+
+        nuevos = [p for p in todos if p["id"] in limpios - set(vistos)][:2]
+        pares = [{**vistos["a1"], "id": "c1", "viene_de": "a1", "cambia": "otra imagen"}, {**vistos["b1"], "id": "c2", "viene_de": "b1"},
+                 {**nuevos[0], "id": "c3"}, {**rechazado, "id": "c4"}]
+        escribir_json(c / "propuestas.json", {"origen": "sistema", "ronda": 2, "pares": pares})
+        r, errores = proceso.revisar_titulos(c)
+        self.assertIsNone(r["elegidos"])
+        self.assertIn("c2: falta «cambia»", " ".join(errores))
+        self.assertRegex(" ".join(errores), "c4: dice casi lo mismo que uno que JC descartó")
+        pares[1]["cambia"], pares[3] = "otra imagen", {**nuevos[1], "id": "c4"}
+        escribir_json(c / "propuestas.json", {"origen": "sistema", "ronda": 2, "pares": pares})
+        previos = leer_json(c / "ronda_1/bocetos.json")["piezas"]
+        moldes = dict(zip("ABCD", (next(b for b in previos.values() if b["estilo"] == e) for e in "ABCD")))
+        escribir_json(c / "bocetos.json", {"piezas": {p["id"]: {**b, "texto": p["texto"].split()} for p, b in zip(pares, moldes.values())}})
+        self.assertEqual(proceso.seguir(c)[1]["quien"], "JC", proceso.seguir(c))
+        self.assertEqual({v["id"]: v["origen"] for v in leer_json(c / "clave_titulos.json")["piezas"].values()},
+                         {"c1": "sistema", "c2": "base", "c3": "sistema", "c4": "sistema"}, "lo que nació en la línea base sigue siendo línea base")
+        self.assertIn('"vuelta": 2', (c / "votacion_titulos/index.html").read_text("utf-8"))
+
+
 class Skills(unittest.TestCase):
     def test_lo_que_dicen_existe(self):
-        for nombre in ("empaque", "miniaturas"):
+        for nombre in ("empaque", "miniaturas", "fotos-reales", "segunda-ronda"):
             ruta = ROOT / f".claude/skills/{nombre}/SKILL.md"
             texto = ruta.read_text("utf-8")
             self.assertRegex(texto, rf"(?m)^name: {nombre}$")
@@ -440,7 +597,8 @@ class Skills(unittest.TestCase):
         c = dibujo.catalogo()
         self.assertEqual(c["dibujos"]["ojo"]["opciones"], {"mira": 0.0})
         self.assertTrue(all(d["que"] for d in c["dibujos"].values()))
-        self.assertEqual(set(pedidos.ESTILOS), set(c["papeles"]))
+        self.assertEqual(set(pedidos.ESTILOS), {*c["papeles"], "F"})
+        self.assertIn("medida", c["fotos"]["faro"])
 
 
 if __name__ == "__main__":
