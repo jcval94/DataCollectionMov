@@ -1,0 +1,67 @@
+# Empaque: títulos y miniaturas
+
+Lleva un guion a su título y su miniatura. Los scripts hacen lo mecánico, un modelo propone y JC elige a ciegas dos veces: primero el título con su imagen, después el estilo final.
+
+Las skills son [`empaque`](../../../.claude/skills/empaque/SKILL.md) (títulos y proceso) y [`miniaturas`](../../../.claude/skills/miniaturas/SKILL.md) (dibujo). Amplía lo que ya había: las reglas de [oficio.md §0](../guion/skill/references/oficio.md), los candados de [P07](../../shared/methodology/story/SKILL.md) y la plantilla Señal de harness-video.
+
+## Probarlo
+
+Desde la raíz, sin red ni llaves. Recorre todo con un episodio inventado, incluidas dos votaciones de mentira:
+
+```sh
+python discovery_labs/packages/empaque/empaque.py demo tmp/empaque/demo
+python -m unittest discovery_labs/tests/test_empaque.py
+```
+
+Necesita lo de `discovery_labs/requirements.txt` (usa Pillow y fontTools, que llegan con matplotlib) y un conversor de SVG: `rsvg-convert` (paquete `librsvg2-bin`) o Chrome. Sin conversor salen los SVG y el proceso se detiene antes de votar. Las pruebas de imagen se omiten.
+
+## Un episodio
+
+```sh
+E="python discovery_labs/packages/empaque/empaque.py"
+$E nuevo RUTA/guion.md tmp/empaque/EPISODIO --ficha discovery_labs/packages/empaque/pilotos/EPISODIO.json
+$E seguir tmp/empaque/EPISODIO --corpus ../ytb_history/data/analytics/formats/videos/latest/latest_title_metrics.csv
+```
+
+Repite `seguir` después de cada paso. Dice qué hizo y a quién le toca: al modelo, a JC o a los lectores. Las salidas son 0 (terminado), 2 (hay que corregir) y 3 (le toca a alguien).
+
+**Que corra solo.** Con `--modelo "COMANDO"` también hace los pasos de modelo. El comando recibe el pedido por la entrada estándar y devuelve JSON. Si algo no pasa las reglas, le devuelve los errores hasta dos veces. Solo se detiene cuando le toca votar a JC. El paquete no trae ningún modelo ni llave, y el gasto es de quien conecta el comando.
+
+**La ficha** (`pilotos/*.json`) fija versión, SHA-256, vetos y cuidados. Sin ficha, `nuevo` toma los del guion: si hay afirmaciones en borrador, solo admite preguntas. Para AI News agrega `--plan episode_plan.json` y toma de ahí lo que está prohibido afirmar.
+
+**Título e imagen van juntos.** Cada opción de la primera votación lleva su miniatura; el script no arma una con títulos solos.
+
+**Votar varios episodios juntos:** `$E votar titulos CARPETA1 CARPETA2 -o PAGINA`. Publica la carpeta como página privada con base de datos. Las respuestas quedan en las colecciones `votos` y `eleccion`; guárdalas así, tal como salen, en `votos_titulos.json` de cada carpeta.
+
+## Qué revisa cada script
+
+| Archivo | Hace |
+|---|---|
+| `entrada.py` | Congela guion, versión y límites. Se detiene si algo cambió |
+| `reglas.py` | Largo, palabras, repetición, etiquetas internas, clichés, palabras de P07, cifras, vetos, copias y que la promesa se toque antes de 30 s y se pague |
+| `pedidos.py` | Escribe cada pedido y, si hay modelo, lo llama y anota duración y huellas |
+| `votacion.py` | Página a ciegas, clave sellada y lectura de votos |
+| `dibujo/` | 19 dibujos propios, cuatro estilos, la plantilla Señal y las medidas de lectura, contraste, color y parecido |
+| `proceso.py` | Encadena todo, suma la rúbrica, escribe el informe y prepara la entrega |
+
+Las opciones salen de `bocetos.json` y las piezas finales de `fichas.json`. Para cambiar una, edita su ficha y vuelve a correr `bocetar` o `dibujar`. El texto va convertido en trazos para que se vea igual en cualquier equipo.
+
+## Límites
+
+- Las reglas atrapan errores, no eligen buenos títulos. Las medidas no ven si un dibujo es feo.
+- Dos episodios y un juez son un piloto. No predicen clics, y las vistas de ytb_history tampoco.
+- En la primera votación cambian el título y la imagen a la vez: se sabe qué opción gana, no si fue por el título o por el dibujo.
+- Las cuatro miniaturas finales cambian de estilo y de idea a la vez: se sabe qué pieza gana, no qué estilo es mejor.
+- El origen se oculta, pero JC puede reconocer la plantilla Señal.
+- La línea base solo es justa si se pide en una sesión limpia. El informe dice si no lo fue.
+- Todo sale en estado `draft`. Aprobar y publicar es de JC.
+
+## Qué va al repo
+
+Las carpetas de trabajo viven en `tmp/`, fuera de Git. `respaldar` guarda lo necesario para seguir en otro equipo y `recuperar` lo rehace; el respaldo trae la clave, así que va a la base privada de la votación, nunca al repo. Después de votar, `$E entregar CARPETA` copia a `resultados/EPISODIO/` las piezas, los votos, la clave ya abierta, `packaging.json` (contrato P07) y sus huellas. El repo es público.
+
+Letra: Plus Jakarta Sans, licencia OFL en `fuentes/`. Los dibujos son originales del proyecto.
+
+## AI News: adaptador propuesto
+
+No está conectado. Después del piloto, `production_script.md` puede traer `titulo:` y `miniatura:` desde `packaging.json`, y su validador puede llamar a `reglas.revisar` con el `episode_plan.json` del día. Cambiar el productor recurrente necesita el visto bueno de JC.

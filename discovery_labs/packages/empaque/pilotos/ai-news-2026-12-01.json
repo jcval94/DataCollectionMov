@@ -1,0 +1,19 @@
+{
+ "episodio": "ai-news-2026-12-01",
+ "canal": "AI News",
+ "repo": "jcval94/AI-News-Daily",
+ "commit": "9829f8200e3508ec1558c98d3a7f9e4234a91e5a",
+ "ruta": "scripts/2026-12-01/script.txt",
+ "sha256": "d8904c288560284a0f5fb221c44cbf607add12e0ac77c9315c280b0159681b3f",
+ "modo": "afirmacion",
+ "estado": "aprobado por los controles automáticos el 4 de diciembre, antes de la regla «video, no ensayo»",
+ "vetos": [
+  {"patron": "hyatt|pasarela|colaps|derrumb", "motivo": "el colapso del Hyatt no se usa para vender"},
+  {"patron": "\\b(?:65|62)\\b", "motivo": "no presentar el resultado simulado como la fiabilidad de los asistentes reales"}
+ ],
+ "cuidados": [
+  "Las cifras vienen de dos preprints con pruebas de laboratorio.",
+  "La cena es un ejemplo, no un caso que haya ocurrido."
+ ],
+ "sin_humor": ["el colapso del Hyatt Regency"]
+}

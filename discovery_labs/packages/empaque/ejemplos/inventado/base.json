@@ -1,0 +1,3 @@
+{"origen": "base", "autor": {"modelo": "ejemplo", "aislado": false, "costo_usd": null}, "pares": [
+ {"id": "b1", "titulo": "Usé una moneda para tomar decisiones", "texto": "ÁGUILA O SOL", "idea_visual": "Una moneda.", "aporta": "Las dos opciones.", "linea_apertura": "Saca una moneda.", "linea_pago": "Ya sabía."},
+ {"id": "b2", "titulo": "¿Cómo decidir entre dos trabajos?", "texto": "QUEDARSE O IRSE", "idea_visual": "Dos puertas.", "aporta": "Las dos salidas.", "linea_apertura": "Marta lleva dos horas parada frente a dos ofertas de trabajo.", "linea_pago": "El día treinta sacó las dos ofertas otra vez."}]}

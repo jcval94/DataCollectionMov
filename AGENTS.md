@@ -41,3 +41,8 @@ Interpreta la curva según el formato, sin exigir drama a un ensayo.
 
 Para planear o revisar efectos, transiciones, textos, gráficos o sonidos de un episodio, o ensayar su ritmo antes de grabar,
 lee y aplica [planear-montaje](.claude/skills/planear-montaje/SKILL.md). No edita ni renderiza video.
+
+## Título y miniatura
+
+Para proponer, comparar o elegir títulos y miniaturas lee y aplica [empaque](.claude/skills/empaque/SKILL.md); para dibujarlas,
+[miniaturas](.claude/skills/miniaturas/SKILL.md). JC elige a ciegas. Nada de esto publica.
