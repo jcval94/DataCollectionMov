@@ -1,0 +1,13 @@
+source_id,business_type,metric,standardized_unit,standardized_value,evidence_quality,country,limitations
+UNEP2024_MX_FS,Servicios alimentarios (agregado),desperdicio per capita,kg/capita/year,64,Baja,Mexico,Basado en percepcion de actores y no en pesaje directo; posible sesgo al alza por alto turismo en BCS
+JAL_REST_AM,Antojitos mexicanos,costo anual PDA por establecimiento,MXN/year,551058,Baja,Mexico,Estudio de caso sin n ni peso fisico (kg/dia) en el extracto; costo materia prima = 493845 MXN/año (solo pre-consumo comestible)
+JAL_REST_SB,Restaurante buffet,costo anual PDA por establecimiento,MXN/year,886143,Baja,Mexico,Sin n ni peso fisico; costo materia prima = 772486 MXN/año; mayor impacto economico de los 4 casos
+CEDA_CDMX_FV,Central de Abasto (frutas y verduras),generacion residuos organicos F&V,kg/day,89657.53,Media-Alta,Mexico,Incluye 45.7% de residuos organicos totales CEDA; fraccion donada (318 t en mar 2020-mar 2021) equivale a ~0.97% del flujo
+BAMX_2023_SUP,Supermercados (rescate Red BAMX),alimentos rescatados anuales,kg/year,41998772,Media,Mexico,No reporta denominador de tiendas participantes ni merma total no rescatada
+WALMEX_2024_RED,Supermercados y clubes (Walmex),reduccion PDA vs linea base 2016,fraction,0.646,Media,Mexico,Reporta cambio relativo (no kg/tienda); desvio total de relleno sanitario = 83.2% (2024) y 82.9% (2025)
+SEMARNAT_2026_GRO,RSU agregado estatal,fraccion organicos en RSU,fraction,0.401,Media-Alta,Mexico,Dato estatal sin desglose municipal para Acapulco
+SEMARNAT_2026_CHIS,RSU agregado estatal,fraccion organicos en RSU,fraction,0.40968,Media-Alta,Mexico,Dato estatal sin desglose municipal para Tapachula
+GS1_ARG_2021,Supermercados,merma operativa promedio,fraction,0.0476,Alta,Argentina,16 categorias de alimentos; ~123434 t en 2019; citado en UNEP 2024
+E3S_2023_CUST,Restaurante (buffet y a la carta),desperdicio por cliente,kg/customer,0.72,Media,NA,"Un solo establecimiento; mezcla almacenamiento, preparacion y servicio"
+REFED_UNI,Universidad / comedor universitario,generacion por empleado,kg/employee/day,1.94,Media,Estados Unidos,"Calculado sobre plantilla total de la universidad, no solo personal de cocina"
+ERIKSSON_2012_FFV,Supermercado (frutas y verduras),merma en tienda vs masa entregada,fraction,0.013,Alta,Suecia,1.0% registrado + 0.3% no registrado; rechazos pre-tienda = 3.0% adicional; top 8 productos = 67% del desperdicio
