@@ -1,0 +1,35 @@
+{
+ "esquema": "adl.cadena.v1",
+ "id": "ross-antefuturo-jc",
+ "titulo": "El universo de Bob Ross",
+ "fecha": "2026-12-27",
+ "carpeta_episodio": "discovery_labs/episodes/bob-ross",
+ "guion": "discovery_labs/episodes/bob-ross/storytelling/antefuturo/guion.md",
+ "revision_guion": 1,
+ "aviso": "Salida editorial final entregada por JC. No modifica las aprobaciones científicas ni de publicación.",
+ "corpus": [
+  {
+   "id": "entrega-jc",
+   "que_es": "Bob_Ross_Guion_JC(1).md, edición de JC",
+   "uso": "Solo el texto anterior al separador de aclaraciones, incluidos los créditos.",
+   "archivos": []
+  }
+ ],
+ "pasos": [
+  {
+   "id": "corte-editorial",
+   "tipo": "persona",
+   "entra": [
+    "entrega-jc"
+   ],
+   "que": "JC eligió la versión final de la etapa. Se conserva el cuerpo sin reescritura.",
+   "sale": [
+    {
+     "ruta": "discovery_labs/episodes/bob-ross/storytelling/antefuturo/guion.md",
+     "sha256": "91d128790e8c6bed29cf3ddbe9d6f903afd1530312af268739734a0585d17741"
+    }
+   ]
+  }
+ ],
+ "historial": []
+}
