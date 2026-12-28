@@ -1,0 +1,77 @@
+{
+  "status": "research_documents_archived_territorial_data_pending",
+  "documents": [
+    {
+      "id": "dossier_documental",
+      "path": "../research/sources/dossier_documental.md",
+      "original_name": "Texto pegado(3).txt",
+      "size_bytes": 71581,
+      "sha256": "ebf723aa2beaf69d85520c8d568bfebbea8f667c031723bbe9b50e926d93aefa",
+      "status": "archived_original",
+      "evidence_status": "RECEIVED_NOT_INDEPENDENTLY_VERIFIED",
+      "rights": "informe entregado por JC; enlaces de terceros conservados, no incorporar materiales externos sin licencia"
+    },
+    {
+      "id": "base_cuantitativa",
+      "path": "../research/sources/base_cuantitativa.md",
+      "original_name": "Texto pegado (2)(2).txt",
+      "size_bytes": 43731,
+      "sha256": "4b2d16dd6fcda507e8c0fe7eb7952e7981931d5545bbb6453dc8267228b51809",
+      "status": "archived_original",
+      "evidence_status": "RECEIVED_NOT_INDEPENDENTLY_VERIFIED",
+      "rights": "informe entregado por JC; enlaces de terceros conservados, no incorporar materiales externos sin licencia"
+    },
+    {
+      "id": "arquitectura_territorial",
+      "path": "../research/sources/arquitectura_territorial.md",
+      "original_name": "Texto pegado (3)(20261228-210959).txt",
+      "size_bytes": 47503,
+      "sha256": "af3b05f06e51e7a50316ea637a83d49d995d00abb5d662823cd5b58951c60a64",
+      "status": "archived_original",
+      "evidence_status": "RECEIVED_NOT_INDEPENDENTLY_VERIFIED",
+      "rights": "informe entregado por JC; enlaces de terceros conservados, no incorporar materiales externos sin licencia"
+    },
+    {
+      "id": "herramienta_abierta",
+      "path": "../research/sources/herramienta_abierta.md",
+      "original_name": "Texto pegado(4).txt",
+      "size_bytes": 64788,
+      "sha256": "ca50f6ab8bf4a3dceb4cad3dd7e69d209c4d0cdbd90bb0794e8671e9c6d12b16",
+      "status": "archived_original",
+      "evidence_status": "RECEIVED_NOT_INDEPENDENTLY_VERIFIED",
+      "rights": "informe entregado por JC; enlaces de terceros conservados, no incorporar materiales externos sin licencia"
+    },
+    {
+      "id": "auditoria_critica",
+      "path": "../research/sources/auditoria_critica.md",
+      "original_name": "Texto pegado (2)(3).txt",
+      "size_bytes": 45689,
+      "sha256": "31d1f286b24ae296f63b3d1c9e81594929662c9311bef6c61ca9b476b7868d8c",
+      "status": "archived_original",
+      "evidence_status": "RECEIVED_NOT_INDEPENDENTLY_VERIFIED",
+      "rights": "informe entregado por JC; enlaces de terceros conservados, no incorporar materiales externos sin licencia"
+    }
+  ],
+  "territorial_layers": [
+    {
+      "id": "CP",
+      "url": "https://www.datos.gob.mx/es/dataset/codigos_postales_entidad_federativa",
+      "status": "LOCATED_NOT_DOWNLOADED"
+    },
+    {
+      "id": "AGEB",
+      "url": "https://www.inegi.org.mx/programas/mg/default.html",
+      "status": "LOCATED_NOT_DOWNLOADED"
+    },
+    {
+      "id": "MANZANA",
+      "url": "https://www.inegi.org.mx/app/descarga/ficha.html?ag=0&f=csv&tit=326086",
+      "status": "LOCATED_NOT_DOWNLOADED"
+    },
+    {
+      "id": "DENUE",
+      "url": "https://www.inegi.org.mx/app/mapa/denue/",
+      "status": "LOCATED_NOT_DOWNLOADED"
+    }
+  ]
+}
