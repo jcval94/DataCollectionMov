@@ -1,0 +1,31 @@
+{
+  "status": "originals_pending",
+  "source": "Cinco documentos entregados por JC en conversación; hashes calculados sobre archivos locales, no verificados en Git",
+  "documents": [
+    {
+      "id": "dossier_documental",
+      "sha256": "ebf723aa2beaf69d85520c8d568bfebbea8f667c031723bbe9b50e926d93aefa",
+      "status": "pending_repository_copy"
+    },
+    {
+      "id": "base_cuantitativa",
+      "sha256": "4b2d16dd6fcda507e8c0fe7eb7952e7981931d5545bbb6453dc8267228b51809",
+      "status": "pending_repository_copy"
+    },
+    {
+      "id": "arquitectura_territorial",
+      "sha256": "af3b05f06e51e7a50316ea637a83d49d995d00abb5d662823cd5b58951c60a64",
+      "status": "pending_repository_copy"
+    },
+    {
+      "id": "herramienta_abierta",
+      "sha256": "ca50f6ab8bf4a3dceb4cad3dd7e69d209c4d0cdbd90bb0794e8671e9c6d12b16",
+      "status": "pending_repository_copy"
+    },
+    {
+      "id": "auditoria_critica",
+      "sha256": "31d1f286b24ae296f63b3d1c9e81594929662c9311bef6c61ca9b476b7868d8c",
+      "status": "pending_repository_copy"
+    }
+  ]
+}
