@@ -1,0 +1,72 @@
+[
+  {
+    "file": "c09.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_09_cpv2020_csv.zip",
+    "bytes": 12990807,
+    "saved_utc": "2026-12-28T21:42:41.183666+00:00",
+    "sha256": "1f5f123b8e9a50991d1847271b5a2bf321e813e924e5bcf958cab612311c765a"
+  },
+  {
+    "file": "g09.json",
+    "url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/agebu/09",
+    "bytes": 5350118,
+    "saved_utc": "2026-12-28T21:43:07.895467+00:00",
+    "sha256": "47a62643427054bdf6e48426f7225a012c6a5cf49b8c9bd3bf73729cb5c7692d"
+  },
+  {
+    "file": "c07.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_07_cpv2020_csv.zip",
+    "bytes": 8121332,
+    "saved_utc": "2026-12-28T21:42:51.195589+00:00",
+    "sha256": "886abdd52605dd52fbc562a63355777b40430250474ae209f6682ee9cb8adc36"
+  },
+  {
+    "file": "g07.json",
+    "url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/agebu/07",
+    "bytes": 4315010,
+    "saved_utc": "2026-12-28T21:43:08.451463+00:00",
+    "sha256": "9b72356bbeafaff0dccd1e43873df13e1396eb08eff956fd446727930a2bccd7"
+  },
+  {
+    "file": "c12.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_12_cpv2020_csv.zip",
+    "bytes": 7582977,
+    "saved_utc": "2026-12-28T21:42:48.091615+00:00",
+    "sha256": "69ed36c619c17a271b929b4f3939c5a6b15ed45bce7d79beea4b34ba4a0c33f4"
+  },
+  {
+    "file": "g12.json",
+    "url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/agebu/12",
+    "bytes": 6800204,
+    "saved_utc": "2026-12-28T21:43:10.511448+00:00",
+    "sha256": "e52ea2c1c2e99d1f772e253ea57b7faed4d69ab4ef11cfe33f3c03201413f2cb"
+  },
+  {
+    "file": "c21.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_21_cpv2020_csv.zip",
+    "bytes": 11817415,
+    "saved_utc": "2026-12-28T21:42:56.227552+00:00",
+    "sha256": "fe2a21f6b07c1a3e03d9595512560424eeebeafdd7963177fba348ab0488a34f"
+  },
+  {
+    "file": "g21.json",
+    "url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/agebu/21",
+    "bytes": 8458256,
+    "saved_utc": "2026-12-28T21:43:13.207428+00:00",
+    "sha256": "60d57dda0780a427c043ec2a7c7f90196bd95e27cb1bb8b027e4e7eb76b5f7a2"
+  },
+  {
+    "file": "c02.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_02_cpv2020_csv.zip",
+    "bytes": 8833843,
+    "saved_utc": "2026-12-28T21:42:51.019591+00:00",
+    "sha256": "1ba099a0705bf81158aa872a204521d4b1aa9f17d8147b4c14dd8ba421e6aa98"
+  },
+  {
+    "file": "g02.json",
+    "url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/agebu/02",
+    "bytes": 4900001,
+    "saved_utc": "2026-12-28T21:43:07.131473+00:00",
+    "sha256": "2bec6f73d62cd9fb7d22c76578a3b13304441c18a9590d9e5e4bd980a0a279a6"
+  }
+]
