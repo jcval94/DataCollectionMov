@@ -10,6 +10,11 @@ Estas instrucciones aplican exclusivamente a investigaciones y entregables cient
 - Para preparar una revisión privada de Bob Ross, ejecutar desde la raíz `python discovery_labs/packages/guion/preparar.py borrador.md intento.json` (ruta de traza nueva). El coordinador consulta automáticamente los originales verificados del índice de JC y conserva la traza; si falta el índice, detenerse. No usar la CLI genérica como sustituto del pedido instrumentado. Reservar `--control` para comparaciones explícitas y no entregar referencias de JC, trazas ni clave al lector ciego (P06). La consulta no acredita aplicación creativa ni aprobación científica.
 - Usar las rutas y contratos compartidos ya existentes. No introducir dependencias globales ni cambiar fuentes, datos, estados de aprobación o infraestructura sin autorización. No promover O2/O3 ni iniciar audiovisual saltando gates del episodio.
 
+Para nuevos guiones, hooks, estructuras y revisiones aplica [hilo](packages/guion/skill/references/hilo.md).
+Al redactar por partes usa `estilo: partes` en la entrada y el conflicto de la apertura. Antes del desarrollo,
+conserva el plan privado, marca `hilo: 1` y ejecuta `revisar guion.md --hilo plan.json` además de las auditorías vigentes.
+Respeta el modo de corrección por defecto en texto del autor. No añadas metadatos a originales aprobados.
+
 ## Guiones y entregables
 
 Un paso no está terminado hasta que su resultado está en el repositorio, en la carpeta del episodio o del paquete. Aplica a guiones completos (también borradores), planes, informes y el borrador de voz sintética que JC pida. Junto a cada archivo generado va la receta para rehacerlo. No dejar la única copia en un chat, un documento externo o el espacio de trabajo de una IA.

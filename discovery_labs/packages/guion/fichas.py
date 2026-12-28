@@ -97,9 +97,29 @@ def material(e):
                                                         e["titulo"], str(e.get("tabla", ""))])
 
 
+def instrucciones_hilo(plan, ident):
+    ln = []
+    if "hilo" in plan:
+        hilo = plan["hilo"]
+        pasos = [u["escena"] for u in hilo["unidades"] if u["tipo"] == "paso"]
+        if ident == pasos[0]:
+            ln += ["**Arranque.** " + hilo["hook"]["primera"], "Abre la pregunta sin resolverla.", ""]
+        for t in hilo["transiciones"]:
+            if t["a"] == ident:
+                ln += ["**Puente de trabajo.** " + t["literal"], "Dilo con naturalidad, sin leer el conector como rótulo.", ""]
+            if t["de"] == ident:
+                ln += ["**Queda pendiente.** " + t["pendiente"], ""]
+        if ident == pasos[-1]:
+            ln += ["**Última frase antes del CTA.** " + hilo["cierre"]["ultima"], ""]
+    return ln
+
+
 def validar(plan):
     """Problemas del plan. Se arreglan antes de pedir la primera escena."""
     mal, escenas, claims = [], plan["escenas"], plan["afirmaciones"]
+    if "hilo" in plan or str(plan["encabezado"].get("hilo")) == "1":
+        mal += G.hilo.revisar(plan.get("hilo"), escenas, claims, plan["encabezado"].get("pregunta"))
+    hilo_valido = not mal
     ids = [e["id"] for e in escenas]
     if len(set(ids)) != len(ids):
         mal.append("hay ids de escena repetidos")
@@ -121,8 +141,9 @@ def validar(plan):
         if k == 0 and "pregunta del video" in e.get("haz", "") and any(
                 G._plano(x) in G._plano(plan["encabezado"]["pregunta"]) for x in e.get("no_digas", [])):
             mal.append(f"{e['id']}: pide decir la pregunta del video y prohíbe una de sus palabras")
+        guia = instrucciones_hilo(plan, e["id"]) if hilo_valido else []
         for palabra in e.get("no_digas", []):
-            if G._plano(palabra) in G._plano(material(e)):
+            if G._plano(palabra) in G._plano(material(e) + " " + " ".join(guia)):
                 mal.append(f"{e['id']}: prohíbe «{palabra}» y a la vez lo trae en la ficha")
     for c, d in claims.items():
         for clave in ("texto", "fuente", "limites"):
@@ -164,7 +185,7 @@ def revisar_guion(plan, textos):
         p = Path(tmp) / "guion.md"
         p.write_text(a_markdown(plan, textos), encoding="utf-8")
         g = G.leer(p)
-    return G.revisar(g, adl=True)
+    return G.revisar(g, adl=True, plan=plan.get("hilo"))
 
 
 def revisar_escena(plan, ident, textos):
@@ -235,6 +256,7 @@ def ficha(plan, ident, textos):
     ln = [f"# Escena {pedir.index(ident) + 1} de {len(pedir)} · {e['titulo']}", "",
           f"**El video** pregunta: {plan['encabezado']['pregunta']}", "", f"**Haz esto.** {e['haz']}", "",
           f"**Largo.** {round(e['palabras'] * (1 - MARGEN))} a {round(e['palabras'] * (1 + MARGEN))} palabras.", ""]
+    ln += instrucciones_hilo(plan, ident)
     previo = [textos[x["id"]] for x in plan["escenas"][:k] if x["id"] in textos]
     if previo:
         ln += ["**Lo último que oyó el público.** Sigue desde aquí, sin repetirlo:", "",

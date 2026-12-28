@@ -1,5 +1,43 @@
 # Guion de AI Discovery Labs
 
+## Investigación larga por partes
+
+Lee [hilo](skill/references/hilo.md), el [catálogo](skill/references/aperturas.md) y la
+[bitácora con inventario, casos y resultados](BITACORA_HILO.md). El plan privado extiende
+[fichas](FICHAS.md). La elección de JC, la evaluación semántica y las aprobaciones se mantienen humanas.
+
+Desde la raíz de un clon del PR, sin red, con Python 3.11+ y Node 20. No se usa un proveedor de IA.
+
+```sh
+python discovery_labs/packages/guion/sincronizar.py --revisar
+python .claude/skills/guion/scripts/guion.py revisar discovery_labs/packages/guion/ejemplos/youtube/ejemplo_video.md --hilo discovery_labs/packages/guion/ejemplos/youtube/hilo.json
+python .claude/skills/guion/scripts/guion.py prompt discovery_labs/packages/guion/ejemplos/youtube/ejemplo_video.md --tarea apertura
+```
+
+El primer ejemplo debe terminar con GO técnico y lectura pendiente. El segundo imprime el pedido privado,
+que incluye los aprendizajes y el catálogo. Un agente escribe las cinco opciones. La CLI no genera prosa sola.
+Para encargos de ADL usa preparar.py como indica AGENTS.md. En la comparación con control se mantiene la misma
+guía general y solo cambia la inyección de originales JC-001/002.
+
+### Ronda con memoria
+
+Congela un archivo ronda.json con tema, duracion y voz como texto y opciones como lista de cinco objetos
+con id estable, mecanismo y texto. Usa IDs exclusivos por ronda. Reserva la clave, el expediente y la huella.
+
+```sh
+python .claude/skills/guion/scripts/guion.py ciega ronda.json > lectura.md
+python .claude/skills/guion/scripts/guion.py ciega ronda.json --votos notas.json --registro recibo.json
+```
+
+El primer comando escribe solo la lectura en stdout y muestra ronda_sha256 en stderr. Conserva esa huella.
+En notas.json pon ronda_sha256, fuente como texto y votos como lista ordenada de cinco objetos con numero
+(1 a 5), valor (1 a 5, admite decimales) y motivo opcional literal. El segundo comando verifica el orden
+y la huella, confirma y crea un recibo nuevo con decisiones_editoriales compatible con capítulos.
+Vuelve a leer el recibo para recuperar los motivos y decide qué explorar. Conserva los archivos autorizados
+en la bitácora versionada, con otro nombre por revisión. No publiques la clave antes del voto. No hay
+sincronización de cuenta ni escritura automática en el índice positivo. Para probar sin votos humanos
+usa el caso sintético test_ciega_registro_literal_inmutable en test_guion_hilo.py.
+
 A4 · [Coordinación](https://github.com/jcval94/DataCollectionMov/issues/102). La fuente está en skill/. La copia instalada se compara con el árbol Git de la fuente. Para cualquier encargo de Jake o Astra, leer AGENTS.md, discovery_labs/AGENTS.md y la guía del episodio antes de abrir la skill. Claude usa su descripción y CLAUDE.md. Las reglas del episodio y T10 tienen prioridad. Una revisión de texto no aprueba la investigación, T19 ni la producción.
 
 ## Uso y recuperación

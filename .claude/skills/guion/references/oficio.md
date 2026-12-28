@@ -49,7 +49,7 @@ y la apertura se escribe para cumplirlo.
 
 ## 2. La apertura (se diseña antes que el resto y se ajusta al final)
 
-1. Escribe **dos o tres aperturas** distintas. La que él prefiere (ronda a ciegas del 23 dic 2026, su ejemplo):
+1. Usa la ronda de [hilo](hilo.md). Ejemplo histórico atribuido a JC (JC-003, sin cotejo del original):
 
    > En 1843 un soldado recibió la orden de llevar provisiones a la unidad 2. Su general quería que llegaran cuanto
    > antes. Su comandante, que conocía el terreno, le dijo que más valía llegar unas horas tarde que no llegar. Y su
@@ -57,7 +57,7 @@ y la apertura se escribe para cumplirlo.
    > decidir… (se deja abierto y se resuelve al final). Hoy nuestras decisiones son más triviales: ir a un
    > restaurante…
 
-   Lo que la hace funcionar: **personas con nombre** (también en escenas de hoy: Ana, Luis, no «una persona»), un
+   Lo que la hace funcionar es un
    **dilema con consejos que tiran a lados distintos**, el corte justo **antes de la decisión** y el **puente** a la
    decisión pequeña de hoy que tiene la misma forma. Mejor si la historia es real y tiene fuente (el reflejo histórico
    del episodio sirve); si es inventada, dilo con naturalidad («esta historia es inventada, pero…»), nunca la
@@ -81,9 +81,9 @@ y la apertura se escribe para cumplirlo.
    con «Esta historia es inventada, pero…» y una maestra con su alumno se sintieron genéricas. Busca primero un caso
    real y verificable donde el conflicto sea el mismo del video; inventa solo si no hay ninguno.
 2. **La primera frase ya es la historia.** Sin «hola», «bienvenidos», «en este video», «hoy vamos a» ni presentarte:
-   una persona con nombre en una situación, en menos de 20 palabras («Viernes, dos de la mañana: Lucía ve diez
+   una situación concreta, idealmente en menos de 20 palabras («Viernes, dos de la mañana: Lucía ve diez
    errores marcados en verde.»). Los saludos y la suscripción, si van, van después.
-3. Elige la que mejor deja claro, en 30 a 60 s, qué pasa, qué quiere averiguar el público y qué gana si se queda.
+3. Tras la elección de JC, verifica desde el primer tramo qué pasa, qué quiere averiguar el público y qué gana si se queda.
    Escribe plano inicial, locución y dos desenlaces posibles de la apuesta. **La apuesta va antes de la revelación.**
 4. Anota dónde se paga cada promesa (`> abre:` / `> paga:`) y qué imagen puede regresar en el cierre.
 
@@ -132,7 +132,7 @@ En la primera ronda los cierres abrían más preguntas; en la segunda, uno se pa
 la lección masticada. Lo que él quiere está en medio: **una cosa es cerrar la trama del inicio y otra darle la
 respuesta directa al espectador; se vale dejarlo pensar.**
 
-1. **Resuelve la historia de la apertura** primero, con su costo. Su ejemplo: «Ubaldo Rubio no volvió a competir.
+1. **Resuelve la historia de la apertura** primero, con su costo si hay decisión. Ejemplo atribuido (JC-004, sin cotejo del original): «Ubaldo Rubio no volvió a competir.
    Ganó la carrera, pero a un costo irreparable…». El desenlace tiene que tener sentido en el mundo del personaje:
    «el soldado nunca volvió a hacerle caso a otra voz» no funciona, porque obedecer es su oficio. Que la apertura se
    vea distinta en retrospectiva.

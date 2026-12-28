@@ -23,7 +23,7 @@ leyendo como `video` para no romper guiones viejos.
   escritor todavía se llama «de ensayos» y su `discourse_profile.md` pide ensayos: cambiarlo es decisión suya.
 - Por defecto 1 o 2 piezas de evidencia fuertes; una tercera solo si añade un mecanismo, contraejemplo o
   consecuencia distinta.
-- Apertura: mejor una historia con personas con nombre y una decisión que se queda abierta (`oficio.md` §2).
+- Apertura: una situación que deja una pregunta pendiente (`oficio.md` §2).
 - Cierre: resuelve esa historia, da la respuesta en primera persona y deja a lo mucho una pregunta; la acción sale de
   la historia (`oficio.md` §4). El `discourse_profile.md` de AI-News-Daily todavía pide «una pregunta reflexiva» y
   un CTA del tipo «si esta charla te sirvió, suscríbete»: allá manda ese archivo hasta que él lo cambie.
