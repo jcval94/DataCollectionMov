@@ -13,6 +13,7 @@ hay que revisar el guion. Con --estricto, ese aviso también falla.
 --sellar registra las huellas nuevas y el motivo. No aprueba el guion ni la investigación.
 """
 import argparse
+import os
 import hashlib
 import json
 import re
@@ -102,7 +103,15 @@ def rehacer(cadena, raiz=RAIZ):
                     errores.append(f"{p['id']}: falló {' '.join(argv)}\n{(r.stdout + r.stderr)[-600:]}")
                     continue
                 for nombre, ruta in orden.get("compara", {}).items():
-                    nuevo = (salida / nombre).read_text(encoding="utf-8").replace(f"{salida}/", "")
+                    nuevo = (salida / nombre).read_text(encoding="utf-8")
+                    # Normalizar solo rutas de esta ejecución, sin tocar el resto del JSON.
+                    if os.name == "nt" and nombre.endswith(".json"):
+                        prefijo = json.dumps(str(salida) + os.sep, ensure_ascii=False)[1:-1]
+                        patron = '"' + re.escape(prefijo) + r'((?:[^"\\]|\\.)*)"'
+                        nuevo = re.sub(patron, lambda m: '"' + m[1].replace(r'\\', '/') + '"',
+                                       nuevo, flags=re.IGNORECASE)
+                    else:
+                        nuevo = nuevo.replace(f"{salida}/", "")
                     igual = nuevo == (raiz / ruta).read_text(encoding="utf-8")
                     print(f"  {p['id']}: {ruta} {'igual' if igual else 'DISTINTO'}")
                     if not igual:
