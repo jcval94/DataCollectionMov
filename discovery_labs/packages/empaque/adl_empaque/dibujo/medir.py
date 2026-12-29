@@ -16,7 +16,7 @@ PROHIBIDO = re.compile(r"<(script|foreignObject|text|iframe|use)\b|<image\b(?! i
 
 
 def conversor():
-    for nombre in ("rsvg-convert", "google-chrome", "chromium", "chromium-browser"):
+    for nombre in ("rsvg-convert", "inkscape", "google-chrome", "chromium", "chromium-browser"):
         if shutil.which(nombre):
             return nombre
     return None
@@ -27,6 +27,9 @@ def a_png(svg, png, ancho=1280):
     cual, alto = conversor(), round(ancho * 9 / 16)
     if cual == "rsvg-convert":
         subprocess.run([cual, "-w", str(ancho), "-h", str(alto), "-o", str(png), str(svg)], check=True, capture_output=True)
+    elif cual == "inkscape":
+        subprocess.run([cual, str(svg), "--export-type=png", f"--export-filename={png}", f"--export-width={ancho}",
+                        f"--export-height={alto}"], check=True, capture_output=True, timeout=90)
     elif cual:
         with tempfile.TemporaryDirectory() as d:
             hoja = Path(d) / "x.html"

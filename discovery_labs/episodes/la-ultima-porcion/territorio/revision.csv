@@ -1,0 +1,5 @@
+source_id,medida,valor,unidad,denominador,fraccion_recuperable_validada,uso
+CEDA_CDMX_FV,residuos_anuales,32725,t,puestos_frutas_verduras_CEDA_2020,,contexto
+CEDA_CDMX_PCT,disposicion_donar_o_regalar,39,porcentaje,158_encuestados,,intencion
+BAMX_2023_SUP,rescate_realizado,41998772,kg,2887_tiendas_activas,,referencia_nacional
+BAMX_2023_HOR,rescate_realizado,271235,kg,904119_porciones,,referencia_programa

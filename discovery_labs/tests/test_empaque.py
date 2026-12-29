@@ -18,7 +18,7 @@ sys.path.insert(0, str(PAQUETE))
 
 import empaque  # noqa: E402
 from adl_empaque import dibujo, entrada, fotos, pedidos, proceso, reglas, rondas, votacion  # noqa: E402
-from adl_empaque.comun import ErrorEmpaque, canonico, escribir_json, huella, leer_json  # noqa: E402
+from adl_empaque.comun import ErrorEmpaque, canonico, escribir_json, huella, leer_json, segundo_de, locucion  # noqa: E402
 from adl_empaque.dibujo import letra, medir, motivos  # noqa: E402
 
 CON_CONVERSOR = unittest.skipUnless(medir.conversor(), "falta rsvg-convert o Chrome")
@@ -134,6 +134,39 @@ class Entrada(Base):
         (c / "guion.md").write_text("otro", "utf-8")
         with self.assertRaisesRegex(ErrorEmpaque, "cambió"):
             entrada.abrir(c)
+
+    def test_antefuturo_lectura_y_promesa(self):
+        ficha = PAQUETE / "pilotos/bob-ross-antefuturo.json"
+        ruta = ROOT / leer_json(ficha)["ruta"]
+        c = self.d / "antefuturo"
+        e = entrada.congelar(ruta, c, ficha)
+        _, g = entrada.abrir(c)
+        self.assertEqual(e["modo"], "pregunta")
+        self.assertEqual([x.meta["id"] for x in g.escenas],
+                         ["INTRO", *[f"B{i:02d}" for i in range(1, 19)], "CREDITOS"])
+        self.assertEqual(g.escenas[16].texto, "")
+        self.assertNotIn("Corte de 180 grados", locucion(g))
+        self.assertNotIn("Galería de las trece", locucion(g))
+        self.assertIn("Por cierto, la ardillita se llama Peapod.", locucion(g))
+        self.assertLess(segundo_de(g, "Y es que tendemos a buscar la perfección."), 30)
+        central = "¿Se puede predecir la creatividad de una persona?"
+        self.assertGreater(segundo_de(g, central), 30)
+        par = self.par(titulo="¿Se puede predecir la creatividad de Bob Ross?",
+                       texto="¿OTRA TEMPORADA?", linea_apertura=central,
+                       linea_pago="Quizás mis resultados no fueron tan precisos como me hubiera gustado.")
+        self.assertTrue(any("hasta el segundo" in x for x in reglas.revisar(e, g, [par])[0]["errores"]))
+        par.update(titulo="¿Dónde están los dos caminantes?", texto="¿OTRO CUADRO?")
+        self.assertTrue(any("veto del episodio" in x for x in reglas.revisar(e, g, [par])[0]["errores"]))
+
+    def test_nuevo_no_pisa_ronda(self):
+        c = self.d / "guardado"
+        entrada.congelar(EJEMPLO / "guion.md", c, EJEMPLO / "ficha.json")
+        (c / "votos_titulos.json").write_text("voto de prueba", "utf-8")
+        previa = (c / "entrada.json").read_bytes()
+        with self.assertRaisesRegex(ErrorEmpaque, "ya tiene una ronda"):
+            entrada.congelar(EJEMPLO / "guion.md", c, EJEMPLO / "ficha.json")
+        self.assertEqual((c / "entrada.json").read_bytes(), previa)
+        self.assertEqual((c / "votos_titulos.json").read_text("utf-8"), "voto de prueba")
 
     def test_con_borradores_solo_preguntas(self):
         g = self.d / "guion.md"
@@ -356,6 +389,20 @@ class Proceso(Base):
         self.assertEqual(set(p), set(campos["envelope"]))
         self.assertEqual(set(p["payload"]), set(campos["types"]["packaging"]["required"]))
         self.assertEqual(p["status"], "draft")
+        c = self.d / "demo"
+        e = leer_json(c / "entrada.json")
+        e["canal"] = "Prueba privada"
+        escribir_json(c / "entrada.json", e)
+        (c / "informe.md").write_text("Comentario privado de prueba", "utf-8")
+        publico, archivos = proceso.entregar(c, self.d / "publico")
+        self.assertIn("packaging.json", archivos)
+        self.assertTrue(any(x.endswith(".jpg") for x in archivos))
+        self.assertNotIn("informe.md", archivos)
+        self.assertFalse(any("clave" in x or "eleccion" in x or "voto" in x for x in archivos))
+        self.assertNotIn("Comentario privado", "".join(f.read_text("utf-8") for f in publico.glob("*.json")))
+        with self.assertRaisesRegex(ErrorEmpaque, "destino vacío"):
+            proceso.entregar(c, publico)
+
 
     @CON_CONVERSOR
     def test_si_cambian_las_fichas_se_vuelve_a_calificar(self):

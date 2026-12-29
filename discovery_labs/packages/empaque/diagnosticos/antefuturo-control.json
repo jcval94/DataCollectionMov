@@ -1,0 +1,19 @@
+{
+ "nota": "Control editorial diagnóstico, no pertenece a la votación abierta ni es una elección de JC.",
+ "par": {
+  "id": "control-tematico",
+  "titulo": "¿Qué nos enseña Bob Ross sobre la perfección?",
+  "texto": "¿OTRA CARRERA?",
+  "idea_visual": "Un caballete vacío delante de una pista que vuelve a empezar; metáfora, no cuadro original.",
+  "aporta": "La meta que se desplaza.",
+  "linea_apertura": "Y es que tendemos a buscar la perfección.",
+  "linea_pago": "solo el Antefuturo puede ser perfecto",
+  "motivo": "contraste"
+ },
+ "boceto": {
+  "estilo": "C", "idea": "Un caballete vacío delante de una pista que vuelve a empezar; metáfora, no cuadro original.",
+  "papel": "noche", "texto": ["¿OTRA", "CARRERA?"], "luz": [900, 120],
+  "elementos": [{"dibujo": "caballete", "x": 900, "y": 356, "escala": 1.37, "opciones": {"lienzo": "vacio"}}],
+  "capa": "<path d=\"M680 560 C720 470 1110 470 1150 560 S740 680 680 560\" fill=\"none\" stroke=\"#f6aa67\" stroke-width=\"12\" opacity=\".55\"/><path d=\"M1115 532 L1150 560 L1110 575\" fill=\"none\" stroke=\"#f6aa67\" stroke-width=\"12\" stroke-linecap=\"round\"/>"
+ }
+}

@@ -376,14 +376,30 @@ def entregar(carpeta, destino=None):
     if not (carpeta / "informe.md").is_file():
         raise ErrorEmpaque("todavía no hay informe: faltan votos. Corre `seguir` para ver qué sigue.")
     destino = Path(destino) if destino else RAIZ / "discovery_labs/packages/empaque/resultados" / entrada["episodio"]
+    # El repo es público; una elección no autoriza divulgar los votos ni la clave.
+    real = entrada["canal"] != "Ejemplo"
+    if real and destino.exists() and any(destino.iterdir()):
+        raise ErrorEmpaque("la entrega pública exige un destino vacío; revisa las copias anteriores")
+    if real:
+        final = leer_json(carpeta / "eleccion_miniaturas.json").get("elegida")
+        if not final:
+            raise ErrorEmpaque("falta una miniatura elegida; no se exporta una votación incompleta")
     destino.mkdir(parents=True, exist_ok=True)
     copiados = []
-    for nombre in PUBLICOS:
+    for nombre in (("entrada.json",) if real else PUBLICOS):
         if (carpeta / nombre).is_file():
             shutil.copyfile(carpeta / nombre, destino / nombre)
             copiados.append(nombre)
+    if real:
+        elegidas = [p for p in leer_json(carpeta / "piezas/piezas.json")["piezas"] if p["id"] == final["id"]]
+        if len(elegidas) != 1 or elegidas[0]["errores"] or not elegidas[0]["jpg"]:
+            raise ErrorEmpaque("la pieza elegida no tiene un render válido")
+        escribir_json(destino / "procedencia.json", {k: elegidas[0][k] for k in ("id", "svg", "jpg", "chica", "mini", "sha256", "fotos")})
+        copiados.append("procedencia.json")
     for grupo, prefijo in (("piezas", ""), ("bocetos", "opcion_")):
         for ruta in sorted((carpeta / grupo).glob("*.*")):
+            if real and (grupo != "piezas" or ruta.stem not in {final["id"], final["id"] + "_320", final["id"] + "_168"}):
+                continue
             if ruta.suffix in (".svg", ".jpg") or grupo == "piezas":
                 shutil.copyfile(ruta, destino / f"{prefijo}{ruta.name}")
                 copiados.append(f"{prefijo}{ruta.name}")

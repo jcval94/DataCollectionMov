@@ -1,0 +1,15 @@
+{
+  "dataset_id": "la-ultima-porcion-evidence-register",
+  "scope": "Registro documental de parámetros candidatos; no inventario de establecimientos ni muestra poblacional",
+  "rows": 41,
+  "columns": 25,
+  "grain": "una afirmación cuantitativa identificada por source_id",
+  "key": "source_id",
+  "source": "../research/sources/base_cuantitativa.md",
+  "license": "ver fuente de cada fila; pendiente revisión",
+  "snapshot": "2026-12-28",
+  "sha256": "36ee40d69e6e7f2d3a14d45ef8f687ca359a052e9cab67e299d5645be25db002",
+  "coverage": "México y referencias internacionales; unidades y años heterogéneos",
+  "territorial_dataset_status": "PENDIENTE",
+  "sample_definition": "Selección diversa de 12 registros documentales entregados, no observaciones verificadas ni muestra representativa. NA desconocido."
+}

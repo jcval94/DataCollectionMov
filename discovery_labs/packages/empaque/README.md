@@ -13,7 +13,7 @@ python discovery_labs/packages/empaque/empaque.py demo tmp/empaque/demo
 python -m unittest discovery_labs/tests/test_empaque.py
 ```
 
-Necesita lo de `discovery_labs/requirements.txt` (usa Pillow y fontTools, que llegan con matplotlib) y un conversor de SVG: `rsvg-convert` (paquete `librsvg2-bin`) o Chrome. Sin conversor salen los SVG y el proceso se detiene antes de votar. Las pruebas de imagen se omiten.
+Necesita lo de `discovery_labs/requirements.txt` (usa Pillow y fontTools, que llegan con matplotlib) y un conversor de SVG: `rsvg-convert` (paquete `librsvg2-bin`), Inkscape o Chrome. Sin conversor salen los SVG y el proceso se detiene antes de votar. Las pruebas de imagen se omiten.
 
 ## Un episodio
 
@@ -26,6 +26,18 @@ $E seguir tmp/empaque/EPISODIO --corpus ../ytb_history/data/analytics/formats/vi
 Repite `seguir` después de cada paso. Dice qué hizo y a quién le toca: al modelo, a JC o a los lectores. Las salidas son 0 (terminado), 2 (hay que corregir) y 3 (le toca a alguien).
 
 **Que corra solo.** Con `--modelo "COMANDO"` también hace los pasos de modelo. El comando recibe el pedido por la entrada estándar y devuelve JSON. Si algo no pasa las reglas, le devuelve los errores hasta dos veces. Solo se detiene cuando le toca votar a JC. El paquete no trae ningún modelo ni llave, y el gasto es de quien conecta el comando.
+
+### Ross: versión editorial actual
+
+El piloto anterior `bob-ross-fec01` se conserva para reproducir sus rondas y aprender gustos, no como guion vigente. Para el guion que eligió JC (#127):
+
+```sh
+E="python discovery_labs/packages/empaque/empaque.py"
+$E nuevo discovery_labs/episodes/bob-ross/storytelling/antefuturo/guion.md tmp/empaque/bob-ross-antefuturo --ficha discovery_labs/packages/empaque/pilotos/bob-ross-antefuturo.json
+$E seguir tmp/empaque/bob-ross-antefuturo
+```
+
+Usa un ID y carpeta nuevos. No migres votos, claves ni elecciones de FEC01 a este guion; `gustos.json` conserva los rasgos históricos. `nuevo` rechaza carpetas de otra revisión o con una ronda iniciada. No regeneres una votación abierta. La lectura `bloques_narrados` mantiene los IDs del original y excluye las acotaciones de montaje en cursiva y los encabezados; los tiempos son estimaciones de locución sin duración de las pausas ni de los planos. La pregunta explícita de creatividad llega después de los 30 s; no relajar el criterio ni reescribir el guion sin JC. Sí se puede explorar una promesa temática ligada a la perfección y al tiempo en la introducción, sin adelantar el giro final. Ver [verificación de cambio de versión](VERIFICACION_ANTEFUTURO.md).
 
 **La ficha** (`pilotos/*.json`) fija versión, SHA-256, vetos y cuidados. Sin ficha, `nuevo` toma los del guion: si hay afirmaciones en borrador, solo admite preguntas. Para AI News agrega `--plan episode_plan.json` y toma de ahí lo que está prohibido afirmar.
 
@@ -73,7 +85,7 @@ Las opciones salen de `bocetos.json` y las piezas finales de `fichas.json`. Para
 
 ## Qué va al repo
 
-Las carpetas de trabajo viven en `tmp/`, fuera de Git. `respaldar` guarda lo necesario para seguir en otro equipo y `recuperar` lo rehace; el respaldo trae la clave, así que va a la base privada de la votación, nunca al repo. Después de votar, `$E entregar CARPETA` copia a `resultados/EPISODIO/` las piezas, los votos, la clave ya abierta, `packaging.json` (contrato P07) y sus huellas. El repo es público.
+Las carpetas de trabajo viven en `tmp/`, fuera de Git. `respaldar` guarda lo necesario para seguir en otro equipo y `recuperar` lo rehace; el respaldo trae la clave, así que va a la base privada de la votación, nunca al repo. Después de votar, `$E entregar CARPETA` prepara una exportación pública mínima de episodios reales: entrada, pieza elegida, `packaging.json` (contrato P07) y huellas. No copia opciones descartadas, comentarios, votos, claves, informe privado ni lecturas. La carpeta de trabajo conserva el informe y las elecciones; respáldalos de forma privada. El ejemplo sintético sí exporta todo para probar reproducibilidad. Revisar derechos y privacidad antes de publicar siquiera la carpeta mínima; una elección no es autorización de difusión.
 
 Letra: Plus Jakarta Sans, licencia OFL en `fuentes/`. Los dibujos son originales del proyecto. Las fotos son de sus autores, con la licencia que dice `recursos.json`; el informe de cada episodio las acredita.
 

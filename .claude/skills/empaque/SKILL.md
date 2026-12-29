@@ -59,10 +59,10 @@ Se pide con el mismo modelo y la misma entrada, sin esta skill, y se escribe **a
 
 ## Alto
 
-- El guion cambió desde que se congeló: vuelve a empezar con `nuevo`.
+- El guion cambió desde que se congeló: usa `nuevo` con otro ID de revisión y otra carpeta. No migres votos ni claves de la revisión anterior; conserva gustos agregados.
 - La investigación no está aprobada: solo preguntas (`modo: pregunta`). El modo no se cambia para que pase un título.
 - Menos de tres pares pasan las reglas después de dos correcciones: dilo y propón qué cambiar en la apertura.
 - Gana la línea base: repórtalo así y no declares listo el sistema.
 - Las vistas de ytb_history sirven para detectar copias. No son clics ni los predicen.
 
-Los resultados se suben al repo después de votar, con `$E entregar CARPETA`. El repo es público: nada de cara o voz de JC, material ajeno ni claves sin abrir.
+`$E entregar CARPETA` prepara el paquete mínimo tras votar; el repo es público. Conserva las rondas, votos, comentarios, claves y respaldo en privado; nunca subas las claves o los votos individuales sin permiso expreso. Nada de cara o voz de JC ni material ajeno sin autorización.

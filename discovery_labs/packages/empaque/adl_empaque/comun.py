@@ -70,15 +70,46 @@ def parecido(a, b):
     return len(a & b) / len(a | b) if a | b else 0.0
 
 
-def leer_guion(ruta):
+def bloques_narrados(texto):
+    """Markdown editorial con introducción, bloques numerados y créditos.
+    Conserva literalmente la locución y sus IDs; las acotaciones no se narran.
+    No presupone la duración de los cortes visuales.
+    """
+    grupos = []
+    for linea in texto.splitlines():
+        linea = linea.strip()
+        if linea == "## Introducción":
+            grupos.append(("INTRO", []))
+        elif linea == "## Créditos":
+            grupos.append(("CREDITOS", []))
+        elif re.fullmatch(r"\*\*\d+\*\*", linea):
+            grupos.append((f"B{int(linea[2:-2]):02d}", []))
+        elif linea.startswith("#") or re.fullmatch(r"\*[^*]+\*", linea):
+            continue
+        elif grupos:
+            grupos[-1][1].append(linea)
+    ids = [i for i, _ in grupos]
+    esperados = ["INTRO", *[f"B{i:02d}" for i in range(1, len(ids)-1)], "CREDITOS"]
+    if len(ids) < 3 or ids != esperados:
+        raise ErrorEmpaque("marcadores de bloques narrados incompletos o fuera de orden")
+    escenas = []
+    for i, lineas in grupos:
+        intencion = "apertura" if i == "INTRO" else "cierre" if i == "CREDITOS" else "explicacion"
+        escenas.append((intencion, i, [("id", i)], "\n".join(lineas).strip(), None))
+    return guion._md({"episodio": "bloques-narrados", "revision": 1, "idioma": "es-MX", "formato": "video"}, escenas, {})
+
+
+def leer_guion(ruta, lectura=None):
     """guion.md, o texto suelto (un párrafo por escena, como lo importa la skill guion)."""
     ruta = Path(ruta)
     texto = ruta.read_text("utf-8")
-    if ruta.suffix == ".md" and re.search(r"(?m)^## \[", texto):
+    if lectura not in (None, "bloques_narrados"):
+        raise ErrorEmpaque(f"lectura desconocida: {lectura}")
+    if not lectura and ruta.suffix == ".md" and re.search(r"(?m)^## \[", texto):
         return guion.leer(ruta)
     with tempfile.TemporaryDirectory() as d:
         copia = Path(d) / "guion.md"
-        copia.write_text(guion.importar_texto(texto, "suelto", "video"), "utf-8")
+        copia.write_text(bloques_narrados(texto) if lectura else guion.importar_texto(texto, "suelto", "video"), "utf-8")
         return guion.leer(copia)
 
 

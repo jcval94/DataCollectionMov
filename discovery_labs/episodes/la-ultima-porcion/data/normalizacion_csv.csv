@@ -1,0 +1,5 @@
+documento,id,campos_originales,campos_normalizados,cambio
+base_cuantitativa,E3S_2023_CUST,26,25,Unir fragmentos de un campo con comas sin escapar; sin corregir hechos
+base_cuantitativa,REFED_UNI,26,25,Unir fragmentos de un campo con comas sin escapar; sin corregir hechos
+arquitectura_territorial,S20,21,19,Unir fragmentos de un campo con comas sin escapar; sin corregir hechos
+arquitectura_territorial,S25,21,19,Unir fragmentos de un campo con comas sin escapar; sin corregir hechos

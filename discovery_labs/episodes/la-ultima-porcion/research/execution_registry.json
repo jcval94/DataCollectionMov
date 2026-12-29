@@ -1,0 +1,100 @@
+{
+  "version": "2026-12-28-intake-v1",
+  "approval": "PENDING",
+  "canonical_bank": "../entry_pack/questions_master.json",
+  "audiovisual": "BLOCKED",
+  "HF02": "PENDING",
+  "executions": {
+    "LP-01": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-02": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-03": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-04": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-05": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-06": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-07": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-08": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-09": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-10": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-11": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-12": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    },
+    "LP-13": {
+      "o1_status": "PLAN_ONLY",
+      "o2_status": "CONDITIONAL",
+      "o3_status": "CONDITIONAL",
+      "approval": "PENDING",
+      "artifact": null
+    }
+  }
+}
