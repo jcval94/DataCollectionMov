@@ -1,5 +1,7 @@
 # La última porción · Decisión de investigación del 28 de diciembre de 2026
 
+[Ver los ocho protocolos algorítmicos](PROTOCOLOS_02.md). JC propuso inferir la presencia y el número de bancos por AGEB y CP con variables locales y de zonas aledañas, incluidas escuelas, población, PEA y zapaterías. Las especificaciones y escenarios son propuestas pendientes de validación.
+
 JC seleccionó siete preguntas de la segunda ronda y propuso una nueva sobre nueve etapas. Se amplía la prueba del donante principal a todos los nodos. Esta selección orienta el trabajo científico. No contiene votos numéricos, autorización de producción ni resultados.
 
 Los números de ronda se preservan abajo. Las referencias LP indican antecedentes parciales del [banco original](../entry_pack/QUESTIONS_MASTER.md), que mantiene sus 13 IDs. Las demás preguntas quedan en reserva.
