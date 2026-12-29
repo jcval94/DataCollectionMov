@@ -91,3 +91,32 @@ Todas las imágenes son composiciones nuevas generadas por ImageGen, sin imágen
 | 12_caminantes_sendero | B17, B18 | Dos figuras de espaldas en sendero boscoso iluminado. | Escena narrativa original; no Morning Walk. No usar para probar omisión de PERSON. | 4–8 s; contrapunto cálido de la fogata, cierre antes de créditos. |
 
 **Prioridad de montaje:** las dos últimas ilustraciones son contrapuntos narrativos de soledad/compañía; no sustituir con ellas la evidencia del cuadro Campfire o Morning Walk. El retrato y escenas de Ross deben rotularse como ilustraciones; no atribuir al rodaje real. No modificar las trece pinturas imaginadas de JC. Ninguna generación implica revisión científica, autorización de voz, derechos del catálogo, producción o publicación. Sin cambios al guion, cadena, votos, T19/T20, ni uso de servicios facturados separadamente.
+
+## 7. Lote 03 · Manga, intro y desenlace · 29 dic
+
+Encargo de JC: al menos 15 imágenes para el vaquero y la conexión entre inicio y final; estilo manga oscuro con tramas, claroscuro y perspectiva dinámica. **16/16 ilustraciones generadas e inspeccionadas (8 intro + 8 final)**; 40 imágenes IA acumuladas de Jake (12 originales del primer lote de ilustraciones + 12 lote 02 + 16 lote 03, no son originales de Ross). No se agotó la cuota en este lote y no quedan generaciones pendientes. No cambia el balance histórico 3/18 originales ni se contabilizan imágenes como videos o voces.
+
+- [ZIP privado Ross_IA_Manga_Lote_03.zip](https://drive.google.com/file/d/1E26Fc16WIOavp1S9KiPRmmLvO15S7D9U/view): 66719322 bytes, SHA-256 `fbe4c413c0301e23306b7adaf24621f29f396416b860b7520f23f78e10fb338d`. Incluye PNG, manifiestos, índice y ambas hojas de contacto.
+- [Vista previa intro](https://drive.google.com/file/d/1jQHEcwTBfuQxkYQWqLvlkZuO8sC3wh2H/view) · [Vista previa desenlace](https://drive.google.com/file/d/1bwAeKaqGlf6IWBuroFws51krabfrY_gg/view) · [Manifiesto portable](MULTIMEDIA_IA_MANGA_LOTE_03.json): prompts completos, hashes, observación visual, ancla temática/orden, duración sugerida, límites.
+- Todas: PNG nativos 1672×941, sin reescalar ni copiar viñetas. Mismo diseño general de personaje ficticio (sombrero oscuro, abrigo, cara en sombra), con posibles variaciones de diseño, pose y entorno; los pares son ecos narrativos, no fotogramas exactos. Rotular «Ilustración narrativa generada con IA · ficción». No presentar como Campfire o Morning Walk ni utilizar para corroborar etiquetas, ni reemplazar el B17 probatorio. Sin modificación de guion, ciencia, voz, votos o permisos. No publicación.
+
+| Orden propuesto | ID | Escena/ancla temática (no cita exacta) | Función visual |
+|---:|---|---|---|
+| 1 | I01_escalera | INTRO / El insoslayable paso del tiempo | Escalera colosal repleta, vaquero sentado al margen. |
+| 2 | I02_reloj | INTRO / El ineludible memento mori | Reloj gigante sobre ciudad, multitud marcha, figura contrapuesta. |
+| 3 | I04_fabrica | INTRO / A producir, producir y producir | Línea interminable de caballetes, siluetas repetidas. |
+| 4 | I05_cima | INTRO / Seguir escalando | Multitud asciende hacia cumbres y escaleras desproporcionadas. |
+| 5 | I03_carrera | INTRO / No hay una meta | Vaquero en carrera veloz hacia arcos sucesivos. |
+| 6 | I06_plaza | INTRO / Dogma invisible | Auditorio monumental con muchedumbre y vaquero separado. |
+| 7 | I07_arbol | INTRO / Un hombre que reescribió las reglas | Vaquero sale de la ciudad hacia túnel de ramas luminoso. |
+| 8 | I08_fuego_ojos | INTRO / Hoy les presento a... | Primer plano del vaquero bajo sombrero, hoguera y ciudad distante. |
+| 9 | F01_campfire | B17 / Aquel hombre en soledad | Vaquero solo recargado junto a una fogata, espacio vacío enfrente. |
+| 10 | F02_huella | B17 / No me resigné a que estuviera solo | Bota, huellas y sendero se abren al fondo. |
+| 11 | F03_caminantes | B17 / Ahí están | Dos personas pequeñas se alejan bajo árboles monumentales. |
+| 12 | F04_cinco_anos | B17–B18 / Cinco años | Vaquero observa desde la altura dos figuras lejanas. |
+| 13 | F05_dos_manos | B18 / ¿A quién conociste en esos cinco años? | Dos manos se acercan al fuego, una a cada lado. |
+| 14 | F06_camino | B18 / Ve a tu ritmo | Vaquero y acompañante caminan hacia paisaje abierto. |
+| 15 | F07_fuego_compania | B18, CREDITOS / Disfruta el camino | Dos personas sentadas frente a la fogata en conversación. |
+| 16 | F08_escalera_final | B18, CREDITOS / Solo el antefuturo puede ser perfecto | Dos personas contemplan horizonte, escalera abandonada al fondo. |
+
+**Pares recomendados:** I01→F08 (escalera llena frente a escalera abandonada), F01→F07 (espacio vacío junto al fuego frente a compañía), I07→F03/F06 (camino solitario frente a caminar juntos), I08→corte abrupto a Peapod en color. Validación: 16/16 PNG decodificados e inspeccionados en dos hojas de contacto, hashes individuales únicos, CRC ZIP válido y comparación de hashes con manifiesto. SHA-256 del ZIP y ambas vistas coincide con Drive; se mantuvo carpeta y acceso de dueño. Se guardó el plan privado inicial por tolerancia a cuota, ya ejecutado íntegramente. Sin generación nueva de música, audio o vídeo ni gasto de API externo.
