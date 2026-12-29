@@ -37,6 +37,13 @@ con la arquitectura de esa revisión. Si falta, indica el bloqueo. Distingue voz
 Al importar texto suelto señala qué metadatos se perdieron. No confundas esa pérdida con un fallo editorial.
 Interpreta la curva según el formato, sin exigir drama a un ensayo.
 
+## Obtención de multimedia
+
+Al juntar imágenes, video o audio para un episodio, lee y aplica [obtención de multimedia](discovery_labs/shared/multimedia/OBTENCION.md).
+Regla de JC (29 dic 2026): si el original no se puede usar, Jake o Duet buscan alternativas en este orden: recreación con IA muy parecida al original, fan art con licencia que lo permita y otras opciones (código, contexto con licencia, gráficas, material propio).
+Toda alternativa va rotulada como tal, nunca como obra auténtica ni evidencia, con autor, fuente y licencia en el manifiesto.
+Lo que se parece a una persona real o copia casi idéntica una obra protegida queda «no publicable» hasta que JC decida.
+
 ## Montaje
 
 Para planear o revisar efectos, transiciones, textos, gráficos o sonidos de un episodio, o ensayar su ritmo antes de grabar,
