@@ -120,3 +120,24 @@ Encargo de JC: al menos 15 imágenes para el vaquero y la conexión entre inicio
 | 16 | F08_escalera_final | B18, CREDITOS / Solo el antefuturo puede ser perfecto | Dos personas contemplan horizonte, escalera abandonada al fondo. |
 
 **Pares recomendados:** I01→F08 (escalera llena frente a escalera abandonada), F01→F07 (espacio vacío junto al fuego frente a compañía), I07→F03/F06 (camino solitario frente a caminar juntos), I08→corte abrupto a Peapod en color. Validación: 16/16 PNG decodificados e inspeccionados en dos hojas de contacto, hashes individuales únicos, CRC ZIP válido y comparación de hashes con manifiesto. SHA-256 del ZIP y ambas vistas coincide con Drive; se mantuvo carpeta y acceso de dueño. Se guardó el plan privado inicial por tolerancia a cuota, ya ejecutado íntegramente. Sin generación nueva de música, audio o vídeo ni gasto de API externo.
+
+## 8. Lote 04 · Revisión de estilo según JC · 29 dic 15:37 CDMX
+
+Feedback literal de JC: «Del final me gustó F1, F3 pero solo el vaquero y F4, de la introducción solo i5»; pidió mayor epicidad, estructuras, definición, estética de manga de acción y ciencia ficción. Se conservan todos los recursos del lote 03. No se infiere aprobación de los demás ni una calificación numérica.
+
+**8/8 variantes generadas e inspeccionadas** (4 intro, 4 final), total acumulado de Jake: 48 imágenes IA, no 48 originales/medios aprobados. Referencias de entrada: I05, F01, F03 y F04 exclusivamente del lote IA anterior, nunca un cuadro auténtico ni viñeta ajena. El segundo caminante fue retirado de F3B: un único vaquero visible. En F4B hay figuras muy diminutas a lo lejos; F4C es alternativa solo vaquero. Las variantes están pendientes de opinión de JC.
+
+[Ver intro](https://drive.google.com/file/d/1f-1-Q3-E0BbDtr3rcdE4zelsk9nmO9JF/view) · [Ver final](https://drive.google.com/file/d/1_6glDxTKoUHSKHxmxvvJBEyOcT4F6s4x/view) · [ZIP privado Ross_IA_Manga_Lote_04.zip](https://drive.google.com/file/d/1QAPtDu0qBOT8JX5QCewPdVu__9vh-w8e/view): 34405973 bytes, SHA-256 `801391d274b749987f395afab999b1d6982a9512ebb8c1a6986d2e9152d28712` · [Manifiesto con prompts y hashes de referencias](MULTIMEDIA_IA_MANGA_LOTE_04.json). Carpeta Drive privada, acceso de dueño intacto.
+
+| ID | Referencia | Escena | Detalle visual |
+|---|---|---|---|
+| I5A_cima_imposible | I05_cima | INTRO · seguir escalando | Ciudad escalonada sobre montaña, vaquero alza el sombrero, multitud sube. |
+| I5B_metropolis_vertical | I05_cima | INTRO · seguir escalando | Mirador y vacío vertical; puentes, escaleras e individuos diminutos. |
+| I5C_carrera_arcos | I05_cima | INTRO · otra carrera | Carrera del vaquero hacia arcos colosales y gradas. |
+| I5D_fabrica_colosal | I05_cima | INTRO · producir y producir | Pasarelas, fábrica y filas de lienzos repetidas. |
+| F1B_fogata_bajo_gigante | F01_campfire | B17 · soledad | Vaquero solo sentado junto al fuego, puente y ruinas enormes, luna al fondo. |
+| F3B_sendero_solo | F03_caminantes | B17 · búsqueda, vaquero solo | Un solo vaquero de espaldas caminando, raíces inmensas y arco monumental. |
+| F4B_valle_estructuras | F04_cinco_anos | B17–B18 · cinco años | Vaquero en primer plano, capas de ruinas y puentes, dos diminutas figuras lejos. |
+| F4C_horizonte_sin_fin | F04_cinco_anos | B18 · ve a tu ritmo | Vaquero solo a la orilla de un precipicio, viaductos y torres entre montañas. |
+
+Validación: 8 PNG nativos 1672×941 decodificados, inspección de ambas hojas de contacto, hashes únicos, CRC y comparación de SHA-256 de ZIP/vistas con Drive. Mantener rótulo de ficción IA; no usar para documentar Campfire/Morning Walk ni la ciencia. Sin modificar guion, ciencia, votos, permisos, ni producción. Sin merge ni publicación; generación completa, no se requiere reprogramación por cuota.
