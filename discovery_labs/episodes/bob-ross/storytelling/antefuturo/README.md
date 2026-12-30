@@ -9,3 +9,5 @@ Para el montaje usar identificadores INTRO, B01 a B18 y CREDITOS. B16 es un cort
 La voz presenta «Antefuturo perfecto». Las cartelas mencionan AI Discovery Labs. Mantener las dos capas editables. No sustituir la locución. La selección editorial no valida afirmaciones ni concede permisos audiovisuales. No se han modificado los estados del episodio ni ejecutado la exportación T10.
 
 [Receta y verificación](RECETA.md) · [Cadena](cadena.json)
+
+[Estado y traspaso multimedia · 29 dic 2026](MULTIMEDIA_STATUS.md): inventario de originales, alternativas propias, paquetes privados de Drive y bloqueos para continuar la búsqueda.
