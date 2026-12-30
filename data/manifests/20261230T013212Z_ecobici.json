@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-30T01:32:14Z",
+  "source": "ecobici",
+  "snapshot_id": "20261230T013212Z",
+  "snapshot_date": "2026-12-30",
+  "tables": [
+    {
+      "table": "ecobici_gbfs_station_status",
+      "source": "ecobici",
+      "snapshot_id": "20261230T013212Z",
+      "snapshot_date": "2026-12-30",
+      "rows": 677,
+      "columns": 17,
+      "hash_sha256": "7f6c67c09c5cd22634cf29c7d5b35b8b7763f1bec23e2872c2feb86a01448556",
+      "cadence": "every_2_hours_weekdays",
+      "current_path": "data/current/ecobici_gbfs_station_status.csv",
+      "snapshot_path": "data/history/ecobici_gbfs_station_status/20261230T013212Z.csv"
+    },
+    {
+      "table": "ecobici_realtime_stations",
+      "source": "ecobici",
+      "snapshot_id": "20261230T013212Z",
+      "snapshot_date": "2026-12-30",
+      "rows": 677,
+      "columns": 30,
+      "hash_sha256": "7cf7c9b37efeb9d8856b41cdada931c8e73719e5583eb11ec387db3abb2fae1f",
+      "cadence": "every_2_hours_weekdays",
+      "current_path": "data/current/ecobici_realtime_stations.csv",
+      "snapshot_path": "data/history/ecobici_realtime_stations/20261230T013212Z.csv"
+    }
+  ]
+}
