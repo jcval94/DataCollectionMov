@@ -70,14 +70,14 @@ Los mismos criterios se aplican a cualquier arquitectura, la haya hecho esta ski
 | C2 | Conexión | Transiciones «y luego»: capítulo sin resultado o sin arista hacia el siguiente | 0 |
 | C3 | Conexión | Resultados negativos o nulos que motivan la pregunta siguiente (o cierran con su límite) | todos |
 | C4 | Conexión | El cierre resuelve con un resultado de la cadena o con sus dos ramas | sí |
-| C5 | Conexión | Apertura con personas con nombre ante una decisión, del mismo problema, comprobada | sí |
+| C5 | Conexión | Contexto comprobado y conflicto del mismo problema (en entradas históricas, decisión de personajes) | sí |
 | C6 | Conexión | Citas de las transiciones encontradas en su bitácora local | todas |
 | C7 | Conexión | El cierre vuelve a la historia de la apertura | sí |
 | L1 | Claridad | Una sola pregunta por capítulo, de 22 palabras o menos | todas |
 | L2 | Claridad | Cada capítulo responde en una frase de 35 palabras o menos, con su cifra | todos |
 | L3 | Claridad | Cada resultado dice su límite | todos |
 | L4 | Claridad | Preguntas sin jerga técnica | 0 |
-| R1 | Ritmo | Apertura | ≤ 60 s |
+| R1 | Ritmo | Introducción | ≤ 80 s en partes, ≤ 60 s en perfil anterior |
 | R2 | Ritmo | Cada capítulo | 40–150 s |
 | R3 | Ritmo | Primer giro (un «pero» o un resultado negativo, nulo o mixto) | antes del 35 % |
 | R4 | Ritmo | Capítulos seguidos sin giro | ≤ 3 |
@@ -126,3 +126,11 @@ python ../../../.claude/skills/guion/scripts/guion.py mapa capitulos/ejemplos/ro
 ## Pendiente para promoverla
 
 Revisor independiente; una tercera familia de caso y un caso adversarial real; decidir con JC los pesos cuando votos y conexión tiran a lados distintos; conectar con el enrutador (`router/`) solo después de evaluarla, para no cambiar sus pruebas; mover a `shared/skills/` cuando haya decisión.
+
+## Antes de escribir episodios nuevos
+
+Usa [hilo](../../../packages/guion/skill/references/hilo.md). En la entrada de investigación larga incluye
+`estilo: "partes"` y en `apertura` un `conflicto` en palabras del espectador. Mantén nodo, mismo_problema y segundos.
+C5 comprueba presencia y estado del nodo, jamás pertinencia. La escaleta lleva la declaración del hilo.
+Una entrada sin estos campos reproduce el perfil anterior, incluida la decisión de personajes y sus tiempos.
+Usa el mapa seleccionado, respeta las dependencias documentadas y ensaya el intercambio también donde sea editorial.

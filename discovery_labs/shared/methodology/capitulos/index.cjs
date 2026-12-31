@@ -156,7 +156,7 @@ function puntuar(e, ix, cadena) {
 }
 
 function repartir(e, ix, cadena) {
-  const ap = Math.min(UMBRALES.apertura_max, e.apertura?.segundos || 45)
+  const ap = Math.min(limiteIntro(e), e.apertura?.segundos || 45)
   const cierre = 60
   const disp = e.duracion_objetivo_s - ap - cierre
   const peso = c => c.r.estado === 'pendiente' ? 1.3 : 1 + (c.r.visual?.estado === 'existe' ? 0.3 : 0) +
@@ -179,6 +179,9 @@ function funcionDe(c, k, n, esDatos) {
   return [k === 0 ? 'pista' : null, f, esDatos ? 'datos' : null, k === n - 1 && c.r.responde_central ? 'respuesta' : null]
     .filter(Boolean).join(' · ')
 }
+
+// Los expedientes anteriores conservan sus tiempos y la medición C5 original.
+const limiteIntro = e => e.estilo === 'partes' ? 80 : UMBRALES.apertura_max
 
 function armar(e, opciones = {}) {
   const v = validarEntrada(e)
@@ -251,7 +254,7 @@ function armar(e, opciones = {}) {
     uso: aprobada ? 'Arquitectura para escribir el guion de la versión aprobada; no aprueba el guion.'
       : 'Borrador privado. No abre la Fase 2 ni autoriza guion, grabación o publicación.',
     fase2_abierta: false, aprobaciones: e.aprobaciones,
-    apertura: apNodo ? { nodo: apNodo.id, texto: apNodo.texto, personas: apNodo.personas || [], decision: apNodo.decision || null,
+    apertura: apNodo ? { nodo: apNodo.id, texto: apNodo.texto, ...(e.apertura.conflicto ? { conflicto: e.apertura.conflicto } : {}), personas: apNodo.personas || [], decision: apNodo.decision || null,
       mismo_problema: e.apertura.mismo_problema || null, estado: apNodo.estado, segundos: ap,
       visuales: [apNodo.visual].filter(x => x && x.estado !== 'ninguno') } : null,
     capitulos, cierre: cierreObj, laterales, cadena: cadenaFrase,
@@ -394,9 +397,11 @@ function medir(e, arq, opciones = {}) {
   add('C4', 'conexión', 'El cierre resuelve con un resultado de la cadena (o sus dos ramas)', false, resp ? p.cierre.responde : 'no', 'sí',
     !!resp && (respNodo.responde_central || respNodo.estado === 'pendiente' || !!respNodo.limite))
   const apN = ix.nodos.get(p.apertura?.nodo)
-  const apOk = apN && apN.tipo === 'contexto' && (apN.personas || []).length && apN.decision && e.apertura?.mismo_problema && apN.estado === 'comprobado'
-  add('C5', 'conexión', 'Apertura: personas con nombre ante una decisión, del mismo problema y comprobada', false,
-    apN ? `${(apN.personas || []).length} personas, ${apN.estado}` : 'sin apertura', 'sí', !!apOk)
+  const nueva = e.estilo === 'partes' || e.apertura?.conflicto !== undefined
+  const tension = typeof e.apertura?.conflicto === 'string' ? e.apertura.conflicto.trim() : ''
+  const apOk = apN && apN.tipo === 'contexto' && (nueva ? tension : (apN.personas || []).length && apN.decision) && e.apertura?.mismo_problema && apN.estado === 'comprobado'
+  add('C5', 'conexión', nueva ? 'Apertura: conflicto documentado del mismo problema' : 'Apertura: personas con nombre ante una decisión, del mismo problema y comprobada', false,
+    nueva ? tension : apN ? `${(apN.personas || []).length} personas, ${apN.estado}` : 'sin apertura', 'sí', !!apOk)
   if (opciones.raiz) {
     const usadas = new Set(caps.slice(1).map((c, k) => `${caps[k].resultado?.id}→${c.pregunta?.id}`))
     const filas = verificarCitas(e, opciones.raiz).filter(f => usadas.has(f.arista) && f.estado !== 'no comprobable aquí')
@@ -425,7 +430,7 @@ function medir(e, arq, opciones = {}) {
   const ap = p.apertura?.segundos || 0
   const segs = caps.map(c => c.segundos)
   const total = ap + segs.reduce((s, x) => s + x, 0) + (p.cierre?.segundos || 0)
-  add('R1', 'ritmo', `Apertura de ${UMBRALES.apertura_max} s o menos`, false, ap, `≤ ${UMBRALES.apertura_max}`, ap > 0 && ap <= UMBRALES.apertura_max)
+  add('R1', 'ritmo', `Apertura de ${limiteIntro(e)} s o menos`, false, ap, `≤ ${limiteIntro(e)}`, ap > 0 && ap <= limiteIntro(e))
   const fuera = caps.filter(c => c.segundos < UMBRALES.cap_min || c.segundos > UMBRALES.cap_max)
   add('R2', 'ritmo', `Capítulos de ${UMBRALES.cap_min} a ${UMBRALES.cap_max} s`, false, `${caps.length - fuera.length}/${caps.length}`, 'todos',
     !fuera.length, fuera.map(c => `cap ${c.n}: ${c.segundos} s`).join(', '))
@@ -556,13 +561,16 @@ function aEscaleta(e, arq) {
   const intencion = c => c.resultado.estado === 'pendiente' ? 'seccion' : /datos/.test(c.funcion) ? 'cifra'
     : c.transicion?.tipo === 'pero' || /tropiezo|nulo|complicación/.test(c.funcion) ? 'revelacion' : 'explicacion'
   const L = ['---', `episodio: ${e.episode_id}`, `revision: ${e.revision || 1}`, 'idioma: es-MX', 'formato: datos',
+    ...(e.estilo === 'partes' ? ['estilo: partes', 'hilo: 1'] : []),
     `duracion_objetivo: ${Math.round(e.duracion_objetivo_s / 60)}`, 'velocidad: 2.5', `pregunta: ${p.pregunta_central}`,
     `tesis: ${p.cierre.tipo === 'condicional' ? 'Se decide con el resultado pendiente; ver las dos ramas del cierre.' : p.cierre.texto}`,
     `promesa: ${p.promesa}`, '---', '',
     `<!-- Escaleta generada por la skill capitulos ${VERSION}. ${p.uso} La locución, el gancho y la acción final (> cta:) los escribe la skill guion. -->`, '']
   const claims = []
   if (p.apertura) L.push(`## [apertura] ${p.apertura.personas.join(', ') || 'Apertura'}`, `> visual: ${(p.apertura.visuales[0] || {}).descripcion || 'pendiente'}`,
-    '> abre: p1', '', `(Historia que queda sin resolver. ${p.apertura.texto} Decisión: ${String(p.apertura.decision || 'pendiente').replace(/\.$/, '')}.)`, '')
+    '> abre: p1', '', p.apertura.conflicto
+      ? `(${p.apertura.texto} Deja pendiente: ${p.apertura.conflicto}. Diseña ya la imagen final.)`
+      : `(Historia que queda sin resolver. ${p.apertura.texto} Decisión: ${String(p.apertura.decision || 'pendiente').replace(/\.$/, '')}.)`, '')
   p.capitulos.forEach(c => {
     const cid = `c${c.n}`
     const int = intencion(c)

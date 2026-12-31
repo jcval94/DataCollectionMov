@@ -1,6 +1,6 @@
 ---
 name: guion
-description: Escribe, potencia y revisa guiones (scripts) para videos de YouTube de José Carlos que enganchen, sean videos largos sobre IA, episodios con datos, Shorts o intros de casos del curso. Un video llamativo, no un ensayo ni una tesis: título y miniatura que prometen algo que el video paga, una persona con nombre en problemas desde la primera frase, re-ganchos, chisme, altos y bajos, y un cierre que resuelve la historia con una sola acción; con su voz, datos respaldados y listo para editar (script.json T13). Úsala siempre que pida un guion, libreto, escaleta, gancho o hook, apertura, cierre, título o miniatura de un video, Short o reel, texto para teleprompter o voz, o revisar o cronometrar un guion, aunque no diga «guion». No la uses para sketches de comedia, guiones docentes de clases en vivo ni casos narrativos del curso que se leen.
+description: Escribe, potencia y revisa guiones (scripts) para videos de YouTube de José Carlos que enganchen, sean videos largos sobre IA, episodios con datos, Shorts o intros de casos del curso. Un video llamativo, no un ensayo ni una tesis: título y miniatura que prometen algo que el video paga, una tensión concreta desde la primera frase, re-ganchos, chisme, altos y bajos, y un cierre que resuelve la historia con una sola acción; con su voz, datos respaldados y listo para editar (script.json T13). Úsala siempre que pida un guion, libreto, escaleta, gancho o hook, apertura, cierre, título o miniatura de un video, Short o reel, texto para teleprompter o voz, o revisar o cronometrar un guion, aunque no diga «guion». No la uses para sketches de comedia, guiones docentes de clases en vivo ni casos narrativos del curso que se leen.
 ---
 
 # Guion
@@ -25,7 +25,7 @@ detalle está en `references/`; aquí va el camino. Escribe siempre en español,
 | Revisar, cronometrar o «¿está listo?» | `$G revisar`, `$G auditar guion.md`, `$G curva guion.md` y `$G orden guion.md` (paso 5) |
 | Un episodio de datos | primero el mapa de capítulos (skill `capitulos` de DataCollectionMov); luego pasos 3 a 6 y `$G mapa` |
 | Comprobar las respuestas a sus preguntas | `$G auditar preguntas.md` (paso 2, punto 6) |
-| Un gancho, una apertura o un cierre | paso 3 o 4, con dos o tres opciones; `$G prompt --tarea apertura\|cierre` |
+| Un gancho, una apertura o un cierre | paso 3 o 4, cinco ganchos a ciegas; `$G prompt --tarea apertura\|cierre` |
 | Un título o una miniatura | paso 2, punto 2; `$G prompt guion.md --tarea empaque` |
 | Texto para teleprompter o voz | `$G locucion guion.md -o locucion.txt` |
 | Dejarlo listo para editar | paso 6 |
@@ -80,14 +80,8 @@ su intención (`apertura`, `seccion`, `cifra`, `explicacion`, `definicion`, `rev
 `cierre`): de eso depende qué efecto elige después `combinar-efectos`, así que márcala con cuidado (una cita
 anunciada «como dijo…» se edita distinto que una que va primero).
 
-- **Apertura primero, varias opciones.** La que más le gusta: una **historia con personas con nombre** que tienen
-  que decidir entre opciones que tiran a lados distintos (el general quiere rapidez, el comandante prudencia, el
-  amigo un atajo), contada hasta el momento de decidir y **dejada sin resolver**; luego el puente a la decisión de
-  hoy. La historia tiene que ser el mismo problema del video, y el puente no presenta personajes nuevos: le habla
-  al espectador. No arranques con «Imagina» y usa palabras de plática (`references/oficio.md` §2).
-  **La primera frase ya es la historia:** una persona con nombre en una situación, en menos de 20 palabras, sin
-  saludo, sin «en este video», sin presentarte. Que en 30 s se entienda qué pasa y qué promete el título, y que la
-  apertura entera no pase de 60 s.
+- **Antes de la prosa** aplica [hilo](references/hilo.md) y para generar ganchos [aperturas](references/aperturas.md).
+  Diseña primera y última frase juntas. Preserva el expediente privado y ejecuta `$G revisar guion.md --hilo plan.json`.
 - **Movimiento, no tesis + ejemplos:** evidencia fuerte pronto, una revelación que cambie la lectura, una
   complicación y un giro. Si la conclusión se adivina en el minuto 2, el arco está plano.
 - **Re-ganchos:** que no pasen más de 60 a 90 s sin algo que reactive la atención: una revelación, una cifra que
@@ -103,10 +97,7 @@ anunciada «como dijo…» se edita distinto que una que va primero).
 
 ## 4. Cerrar
 
-**Un cierre cierra la trama, sin abrir más preguntas ni masticarle la lección al espectador.** Primero resuelve la
-historia de la apertura (qué le pasó a la persona y a qué costo: «Ubaldo Rubio no volvió a competir. Ganó la carrera,
-pero…»), con un desenlace que tenga sentido para ese personaje; luego tu postura en primera persona («Al final, yo
-creo que…») y, si acaso, una sola pregunta que lo deje pensando. La acción final (`> cta:`)
+Paga la promesa o explica el límite. Recupera la imagen con otro significado. La acción final (`> cta:`)
 sale de la historia y deja una duda que dé ganas de comentar; «si te sirvió, suscríbete y cuéntame en los
 comentarios» le suena formal y básico. Si cambias el cierre, revisa que la apertura cuente la misma historia.
 
@@ -114,7 +105,7 @@ comentarios» le suena formal y básico. Si cambias el cierre, revisa que la ape
 
 1. **Reglas fijas (gratis):** `$G revisar guion.md`. Cronometra cada escena, revisa promesas abiertas y pagadas,
    afirmaciones, CTA, voseo, frases de plástico, jerga sin explicar, frases demasiado largas, ritmo parejo, aperturas
-   que arrancan con «Imagina» o con un saludo, primera frase larga o sin nadie con nombre, título y miniatura que
+   que arrancan con «Imagina» o con un saludo, primera frase larga, título y miniatura que
    faltan, se cortan o no se tocan en los primeros 30 s, más de 90 s sin re-gancho, palabras de ensayo («en
    conclusión», «mi tesis») y escenas que suenan a ensayo, cierres con varias preguntas o que no vuelven a la
    historia, y CTA de fórmula (también dicha en la locución). Salida 0 = GO, 2 = REVISAR. Las reglas dicen dónde mirar, no si el guion es bueno.
@@ -186,6 +177,5 @@ permisos de ciencia, guion, voz y publicación. La CLI genérica sigue disponibl
 
 ## Al entregar
 
-Entrega el guion completo en `guion.md` (fuera del repo si es un episodio real; el repo solo guarda ejemplos
-inventados), el resultado de `revisar` y, si hubo lecturas, su GO / REVISAR con los cambios. Di qué no pudiste
+En ADL conserva guion y receta en la carpeta del episodio según AGENTS.md. Entrega el guion, el resultado de `revisar` y, si hubo lecturas, su GO / REVISAR con los cambios. Di qué no pudiste
 comprobar (una fuente, la velocidad real de su voz). Nada de esto publica nada.

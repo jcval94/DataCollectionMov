@@ -22,6 +22,24 @@ prueba('la entrada sintética es válida y la elección es determinista', () => 
   assert.deepEqual(C.armar(sint), C.armar(sint))
 })
 
+prueba('investigación por partes admite 75 segundos sin reparto y pide conflicto', () => {
+  const e = copia(sint)
+  e.estilo = 'partes'
+  e.apertura.segundos = 75
+  e.apertura.conflicto = '¿Cómo puede vaciarse una estación que recibe más bicicletas?'
+  const ctx = e.nodos.find(x => x.id === e.apertura.nodo)
+  delete ctx.personas
+  delete ctx.decision
+  ctx.texto = 'La estación amanece vacía.'
+  const a = C.armar(e)
+  assert.equal(a.payload.apertura.segundos, 75)
+  assert.match(C.aEscaleta(e, a), /hilo: 1/)
+  const pasa = id => C.medir(e, C.armar(e)).criterios.find(c => c.id === id).pasa
+  assert.ok(pasa('C5') && pasa('R1'))
+  delete e.apertura.conflicto
+  assert.equal(pasa('C5'), false)
+})
+
 const arq = C.armar(sint)
 const caps = arq.payload.capitulos
 prueba('arma la cadena que sigue las aristas registradas y empieza donde la apertura deja la pregunta', () => {

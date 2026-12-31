@@ -38,6 +38,9 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 SKILL = AQUI.parent
+_spec_hilo = importlib.util.spec_from_file_location("hilo", AQUI / "hilo.py")
+hilo = importlib.util.module_from_spec(_spec_hilo)
+_spec_hilo.loader.exec_module(hilo)
 CONTRATO = AQUI / "contrato_v1" / "validate.py"          # copia fijada del contrato T13 1.0.0 (ver su ORIGIN.md)
 
 INTENCIONES = ("apertura", "seccion", "cifra", "explicacion", "definicion", "revelacion", "cita", "profundidad",
@@ -270,7 +273,7 @@ def formato_de(g: "Guion") -> str:
     return ALIAS_FORMATO.get(f, f)
 
 
-def revisar(g: Guion, vel=None, *, adl=False) -> dict:
+def revisar(g: Guion, vel=None, *, adl=False, plan=None) -> dict:
     vel = velocidad(g, vel)
     filas = tiempos(g, vel)
     bloqueos, avisos = [], []
@@ -357,8 +360,9 @@ def revisar(g: Guion, vel=None, *, adl=False) -> dict:
     # apertura
     ap = filas[0]
     if ap[0].intencion == "apertura":
-        if ap[3] - ap[2] > 60:
-            a(ap[0], f"la apertura dura ≈{ap[3] - ap[2]:.0f} s; en 30 a 60 s se debe entender qué pasa y qué se gana")
+        limite = 80 if formato in LARGOS and _plano(g.meta.get("estilo", "")) == "partes" else 60
+        if ap[3] - ap[2] > limite:
+            a(ap[0], f"la introducción dura ≈{ap[3] - ap[2]:.0f} s, referencia {limite} s. Comprueba el gancho al inicio")
         primera = _plano((_frases(ap[0].texto) or [""])[0])
         for f in ARRANQUE_NOTICIERO:
             if primera.startswith(_plano(f)) or f" {_plano(f)} " in f" {primera[:60]} ":
@@ -378,10 +382,7 @@ def revisar(g: Guion, vel=None, *, adl=False) -> dict:
         n1 = len(_palabras((_frases(ap[0].texto) or [""])[0]))
         if formato in LARGOS + ("short",) and n1 > 20:
             a(ap[0], f"la primera frase tiene {n1} palabras (≈{n1 / vel:.0f} s); la primera frase de un video "
-                     "decide si se quedan: que sea corta y ponga a alguien en una situación")
-        if formato in LARGOS and not _nombres(ap[0].texto):
-            a(ap[0], "en la apertura no veo a nadie con nombre; en YouTube engancha una persona en problemas, no una "
-                     "idea (oficio.md §2)")
+                     "decide si se quedan: que sea corta y abra una situación")
         if formato == "short" and ap[3] - ap[2] > 3.5:
             a(ap[0], "en un Short el gancho escrito dura 2 a 3 s; acórtalo")
     # cierre: da respuestas y cierra la historia del inicio
@@ -393,18 +394,8 @@ def revisar(g: Guion, vel=None, *, adl=False) -> dict:
         if len(preguntas) > 1:
             a(ci, f"el cierre hace {len(preguntas)} preguntas; un cierre da respuestas: resuelve la historia del "
                   "inicio y deja, si acaso, una sola pregunta")
-        nombres = set()
-        if g.escenas[0].intencion == "apertura":
-            for fr in _frases(g.escenas[0].texto):
-                for w in _palabras(fr)[1:]:
-                    w = w.strip("«»“”\"'.,;:¿?¡!()")
-                    if len(w) > 2 and w[0].isupper() and not w.isupper():
-                        nombres.add(w)
-        if nombres and not any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", ci.texto) for n in nombres):
-            a(ci, "el cierre no vuelve a nadie de la apertura (" + ", ".join(sorted(nombres)[:3]) + "); cuenta qué "
-                  "le pasó y a qué costo antes de la reflexión")
-        if re.search(r"historia (es )?inventada|no se (que|como) (hizo|paso|termino|acabo)", _plano(ci.texto)):
-            a(ci, "el cierre recuerda que la historia es inventada o dice que no sabes cómo termina; si es tuya, "
+        if re.search(r"historia (es )?inventada", _plano(ci.texto)):
+            a(ci, "el cierre recuerda que la historia es inventada. Si es tuya, "
                   "dale un final y no lo repitas")
         if any(re.search(r, t) for r in CTA_FORMULA for t in (cta_txt, _plano(ci.texto)) if t):
             a(ci, "la llamada a la acción es de fórmula; que salga de la historia o deje una duda que dé ganas "
@@ -522,6 +513,14 @@ def revisar(g: Guion, vel=None, *, adl=False) -> dict:
         eb, ea = revisar_partes(g, filas)
         bloqueos += eb
         avisos += ea
+    if plan is not None:
+        bloqueos += hilo.revisar(plan, [vars(e) for e in g.escenas], g.claims, g.meta.get("pregunta"), escrito=True)
+        avisos.append("Lectura pendiente: intriga, necesidad de cada puente, revelaciones, voz y sentido del cierre.")
+    elif g.meta.get("hilo") == "1":
+        bloqueos.append("falta --hilo con el plan declarado")
+    for e in g.escenas:
+        if re.match(r"(?i)^y entonces\b", e.texto.strip()):
+            a(e, "Y ENTONCES al inicio de escena. Revisa la dependencia, puede ser una elección oral válida")
     return {"formato": formato, "velocidad": vel, "duracion_s": total, "pregunta": g.meta.get("pregunta", ""),
             "tesis": g.meta.get("tesis", ""), "pregunta_final": g.meta.get("pregunta_final", ""),
             "titulo": titulo, "miniatura": mini,
@@ -1236,9 +1235,8 @@ def importar(ruta: Path, formato: str = "suelto") -> str:
 # ---------------------------------------------------------------- prompts para cualquier modelo (Claude, OpenAI…)
 
 TAREAS = {
-    "potenciar": "Potencia este guion. Devuelve primero 3 a 5 cambios de mayor impacto (línea exacta, por qué y "
-                 "arreglo) y después el guion completo ya corregido, en el mismo formato guion.md, conservando su "
-                 "voz, sus afirmaciones y lo que ya funciona. No inventes datos, fechas, citas ni anécdotas.",
+    "potenciar": "Modo mejora editorial. Propón cambios puntuales con motivo y línea original. Separa los "
+                 "cambios de estructura. No reemplaces el borrador ni alteres un aprobado.",
     "revisar": "Revisa este guion antes de grabar siguiendo oficio.md §5. Empieza con un párrafo de contexto: de qué "
                "trata, cuál es su pregunta central (la del encabezado si la trae) y si el guion la contesta. Luego "
                "di si el arco se sostiene contra su pregunta central, su idea central y su pregunta final: dónde se abre "
@@ -1246,19 +1244,10 @@ TAREAS = {
                "impacto, cada uno con la línea exacta, por qué importa y el arreglo; no cuentes cosas por contarlas "
                "(«siete preguntas»), di qué se siente al oírlo. Cierra con lo que hay que conservar tal cual y el "
                "veredicto GO o REVISAR. Prosa clara con subtítulos cortos; no reescribas el guion.",
-    "apertura": "Escribe tres aperturas distintas para este guion, de 60 a 120 palabras cada una. Al menos una abre "
-                "con una historia (real con su fuente, o inventada y dicho con naturalidad) en la que una persona "
-                "con nombre tiene que decidir entre opciones que tiran a lados distintos, y se queda sin resolver "
-                "para pagarse en el cierre; luego un puente a la decisión de hoy. La historia tiene que ser el mismo "
-                "problema del video, no un adorno, y el puente no presenta personajes nuevos: le habla al espectador. "
-                "Usa palabras de plática, nada de época ni rebuscadas. Ninguna empieza con «Imagina». "
-                "Di en una frase cuál elegirías y qué tendría que contar el cierre para pagarla. No prometas lo que "
-                "el guion no muestra.",
-    "cierre": "Escribe dos cierres para este guion. Primero resuelve la historia del inicio (qué le pasó a la "
-              "persona y a qué costo), con un desenlace que tenga sentido para ese personaje; luego tu postura en "
-              "primera persona («Al final, yo creo que…»), sin darle al espectador la lección masticada, y si "
-              "acaso una sola pregunta que lo deje pensando. La acción final sale de la historia y deja una duda "
-              "que dé ganas de comentar; nada de «si te sirvió, suscríbete».",
+    "apertura": "Entrega cinco ganchos numerados a ciegas. Misma pregunta, duración y voz. Cambia de mecanismo "
+                "en cada opción. Sin favorita, notas ni clave. Guarda el expediente técnico aparte.",
+    "cierre": "Propón juntos los extremos de hilo.md, recupera la apuesta inicial y señala qué cambia. "
+              "Separa CTA y créditos. No inventes la postura del autor.",
 }
 TAREAS["empaque"] = ("Es un video de YouTube, no un ensayo. Propón 5 títulos (menos de 60 caracteres, sin "
                      "mayúsculas de grito ni «no vas a creer») y 3 miniaturas (qué se ve y un texto de 1 a 4 palabras "
@@ -1304,6 +1293,9 @@ def prompt(guion_texto: str, tarea: str = "potenciar", con_skill: bool = True, i
         partes.append("\n\nAplica la estructura por partes. Usa estilo: partes y una pregunta central. "
                       "Los ejemplos de la guía solo muestran recursos narrativos. Usa los hechos del episodio actual.")
         nombres.insert(0, "futuro-en-construccion.md")
+    nombres.append("hilo.md")
+    if tarea == "apertura":
+        nombres.append("aperturas.md")
     for nombre in nombres:
         partes.append(f"\n\n# references/{nombre}\n\n" + (SKILL / "references" / nombre).read_text(encoding="utf-8"))
     sistema = ("Sigue esta skill de guion como tus instrucciones de trabajo. Escribe en español de México neutro. "
@@ -1316,9 +1308,8 @@ def prompt(guion_texto: str, tarea: str = "potenciar", con_skill: bool = True, i
 
 PLANTILLAS = {
     "video": ("video", 10, [
-        ("apertura", "Alguien en problemas", "Primera frase corta: una persona con nombre ya metida en la situación. "
-         "Cuenta la decisión hasta el momento de elegir y córtala sin resolver; luego el puente al espectador. Lo "
-         "que promete el título se nota antes de 30 s.",
+        ("apertura", "La incógnita", "Abre con una tensión concreta. ¿Qué queda por descubrir? "
+         "La promesa del título se reconoce antes de 30 s. Diseña también la última imagen.",
          ["visual: lo mismo que la miniatura, en movimiento", "abre: p1", "motivo: (imagen que regresará)"]),
         ("cifra", "La primera prueba", "Antes del minuto, algo que se ve y sorprende; una cifra con su traducción simple.",
          ["visual: qué se ve", "claims: c1", "valor: 0"]),
@@ -1328,7 +1319,7 @@ PLANTILLAS = {
          ["visual: qué se ve", "claims: c1", "frase: la frase que se queda", "depende: lectura", "paga: p2"]),
         ("explicacion", "Lo que nadie vio venir", "Complicación y giro: el problema era otro. Que no pasen 90 s sin "
          "un alto.", ["visual: qué se ve", "motivo: (la misma imagen, con otro sentido)"]),
-        ("cierre", "Qué le pasó", "Resuelve la historia del inicio con su costo, «al final, yo creo que…» y, si "
+        ("cierre", "Lo que cambia", "Paga la promesa, recupera la primera imagen con otro sentido y, si "
          "acaso, una pregunta. Sin lección masticada.",
          ["visual: la imagen del inicio", "paga: p1", "motivo: (la imagen, ya distinta)",
           "cta: una duda que salga de la historia y dé ganas de comentar"]),
@@ -1486,7 +1477,12 @@ def _imprimir_curva(r: dict) -> None:
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("ciega", help="solo las cinco opciones para lectura")
+    s.add_argument("ronda", type=Path)
+    s.add_argument("--votos", type=Path)
+    s.add_argument("--registro", type=Path)
     s = sub.add_parser("revisar", help="tiempos, promesas, claims, voz y ritmo")
+    s.add_argument("--hilo", type=Path, help="plan.json de fichas o hilo privado")
     s.add_argument("--adl", action="store_true", help="episodio privado de AI Discovery Labs")
     s.add_argument("guion", type=Path)
     s.add_argument("--json", action="store_true")
@@ -1528,6 +1524,20 @@ def main(argv=None) -> int:
     s.add_argument("--formato", choices=FORMATOS + tuple(ALIAS_FORMATO) + ("auditoria",), default="video")
     a = p.parse_args(argv)
     try:
+        if a.cmd == "ciega":
+            ronda = json.loads(a.ronda.read_text("utf-8-sig"))
+            vista = hilo.lectura(ronda)
+            if a.votos and a.registro:
+                recibo = hilo.votos(ronda, json.loads(a.votos.read_text("utf-8-sig")))
+                with a.registro.open("x", encoding="utf8") as f:
+                    json.dump(recibo, f, ensure_ascii=False, indent=2)
+                print(f"Guardadas cinco decisiones en {a.registro}. Conserva la ronda y el recibo.")
+            elif a.votos or a.registro:
+                raise ErrorGuion("usa --votos y --registro juntos")
+            else:
+                print("ronda_sha256", hilo.huella(ronda), file=sys.stderr)
+                sys.stdout.write(vista)
+            return 0
         if a.cmd == "plantilla":
             sys.stdout.write(plantilla(a.formato))
             return 0
@@ -1559,7 +1569,13 @@ def main(argv=None) -> int:
             print(json.dumps(r, ensure_ascii=False, indent=1)) if a.json else _imprimir(r)
             return 2 if r["bloqueos"] else 0
         if a.cmd == "revisar":
-            r = revisar(leer(a.guion), a.velocidad, adl=adl)
+            plan = None
+            if a.hilo:
+                doc = json.loads(a.hilo.read_text("utf-8-sig"))
+                plan = doc.get("hilo", doc) if isinstance(doc, dict) else None
+                if not isinstance(plan, dict):
+                    raise ErrorGuion("hilo debe ser un objeto")
+            r = revisar(leer(a.guion), a.velocidad, adl=adl, plan=plan)
             print(json.dumps(r, ensure_ascii=False, indent=1)) if a.json else _imprimir(r)
             return 2 if r["bloqueos"] else 0
         g = leer(a.guion)
@@ -1580,7 +1596,7 @@ def main(argv=None) -> int:
             print(f"Ojo: {len(pend)} afirmación(es) sin verificar; el modo edit de contrato_t13 las rechazará: "
                   + ", ".join(pend))
         return 0
-    except (ErrorGuion, OSError, KeyError) as exc:
+    except (ValueError, OSError, KeyError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 

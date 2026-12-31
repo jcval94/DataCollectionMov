@@ -35,7 +35,7 @@ def _guion(encabezado, apertura, centro=""):
 class VideoDeYouTube(unittest.TestCase):
     def test_el_ejemplo_de_ensayo_ya_no_pasa_limpio(self):
         avisos = _avisos(DATOS / "ejemplo_ensayo.md")
-        for esperado in ("la entrada más predecible", "no veo a nadie con nombre", "falta «titulo:»",
+        for esperado in ("la entrada más predecible", "falta «titulo:»",
                          "falta «miniatura:»", "es de fórmula"):
             self.assertIn(esperado, avisos)
 

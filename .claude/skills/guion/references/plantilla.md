@@ -99,3 +99,7 @@ mapa pegado ya no coincide.
 obligatorio. `editorial` = un puente que nadie registró: se puede mover, con aviso. Dos capítulos sin camino entre
 ellos son independientes y se pueden intercambiar. Un capítulo `pendiente` no se cuenta como hallazgo; uno `nulo` o
 `negativo` se paga como cualquier resultado.
+
+En planes nuevos de investigación añade `hilo: 1` al encabezado y un `> id:` estable a cada escena.
+Usa el [plan privado](hilo.md) para enlazar primera y última frase y las preguntas de `> abre:` y `> paga:`.
+`"grafica": "p1"` en la unidad del plan indica qué pregunta motiva una gráfica. El plan no se lee en voz alta.

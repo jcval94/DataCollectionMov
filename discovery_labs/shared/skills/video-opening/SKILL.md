@@ -7,8 +7,8 @@ description: Diseña la apertura del guion de video de AI Discovery Labs a parti
 
 Lee la pregunta y el hallazgo autorizado, los actos de la receta y el material visual disponible. Diseña el gancho antes de escribir el resto; vuelve a ajustarlo cuando el cierre esté listo.
 
-1. Propón dos aperturas distintas en 2–4 frases: una escena que ya está pasando y una imagen o acción concreta que haga visible la tensión. No abras con el currículum, siglas, tesis ni una negación que obligue a descifrar el ejemplo.
-2. Elige la que haga más comprensible en 30–60 segundos qué pasa, qué quiere averiguar el público y qué ganará si se queda. Escribe plano inicial, locución y dos desenlaces plausibles para la apuesta del siguiente acto. No resuelvas la apuesta antes de plantearla.
+1. Usa la ronda de cinco y los extremos de [hilo](../../../packages/guion/skill/references/hilo.md).
+2. Después de la elección de JC, escribe plano inicial, locución y dos desenlaces plausibles para la apuesta.
 3. Anota sin narrarlo dónde se paga cada promesa, qué imagen puede regresar en el cierre y qué significa al volver. Si el episodio solo muestra un boceto o piloto, dilo primero; no prometas una demostración que no existe.
 
 Cuando el episodio se apoye en una tensión contemporánea, abre con el hecho o la escena pública que la hace visible, no con la herramienta ni con una explicación del método. Distingue detonante de respuesta: hechos cercanos en el tiempo no prueban causalidad. Si la historia pasa de una pregunta pública a una experiencia del presentador, explicita ese puente y promete solo lo que el video podrá mostrar.

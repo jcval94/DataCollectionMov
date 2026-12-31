@@ -109,7 +109,7 @@ def prepare(
             "voice": "silent",
             "duration_s": material["duracion_objetivo_s"],
             "budget": 0,
-            "prompt_id": "adl-partes-2",
+            "prompt_id": "adl-partes-3-hilo",
             "attempt": 1,
             "seed": None,
         },

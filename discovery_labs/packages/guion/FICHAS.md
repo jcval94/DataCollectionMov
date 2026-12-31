@@ -43,3 +43,12 @@ Largo, cantidades y nombres que no están en la ficha, revelaciones adelantadas,
 «La mano caliente» es el primer tema que no es Bob Ross. El plan y la [referencia](ejemplos/mano-caliente/referencia) los escribió Claude Opus 5.6 el 25 de diciembre de 2026: 10.5 minutos y GO. JC no los ha revisado.
 
 La [primera prueba](ejemplos/mano-caliente/PRUEBA.md) ya se corrió: un modelo sencillo escribió el mismo plan sin ver la referencia. Falta que JC compare los dos sin saber cuál es cuál. **Pasa si el sencillo queda a medio punto o menos.** Hasta entonces no se sabe si las fichas bastan.
+
+## Plan nuevo de investigación
+
+Añade `"hilo": 1` en encabezado y copia la estructura de [este ejemplo sintético](ejemplos/youtube/hilo.json)
+como objeto `hilo` en la raíz de tu plan. Adapta todos los IDs y cláusulas al episodio según [la guía](skill/references/hilo.md).
+`validar` comprueba el plan contra escenas y afirmaciones. `siguiente` da a cada redactor solo su arranque,
+pendiente, puente entrante o última frase según corresponda. Revisa que no_digas tampoco aparezca
+en esas instrucciones. Al unir se contrasta la voz con los extremos declarados. Para una abierta se paga
+la explicación de lo que no podemos saber. Los planes previos sin declaración siguen siendo válidos.

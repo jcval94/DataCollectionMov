@@ -1,0 +1,150 @@
+{
+  "principal": "lunes",
+  "hook": {
+    "mecanismo": "contradicción",
+    "primera": "Viernes, dos de la mañana: Lucía ve diez errores marcados en verde.",
+    "contexto": "Hay que lanzar el lunes.",
+    "conflicto": "Diez palomas y dos personas que discrepan.",
+    "brecha": "Qué garantiza el verde",
+    "pregunta": "¿Quién comprueba lo que una máquina da por terminado?",
+    "promesa": "Saber qué se revisó.",
+    "reserva": "Las pruebas que no fallan.",
+    "pago": "El equipo revisó siete. Tres pruebas pasaban incluso si el arreglo fallaba.",
+    "evidencia": [
+      "c1",
+      "c2"
+    ]
+  },
+  "cierre": {
+    "primera": "Viernes, dos de la mañana: Lucía ve diez errores marcados en verde.",
+    "ultima": "Al final, yo creo que una luz verde no te dice que algo está bien; te dice que nadie preguntó lo difícil.",
+    "imagen_inicial": "Diez palomitas",
+    "imagen_final": "La mano sobre la paloma",
+    "conexion": "Vuelve el color.",
+    "antes": "Permiso",
+    "despues": "Advertencia",
+    "respuesta": "El equipo revisó siete. Tres pruebas pasaban incluso si el arreglo fallaba."
+  },
+  "unidades": [
+    {
+      "escena": "s1",
+      "tipo": "paso"
+    },
+    {
+      "escena": "s2",
+      "tipo": "paso",
+      "grafica": "lunes"
+    },
+    {
+      "escena": "lectura",
+      "tipo": "paso"
+    },
+    {
+      "escena": "s4",
+      "tipo": "paso"
+    },
+    {
+      "escena": "s5",
+      "tipo": "paso"
+    }
+  ],
+  "transiciones": [
+    {
+      "de": "s1",
+      "a": "s2",
+      "resultado": "El tablero marca diez éxitos",
+      "conector": "PERO",
+      "literal": "El tablero marca diez éxitos PERO solo siete tienen revisión humana.",
+      "pendiente": "¿Cuáles faltan?",
+      "accion": "solo siete tienen revisión humana",
+      "necesidad": "La decisión depende de la cobertura.",
+      "cambio_escena": "Acercamiento al registro",
+      "intercambio": "Sin tablero no hay contradicción.",
+      "evidencia": [
+        "c1"
+      ],
+      "solo_editorial": false
+    },
+    {
+      "de": "s2",
+      "a": "lectura",
+      "resultado": "Siete de diez suena suficiente",
+      "conector": "PERO",
+      "literal": "Siete de diez suena suficiente PERO Tomás quiere abrir los tres restantes.",
+      "pendiente": "¿Por qué retrasarse?",
+      "accion": "Tomás quiere abrir los tres restantes",
+      "necesidad": "El promedio oculta el riesgo individual.",
+      "cambio_escena": "Cursor sobre Lanzar",
+      "intercambio": "Falta el denominador.",
+      "evidencia": [],
+      "solo_editorial": true
+    },
+    {
+      "de": "lectura",
+      "a": "s4",
+      "resultado": "Quedan tres casos sin revisar",
+      "conector": "POR_LO_TANTO",
+      "literal": "Quedan tres casos sin revisar POR LO TANTO abren sus pruebas.",
+      "pendiente": "¿Pueden fallar?",
+      "accion": "abren sus pruebas",
+      "necesidad": "Sin mirar las pruebas el color no distingue casos.",
+      "cambio_escena": "Tres pantallas",
+      "intercambio": "Se revelaría el defecto antes de la apuesta.",
+      "evidencia": [
+        "c1",
+        "c2"
+      ],
+      "solo_editorial": false
+    },
+    {
+      "de": "s4",
+      "a": "s5",
+      "resultado": "Las tres pruebas pasan con cualquier arreglo",
+      "conector": "POR_LO_TANTO",
+      "literal": "Las tres pruebas pasan con cualquier arreglo POR LO TANTO Lucía los deja fuera del lanzamiento.",
+      "pendiente": "¿Qué se arriesgaba?",
+      "accion": "Lucía los deja fuera del lanzamiento",
+      "necesidad": "El lanzamiento exige una decisión.",
+      "cambio_escena": "Vuelve la luz verde",
+      "intercambio": "Se sabría la decisión sin saber el peligro.",
+      "evidencia": [],
+      "solo_editorial": true
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "lunes",
+      "abre": "s1",
+      "pregunta": "¿Quién comprueba lo que una máquina da por terminado?",
+      "falta": "Cobertura y eficacia",
+      "parciales": [
+        {
+          "escena": "s2",
+          "respuesta": "Siete revisados"
+        }
+      ],
+      "resuelve": "s5",
+      "respuesta": "El equipo revisó siete. Tres pruebas pasaban incluso si el arreglo fallaba.",
+      "evidencia": [
+        "c1",
+        "c2"
+      ],
+      "emocion": "Alivio con cautela",
+      "estado": "resuelta"
+    },
+    {
+      "id": "tres",
+      "abre": "lectura",
+      "pregunta": "¿Qué pasa con los otros tres?",
+      "falta": "Ver las pruebas",
+      "parciales": [],
+      "resuelve": "s4",
+      "respuesta": "No podían fallar.",
+      "evidencia": [
+        "c2"
+      ],
+      "emocion": "Sorpresa",
+      "estado": "resuelta"
+    }
+  ]
+}

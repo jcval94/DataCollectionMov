@@ -83,3 +83,7 @@ La única diferencia permitida es el anuncio. Donde una versión lo dice, la otr
 - Copia las aprobaciones del episodio tal como están y deja la Fase 2 cerrada. No autoriza guion final, voz, imágenes ni publicación.
 - No guarda frases del corpus externo. Solo sus reglas de estructura y sus ID.
 - Estado: `draft`. Falta un revisor distinto del autor y una prueba con lectores. Para promoverla faltan también más familias de casos, según [SKILL_STANDARD](../../SKILL_STANDARD.md).
+
+Para pasar de TRANSICIONES.md a locución sigue [hilo](../../../../packages/guion/skill/references/hilo.md).
+Una coincidencia de palabras no explica la necesidad del capítulo. Conserva cada oración literal en el plan
+privado y muestra al lector únicamente la variante oral. Mantén la clave y el anuncio como en el ensayo original.
