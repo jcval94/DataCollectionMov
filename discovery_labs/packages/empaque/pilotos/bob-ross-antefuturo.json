@@ -1,0 +1,42 @@
+{
+ "episodio": "bob-ross-antefuturo",
+ "canal": "AI Discovery Labs",
+ "repo": "jcval94/DataCollectionMov",
+ "commit": "72ad434b96f0976062ccdda3f5ab444f3d9bb7db",
+ "ruta": "discovery_labs/episodes/bob-ross/storytelling/antefuturo/guion.md",
+ "sha256": "91d128790e8c6bed29cf3ddbe9d6f903afd1530312af268739734a0585d17741",
+ "lectura": "bloques_narrados",
+ "modo": "pregunta",
+ "estado": "guion editorial elegido por JC para multimedia; aprobación científica y publicación pendientes",
+ "vetos": [
+  {
+   "patron": "\\b(predij\\w*|acert\\w*|pronostic\\w*|adivin\\w*)\\b",
+   "motivo": "no afirmar que se predijo la temporada ni que se acertó"
+  },
+  {
+   "patron": "\\b(caminantes?|morning walk|dos personas|dos hombres|dos amigos|encontr\\w* (?:a )?(?:dos|otro))\\b",
+   "motivo": "no revelar el giro final B17"
+  },
+  {
+   "patron": "\\b(kowalski|murio|muert\\w*|cancer|enferm\\w*|hijo)\\b",
+   "motivo": "no usar controversia familiar, muerte o enfermedad para vender"
+  },
+  {
+   "patron": "\\b(siete|ocho|7|8)\\b",
+   "motivo": "cantidad de obras preparadas: fuentes discrepantes; no convertir en promesa"
+  }
+ ],
+ "cuidados": [
+  "Apertura INTRO: perfección, paso del tiempo, meta que vuelve a desplazarse. B01 enuncia la pregunta de creatividad después; mide la cita, no des por hecho que está en los primeros 30 segundos.",
+  "B02: fracaso del orden temporal; 51.4% exploratorio no demuestra ausencia universal de evolución. B12–B15: perfiles de temporada y comparación narrativa con Hankins, no predicción validada.",
+  "B13: las trece imágenes son una temporada imaginada con IA, no obras originales. B14–B15: autoría y diferencias, no validación de precisión.",
+  "B17–B18: reservar el giro y la respuesta humana de los cinco años; no insinuar el número de personas ni mostrar imagen reconocible de ese cuadro.",
+  "La voz dice Antefuturo perfecto y la pantalla AI Discovery Labs. Usar solo dibujos originales y recursos autorizados; no reproducir cuadros ni la cara de Ross.",
+  "La lectura cuenta solo locución, con IDs INTRO, B01–B18 y CREDITOS. Tiempos estimados sin duración confirmada de montaje, pausas o galería; no sustituye T10."
+ ],
+ "sin_humor": [
+  "muerte y enfermedad",
+  "la controversia familiar",
+  "el hallazgo de B17"
+ ]
+}

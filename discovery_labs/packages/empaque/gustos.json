@@ -1,0 +1,127 @@
+{
+ "nota": "Votos y pedidos de JC. Son la opinión de una persona sobre pocas piezas; no son clics. Lo escribe `empaque.py aprender`; los pedidos se anotan a mano con su fecha.",
+ "pedidos": [
+  {
+   "fecha": "2026-12-26",
+   "regla": "solo_preguntas",
+   "dice": "Los títulos de Bob Ross van solo como preguntas."
+  },
+  {
+   "fecha": "2026-12-26",
+   "regla": "sin_verde",
+   "dice": "Los estilos pueden salirse de los colores de Señal, menos el verde."
+  },
+  {
+   "fecha": "2026-12-26",
+   "regla": "juntos",
+   "dice": "Título e imagen se prueban siempre juntos."
+  },
+  {
+   "fecha": "2026-12-27",
+   "regla": "foto_real",
+   "dice": "Usa multimedia real siempre que se pueda, y muy relacionada con el tema."
+  }
+ ],
+ "votos": [
+  {
+   "episodio": "bob-ross-fec01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "b2",
+   "estilo": "A",
+   "motivo": null,
+   "forma": "pregunta",
+   "clic": "tal vez"
+  },
+  {
+   "episodio": "bob-ross-fec01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "a3",
+   "estilo": "B",
+   "motivo": "espejo",
+   "forma": "pregunta",
+   "clic": "no"
+  },
+  {
+   "episodio": "bob-ross-fec01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "b1",
+   "estilo": "C",
+   "motivo": null,
+   "forma": "pregunta",
+   "clic": "si"
+  },
+  {
+   "episodio": "bob-ross-fec01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "a2",
+   "estilo": "D",
+   "motivo": "persona",
+   "forma": "pregunta",
+   "clic": "tal vez"
+  },
+  {
+   "episodio": "bob-ross-fec01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "a1",
+   "estilo": "C",
+   "motivo": "secreto",
+   "forma": "pregunta",
+   "clic": "si"
+  },
+  {
+   "episodio": "ai-news-2026-12-01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "b1",
+   "estilo": "A",
+   "motivo": null,
+   "forma": "afirmación",
+   "clic": "tal vez"
+  },
+  {
+   "episodio": "ai-news-2026-12-01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "b2",
+   "estilo": "D",
+   "motivo": null,
+   "forma": "afirmación",
+   "clic": "no"
+  },
+  {
+   "episodio": "ai-news-2026-12-01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "a1",
+   "estilo": "B",
+   "motivo": "consecuencia",
+   "forma": "pregunta",
+   "clic": "no"
+  },
+  {
+   "episodio": "ai-news-2026-12-01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "a2",
+   "estilo": "D",
+   "motivo": "decision",
+   "forma": "pregunta",
+   "clic": "no"
+  },
+  {
+   "episodio": "ai-news-2026-12-01",
+   "ronda": 1,
+   "etapa": "titulos",
+   "opcion": "a3",
+   "estilo": "C",
+   "motivo": "misterio",
+   "forma": "pregunta",
+   "clic": "si"
+  }
+ ]
+}

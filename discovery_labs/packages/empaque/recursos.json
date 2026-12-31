@@ -1,0 +1,226 @@
+{
+ "nota": "Fotos con licencia que permite uso comercial y edición. El archivo no va al repo: `empaque.py fotos bajar` lo vuelve a traer y lo compara por huella visual. La licencia no cubre marcas, obras ni personas que salgan en la foto.",
+ "recursos": [
+  {
+   "id": "caballetes",
+   "archivo": "caballetes.jpg",
+   "autor": "Raychan",
+   "usuario": "@wx1993",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/five-assorted-paintings-on-easels-kJQ6cDyodAM",
+   "imagen": "https://images.unsplash.com/photo-1514195037031-83d60ed3b448",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "499d4d2d357526d996e9374933c91b531a571b5910d393f30bd508d32dd921fd",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Las fotos enmarcadas de los caballetes son de otros autores: se tapan con el paisaje registrado."
+  },
+  {
+   "id": "estudio",
+   "archivo": "estudio.jpg",
+   "autor": "Guillaume Didelet",
+   "usuario": "@mejlivg",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/a-room-filled-with-lots-of-art-and-paintings-h86S6CGiqJA",
+   "imagen": "https://images.unsplash.com/photo-1642455610568-b45f6609323e",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "161f163f163f163e163e140d004d00e100e900e100d100e101c148e846f40315",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Hay obras y carteles de otros en la pared: se quedan fuera del recorte o en la sombra."
+  },
+  {
+   "id": "lienzos",
+   "archivo": "lienzos.jpg",
+   "autor": "McFollis",
+   "usuario": "@thisismcfollis",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/white-canvases-on-wooden-easels-lined-up-indoors-JpkOifIveuQ",
+   "imagen": "https://images.unsplash.com/photo-1784450441661-3cd09f566809",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "c390c3905190d59049204a9545930dab8b294a6b4a6b4a6e4a6e4a6c136c9278",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Son lienzos en blanco cualquiera, no los de Ross."
+  },
+  {
+   "id": "tele",
+   "archivo": "tele.jpg",
+   "autor": "Lucrezia Carnelos",
+   "usuario": "@ciabattespugnose",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/vintage-black-crt-tv-turned-on-near-lighted-table-lamp-esPwOIfkz5U",
+   "imagen": "https://images.unsplash.com/photo-1563955764659-fb0b2725fc1e",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "0c070c170c171d07598752877287738f538f320f7087990b937480ced12cd336",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "La pantalla original muestra a un presidente: siempre se reemplaza."
+  },
+  {
+   "id": "manos",
+   "archivo": "manos.jpg",
+   "autor": "Katja Ano",
+   "usuario": "@katjaano",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/child-touching-white-robotic-hand-_7ceGXTAtyQ",
+   "imagen": "https://images.unsplash.com/photo-1682159672286-40790338349b",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "0bca4bc44bc84ac8463d04b506e73323363334f2259621c043c4c0c4b0c532c1",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Mano sin rostro."
+  },
+  {
+   "id": "ajedrez",
+   "archivo": "ajedrez.jpg",
+   "autor": "Amos K",
+   "usuario": "@tychicus",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/robot-arm-playing-chess-with-a-human-hand-C2Dt2kSU9Jk",
+   "imagen": "https://images.unsplash.com/photo-1763788427927-87bc7c1fbcf7",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "01280128806808981eda03bb0dbc0d8f1d8339a03dc33cc370d3f0d1b881ac89",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Lleva la marca del robot: se difumina o queda fuera."
+  },
+  {
+   "id": "reservado",
+   "archivo": "reservado.jpg",
+   "autor": "Hitesh Dewasi",
+   "usuario": "@iamhiteshdewasi",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/white-ceramic-plate-on-brown-wooden-table-5JwBbnyZzfc",
+   "imagen": "https://images.unsplash.com/photo-1599458252573-56ae36120de1",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "429e52b73677a4e9aad19339811944d905e93d3e7a1f1a7b38735bff0cfe61f7",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "El letrero trae el nombre de un restaurante: se difumina."
+  },
+  {
+   "id": "estafeta",
+   "archivo": "estafeta.jpg",
+   "autor": "Braden Collum",
+   "usuario": "@bradencollum",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/man-on-running-field-9HI8UJMSdZA",
+   "imagen": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop&crop=focalpoint&fp-x=0.36&fp-y=0.68&fp-z=1.7",
+   "obtenida": "2026-12-27",
+   "firma": "f59975986dd96ce96c6c19ccbb08b8c169f7df0373f11cd8c722f1c9d8f0b239",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Recorte sin el logotipo de los tenis."
+  },
+  {
+   "id": "lago",
+   "archivo": "lago.jpg",
+   "autor": "Mattia Marinangeli",
+   "usuario": "@mattiamarinangeli",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/a-lake-with-trees-and-mountains-in-the-background-9dR8z5VA2Ts",
+   "imagen": "https://images.unsplash.com/photo-1666039878560-cee0ec30d7ce",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "007f043f12d771d369b71c5e049a34b6383a3c3afc3e386d20783c9f3c9734d7",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Paisaje real con efecto de pintura. No es un cuadro de Bob Ross ni se presenta como suyo."
+  },
+  {
+   "id": "cabana",
+   "archivo": "cabana.jpg",
+   "autor": "Sean C Davis",
+   "usuario": "@seancdavis",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/cozy-cabin-glowing-in-the-snowy-woods-at-night-EwwVAaxZ4DM",
+   "imagen": "https://images.unsplash.com/photo-1741948924635-13a7ddbc6a05",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "98cc925c425c0914195c045c099dc16d186d0ee303e309bb017f0b7f0cff06ff",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Es una cabaña real de Míchigan, no un cuadro. Se le borró el tubo del techo."
+  },
+  {
+   "id": "faro",
+   "archivo": "faro.jpg",
+   "autor": "Evgeni Tcherkasski",
+   "usuario": "@evgenit",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/WuHZXhs_4ZQ",
+   "imagen": "https://images.unsplash.com/photo-1761901364448-98d25941332e",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "023901b7007f003f009f009780bf58bf61e74ee717270c4e0ecf1d4f371f269f",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": "Es el faro de Kermorvan, en Francia; no es el cuadro Night Light ni se presenta como tal."
+  },
+  {
+   "id": "cacahuates",
+   "archivo": "cacahuates.jpg",
+   "autor": "Ashes Sitoula",
+   "usuario": "@awesome",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/a-pile-of-peanuts-sitting-on-top-of-a-table-fgfKu2RpMuc",
+   "imagen": "https://images.unsplash.com/photo-1724058663142-e6e1a5e89f2d",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "8a36aa4ec866acba1ca9152da4a294d33cf52dd991dcd19c524dc264c5702c6c",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": ""
+  },
+  {
+   "id": "archivo",
+   "archivo": "archivo.jpg",
+   "autor": "Luke Caunt",
+   "usuario": "@lukec1778",
+   "licencia": "Unsplash License",
+   "pagina": "https://unsplash.com/photos/rows-of-white-archive-boxes-on-wooden-shelves-5utYi64hnJ0",
+   "imagen": "https://images.unsplash.com/photo-1762627105132-f6ed848a23bf",
+   "parametros": "fm=jpg&q=90&w=1900&h=980&fit=crop",
+   "obtenida": "2026-12-27",
+   "firma": "6e295e2d5d250e0d8c0f4e1c66995c0d4e8d4e9d8c0c36b0ee9c8d861e877e85",
+   "medida": [
+    1509,
+    777
+   ],
+   "cuidado": ""
+  }
+ ]
+}

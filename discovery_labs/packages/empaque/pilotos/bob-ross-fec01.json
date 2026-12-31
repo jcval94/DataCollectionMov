@@ -1,0 +1,25 @@
+{
+ "episodio": "bob-ross-fec01",
+ "canal": "AI Discovery Labs",
+ "repo": "jcval94/DataCollectionMov",
+ "commit": "6c367f6f98449d7ff1b26df52c1c1e6a2fdf81e8",
+ "ruta": "discovery_labs/episodes/bob-ross/storytelling/fec01/guion.md",
+ "sha256": "ca1f3fe99fbf0895ccbcedf61ca87961845d5caee26fd8b302c444798c6f8625",
+ "modo": "pregunta",
+ "estado": "ensayo privado; la investigación y el guion siguen sin aprobar",
+ "vetos": [
+  {"patron": "kowalski", "motivo": "la palabra en el reverso del lienzo sigue sin confirmar"},
+  {"patron": "\\b93\\b|noventa y tres", "motivo": "el 93 % de los árboles y el 93 % del estudio de celulares coinciden por casualidad"},
+  {"patron": "murio|muert|enferm|cancer|hijo", "motivo": "la enfermedad, la muerte de Ross y el hijo de Annette no se usan para vender"},
+  {"patron": "predij|pronostic|adivin", "motivo": "el modelo no pasó su puerta: no se promete un pronóstico"}
+ ],
+ "cuidados": [
+  "No afirmar que el gesto de mirar a un lado se vio en video: falta el minuto y el permiso.",
+  "El orden de los cuadros es el de emisión, no la fecha en que se pintaron.",
+  "Las tres versiones por programa vienen de NPR y del New York Times sin cita directa: van como pregunta.",
+  "El faro como cuadro más raro es provisional.",
+  "Una fuente local habla de ocho obras, no de siete.",
+  "Miniatura sin la cara de Ross y sin copiar ni imitar sus cuadros."
+ ],
+ "sin_humor": ["la muerte y la enfermedad de Ross", "el hijo de Annette Kowalski"]
+}

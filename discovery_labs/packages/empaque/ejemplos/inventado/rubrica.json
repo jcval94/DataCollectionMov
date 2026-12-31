@@ -1,0 +1,6 @@
+{"revisor": "ejemplo revisor", "autor": "ejemplo", "tipo": "ia", "piezas": {
+ "m-a": {"vetos": [], "claridad": 21, "curiosidad": 21, "complementariedad": 17, "legibilidad": 18, "voz": 8, "razon": "puntaje inventado"},
+ "m-b": {"vetos": [], "claridad": 21, "curiosidad": 21, "complementariedad": 17, "legibilidad": 18, "voz": 8, "razon": "puntaje inventado"},
+ "m-c": {"vetos": [], "claridad": 21, "curiosidad": 21, "complementariedad": 17, "legibilidad": 18, "voz": 8, "razon": "puntaje inventado"},
+ "m-d": {"vetos": [], "claridad": 21, "curiosidad": 21, "complementariedad": 17, "legibilidad": 18, "voz": 8, "razon": "puntaje inventado"},
+ "m-senal": {"vetos": [], "claridad": 15, "curiosidad": 12, "complementariedad": 12, "legibilidad": 18, "voz": 8, "razon": "puntaje inventado"}}}

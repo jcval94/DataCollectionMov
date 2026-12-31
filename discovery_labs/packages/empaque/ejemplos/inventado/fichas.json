@@ -1,0 +1,126 @@
+{
+ "autor": "ejemplo",
+ "texto": [
+  "YA",
+  "SABÍAS"
+ ],
+ "acento": 2,
+ "piezas": {
+  "A": {
+   "idea": "La moneda como un sol que no termina de caer.",
+   "papel": "coral",
+   "elementos": [
+    {
+     "dibujo": "moneda",
+     "x": 960,
+     "y": 300,
+     "escala": 1.7,
+     "gira": 18,
+     "opciones": {
+      "giro": 0.5
+     }
+    }
+   ]
+  },
+  "B": {
+   "idea": "El fulano finge que no vio el resultado.",
+   "papel": "amarillo",
+   "elementos": [
+    {
+     "dibujo": "fulano",
+     "x": 370,
+     "y": 530,
+     "escala": 1.2,
+     "opciones": {
+      "gesto": "sospecha",
+      "mira": 1
+     }
+    },
+    {
+     "dibujo": "moneda",
+     "x": 900,
+     "y": 500,
+     "escala": 0.9,
+     "gira": 12,
+     "opciones": {
+      "giro": 0.75
+     }
+    }
+   ],
+   "chispas": [
+    [
+     760,
+     330
+    ],
+    [
+     1040,
+     330
+    ],
+    [
+     1090,
+     480
+    ]
+   ]
+  },
+  "C": {
+   "idea": "Una persona mínima debajo de una moneda del tamaño de su vida.",
+   "papel": "noche",
+   "luz": [
+    900,
+    60
+   ],
+   "elementos": [
+    {
+     "dibujo": "persona",
+     "x": 900,
+     "y": 500,
+     "escala": 0.62,
+     "opciones": {
+      "cuerpo": "pie"
+     }
+    },
+    {
+     "dibujo": "moneda",
+     "x": 900,
+     "y": 220,
+     "escala": 0.8,
+     "gira": -14,
+     "opciones": {
+      "giro": 0.4
+     }
+    }
+   ]
+  },
+  "D": {
+   "idea": "La mano que manda y la moneda que obedece.",
+   "papel": "rojo",
+   "elementos": [
+    {
+     "dibujo": "mano",
+     "x": 560,
+     "y": 225,
+     "escala": 1.3,
+     "gira": -8
+    },
+    {
+     "dibujo": "moneda",
+     "x": 1040,
+     "y": 190,
+     "escala": 0.95,
+     "gira": 8,
+     "opciones": {
+      "giro": 0.8
+     }
+    }
+   ]
+  },
+  "senal": {
+   "idea": "Plantilla actual.",
+   "elementos": [
+    {
+     "dibujo": "moneda"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,2 @@
+{"episodio": "moneda-inventada", "canal": "Ejemplo", "modo": "afirmacion", "estado": "inventado para pruebas",
+ "vetos": [{"patron": "apuesta|casino", "motivo": "no se habla de apuestas"}], "cuidados": ["Decir que la historia es inventada."], "sin_humor": []}

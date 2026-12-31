@@ -1,0 +1,4 @@
+[{"lector": "ejemplo 1", "tipo": "ia", "pieza": "m-a", "promete": "Que ya sabía la respuesta antes de lanzar", "entendio": true},
+ {"lector": "ejemplo 2", "tipo": "ia", "pieza": "m-b", "promete": "Un experimento con una moneda", "entendio": true},
+ {"lector": "ejemplo 3", "tipo": "ia", "pieza": "m-c", "promete": "Que uno decide antes de ver", "entendio": true},
+ {"lector": "ejemplo 4", "tipo": "ia", "pieza": "m-d", "promete": "Un truco de magia", "entendio": false}]
