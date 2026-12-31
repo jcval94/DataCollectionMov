@@ -1,0 +1,522 @@
+[
+ {
+  "id": "G001",
+  "text": "¿Qué tanto mejoró la presión del agua por limpiar el depósito?"
+ },
+ {
+  "id": "G002",
+  "text": "Poner agua fresca en cada mesa podría contribuir a una mejor experiencia de los huéspedes."
+ },
+ {
+  "id": "G003",
+  "text": "Activar el modo oscuro no gasta más batería en estas tabletas."
+ },
+ {
+  "id": "G004",
+  "text": "A lo mejor ese burlete ayuda a que entre menos polvo por debajo de la puerta."
+ },
+ {
+  "id": "G005",
+  "text": "Ese burlete va a impedir que entre polvo por debajo de la puerta."
+ },
+ {
+  "id": "G006",
+  "text": "Las entregas de la tarde fueron más rápidas cuando los paquetes estaban organizados por colonia."
+ },
+ {
+  "id": "G007",
+  "text": "Tal vez sincronizar esos semáforos ayude a que el trayecto al mercado tarde menos."
+ },
+ {
+  "id": "G008",
+  "text": "La actualización aceleró la carga del sistema de pedidos."
+ },
+ {
+  "id": "G009",
+  "text": "La música suave hizo que los comensales permanecieran más tiempo en la cafetería."
+ },
+ {
+  "id": "G010",
+  "text": "¿Cuánto bajó el ruido porque colocaron paneles en la pared compartida?"
+ },
+ {
+  "id": "G011",
+  "text": "Es razonable pensar que las estaciones de relleno podrían reducir el uso de botellas desechables."
+ },
+ {
+  "id": "G012",
+  "text": "Cuando hubo más nubes sobre la plaza, la temperatura estuvo más baja."
+ },
+ {
+  "id": "G013",
+  "text": "Las tiendas con letreros grandes en la entrada reportan más ventas de fruta preparada."
+ },
+ {
+  "id": "G014",
+  "text": "Las estaciones de relleno harán que se usen menos botellas desechables en el evento."
+ },
+ {
+  "id": "G015",
+  "text": "¿El desperdicio apareció al mismo tiempo que el corte desalineado de la máquina?"
+ },
+ {
+  "id": "G016",
+  "text": "El pasillo se sintió más amplio después de cambiar las macetas de lugar."
+ },
+ {
+  "id": "G017",
+  "text": "Quizá los recordatorios junto al lavabo favorezcan que el personal reponga el jabón a tiempo."
+ },
+ {
+  "id": "G018",
+  "text": "Con ese acolchado de paja vamos a conservar húmeda la tierra por más tiempo."
+ },
+ {
+  "id": "G019",
+  "text": "Es posible que el rincón de lectura anime a los niños a pedir más libros prestados."
+ },
+ {
+  "id": "G020",
+  "text": "En las semanas con juntas repartidas en dos días hubo más tiempo para atender clientes."
+ },
+ {
+  "id": "G021",
+  "text": "¿Cambió el tráfico después de que movieron la parada a la esquina siguiente?"
+ },
+ {
+  "id": "G022",
+  "text": "Ajustar la altura de la mesa redujo los errores al empacar las piezas."
+ },
+ {
+  "id": "G023",
+  "text": "Sembrar la barrera de flores no disminuyó la cosecha de calabaza."
+ },
+ {
+  "id": "G024",
+  "text": "¿Cuánto bajó el tráfico porque movieron la parada a la esquina siguiente?"
+ },
+ {
+  "id": "G025",
+  "text": "Los recordatorios junto al lavabo harán que el personal reponga el jabón a tiempo."
+ },
+ {
+  "id": "G026",
+  "text": "¿Cuántos recorridos innecesarios eliminó el mapa nuevo del almacén?"
+ },
+ {
+  "id": "G027",
+  "text": "Abrir el segundo carril en la hora pico redujo los retrasos de los camiones del barrio."
+ },
+ {
+  "id": "G028",
+  "text": "La nueva ruta directa coincide con que más vecinos dejan el coche en casa."
+ },
+ {
+  "id": "G029",
+  "text": "¿Cuántas lesiones evitaron los ejercicios nuevos de calentamiento?"
+ },
+ {
+  "id": "G030",
+  "text": "Quitar la campana entre clases no afectó la puntualidad de los alumnos."
+ },
+ {
+  "id": "G031",
+  "text": "¿Cuánto desperdicio generó el corte desalineado de la máquina?"
+ },
+ {
+  "id": "G032",
+  "text": "La puntualidad de los alumnos se mantuvo parecida después de quitar la campana entre clases."
+ },
+ {
+  "id": "G033",
+  "text": "¿Por qué la clase al aire libre mejoró la participación del salón?"
+ },
+ {
+  "id": "G034",
+  "text": "¿Qué fallas impidió la copia automática de los archivos cada noche?"
+ },
+ {
+  "id": "G035",
+  "text": "Las quejas por ruido siguieron en un nivel parecido tras ampliar el horario de la cancha."
+ },
+ {
+  "id": "G036",
+  "text": "Escalonar las pausas redujo las filas para lavarse las manos en la planta."
+ },
+ {
+  "id": "G037",
+  "text": "Poner letreros grandes en la entrada aumentó las ventas de fruta preparada."
+ },
+ {
+  "id": "G038",
+  "text": "¿En cuánto mejoró el brote del maíz gracias a separar más las semillas?"
+ },
+ {
+  "id": "G039",
+  "text": "Este tablero compartido podría ayudar a que se olviden menos pendientes."
+ },
+ {
+  "id": "G040",
+  "text": "La ventanilla rápida hará que los trámites sencillos salgan en menos de diez minutos."
+ },
+ {
+  "id": "G041",
+  "text": "El sistema de pedidos cargó más rápido después de la actualización."
+ },
+ {
+  "id": "G042",
+  "text": "¿Se redujeron los recorridos innecesarios después de estrenar el mapa del almacén?"
+ },
+ {
+  "id": "G043",
+  "text": "La sombra de las nubes hizo que la plaza se enfriara rápido."
+ },
+ {
+  "id": "G044",
+  "text": "Pintar el patio de tono claro no aumentó el resplandor dentro de la casa."
+ },
+ {
+  "id": "G045",
+  "text": "No está claro si cobrar con terminal cambió la asistencia de la clientela de siempre."
+ },
+ {
+  "id": "G046",
+  "text": "¿Se relaciona la copia automática nocturna con una menor frecuencia de fallas?"
+ },
+ {
+  "id": "G047",
+  "text": "Si sincronizan esos semáforos, el trayecto al mercado va a tardar menos."
+ },
+ {
+  "id": "G048",
+  "text": "No sabemos si el cambio de uniforme influyó en el número de goles."
+ },
+ {
+  "id": "G049",
+  "text": "Etiquetar las cajas con letras grandes evitará confusiones al cargar la camioneta."
+ },
+ {
+  "id": "G050",
+  "text": "Se cree que un techo blanco podría mantener más fresco el quiosco durante la tarde."
+ },
+ {
+  "id": "G051",
+  "text": "No se notó más resplandor dentro de la casa tras pintar el patio de tono claro."
+ },
+ {
+  "id": "G052",
+  "text": "Dar una clave distinta a cada visitante evitó conexiones ajenas a la red del centro."
+ },
+ {
+  "id": "G053",
+  "text": "El techo blanco mantendrá más fresco el quiosco durante la tarde."
+ },
+ {
+  "id": "G054",
+  "text": "Practicar saques cortos podría estar relacionado con más puntos en el próximo torneo."
+ },
+ {
+  "id": "G055",
+  "text": "El rincón de lectura va a lograr que los niños pidan más libros prestados."
+ },
+ {
+  "id": "G056",
+  "text": "Cambiar las macetas de lugar hizo que el pasillo se sintiera más amplio."
+ },
+ {
+  "id": "G057",
+  "text": "El taller gratuito va a despertar el interés de los jóvenes por el grabado."
+ },
+ {
+  "id": "G058",
+  "text": "Es probable que la mesa común facilite el intercambio de libros entre vecinos."
+ },
+ {
+  "id": "G059",
+  "text": "¿Cómo cambió el ambiente del festival porque invitaron a músicos locales?"
+ },
+ {
+  "id": "G060",
+  "text": "Mover el escenario no afectó la venta de boletos, ni tantito."
+ },
+ {
+  "id": "G061",
+  "text": "Cerrar la cancha una hora más tarde no aumentó las quejas por ruido."
+ },
+ {
+  "id": "G062",
+  "text": "Las colonias que publican el horario de recolección tienen menos bolsas fuera de tiempo."
+ },
+ {
+  "id": "G063",
+  "text": "¿El brote del maíz varía según la distancia entre las semillas?"
+ },
+ {
+  "id": "G064",
+  "text": "Adelantar el entrenamiento mejoró la energía del equipo durante el partido."
+ },
+ {
+  "id": "G065",
+  "text": "Con el filtro automático vamos a detener los correos basura antes de que lleguen al equipo."
+ },
+ {
+  "id": "G066",
+  "text": "¿Los puestos que cerraron temprano también reportaron ráfagas de viento?"
+ },
+ {
+  "id": "G067",
+  "text": "La proporción de compradores frecuentes permaneció estable tras subir el precio del paquete básico."
+ },
+ {
+  "id": "G068",
+  "text": "La guía con dibujos puede estar relacionada con menos intentos al cambiar la herramienta."
+ },
+ {
+  "id": "G069",
+  "text": "Hubo menos conexiones ajenas a la red del centro durante el periodo con claves distintas por visitante."
+ },
+ {
+  "id": "G070",
+  "text": "El equipo mostró más energía en los partidos de las semanas con entrenamiento temprano."
+ },
+ {
+  "id": "G071",
+  "text": "Las tutorías de los martes hicieron que el grupo resolviera mejor las fracciones."
+ },
+ {
+  "id": "G072",
+  "text": "¿Coincidieron los registros duplicados con la falla de sincronización?"
+ },
+ {
+  "id": "G073",
+  "text": "Quienes van a las tutorías de los martes suelen resolver mejor las fracciones."
+ },
+ {
+  "id": "G074",
+  "text": "¿Cuántos puestos cerraron temprano por las ráfagas de viento?"
+ },
+ {
+  "id": "G075",
+  "text": "Cambiar el diseño del menú no alteró la cantidad de postres pedidos."
+ },
+ {
+  "id": "G076",
+  "text": "Los lotes separados por color requirieron menos tiempo de clasificación."
+ },
+ {
+  "id": "G077",
+  "text": "La nueva ruta directa hizo que más vecinos dejaran el coche en casa."
+ },
+ {
+  "id": "G078",
+  "text": "¿Cuánta gente llegó temprano porque mandaron el croquis del recinto?"
+ },
+ {
+  "id": "G079",
+  "text": "¿Hay menos ruido en las viviendas que tienen paneles en la pared compartida?"
+ },
+ {
+  "id": "G080",
+  "text": "La fila exclusiva para devoluciones agilizó el acceso al concierto."
+ },
+ {
+  "id": "G081",
+  "text": "En las funciones de cine realizadas en el parque asistieron más familias."
+ },
+ {
+  "id": "G082",
+  "text": "Tal vez etiquetar las cajas con letras grandes disminuya las confusiones al cargar la camioneta."
+ },
+ {
+  "id": "G083",
+  "text": "Los comensales permanecieron más tiempo en la cafetería durante las tardes con música suave."
+ },
+ {
+  "id": "G084",
+  "text": "Las parcelas regadas al amanecer tuvieron más jitomates maduros al momento del corte."
+ },
+ {
+  "id": "G085",
+  "text": "Ese acolchado de paja tal vez permita que la tierra conserve la humedad por más tiempo."
+ },
+ {
+  "id": "G086",
+  "text": "La cosecha de calabaza no cambió mucho después de sembrar la barrera de flores."
+ },
+ {
+  "id": "G087",
+  "text": "¿Hay alguna relación entre el horario ampliado y los pedidos de la papelería?"
+ },
+ {
+  "id": "G088",
+  "text": "¿Qué tanto crecieron los pedidos por ampliar el horario de la papelería?"
+ },
+ {
+  "id": "G089",
+  "text": "En estas tabletas, el consumo de batería se ve parecido con el modo oscuro activado."
+ },
+ {
+  "id": "G090",
+  "text": "El taller gratuito podría despertar el interés de algunos jóvenes por el grabado."
+ },
+ {
+  "id": "G091",
+  "text": "¿Se relacionan los ejercicios nuevos de calentamiento con la frecuencia de lesiones?"
+ },
+ {
+  "id": "G092",
+  "text": "Organizar los paquetes por colonia hizo más rápidas las entregas de la tarde."
+ },
+ {
+  "id": "G093",
+  "text": "Colocar una tapa más pesada no cambió el olor de la composta."
+ },
+ {
+  "id": "G094",
+  "text": "La ventanilla rápida quizá permita resolver algunos trámites sencillos en menos de diez minutos."
+ },
+ {
+  "id": "G095",
+  "text": "El acceso al concierto fue más ágil mientras operó la fila exclusiva para devoluciones."
+ },
+ {
+  "id": "G096",
+  "text": "¿Qué diferencias hubo en el ambiente del festival cuando participaron músicos locales?"
+ },
+ {
+  "id": "G097",
+  "text": "¿La gente que recibió el croquis del recinto tendió a llegar más temprano?"
+ },
+ {
+  "id": "G098",
+  "text": "La guía con dibujos hará que el cambio de herramienta quede bien a la primera."
+ },
+ {
+  "id": "G099",
+  "text": "Practicar saques cortos hará que ganemos más puntos en el próximo torneo."
+ },
+ {
+  "id": "G100",
+  "text": "Separar el vidrio por color redujo el tiempo de clasificación en el centro de reciclaje."
+ },
+ {
+  "id": "G101",
+  "text": "Llevar la función de cine al parque hizo que se acercaran más familias."
+ },
+ {
+  "id": "G102",
+  "text": "Quienes recibieron el aviso por mensaje faltaron menos a su turno."
+ },
+ {
+  "id": "G103",
+  "text": "¿Existe una asociación entre las llamadas de seguimiento y las renovaciones?"
+ },
+ {
+  "id": "G104",
+  "text": "Las filas para lavarse las manos fueron más cortas durante la semana de pausas escalonadas."
+ },
+ {
+  "id": "G105",
+  "text": "Con la promoción de dos por uno vamos a mover todo el inventario del fin de semana."
+ },
+ {
+  "id": "G106",
+  "text": "Este tablero compartido va a eliminar los pendientes olvidados, vas a ver."
+ },
+ {
+  "id": "G107",
+  "text": "Subir el precio del paquete básico no alejó a los compradores frecuentes."
+ },
+ {
+  "id": "G108",
+  "text": "El olor de la composta fue similar antes y después de colocar una tapa más pesada."
+ },
+ {
+  "id": "G109",
+  "text": "¿Cuántos registros duplicados creó la falla de sincronización?"
+ },
+ {
+  "id": "G110",
+  "text": "Cambiar de uniforme no tuvo ningún efecto en el número de goles."
+ },
+ {
+  "id": "G111",
+  "text": "Poner agua fresca en cada mesa va a mejorar la experiencia de los huéspedes."
+ },
+ {
+  "id": "G112",
+  "text": "Las personas con la mesa ajustada a otra altura cometieron menos errores al empacar."
+ },
+ {
+  "id": "G113",
+  "text": "El aviso por mensaje evitó que varias personas perdieran su turno."
+ },
+ {
+  "id": "G114",
+  "text": "Desde que abrieron el segundo carril, los camiones del barrio suelen llegar con menos retraso."
+ },
+ {
+  "id": "G115",
+  "text": "Cambiar el color de los botes no provocó errores en la separación de residuos."
+ },
+ {
+  "id": "G116",
+  "text": "El filtro automático posiblemente reduzca los correos basura que recibe el equipo."
+ },
+ {
+  "id": "G117",
+  "text": "¿La clase al aire libre tuvo algo que ver con la participación del salón?"
+ },
+ {
+  "id": "G118",
+  "text": "Tras cambiar el color de los botes, no se observaron más errores en la separación de residuos."
+ },
+ {
+  "id": "G119",
+  "text": "¿Cambió la presión del agua luego de que limpiaron el depósito?"
+ },
+ {
+  "id": "G120",
+  "text": "Cobrar con terminal no espantó a la clientela de siempre, para nada."
+ },
+ {
+  "id": "G121",
+  "text": "No se aprecia una diferencia clara en la venta de boletos tras mover el escenario."
+ },
+ {
+  "id": "G122",
+  "text": "Repartir las juntas en dos días aumentó el tiempo disponible para atender clientes."
+ },
+ {
+  "id": "G123",
+  "text": "Regar al amanecer aumentó la cantidad de jitomates que llegaron maduros al corte."
+ },
+ {
+  "id": "G124",
+  "text": "La mesa común va a lograr que más vecinos intercambien libros."
+ },
+ {
+  "id": "G125",
+  "text": "Podríamos mover más inventario el fin de semana si lanzamos una promoción de dos por uno."
+ },
+ {
+  "id": "G126",
+  "text": "Publicar el horario de recolección redujo las bolsas dejadas fuera de tiempo."
+ },
+ {
+  "id": "G127",
+  "text": "Sellar las ventanas quitó las corrientes de aire de la sala."
+ },
+ {
+  "id": "G128",
+  "text": "La sala presentó menos corrientes de aire después del sellado de las ventanas."
+ },
+ {
+  "id": "G129",
+  "text": "La cantidad de postres pedidos quedó casi igual después del cambio de diseño del menú."
+ },
+ {
+  "id": "G130",
+  "text": "¿Por qué crecieron las renovaciones gracias a las llamadas de seguimiento?"
+ }
+]

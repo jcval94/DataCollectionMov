@@ -1,0 +1,133 @@
+{
+ "unique": 1000,
+ "legacy": {
+  "tp": 32,
+  "missed": [
+   "G001",
+   "G003",
+   "G005",
+   "G014",
+   "G018",
+   "G025",
+   "G026",
+   "G029",
+   "G034",
+   "G038",
+   "G040",
+   "G047",
+   "G053",
+   "G055",
+   "G057",
+   "G065",
+   "G074",
+   "G075",
+   "G078",
+   "G080",
+   "G088",
+   "G092",
+   "G093",
+   "G098",
+   "G099",
+   "G105",
+   "G106",
+   "G107",
+   "G109",
+   "G111",
+   "G120",
+   "G124",
+   "G127"
+  ],
+  "falseAlarms": [],
+  "precision": 1,
+  "recall": 0.49230769230769234,
+  "correctPairs": 32,
+  "meets": false
+ },
+ "expanded": {
+  "tp": 38,
+  "missed": [
+   "G001",
+   "G003",
+   "G005",
+   "G014",
+   "G025",
+   "G026",
+   "G029",
+   "G034",
+   "G038",
+   "G040",
+   "G047",
+   "G053",
+   "G055",
+   "G057",
+   "G074",
+   "G078",
+   "G080",
+   "G088",
+   "G092",
+   "G098",
+   "G099",
+   "G107",
+   "G109",
+   "G111",
+   "G120",
+   "G124",
+   "G127"
+  ],
+  "falseAlarms": [
+   "G073",
+   "G086"
+  ],
+  "precision": 0.95,
+  "recall": 0.5846153846153846,
+  "correctPairs": 36,
+  "meets": false
+ },
+ "readers": [
+  {
+   "tp": 65,
+   "missed": [],
+   "falseAlarms": [],
+   "precision": 1,
+   "recall": 1,
+   "correctPairs": 65,
+   "meets": true
+  },
+  {
+   "tp": 65,
+   "missed": [],
+   "falseAlarms": [],
+   "precision": 1,
+   "recall": 1,
+   "correctPairs": 65,
+   "meets": true
+  }
+ ],
+ "priority": {
+  "tp": 65,
+  "missed": [],
+  "falseAlarms": [],
+  "precision": 1,
+  "recall": 1,
+  "correctPairs": 65,
+  "meets": true
+ },
+ "union": {
+  "tp": 65,
+  "missed": [],
+  "falseAlarms": [
+   "G073",
+   "G086"
+  ],
+  "precision": 0.9701492537313433,
+  "recall": 1,
+  "correctPairs": 63,
+  "meets": true
+ },
+ "ruleOnly": [
+  "G073",
+  "G086"
+ ],
+ "pending": 130,
+ "publish": false
+}

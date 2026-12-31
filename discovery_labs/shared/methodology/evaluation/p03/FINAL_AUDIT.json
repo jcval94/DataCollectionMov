@@ -1,0 +1,941 @@
+{
+  "auditedAt": "2026-12-19",
+  "corpus": {
+    "total": 1000,
+    "historical": 480,
+    "transfer": 520,
+    "digest": "218d4504fcdb1ed143c134a4eb9d6829a4a97c96fd4736854a17f2f4ca545324",
+    "unique": true,
+    "humanCertified": 0,
+    "transferPending": 520
+  },
+  "targets": {
+    "recall": 0.95,
+    "precision": 0.9
+  },
+  "historical": {
+    "initial360": {
+      "union": {
+        "tp": 180,
+        "tn": 164,
+        "fp": 16,
+        "fn": 0,
+        "precision": 0.9183673469387755,
+        "recall": 1,
+        "f1": 0.9574468085106383,
+        "falseAlarms": [
+          "R033",
+          "R065",
+          "R070",
+          "R073",
+          "R107",
+          "R110",
+          "R145",
+          "R170",
+          "R234",
+          "R241",
+          "R253",
+          "R269",
+          "R294",
+          "R328",
+          "R335",
+          "R343"
+        ],
+        "missed": []
+      },
+      "meets": true
+    },
+    "replication120": {
+      "union": {
+        "tp": 60,
+        "tn": 58,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.967741935483871,
+        "recall": 1,
+        "f1": 0.9836065573770492,
+        "falseAlarms": [
+          "X083",
+          "X111"
+        ],
+        "missed": []
+      },
+      "meets": true
+    },
+    "pooled": false
+  },
+  "transfer": {
+    "perLot": {
+      "D": {
+        "unique": 610,
+        "legacy": {
+          "tp": 11,
+          "missed": [
+            "D002",
+            "D004",
+            "D005",
+            "D011",
+            "D017",
+            "D018",
+            "D019",
+            "D027",
+            "D029",
+            "D030",
+            "D031",
+            "D032",
+            "D034",
+            "D038",
+            "D040",
+            "D041",
+            "D043",
+            "D047",
+            "D048",
+            "D050",
+            "D051",
+            "D055",
+            "D057",
+            "D058",
+            "D060",
+            "D064",
+            "D065",
+            "D073",
+            "D076",
+            "D077",
+            "D078",
+            "D079",
+            "D080",
+            "D083",
+            "D084",
+            "D089",
+            "D090",
+            "D091",
+            "D095",
+            "D097",
+            "D100",
+            "D102",
+            "D104",
+            "D108",
+            "D109",
+            "D111",
+            "D114",
+            "D116",
+            "D117",
+            "D118",
+            "D121",
+            "D122",
+            "D124",
+            "D128"
+          ],
+          "falseAlarms": [
+            "D001",
+            "D024",
+            "D037",
+            "D070",
+            "D081",
+            "D085",
+            "D094",
+            "D107",
+            "D126"
+          ],
+          "precision": 0.55,
+          "recall": 0.16923076923076924,
+          "correctPairs": 3,
+          "meets": false
+        },
+        "expanded": {
+          "tp": 21,
+          "missed": [
+            "D004",
+            "D005",
+            "D011",
+            "D017",
+            "D018",
+            "D019",
+            "D027",
+            "D029",
+            "D030",
+            "D031",
+            "D032",
+            "D034",
+            "D040",
+            "D043",
+            "D047",
+            "D050",
+            "D051",
+            "D057",
+            "D058",
+            "D064",
+            "D065",
+            "D073",
+            "D076",
+            "D077",
+            "D078",
+            "D079",
+            "D080",
+            "D083",
+            "D084",
+            "D090",
+            "D091",
+            "D097",
+            "D100",
+            "D102",
+            "D104",
+            "D111",
+            "D114",
+            "D116",
+            "D117",
+            "D118",
+            "D121",
+            "D122",
+            "D124",
+            "D128"
+          ],
+          "falseAlarms": [
+            "D001",
+            "D024",
+            "D026",
+            "D037",
+            "D049",
+            "D052",
+            "D056",
+            "D070",
+            "D081",
+            "D085",
+            "D086",
+            "D094",
+            "D107",
+            "D112",
+            "D120",
+            "D126"
+          ],
+          "precision": 0.5675675675675675,
+          "recall": 0.3230769230769231,
+          "correctPairs": 7,
+          "meets": false
+        },
+        "reader1": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "reader2": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "readersUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "conservativeUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [
+            "D001",
+            "D024",
+            "D026",
+            "D037",
+            "D049",
+            "D052",
+            "D056",
+            "D070",
+            "D081",
+            "D085",
+            "D086",
+            "D094",
+            "D107",
+            "D112",
+            "D120",
+            "D126"
+          ],
+          "precision": 0.8024691358024691,
+          "recall": 1,
+          "correctPairs": 49,
+          "meets": false
+        },
+        "ruleOnly": [
+          "D001",
+          "D024",
+          "D026",
+          "D037",
+          "D049",
+          "D052",
+          "D056",
+          "D070",
+          "D081",
+          "D085",
+          "D086",
+          "D094",
+          "D107",
+          "D112",
+          "D120",
+          "D126"
+        ],
+        "pending": 130
+      },
+      "E": {
+        "unique": 740,
+        "legacy": {
+          "tp": 11,
+          "missed": [
+            "E004",
+            "E005",
+            "E007",
+            "E008",
+            "E009",
+            "E011",
+            "E012",
+            "E014",
+            "E016",
+            "E018",
+            "E019",
+            "E023",
+            "E024",
+            "E027",
+            "E028",
+            "E030",
+            "E032",
+            "E035",
+            "E036",
+            "E037",
+            "E038",
+            "E040",
+            "E044",
+            "E045",
+            "E048",
+            "E050",
+            "E052",
+            "E053",
+            "E054",
+            "E059",
+            "E062",
+            "E064",
+            "E065",
+            "E068",
+            "E069",
+            "E071",
+            "E072",
+            "E076",
+            "E077",
+            "E078",
+            "E081",
+            "E084",
+            "E086",
+            "E088",
+            "E091",
+            "E099",
+            "E101",
+            "E102",
+            "E104",
+            "E107",
+            "E110",
+            "E114",
+            "E123",
+            "E125"
+          ],
+          "falseAlarms": [
+            "E029",
+            "E041"
+          ],
+          "precision": 0.8461538461538461,
+          "recall": 0.16923076923076924,
+          "correctPairs": 9,
+          "meets": false
+        },
+        "expanded": {
+          "tp": 22,
+          "missed": [
+            "E004",
+            "E005",
+            "E008",
+            "E009",
+            "E012",
+            "E016",
+            "E018",
+            "E023",
+            "E027",
+            "E028",
+            "E030",
+            "E032",
+            "E035",
+            "E036",
+            "E037",
+            "E038",
+            "E040",
+            "E044",
+            "E045",
+            "E048",
+            "E050",
+            "E053",
+            "E054",
+            "E059",
+            "E062",
+            "E064",
+            "E065",
+            "E068",
+            "E069",
+            "E071",
+            "E072",
+            "E077",
+            "E078",
+            "E084",
+            "E086",
+            "E088",
+            "E099",
+            "E101",
+            "E102",
+            "E104",
+            "E107",
+            "E114",
+            "E125"
+          ],
+          "falseAlarms": [
+            "E020",
+            "E029",
+            "E041"
+          ],
+          "precision": 0.88,
+          "recall": 0.3384615384615385,
+          "correctPairs": 19,
+          "meets": false
+        },
+        "reader1": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "reader2": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "readersUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "conservativeUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [
+            "E020",
+            "E029",
+            "E041"
+          ],
+          "precision": 0.9558823529411765,
+          "recall": 1,
+          "correctPairs": 62,
+          "meets": true
+        },
+        "ruleOnly": [
+          "E020",
+          "E029",
+          "E041"
+        ],
+        "pending": 130
+      },
+      "F": {
+        "unique": 870,
+        "legacy": {
+          "tp": 30,
+          "missed": [
+            "F007",
+            "F008",
+            "F012",
+            "F013",
+            "F015",
+            "F016",
+            "F022",
+            "F025",
+            "F026",
+            "F036",
+            "F041",
+            "F042",
+            "F046",
+            "F047",
+            "F053",
+            "F056",
+            "F061",
+            "F064",
+            "F066",
+            "F076",
+            "F077",
+            "F083",
+            "F087",
+            "F088",
+            "F089",
+            "F092",
+            "F105",
+            "F106",
+            "F111",
+            "F113",
+            "F115",
+            "F117",
+            "F120",
+            "F124",
+            "F126"
+          ],
+          "falseAlarms": [
+            "F038",
+            "F099"
+          ],
+          "precision": 0.9375,
+          "recall": 0.46153846153846156,
+          "correctPairs": 28,
+          "meets": false
+        },
+        "expanded": {
+          "tp": 40,
+          "missed": [
+            "F008",
+            "F012",
+            "F013",
+            "F015",
+            "F022",
+            "F025",
+            "F026",
+            "F036",
+            "F042",
+            "F046",
+            "F047",
+            "F061",
+            "F066",
+            "F076",
+            "F077",
+            "F083",
+            "F089",
+            "F092",
+            "F105",
+            "F106",
+            "F113",
+            "F117",
+            "F120",
+            "F124",
+            "F126"
+          ],
+          "falseAlarms": [
+            "F038",
+            "F039",
+            "F091",
+            "F096",
+            "F099",
+            "F129",
+            "F130"
+          ],
+          "precision": 0.851063829787234,
+          "recall": 0.6153846153846154,
+          "correctPairs": 33,
+          "meets": false
+        },
+        "reader1": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "reader2": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [
+            "F078"
+          ],
+          "precision": 0.9848484848484849,
+          "recall": 1,
+          "correctPairs": 64,
+          "meets": true
+        },
+        "readersUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [
+            "F078"
+          ],
+          "precision": 0.9848484848484849,
+          "recall": 1,
+          "correctPairs": 64,
+          "meets": true
+        },
+        "conservativeUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [
+            "F038",
+            "F039",
+            "F078",
+            "F091",
+            "F096",
+            "F099",
+            "F129",
+            "F130"
+          ],
+          "precision": 0.8904109589041096,
+          "recall": 1,
+          "correctPairs": 57,
+          "meets": false
+        },
+        "ruleOnly": [
+          "F038",
+          "F039",
+          "F091",
+          "F096",
+          "F099",
+          "F129",
+          "F130"
+        ],
+        "pending": 130
+      },
+      "G": {
+        "unique": 1000,
+        "legacy": {
+          "tp": 32,
+          "missed": [
+            "G001",
+            "G003",
+            "G005",
+            "G014",
+            "G018",
+            "G025",
+            "G026",
+            "G029",
+            "G034",
+            "G038",
+            "G040",
+            "G047",
+            "G053",
+            "G055",
+            "G057",
+            "G065",
+            "G074",
+            "G075",
+            "G078",
+            "G080",
+            "G088",
+            "G092",
+            "G093",
+            "G098",
+            "G099",
+            "G105",
+            "G106",
+            "G107",
+            "G109",
+            "G111",
+            "G120",
+            "G124",
+            "G127"
+          ],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 0.49230769230769234,
+          "correctPairs": 32,
+          "meets": false
+        },
+        "expanded": {
+          "tp": 38,
+          "missed": [
+            "G001",
+            "G003",
+            "G005",
+            "G014",
+            "G025",
+            "G026",
+            "G029",
+            "G034",
+            "G038",
+            "G040",
+            "G047",
+            "G053",
+            "G055",
+            "G057",
+            "G074",
+            "G078",
+            "G080",
+            "G088",
+            "G092",
+            "G098",
+            "G099",
+            "G107",
+            "G109",
+            "G111",
+            "G120",
+            "G124",
+            "G127"
+          ],
+          "falseAlarms": [
+            "G073",
+            "G086"
+          ],
+          "precision": 0.95,
+          "recall": 0.5846153846153846,
+          "correctPairs": 36,
+          "meets": false
+        },
+        "reader1": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "reader2": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "readersUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [],
+          "precision": 1,
+          "recall": 1,
+          "correctPairs": 65,
+          "meets": true
+        },
+        "conservativeUnion": {
+          "tp": 65,
+          "missed": [],
+          "falseAlarms": [
+            "G073",
+            "G086"
+          ],
+          "precision": 0.9701492537313433,
+          "recall": 1,
+          "correctPairs": 63,
+          "meets": true
+        },
+        "ruleOnly": [
+          "G073",
+          "G086"
+        ],
+        "pending": 130
+      }
+    },
+    "aggregate": {
+      "legacy": {
+        "tp": 84,
+        "fn": 176,
+        "fp": 13,
+        "alerts": 97,
+        "recall": 0.3230769230769231,
+        "precision": 0.865979381443299,
+        "f1": 0.47058823529411764,
+        "meets": false
+      },
+      "expanded": {
+        "tp": 121,
+        "fn": 139,
+        "fp": 28,
+        "alerts": 149,
+        "recall": 0.4653846153846154,
+        "precision": 0.8120805369127517,
+        "f1": 0.5916870415647922,
+        "meets": false
+      },
+      "reader1": {
+        "tp": 260,
+        "fn": 0,
+        "fp": 0,
+        "alerts": 260,
+        "recall": 1,
+        "precision": 1,
+        "f1": 1,
+        "meets": true
+      },
+      "reader2": {
+        "tp": 260,
+        "fn": 0,
+        "fp": 1,
+        "alerts": 261,
+        "recall": 1,
+        "precision": 0.9961685823754789,
+        "f1": 0.9980806142034548,
+        "meets": true
+      },
+      "readersUnion": {
+        "tp": 260,
+        "fn": 0,
+        "fp": 1,
+        "alerts": 261,
+        "recall": 1,
+        "precision": 0.9961685823754789,
+        "f1": 0.9980806142034548,
+        "meets": true
+      },
+      "conservativeUnion": {
+        "tp": 260,
+        "fn": 0,
+        "fp": 29,
+        "alerts": 289,
+        "recall": 1,
+        "precision": 0.8996539792387543,
+        "f1": 0.9471766848816029,
+        "meets": false
+      }
+    },
+    "lotsMeetingUnion": [
+      "E",
+      "G"
+    ],
+    "lotsFailingUnion": [
+      "D",
+      "F"
+    ],
+    "ruleOnlyCount": 28,
+    "ruleOnly": [
+      "D001",
+      "D024",
+      "D026",
+      "D037",
+      "D049",
+      "D052",
+      "D056",
+      "D070",
+      "D081",
+      "D085",
+      "D086",
+      "D094",
+      "D107",
+      "D112",
+      "D120",
+      "D126",
+      "E020",
+      "E029",
+      "E041",
+      "F038",
+      "F039",
+      "F091",
+      "F096",
+      "F099",
+      "F129",
+      "F130",
+      "G073",
+      "G086"
+    ]
+  },
+  "secondary": {
+    "expandedF1Gain": 0.1210988062706746,
+    "requiresF1Gain": 0.1,
+    "requiresRecall": 0.8,
+    "requiresPrecision": 0.8,
+    "passesF1Gain": true,
+    "passesRecall": false,
+    "passesPrecision": true
+  },
+  "evidenceTraces": [
+    {
+      "name": "categorical",
+      "decision": "review",
+      "stats": {
+        "eligible": 6,
+        "observed": 6,
+        "hits": 3,
+        "missing": 0,
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "publish": false
+    },
+    {
+      "name": "temporal",
+      "decision": "review",
+      "stats": {
+        "eligible": 8,
+        "observed": 8,
+        "hits": 4,
+        "missing": 0,
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "publish": false
+    },
+    {
+      "name": "business",
+      "decision": "review",
+      "stats": {
+        "eligible": 10,
+        "observed": 10,
+        "hits": 5,
+        "missing": 0,
+        "lower": 0.5,
+        "upper": 0.5
+      },
+      "publish": false
+    }
+  ],
+  "defectHarness": {
+    "auditPerturbations": 60,
+    "distinctAuditCodes": 17,
+    "recountPerturbations": 7,
+    "cleanDossiers": 3,
+    "publication": false
+  },
+  "reviewSample": [
+    {
+      "id": "D001",
+      "reason": "regla confunde examinar un efecto con afirmarlo"
+    },
+    {
+      "id": "D024",
+      "reason": "atribución y compromiso de la voz"
+    },
+    {
+      "id": "E020",
+      "reason": "afirmación atribuida a un vecino"
+    },
+    {
+      "id": "F078",
+      "reason": "lector confunde pregunta rival con afirmación"
+    },
+    {
+      "id": "G073",
+      "reason": "asociación en tutorías sin atribución causal"
+    },
+    {
+      "id": "G086",
+      "reason": "cambio temporal débil tras una intervención"
+    }
+  ],
+  "conclusion": {
+    "decision": "restrict",
+    "publication": false,
+    "reasons": [
+      "D y F incumplen precisión por lote",
+      "la unión transfer global queda por debajo de 90% de precisión",
+      "las reglas ampliadas incumplen 80% de sensibilidad",
+      "no existe validación humana"
+    ]
+  }
+}

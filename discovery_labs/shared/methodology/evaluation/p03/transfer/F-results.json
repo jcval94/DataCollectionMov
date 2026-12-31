@@ -1,0 +1,156 @@
+{
+ "unique": 870,
+ "legacy": {
+  "tp": 30,
+  "missed": [
+   "F007",
+   "F008",
+   "F012",
+   "F013",
+   "F015",
+   "F016",
+   "F022",
+   "F025",
+   "F026",
+   "F036",
+   "F041",
+   "F042",
+   "F046",
+   "F047",
+   "F053",
+   "F056",
+   "F061",
+   "F064",
+   "F066",
+   "F076",
+   "F077",
+   "F083",
+   "F087",
+   "F088",
+   "F089",
+   "F092",
+   "F105",
+   "F106",
+   "F111",
+   "F113",
+   "F115",
+   "F117",
+   "F120",
+   "F124",
+   "F126"
+  ],
+  "falseAlarms": [
+   "F038",
+   "F099"
+  ],
+  "precision": 0.9375,
+  "recall": 0.46153846153846156,
+  "correctPairs": 28,
+  "meets": false
+ },
+ "expanded": {
+  "tp": 40,
+  "missed": [
+   "F008",
+   "F012",
+   "F013",
+   "F015",
+   "F022",
+   "F025",
+   "F026",
+   "F036",
+   "F042",
+   "F046",
+   "F047",
+   "F061",
+   "F066",
+   "F076",
+   "F077",
+   "F083",
+   "F089",
+   "F092",
+   "F105",
+   "F106",
+   "F113",
+   "F117",
+   "F120",
+   "F124",
+   "F126"
+  ],
+  "falseAlarms": [
+   "F038",
+   "F039",
+   "F091",
+   "F096",
+   "F099",
+   "F129",
+   "F130"
+  ],
+  "precision": 0.851063829787234,
+  "recall": 0.6153846153846154,
+  "correctPairs": 33,
+  "meets": false
+ },
+ "readers": [
+  {
+   "tp": 65,
+   "missed": [],
+   "falseAlarms": [],
+   "precision": 1,
+   "recall": 1,
+   "correctPairs": 65,
+   "meets": true
+  },
+  {
+   "tp": 65,
+   "missed": [],
+   "falseAlarms": [
+    "F078"
+   ],
+   "precision": 0.9848484848484849,
+   "recall": 1,
+   "correctPairs": 64,
+   "meets": true
+  }
+ ],
+ "priority": {
+  "tp": 65,
+  "missed": [],
+  "falseAlarms": [
+   "F078"
+  ],
+  "precision": 0.9848484848484849,
+  "recall": 1,
+  "correctPairs": 64,
+  "meets": true
+ },
+ "union": {
+  "tp": 65,
+  "missed": [],
+  "falseAlarms": [
+   "F038",
+   "F039",
+   "F078",
+   "F091",
+   "F096",
+   "F099",
+   "F129",
+   "F130"
+  ],
+  "precision": 0.8904109589041096,
+  "recall": 1,
+  "correctPairs": 57,
+  "meets": false
+ },
+ "ruleOnly": [
+  "F038",
+  "F039",
+  "F091",
+  "F096",
+  "F099",
+  "F129",
+  "F130"
+ ],
+ "pending": 130,
+ "publish": false
+}
