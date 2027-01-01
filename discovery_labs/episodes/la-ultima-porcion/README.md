@@ -8,6 +8,7 @@ Episodio 02, investigación en preparación. ¿Podríamos acabar con el hambre d
 | Retomar | [Paquete de entrada](entry_pack/README.md) |
 | Aprendizaje | [Contexto](storytelling/APRENDIZAJE_01_CONTEXTO.md) y [lenguaje](storytelling/APRENDIZAJE_01_LENGUAJE.md) |
 | Investigación | [Manifiesto](data/manifest.json), [evidencia](data/evidencia_cuantitativa.csv), [fuentes territoriales](data/fuentes_territoriales.csv), [repos externos](research/REPOSITORIES.md) |
+| Selección de JC | [Ocho preguntas, fuentes y pruebas](research/DECISION_01_FUENTES.md) |
 | Preguntas | [Banco canónico](entry_pack/QUESTIONS_MASTER.md) |
 | Ejecución | [Registro](research/execution_registry.json) y [bitácora](research/BITACORA.md) |
 | Feedback | [Revisión humana](human_feedback/README.md) |
