@@ -1,0 +1,16 @@
+{
+  "generated_at": "2027-01-01T20:12:09Z",
+  "source": "tomtom",
+  "snapshot_id": "20270101T201205Z",
+  "snapshot_date": "2027-01-01",
+  "artifacts": [
+    {
+      "artifact": "tomtom_cdmx_traffic_map",
+      "source": "tomtom",
+      "snapshot_id": "20270101T201205Z",
+      "snapshot_date": "2027-01-01",
+      "current_path": "data/artifacts/current/tomtom_cdmx_traffic_map.html",
+      "snapshot_path": "data/artifacts/history/tomtom_cdmx_traffic_map/20270101T201205Z.html"
+    }
+  ]
+}
