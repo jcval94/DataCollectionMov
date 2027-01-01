@@ -953,10 +953,10 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `tomtom` |
 | `_source_table` | `str` | Pendiente de documentar | `tomtom_cdmx_flow` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2027-01-01T01:29:25Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2027-01-01T07:15:24Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2027-01-01` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20270101T012921Z` |
-| `extraction_timestamp` | `str` | Pendiente de documentar | `2027-01-01T01:29:22.136381` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20270101T071520Z` |
+| `extraction_timestamp` | `str` | Pendiente de documentar | `2027-01-01T07:15:20.860029` |
 | `point_name` | `str` | Punto estrategico consultado. | `Universidad - CU` |
 | `input_lat` | `float64` | Pendiente de documentar | `19.432608` |
 | `input_lon` | `float64` | Pendiente de documentar | `-99.133209` |
@@ -991,15 +991,15 @@ No existe snapshot actual para esta tabla.
 | --- | --- | --- | --- |
 | `_source_system` | `str` | Pendiente de documentar | `tomtom` |
 | `_source_table` | `str` | Pendiente de documentar | `tomtom_cdmx_incidents` |
-| `_extracted_at_utc` | `str` | Pendiente de documentar | `2027-01-01T01:29:25Z` |
+| `_extracted_at_utc` | `str` | Pendiente de documentar | `2027-01-01T07:15:24Z` |
 | `_snapshot_date` | `str` | Pendiente de documentar | `2027-01-01` |
-| `_snapshot_id` | `str` | Pendiente de documentar | `20270101T012921Z` |
-| `extraction_timestamp` | `str` | Pendiente de documentar | `2027-01-01T01:29:22.080309` |
+| `_snapshot_id` | `str` | Pendiente de documentar | `20270101T071520Z` |
+| `extraction_timestamp` | `str` | Pendiente de documentar | `2027-01-01T07:15:20.805862` |
 | `incident_id` | `str` | Identificador de incidente reportado por TomTom. | `123456` |
 | `incident_type` | `str` | Pendiente de documentar | `Feature` |
 | `geometry_type` | `str` | Pendiente de documentar | `LineString` |
-| `lat` | `float64` | Pendiente de documentar | `19.3594444371` |
-| `lon` | `float64` | Pendiente de documentar | `-99.3526898975` |
+| `lat` | `float64` | Pendiente de documentar | `19.3598842778` |
+| `lon` | `float64` | Pendiente de documentar | `-99.3519965465` |
 | `icon_category` | `int64` | Pendiente de documentar | `8` |
 | `icon_category_desc` | `str` | Categoria legible del incidente. | `Jam` |
 | `magnitude_of_delay` | `int64` | Pendiente de documentar | `4` |
@@ -1007,14 +1007,14 @@ No existe snapshot actual para esta tabla.
 | `length_meters` | `float64` | Longitud vial afectada. | `850` |
 | `from` | `str` | Inicio textual del tramo afectado. | `Av. Insurgentes` |
 | `to` | `str` | Fin textual del tramo afectado. | `Eje 5 Sur` |
-| `road_numbers` | `str` | Pendiente de documentar | `MEX-134` |
+| `road_numbers` | `str` | Pendiente de documentar | `MEX-3` |
 | `time_validity` | `str` | Pendiente de documentar | `present` |
 | `probability` | `str` | Pendiente de documentar | `probable` |
 | `number_of_reports` | `float64` | Pendiente de documentar | `` |
 | `start_time` | `str` | Pendiente de documentar | `2026-11-24T12:42:45Z` |
-| `end_time` | `str` | Pendiente de documentar | `2027-01-01T01:52:15Z` |
+| `end_time` | `float64` | Pendiente de documentar | `` |
 | `last_report_time` | `float64` | Ultimo reporte del incidente segun TomTom. | `2026-06-04T13:30:00Z` |
 | `event_descriptions` | `str` | Pendiente de documentar | `Cerrado` |
 | `event_codes` | `str` | Pendiente de documentar | `401` |
-| `raw_geometry` | `str` | Pendiente de documentar | `{"type": "LineString", "coordinates": [[-99.351477539, 19.3601471378], [-99.3519965465, 19.3598842778], [-99.3526898975,` |
+| `raw_geometry` | `str` | Pendiente de documentar | `{"type": "LineString", "coordinates": [[-99.351477539, 19.3601471378], [-99.3519965465, 19.3598842778]]}` |
 | `raw_properties` | `str` | Pendiente de documentar | `{"id": "TTI-b85c5b11-4e0f-4629-bc19-a765708cd9e8-TTR24441700992022000", "iconCategory": 8, "magnitudeOfDelay": 4, "start` |

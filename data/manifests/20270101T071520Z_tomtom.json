@@ -1,0 +1,32 @@
+{
+  "generated_at": "2027-01-01T07:15:24Z",
+  "source": "tomtom",
+  "snapshot_id": "20270101T071520Z",
+  "snapshot_date": "2027-01-01",
+  "tables": [
+    {
+      "table": "tomtom_cdmx_flow",
+      "source": "tomtom",
+      "snapshot_id": "20270101T071520Z",
+      "snapshot_date": "2027-01-01",
+      "rows": 12,
+      "columns": 26,
+      "hash_sha256": "4087237f11993703b95287e2f19fbad1caa822b6a89d486e93457563d63bce17",
+      "cadence": "every_2_hours_weekdays",
+      "current_path": "data/current/tomtom_cdmx_flow.csv",
+      "snapshot_path": "data/history/tomtom_cdmx_flow/20270101T071520Z.csv"
+    },
+    {
+      "table": "tomtom_cdmx_incidents",
+      "source": "tomtom",
+      "snapshot_id": "20270101T071520Z",
+      "snapshot_date": "2027-01-01",
+      "rows": 208,
+      "columns": 29,
+      "hash_sha256": "e442b0515f31fa5f33c176f41c26791ddba3a83b333e24e6affba87a0a958742",
+      "cadence": "every_2_hours_weekdays",
+      "current_path": "data/current/tomtom_cdmx_incidents.csv",
+      "snapshot_path": "data/history/tomtom_cdmx_incidents/20270101T071520Z.csv"
+    }
+  ]
+}
