@@ -32,6 +32,14 @@ El nombre del proyecto determina el identificador y un sufijo distingue los nomb
 {"Ejemplo ensayo v002":"ejemplo","Ejemplo edición v003":"ejemplo"}
 ```
 
+Registra la versión nueva **antes** de crear el proyecto en Resolve. Si no, el observador crea otra carpeta de episodio en cuanto se abre:
+
+```powershell
+python scripts/episodios_obs/observar.py --registrar "Ejemplo posproducción v004" ejemplo
+```
+
+El comando no crea carpetas, rechaza un episodio que no existe y no cambia una correspondencia ya guardada.
+
 El material privado se guarda en Videos. Git contiene el código y la convención. Para incorporar material anterior, copia las tomas, verifica sus huellas y conserva las rutas que necesiten los montajes existentes. Respalda por separado medios, proyectos y correspondencias locales.
 
 ## Verificar y retirar

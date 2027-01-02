@@ -24,6 +24,21 @@ def directorio(nombre, raiz=MEDIA, aliases=None):
     return raiz / slug / CARPETAS[0]
 
 
+def registrar(proyecto, episodio, base=BASE, raiz=MEDIA):
+    """Hace que otra versión del proyecto grabe en la carpeta de un episodio que ya existe."""
+    if not (raiz / episodio).is_dir():
+        raise ValueError(f"No existe el episodio {episodio}")
+    archivo = base / "episodios.json"
+    aliases = json.loads(archivo.read_text(encoding="utf-8-sig")) if archivo.exists() else {}
+    if aliases.get(proyecto, episodio) != episodio:
+        raise ValueError(f"{proyecto} ya apunta a {aliases[proyecto]}")
+    aliases[proyecto] = episodio
+    base.mkdir(parents=True, exist_ok=True)
+    temporal = archivo.with_suffix(".tmp")
+    temporal.write_text(json.dumps(aliases, ensure_ascii=False, indent=2), encoding="utf8")
+    temporal.replace(archivo)
+
+
 def observar():
     api = Path(os.environ["PROGRAMDATA"]) / "Blackmagic Design/DaVinci Resolve/Support/Developer/Scripting/Modules"
     sys.path.insert(0, str(api))
@@ -48,4 +63,7 @@ def observar():
 
 
 if __name__ == "__main__":
-    observar()
+    if sys.argv[1:2] == ["--registrar"] and len(sys.argv) == 4:
+        registrar(sys.argv[2], sys.argv[3])
+    else:
+        observar()
